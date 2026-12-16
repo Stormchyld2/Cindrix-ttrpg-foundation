@@ -1,0 +1,199 @@
+# Social Interaction
+
+Source approval and playtest status retained. Fictional game procedures only.
+
+Source: [Rules/World-Systems/F16-Social-Interaction-and-Reputation.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F16-Social-Interaction-and-Reputation.md) · blob `457fbb0f561cc7b1d5283361cc56644e0433ce46`.
+
+# F16 Social Interaction and Reputation
+
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F16, not compared line by line); existing F04–F14 mechanics remain authoritative. Delegated working foundation, not final publication or human-tested rules.
+
+## Social resolution
+Record NPC goals, boundaries, relationship, trust, obligations, affiliation, contextual reputation and actual authority separately. Declare intent, leverage and plausible outcome; routine agreement no roll, impossible concession no roll, uncertain interaction uses existing Persuasion/Intimidation/Deception/Leadership or justified attribute. Opposed checks use R01–R03. Success achieves feasible declared outcome, not mind control or hidden truth. Failure changes only justified consequences; no repeated unchanged requests for rerolls. Players control their own beliefs and choices.
+## State and authority
+Attitude scale hostile/wary/neutral/receptive/supportive, backed for factions by a numeric standing (below) and for individuals by the same bands when the GM wants a number. The scale is a record, not a modifier ladder. Change only with evidenced events and GM adjudication; no automatic shift per successful roll. Reputation scoped to audience, location and topic, with source and date; rumors distinguished from verified deeds. Authority records issuer, scope, validity, restrictions; expertise survives loss of office. Obligations record parties, terms, due date, fulfillment/dispute. No universal morality score or automatic career grant.
+## Standing (numeric)
+Standing is an integer from **−10 to +10** held by a faction (or NPC) toward one named audience, starting at **0**.
+
+| Band | Standing | Meaning |
+|---|---|---|
+| Hostile | −10 to −6 | Will act against the audience when it can |
+| Wary | −5 to −2 | Guarded, withholds help and information |
+| Neutral | −1 to +1 | Deals on ordinary terms |
+| Receptive | +2 to +5 | Willing to help at modest cost |
+| Supportive | +6 to +10 | Will take risks or spend resources for the audience |
+
+**Moving it.** Only an evidenced event moves standing, with GM adjudication: **±1 minor, ±2 significant, ±3 major**, clamped to −10/+10. No automatic shift per successful roll; one event moves it once. Use the F23 minor/significant/major tiers so a clock and a standing change line up.
+**Scope.** Each entry names audience, place or topic, source, date and whether it is verified or rumor. The same faction may hold different standings toward different audiences, places or topics. A number with no audience is invalid.
+**Use.** A band is a GM cue, not a script: it never forces hostility, cooperation or a roll outcome, and it adds no modifier by default. Optional: Supportive or Hostile may justify one R03 step (+10 or −10) as the single distinct situational modifier on a social check; never stack more.
+**Not a score of worth.** Standing is not morality, not global fame and not a replacement for obligations (F18), authority or contextual reputation records.
+
+## Modes and records
+Standard qualitative NPC cards; Advanced relationship and faction records; Simulation evolving networks and obligations. Example former official retains expertise but lacks authority in a new community. Record event ID and before/after state, visibility, rationale; F23 owns faction mechanics, F18 debts, F24 propagation. F36 tests agency and social pacing.
+
+**Social activity application:** F19D §§3, 7 provide negotiation and gathering structures; F10A provides connection and credential examples. F16 remains authoritative for standing, consent and scope of authority.
+
+## Optional rank assignment reference (approved 2026-11-30)
+GM-assigned rank remains the default; GM-18's optional D20 starting-rank table is owner-approved, pending playtest. It maps to eligible contextual appointments and does not modify F16 standing, skill checks, authority scope or player agency. Existing appointments are not rerolled. GM-18 is the single numerical table source.
+
+
+---
+
+Source: [Rules/World-Systems/F16A-Law-and-Legal-Consequences.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F16A-Law-and-Legal-Consequences.md) · blob `b7e537a5af24bdb6f49b4eb31cb7e9e45f734f73`.
+
+# F16A — Law and Legal Consequences
+
+Fictional tabletop reference. Companion to F16 (authority and standing), F18 (obligations and fines), F23 (factions), F15 (evidence) and F11 (clock). **Status: six-step fictional legal procedure and era adaptation owner-approved (Block 4, decision 7); granular numeric subproposals not expressly reviewed remain proposed; playtest required.** F16 covers *authority* (who may do or order what). It has no answer to "what happens when a character breaks a rule or is accused of it". This file gives a generic, fictional procedure. It describes no real law, court or statute and gives no legal guidance.
+
+It adds no die or track. Consequences use F16 standing, F23 clocks and F18 obligations. **Marking.** *(P)* marks a new number or judgment call; section 8 lists them.
+
+## 1. Principles
+
+- **The law is a setting, not a referee.** The GM sets who enforces what, where, and how reliably. The procedure here tells the table how a consequence arises and grows; it does not decide what is right.
+- **Consequences follow evidence.** Nobody is arrested for an act no one saw and nothing recorded (F15). Evidence, witnesses and a motivated enforcer are all needed.
+- **Never a dead end.** Arrest, fines and rumors create stories, never end the game. Characters can always negotiate, flee, appeal, make a deal or take the consequence.
+- **Player control.** Players decide what their characters do. The law reacts to the act.
+
+## 2. Three questions
+
+After an act that might break a rule, ask in order:
+
+1. **Is there an enforcer who cares?** Police, a guard, a faction with authority (F23), a landlord, a community council. If no enforcer has jurisdiction or interest, no formal consequence follows; reputation and F16 standing may still move.
+2. **Is there evidence?** A witness, a camera, a record, a trace (F15, F15A, F15B). Without any, the act is suspicion only.
+3. **How serious is it?** Use the severity scale below.
+
+## 3. Severity *(P)*
+
+| Severity | What it covers (generic) | Typical formal response |
+|---|---|---|
+| **Minor** | Trespass, a small damage, a petty breach, a noise or permit violation | Warning, fine, an order to leave |
+| **Serious** | Breaking and entering, theft, assault, serious fraud, endangering others | Detention, charges, a larger fine, a ban from a place or trade |
+| **Grave** | Armed violence, abduction, killing, major sabotage, treason against a community | Arrest, trial or exile, loss of freedom or standing for a long time |
+
+The GM may raise or lower severity by one step for context (self-defense, necessity, provocation, harm done to a vulnerable person). Severity describes the offence, not the character.
+
+## 4. The ladder *(P)*
+
+When an enforcer with evidence acts, ordinarily move one step at a time. The GM chooses the applicable step from severity and the enforcer's stance; the existing Signal Lost exception permits skipped or delayed steps where institutions are disrupted. No automatic escalation.
+
+| Step | What happens | Standing and time |
+|---|---|---|
+| **1. Notice** | The enforcer is aware and records it | Standing with that enforcer toward the character: −1 |
+| **2. Contact** | A warning, a question, a summons | −1 more if the character is uncooperative or evasive |
+| **3. Penalty** | A fine, confiscation or a restriction | A fine as an F18 obligation; confiscation per F17 custody |
+| **4. Detention** | The character is held, questioned or bailed | Hours to days of F11 time; evidence of any other crime may surface |
+| **5. Charge or judgment** | Formal accusation, hearing, community judgment | An F23 clock (4 segments, minor; 6, significant; 8, major) tracks the process |
+| **6. Sanction** | A sentence, exile, forfeiture or banishment | A major standing change (−3) and any F10 or F24 consequences |
+
+Each step is an event that changes F16 standing by the usual ±1, ±2 or ±3 only once. A character is not automatically pushed up the ladder: a good defense, a settlement or a change of circumstances can end it at any step.
+
+**Which steps apply:**
+
+| Severity | Typical highest step reached with solid evidence |
+|---|---|
+| Minor | 3 (penalty) |
+| Serious | 5 (charge or judgment) |
+| Grave | 6 (sanction) |
+
+**Legal clocks (Proposed 2026-12-13, retained and corrected under D-P2-07; playtest required).** When step 5 opens, the GM records the clock size from the severity of the case: 4 segments for a minor case (only if it was raised to reach step 5), 6 for serious, 8 for grave, as in the step 5 row. The clock advances 1 for each recorded milestone, such as a hearing session or new evidence. When it fills, the enforcer gives judgment once, on the evidence and hearing results recorded, and the clock closes. A judgment against the character leads to step 6 only where severity and the ladder allow it. A settlement or withdrawal closes the clock early with no judgment.
+
+## 5. Defense and resolution
+
+Uncertain steps use existing checks; routine ones need none.
+
+| Move | Check |
+|---|---|
+| **Talk it down** (warning, summons) | Persuasion or Deception (F16), against the enforcer's standing and evidence |
+| **Show it is lawful or justified** | Research (for the rules) or Leadership (for authority), opposed or standard |
+| **Hold a hearing** | One opposed check per consequential session, advocate's skill (Persuasion) against the accuser's; extended task (R02) if the hearing is long |
+| **Pay or settle** | F18; a payment moves standing by +1 at most |
+| **Escape** | F12 chase, F15A, or a hidden route; escaping creates new offences |
+| **Clear a record** | F23 clock; evidence, a witness or an appeal |
+
+A **lawyer, advocate or legal adviser** is an ally or hireling (F23A). They add the R02 helper bonus (+5) to advocacy checks and know the setting's procedures.
+
+## 6. Era and setting
+
+| Setting | How law behaves |
+|---|---|
+| **Core (Blackbox Protocol, 2026)** | Formal institutions work: police, courts, fines, licensing. The ladder runs as written. Enforcement is slow but reliable. |
+| **Signal Lost** | Institutions are strained or inconsistent. Steps may be skipped or delayed; local authorities and communities improvise. The clock for charge and judgment runs slower or never. |
+| **Dead Zone** | There is usually no state. Law is the rules of a settlement or faction (F23) and the ladder is its internal process; consequences are community responses (restitution, work, exile). |
+
+## 7. Table safety
+
+Questions of justice, punishment and policing can be sensitive. Session Zero ([worksheet](Game%20Foundations.md#f0202-canon-principles-and-session-zero)) asks the table what to avoid. Detention and violence by enforcers can be abstracted or handled off-screen, and no scene needs to depict harm to a captive. Nothing here is legal or real-world advice.
+
+## 8. Judgment-call register
+
+1. Three severity levels and the GM's one-step adjustment.
+2. The six-step ladder, with standing effects (−1 per notice or uncooperative contact, −3 at sanction) and clocks (4, 6, 8) from F23.
+3. Typical highest step by severity (3, 5, 6).
+4. Defense checks and the lawyer's R02 helper bonus.
+5. Era behavior (Core strict, Signal Lost inconsistent, Dead Zone local).
+
+## 9. Acceptance
+
+Verify the ladder's six steps, standing bounds (clamped to −10 and +10) and clock sizes. Not playtested; F36 must test whether legal consequences are interesting rather than punishing.
+
+
+---
+
+# GM-07 — Social Interaction and Reputation GM Tables
+**Status:** Canonical-source-derived aid; faction standing −10 to +10 added 2026-11-29; no numeric attitude bonuses by default.
+
+## Adjudicate social scenes
+| GM question | Rule-facing answer |
+|---|---|
+| What does NPC want? | Identify goals, constraints, obligations and relationship |
+| What is player requesting? | State intent, leverage, plausible result and stakes |
+| Would NPC plainly agree? | Resolve without roll |
+| Is concession impossible? | No roll; explain fictional barrier |
+| Is outcome uncertain? | Use appropriate Persuasion, Intimidation, Deception, Leadership or justified attribute |
+| Is NPC actively opposing? | Apply existing opposed D100 checks, R01–R03 |
+| Does success compel belief or reveal truth? | **No**; success achieves feasible declared result only |
+| Can player repeat same failed pitch? | Not without changed circumstances, new leverage or meaningful cost |
+| Who controls player beliefs and choices? | **The player** |
+
+## NPC attitude and faction standing (−10 to +10)
+| Attitude | Standing | GM record |
+|---|---|---|
+| Hostile | −10 to −6 | __________ |
+| Wary | −5 to −2 | __________ |
+| Neutral | −1 to +1 | __________ |
+| Receptive | +2 to +5 | __________ |
+| Supportive | +6 to +10 | __________ |
+
+Start at 0. Move **±1 minor, ±2 significant, ±3 major**, only on an evidenced event; clamp at −10/+10. Always name the audience, place or topic. A band is a cue, not a modifier; optional: Supportive or Hostile may justify one R03 step (+10 or −10).
+
+Attitude changes only when supported by actual events and GM adjudication; **not automatically per successful roll**.
+
+## Keep these distinct
+| Record | Key questions |
+|---|---|
+| Relationship/trust | Between which parties? What has been demonstrated? |
+| Reputation | Which audience, place and topic? Source/date? Rumor or verified deed? |
+| Authority | Who granted it, for what scope, when valid, with what restrictions? |
+| Obligation | Parties, terms, due date and fulfilled/disputed status? |
+| Affiliation | Membership or alignment; not automatic universal trust |
+
+**Example (F16):** A former official may retain expertise and local goodwill after collapse but does not automatically retain lawful authority in a different settlement.
+
+## NPC social card
+Name/ID ____ | Goal ____ | Boundary ____ | Leverage ____ | Attitude ____ | Standing (−10 to +10) toward ____ | Trust ____ | Contextual reputation ____ | Actual authority ____ | Offer/request ____ | Outcome/consequence ____ | Next follow-up ____.
+
+**No universal morality score or global faction score, mind control, or automatic persuasion success against an impossible concession.** F23 owns faction mechanics; F18 owns debts and economic obligations; F24 owns wider world propagation.
+
+## Legal consequences (F16A — procedure owner-approved; unreviewed granular values proposed; playtest required)
+Establish jurisdiction/interest, evidence and severity before selecting a response. Without evidence record suspicion, not automatic arrest. The following references the owner-approved six-step procedure and existing granular working values; see F16A for approval scope and Signal Lost's skipped/delayed-step exception.
+
+| Step | Response | Existing record |
+|---|---|---|
+| 1 | Notice | Standing −1 |
+| 2 | Contact | −1 if uncooperative or evasive |
+| 3 | Penalty | F18 obligation or F17 custody |
+| 4 | Detention | F11 elapsed time |
+| 5 | Charge or judgment | F23 clock: 4/6/8 by significance |
+| 6 | Sanction | Major standing change −3; applicable F10/F24 consequence |
+
+Minor, serious and grave cases typically reach steps 3, 5 and 6 respectively with solid evidence. Context may change severity by one step. Resolve defense and appeals using F16A; do not escalate automatically. Record enforcer/jurisdiction, evidence reference, severity, current step, obligation or clock, and next review on the existing case or campaign record. Apply standing changes once per event. Adapt authority and procedure to the era.

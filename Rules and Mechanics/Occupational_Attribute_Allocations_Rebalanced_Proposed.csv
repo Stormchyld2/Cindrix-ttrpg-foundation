@@ -1,0 +1,353 @@
+﻿Occupation ID,Occupation,Family,STR,CON,DEX,INT,PER,WIL,PRE,Total,Ordered point sequence,Status
+O-001,Private Investigator,Investigator,0,0,0,1,2,1,1,5,PER > INT > PRE > PER > WIL,Proposed
+O-002,Criminal Detective,Investigator,0,0,0,2,2,1,0,5,PER > INT > WIL > PER > INT,Proposed
+O-003,Intelligence Analyst,Investigator,0,0,0,3,2,0,0,5,INT > PER > INT > PER > INT,Proposed
+O-004,Forensic Investigator,Investigator,0,0,1,2,2,0,0,5,INT > PER > DEX > INT > PER,Proposed
+O-005,Investigative Journalist,Investigator,0,0,0,0,3,0,2,5,PER > PRE > PER > PRE > PER,Proposed
+O-006,Fraud Investigator,Investigator,0,0,0,2,2,1,0,5,INT > PER > WIL > INT > PER,Proposed
+O-007,Corporate Investigator,Investigator,0,0,0,2,1,0,2,5,INT > PER > PRE > INT > PRE,Proposed
+O-008,Crisis Investigator,Investigator,0,1,0,0,2,2,0,5,PER > WIL > CON > PER > WIL,Proposed
+O-009,Intelligence Coordinator,Investigator,0,0,0,2,0,1,2,5,INT > PRE > WIL > INT > PRE,Proposed
+O-010,Independent Correspondent,Investigator,0,0,0,0,2,1,2,5,PER > PRE > WIL > PER > PRE,Proposed
+O-011,Supply Investigator,Investigator,0,1,0,2,2,0,0,5,INT > PER > CON > INT > PER,Proposed
+O-012,Missing Persons Specialist,Investigator,0,0,0,0,2,1,2,5,PER > WIL > PRE > PER > PRE,Proposed
+O-013,Settlement Investigator,Investigator,0,0,0,1,2,0,2,5,PER > PRE > INT > PER > PRE,Proposed
+O-014,Independent Investigator,Investigator,0,0,0,2,2,1,0,5,PER > INT > WIL > PER > INT,Proposed
+O-015,Intelligence Gatherer,Investigator,0,0,0,2,2,1,0,5,PER > INT > WIL > PER > INT,Proposed
+O-016,Historical Investigator,Investigator,0,0,0,2,2,1,0,5,INT > PER > WIL > INT > PER,Proposed
+O-017,Community Chronicler,Investigator,0,0,0,2,1,0,2,5,PRE > INT > PER > PRE > INT,Proposed
+O-018,Police Officer,Law Enforcement,0,0,0,0,2,2,1,5,WIL > PER > PRE > WIL > PER,Proposed
+O-019,Sheriff's Deputy,Law Enforcement,0,0,0,0,2,2,1,5,WIL > PER > PRE > WIL > PER,Proposed
+O-020,Federal Agent,Law Enforcement,0,0,0,2,1,2,0,5,INT > WIL > PER > INT > WIL,Proposed
+O-021,Tactical Police Officer,Law Enforcement,0,2,0,0,0,3,0,5,WIL > CON > WIL > CON > WIL,Proposed
+O-022,Corrections Officer,Law Enforcement,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-023,Conservation Officer,Law Enforcement,0,2,0,0,3,0,0,5,PER > CON > PER > CON > PER,Proposed
+O-024,Probation Officer,Law Enforcement,0,0,0,1,0,2,2,5,PRE > WIL > INT > PRE > WIL,Proposed
+O-025,Crisis Sheriff,Law Enforcement,0,0,0,0,1,2,2,5,PRE > WIL > PER > PRE > WIL,Proposed
+O-026,Emergency Peace Officer,Law Enforcement,0,0,0,0,1,2,2,5,WIL > PRE > PER > WIL > PRE,Proposed
+O-027,Protective Services Officer,Law Enforcement,0,2,0,0,1,2,0,5,WIL > CON > PER > WIL > CON,Proposed
+O-028,Community Patrol Officer,Law Enforcement,0,0,0,0,2,1,2,5,PER > PRE > WIL > PER > PRE,Proposed
+O-029,Detention Officer,Law Enforcement,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-030,Settlement Marshal,Law Enforcement,0,0,0,0,1,2,2,5,PRE > WIL > PER > PRE > WIL,Proposed
+O-031,Community Constable,Law Enforcement,0,0,0,0,2,1,2,5,PRE > PER > WIL > PRE > PER,Proposed
+O-032,Regional Peacekeeper,Law Enforcement,0,0,0,0,1,2,2,5,PRE > WIL > PER > PRE > WIL,Proposed
+O-033,Settlement Warden,Law Enforcement,0,0,0,0,1,2,2,5,WIL > PRE > PER > WIL > PRE,Proposed
+O-034,Frontier Law Officer,Law Enforcement,0,1,0,0,2,2,0,5,PER > WIL > CON > PER > WIL,Proposed
+O-035,Infantry Service Member,Military,0,2,0,0,0,3,0,5,WIL > CON > WIL > CON > WIL,Proposed
+O-036,Military Officer,Military,0,0,0,1,0,2,2,5,PRE > WIL > INT > PRE > WIL,Proposed
+O-037,Special Operations Veteran,Military,0,2,0,0,0,3,0,5,WIL > CON > WIL > CON > WIL,Proposed
+O-038,Military Intelligence Specialist,Military,0,0,0,2,1,2,0,5,INT > WIL > PER > INT > WIL,Proposed
+O-039,Military Engineer,Military,0,0,2,3,0,0,0,5,INT > DEX > INT > DEX > INT,Proposed
+O-040,Military Communications Specialist,Military,0,0,0,3,0,2,0,5,INT > WIL > INT > WIL > INT,Proposed
+O-041,Military Logistics Specialist,Military,0,0,0,3,0,0,2,5,INT > PRE > INT > PRE > INT,Proposed
+O-042,Military Medic,Military,0,1,0,2,0,2,0,5,WIL > INT > CON > WIL > INT,Proposed
+O-043,Military Aviation Specialist,Military,0,0,0,1,2,2,0,5,PER > WIL > INT > PER > WIL,Proposed
+O-044,National Guard Service Member,Military,0,2,0,0,0,3,0,5,WIL > CON > WIL > CON > WIL,Proposed
+O-045,Military Crisis Coordinator,Military,0,0,0,1,0,2,2,5,PRE > WIL > INT > PRE > WIL,Proposed
+O-046,Independent Security Contractor,Military,0,2,0,0,0,3,0,5,WIL > CON > WIL > CON > WIL,Proposed
+O-047,Military Support Specialist,Military,0,1,0,2,0,2,0,5,WIL > INT > CON > WIL > INT,Proposed
+O-048,Civil Defense Coordinator,Military,0,0,0,2,0,1,2,5,PRE > INT > WIL > PRE > INT,Proposed
+O-049,Community Defender,Military,0,2,0,0,0,3,0,5,WIL > CON > WIL > CON > WIL,Proposed
+O-050,Militia Officer,Military,0,0,0,1,0,2,2,5,PRE > WIL > INT > PRE > WIL,Proposed
+O-051,Frontier Scout,Military,0,2,0,0,2,1,0,5,PER > CON > WIL > PER > CON,Proposed
+O-052,Independent Mercenary,Military,0,2,0,0,0,3,0,5,WIL > CON > WIL > CON > WIL,Proposed
+O-053,Defense Logistics Specialist,Military,0,0,0,3,0,0,2,5,INT > PRE > INT > PRE > INT,Proposed
+O-054,Veteran Instructor,Military,0,0,0,1,0,2,2,5,PRE > WIL > INT > PRE > WIL,Proposed
+O-055,Physician,Medical,0,0,0,2,2,1,0,5,INT > PER > WIL > INT > PER,Proposed
+O-056,Surgeon,Medical,0,0,3,2,0,0,0,5,DEX > INT > DEX > INT > DEX,Proposed
+O-057,Nurse,Medical,0,2,1,0,0,0,2,5,CON > PRE > DEX > CON > PRE,Proposed
+O-058,Paramedic,Medical,2,2,0,0,0,1,0,5,CON > WIL > STR > CON > STR,Proposed
+O-059,Pharmacist,Medical,0,0,2,2,1,0,0,5,INT > DEX > PER > INT > DEX,Proposed
+O-060,Psychologist,Medical,0,0,0,2,0,1,2,5,PRE > INT > WIL > PRE > INT,Proposed
+O-061,Psychiatrist,Medical,0,0,0,2,0,1,2,5,INT > PRE > WIL > INT > PRE,Proposed
+O-062,Medical Examiner,Medical,0,0,1,2,2,0,0,5,INT > PER > DEX > INT > PER,Proposed
+O-063,Dentist,Medical,0,0,3,2,0,0,0,5,DEX > INT > DEX > INT > DEX,Proposed
+O-064,Veterinary Physician,Medical,0,0,2,2,1,0,0,5,INT > DEX > PER > INT > DEX,Proposed
+O-065,Medical Laboratory Technician,Medical,0,0,2,1,2,0,0,5,DEX > INT > PER > DEX > PER,Proposed
+O-066,Field Medic,Medical,0,2,0,1,0,2,0,5,WIL > CON > INT > WIL > CON,Proposed
+O-067,Triage Physician,Medical,0,2,0,2,0,1,0,5,INT > WIL > CON > INT > CON,Proposed
+O-068,Emergency Nurse,Medical,1,2,0,0,0,2,0,5,CON > WIL > STR > CON > WIL,Proposed
+O-069,Mobile Healthcare Provider,Medical,0,2,0,1,0,0,2,5,CON > INT > PRE > CON > PRE,Proposed
+O-070,Crisis Counselor,Medical,0,0,0,0,1,2,2,5,PRE > WIL > PER > PRE > WIL,Proposed
+O-071,Public Health Specialist,Medical,0,0,0,2,1,0,2,5,PRE > INT > PER > PRE > INT,Proposed
+O-072,Emergency Pharmacist,Medical,0,0,2,2,1,0,0,5,INT > DEX > PER > INT > DEX,Proposed
+O-073,Settlement Physician,Medical,0,0,0,2,2,1,0,5,INT > PER > WIL > INT > PER,Proposed
+O-074,Frontier Medic,Medical,0,2,0,1,0,2,0,5,WIL > CON > INT > WIL > CON,Proposed
+O-075,Settlement Nurse,Medical,0,2,1,0,0,0,2,5,CON > PRE > DEX > CON > PRE,Proposed
+O-076,Midwife,Medical,0,1,2,0,0,0,2,5,PRE > DEX > CON > PRE > DEX,Proposed
+O-077,Apothecary,Medical,0,0,2,2,1,0,0,5,DEX > INT > PER > DEX > INT,Proposed
+O-078,Community Mental Health Practitioner,Medical,0,0,0,0,1,2,2,5,PRE > WIL > PER > PRE > WIL,Proposed
+O-079,Community Dentist,Medical,0,0,3,2,0,0,0,5,DEX > INT > DEX > INT > DEX,Proposed
+O-080,Livestock Healthcare Practitioner,Medical,1,2,1,1,0,0,0,5,CON > INT > DEX > STR > CON,Proposed
+O-081,Sanitation Specialist,Medical,2,2,1,0,0,0,0,5,CON > STR > DEX > CON > STR,Proposed
+O-082,Biologist,Scientist,0,1,0,2,2,0,0,5,INT > PER > CON > INT > PER,Proposed
+O-083,Chemist,Scientist,0,0,2,2,1,0,0,5,INT > DEX > PER > INT > DEX,Proposed
+O-084,Physicist,Scientist,0,0,0,2,1,2,0,5,INT > WIL > PER > INT > WIL,Proposed
+O-085,Geologist,Scientist,1,2,0,0,2,0,0,5,PER > CON > STR > PER > CON,Proposed
+O-086,Environmental Scientist,Scientist,0,2,0,1,2,0,0,5,INT > PER > CON > PER > CON,Proposed
+O-087,Meteorologist,Scientist,0,0,0,2,2,1,0,5,INT > PER > WIL > INT > PER,Proposed
+O-088,Epidemiologist,Scientist,0,0,0,2,2,1,0,5,INT > PER > WIL > INT > PER,Proposed
+O-089,Botanist,Scientist,0,2,1,0,2,0,0,5,PER > CON > DEX > PER > CON,Proposed
+O-090,Food Scientist,Scientist,0,0,2,2,1,0,0,5,INT > DEX > PER > INT > DEX,Proposed
+O-091,Laboratory Scientist,Scientist,0,0,2,2,1,0,0,5,DEX > INT > PER > DEX > INT,Proposed
+O-092,Disaster Scientist,Scientist,0,2,0,1,2,0,0,5,INT > PER > CON > PER > CON,Proposed
+O-093,Water Quality Scientist,Scientist,0,0,2,2,1,0,0,5,INT > DEX > PER > INT > DEX,Proposed
+O-094,Emergency Epidemiologist,Scientist,0,0,0,2,2,1,0,5,INT > PER > WIL > INT > PER,Proposed
+O-095,Applied Agricultural Scientist,Scientist,0,2,0,1,2,0,0,5,INT > PER > CON > PER > CON,Proposed
+O-096,Environmental Hazard Specialist,Scientist,0,2,0,0,2,1,0,5,PER > CON > WIL > PER > CON,Proposed
+O-097,Independent Research Scientist,Scientist,0,0,0,2,1,2,0,5,INT > WIL > PER > INT > WIL,Proposed
+O-098,Applied Scientist,Scientist,0,0,2,2,1,0,0,5,INT > DEX > PER > INT > DEX,Proposed
+O-099,Naturalist,Scientist,1,2,0,0,2,0,0,5,PER > CON > STR > PER > CON,Proposed
+O-100,Agricultural Scientist,Scientist,0,2,0,1,2,0,0,5,INT > PER > CON > PER > CON,Proposed
+O-101,Water Scientist,Scientist,0,0,2,2,1,0,0,5,INT > DEX > PER > INT > DEX,Proposed
+O-102,Weather Observer,Scientist,0,1,0,0,2,2,0,5,PER > WIL > CON > PER > WIL,Proposed
+O-103,Settlement Researcher,Scientist,0,0,0,2,1,0,2,5,INT > PER > PRE > INT > PRE,Proposed
+O-104,Anomaly Researcher,Scientist,0,0,0,2,2,1,0,5,INT > PER > WIL > INT > PER,Proposed
+O-105,Software Developer,Technology Specialist,0,0,1,2,0,2,0,5,INT > WIL > DEX > INT > WIL,Proposed
+O-106,IT Administrator,Technology Specialist,0,0,0,2,1,2,0,5,INT > WIL > PER > INT > WIL,Proposed
+O-107,Cybersecurity Analyst,Technology Specialist,0,0,0,2,1,2,0,5,INT > WIL > PER > INT > WIL,Proposed
+O-108,Telecommunications Technician,Technology Specialist,0,1,2,2,0,0,0,5,DEX > INT > CON > DEX > INT,Proposed
+O-109,Electronics Technician,Technology Specialist,0,0,2,2,1,0,0,5,DEX > INT > PER > DEX > INT,Proposed
+O-110,Radio Communications Specialist,Technology Specialist,0,0,0,2,1,0,2,5,PRE > INT > PER > PRE > INT,Proposed
+O-111,Digital Intelligence Specialist,Technology Specialist,0,0,0,3,2,0,0,5,INT > PER > INT > PER > INT,Proposed
+O-112,Automation Technician,Technology Specialist,1,1,2,1,0,0,0,5,DEX > INT > STR > CON > DEX,Proposed
+O-113,Emergency Communications Technician,Technology Specialist,0,0,0,2,0,2,1,5,INT > WIL > PRE > INT > WIL,Proposed
+O-114,Offline Systems Administrator,Technology Specialist,0,0,0,2,1,2,0,5,INT > WIL > PER > INT > WIL,Proposed
+O-115,Grid Communications Technician,Technology Specialist,1,0,2,2,0,0,0,5,DEX > INT > STR > DEX > INT,Proposed
+O-116,Independent Broadcaster,Technology Specialist,0,0,1,0,2,0,2,5,PRE > PER > DEX > PRE > PER,Proposed
+O-117,Electronics Recovery Technician,Technology Specialist,2,0,2,0,1,0,0,5,DEX > STR > PER > DEX > STR,Proposed
+O-118,Emergency Information Specialist,Technology Specialist,0,0,0,2,1,0,2,5,PRE > INT > PER > PRE > INT,Proposed
+O-119,Signal Keeper,Technology Specialist,0,0,0,2,1,2,0,5,INT > WIL > PER > INT > WIL,Proposed
+O-120,Electronics Tinkerer,Technology Specialist,0,0,2,2,1,0,0,5,DEX > INT > PER > DEX > INT,Proposed
+O-121,Knowledge Systems Technician,Technology Specialist,0,0,0,2,1,0,2,5,INT > PER > PRE > INT > PRE,Proposed
+O-122,Instrument Technician,Technology Specialist,0,0,2,1,2,0,0,5,DEX > PER > INT > DEX > PER,Proposed
+O-123,Technology Restoration Specialist,Technology Specialist,1,1,2,1,0,0,0,5,DEX > INT > STR > CON > DEX,Proposed
+O-124,Settlement Broadcaster,Technology Specialist,0,0,1,0,2,0,2,5,PRE > PER > DEX > PRE > PER,Proposed
+O-125,Civil Engineer,Engineer,1,0,0,2,2,0,0,5,INT > PER > STR > INT > PER,Proposed
+O-126,Mechanical Engineer,Engineer,1,0,2,2,0,0,0,5,INT > DEX > STR > INT > DEX,Proposed
+O-127,Electrical Engineer,Engineer,0,0,2,2,1,0,0,5,INT > DEX > PER > INT > DEX,Proposed
+O-128,Structural Engineer,Engineer,1,0,0,2,2,0,0,5,INT > PER > STR > INT > PER,Proposed
+O-129,Chemical Engineer,Engineer,0,0,2,2,1,0,0,5,INT > DEX > PER > INT > DEX,Proposed
+O-130,Environmental Engineer,Engineer,0,2,0,1,2,0,0,5,INT > PER > CON > PER > CON,Proposed
+O-131,Industrial Engineer,Engineer,0,1,0,2,0,0,2,5,INT > PRE > CON > INT > PRE,Proposed
+O-132,Energy Engineer,Engineer,1,0,2,2,0,0,0,5,INT > DEX > STR > INT > DEX,Proposed
+O-133,Infrastructure Engineer,Engineer,1,0,0,2,2,0,0,5,INT > PER > STR > INT > PER,Proposed
+O-134,Emergency Power Engineer,Engineer,1,0,2,2,0,0,0,5,INT > DEX > STR > INT > DEX,Proposed
+O-135,Water Systems Engineer,Engineer,1,0,2,2,0,0,0,5,INT > DEX > STR > INT > DEX,Proposed
+O-136,Structural Assessment Engineer,Engineer,1,0,0,2,2,0,0,5,INT > PER > STR > INT > PER,Proposed
+O-137,Emergency Manufacturing Engineer,Engineer,1,0,2,2,0,0,0,5,DEX > INT > STR > DEX > INT,Proposed
+O-138,Transportation Infrastructure Engineer,Engineer,1,0,0,2,2,0,0,5,INT > PER > STR > INT > PER,Proposed
+O-139,Reconstruction Engineer,Engineer,1,0,0,2,0,0,2,5,INT > PRE > STR > INT > PRE,Proposed
+O-140,Off-Grid Energy Engineer,Engineer,1,1,2,1,0,0,0,5,DEX > INT > STR > CON > DEX,Proposed
+O-141,Hydraulic Engineer,Engineer,1,0,2,2,0,0,0,5,INT > DEX > STR > INT > DEX,Proposed
+O-142,Settlement Engineer,Engineer,1,0,0,2,0,0,2,5,INT > PRE > STR > INT > PRE,Proposed
+O-143,Mechanical Systems Engineer,Engineer,1,0,2,2,0,0,0,5,DEX > INT > STR > DEX > INT,Proposed
+O-144,Industrial Restoration Engineer,Engineer,1,0,2,2,0,0,0,5,DEX > INT > STR > DEX > INT,Proposed
+O-145,Carpenter,Tradesperson,2,1,2,0,0,0,0,5,DEX > STR > CON > DEX > STR,Proposed
+O-146,Electrician,Tradesperson,1,0,2,1,1,0,0,5,DEX > INT > STR > PER > DEX,Proposed
+O-147,Plumber,Tradesperson,2,1,2,0,0,0,0,5,STR > DEX > CON > STR > DEX,Proposed
+O-148,Automotive Mechanic,Tradesperson,2,0,2,1,0,0,0,5,DEX > STR > INT > DEX > STR,Proposed
+O-149,Heavy Equipment Mechanic,Tradesperson,2,1,2,0,0,0,0,5,STR > DEX > CON > STR > DEX,Proposed
+O-150,Welder,Tradesperson,2,1,2,0,0,0,0,5,DEX > STR > CON > DEX > STR,Proposed
+O-151,Machinist,Tradesperson,1,0,2,0,2,0,0,5,DEX > PER > STR > DEX > PER,Proposed
+O-152,Mason,Tradesperson,3,2,0,0,0,0,0,5,STR > CON > STR > CON > STR,Proposed
+O-153,HVAC Technician,Tradesperson,1,0,2,2,0,0,0,5,DEX > INT > STR > DEX > INT,Proposed
+O-154,Blacksmith,Tradesperson,2,2,1,0,0,0,0,5,STR > CON > DEX > STR > CON,Proposed
+O-155,Locksmith,Tradesperson,0,0,2,2,1,0,0,5,DEX > INT > PER > DEX > INT,Proposed
+O-156,Tailor,Tradesperson,0,1,2,0,2,0,0,5,DEX > PER > CON > DEX > PER,Proposed
+O-157,Leatherworker,Tradesperson,2,1,2,0,0,0,0,5,DEX > STR > CON > DEX > STR,Proposed
+O-158,Woodworker,Tradesperson,2,0,2,0,1,0,0,5,DEX > STR > PER > DEX > STR,Proposed
+O-159,Emergency Repair Technician,Tradesperson,2,0,2,1,0,0,0,5,DEX > INT > STR > DEX > STR,Proposed
+O-160,Generator Mechanic,Tradesperson,2,1,2,0,0,0,0,5,STR > DEX > CON > STR > DEX,Proposed
+O-161,Emergency Carpenter,Tradesperson,2,1,2,0,0,0,0,5,DEX > STR > CON > DEX > STR,Proposed
+O-162,Utility Technician,Tradesperson,2,1,2,0,0,0,0,5,STR > DEX > CON > STR > DEX,Proposed
+O-163,Salvage Mechanic,Tradesperson,2,0,2,1,0,0,0,5,STR > DEX > INT > STR > DEX,Proposed
+O-164,Emergency Fabricator,Tradesperson,2,1,2,0,0,0,0,5,DEX > STR > CON > DEX > STR,Proposed
+O-165,Textile Repair Specialist,Tradesperson,0,1,2,0,2,0,0,5,DEX > PER > CON > DEX > PER,Proposed
+O-166,Blacksmith,Tradesperson,2,2,1,0,0,0,0,5,STR > CON > DEX > STR > CON,Proposed
+O-167,Carpenter,Tradesperson,2,1,2,0,0,0,0,5,DEX > STR > CON > DEX > STR,Proposed
+O-168,Mason,Tradesperson,3,2,0,0,0,0,0,5,STR > CON > STR > CON > STR,Proposed
+O-169,Fabricator,Tradesperson,2,1,2,0,0,0,0,5,DEX > STR > CON > DEX > STR,Proposed
+O-170,Millwright,Tradesperson,2,1,2,0,0,0,0,5,STR > DEX > CON > STR > DEX,Proposed
+O-171,Cooper,Tradesperson,2,1,2,0,0,0,0,5,DEX > STR > CON > DEX > STR,Proposed
+O-172,Potter,Tradesperson,2,1,2,0,0,0,0,5,DEX > STR > CON > DEX > STR,Proposed
+O-173,Leatherworker,Tradesperson,2,1,2,0,0,0,0,5,DEX > STR > CON > DEX > STR,Proposed
+O-174,Weaver,Tradesperson,0,1,2,0,2,0,0,5,DEX > PER > CON > DEX > PER,Proposed
+O-175,Wheelwright,Tradesperson,2,1,2,0,0,0,0,5,STR > DEX > CON > STR > DEX,Proposed
+O-176,General Mechanic,Tradesperson,2,0,2,1,0,0,0,5,DEX > STR > INT > DEX > STR,Proposed
+O-177,Handyman,Tradesperson,2,1,2,0,0,0,0,5,STR > DEX > CON > STR > DEX,Proposed
+O-178,Toolmaker,Tradesperson,1,0,2,0,2,0,0,5,DEX > PER > STR > DEX > PER,Proposed
+O-179,Glassworker,Tradesperson,1,2,2,0,0,0,0,5,DEX > CON > STR > DEX > CON,Proposed
+O-180,Wilderness Guide,Outdoorsman,1,2,0,0,2,0,0,5,CON > PER > STR > CON > PER,Proposed
+O-181,Hunter,Outdoorsman,0,2,0,0,3,0,0,5,PER > CON > PER > CON > PER,Proposed
+O-182,Fisherman,Outdoorsman,1,2,2,0,0,0,0,5,CON > DEX > STR > CON > DEX,Proposed
+O-183,Trapper,Outdoorsman,0,2,0,0,3,0,0,5,PER > CON > PER > CON > PER,Proposed
+O-184,Park Ranger,Outdoorsman,1,2,0,0,2,0,0,5,PER > CON > STR > PER > CON,Proposed
+O-185,Forestry Worker,Outdoorsman,3,2,0,0,0,0,0,5,STR > CON > STR > CON > STR,Proposed
+O-186,Outdoor Survival Instructor,Outdoorsman,1,2,0,0,0,0,2,5,CON > PRE > STR > CON > PRE,Proposed
+O-187,Expedition Specialist,Outdoorsman,1,2,0,0,0,2,0,5,CON > WIL > STR > CON > WIL,Proposed
+O-188,Wilderness Scout,Outdoorsman,0,2,0,0,2,1,0,5,PER > CON > WIL > PER > CON,Proposed
+O-189,Search and Rescue Guide,Outdoorsman,2,2,0,0,0,1,0,5,CON > STR > WIL > CON > STR,Proposed
+O-190,Emergency Forager,Outdoorsman,0,2,1,0,2,0,0,5,PER > CON > DEX > PER > CON,Proposed
+O-191,Evacuation Guide,Outdoorsman,1,2,0,0,0,0,2,5,CON > PRE > STR > CON > PRE,Proposed
+O-192,Remote Camp Specialist,Outdoorsman,2,2,0,0,0,1,0,5,CON > STR > WIL > CON > STR,Proposed
+O-193,Hunter,Outdoorsman,0,2,0,0,3,0,0,5,PER > CON > PER > CON > PER,Proposed
+O-194,Trapper,Outdoorsman,0,2,0,0,3,0,0,5,PER > CON > PER > CON > PER,Proposed
+O-195,Forager,Outdoorsman,0,2,1,0,2,0,0,5,PER > CON > DEX > PER > CON,Proposed
+O-196,Pathfinder,Outdoorsman,0,2,0,0,2,1,0,5,PER > CON > WIL > PER > CON,Proposed
+O-197,Wilderness Guide,Outdoorsman,1,2,0,0,2,0,0,5,CON > PER > STR > CON > PER,Proposed
+O-198,Fisherman,Outdoorsman,1,2,2,0,0,0,0,5,CON > DEX > STR > CON > DEX,Proposed
+O-199,Woodsman,Outdoorsman,3,2,0,0,0,0,0,5,STR > CON > STR > CON > STR,Proposed
+O-200,Frontier Explorer,Outdoorsman,1,2,0,0,0,2,0,5,CON > WIL > STR > CON > WIL,Proposed
+O-201,Crop Farmer,Agriculturalist,2,2,1,0,0,0,0,5,CON > STR > DEX > CON > STR,Proposed
+O-202,Livestock Farmer,Agriculturalist,2,2,0,0,1,0,0,5,STR > CON > PER > STR > CON,Proposed
+O-203,Rancher,Agriculturalist,2,2,0,0,1,0,0,5,STR > CON > PER > STR > CON,Proposed
+O-204,Poultry Farmer,Agriculturalist,0,2,1,0,2,0,0,5,CON > PER > DEX > CON > PER,Proposed
+O-205,Horticulturist,Agriculturalist,0,2,2,0,1,0,0,5,DEX > CON > PER > DEX > CON,Proposed
+O-206,Orchardist,Agriculturalist,2,2,1,0,0,0,0,5,CON > STR > DEX > CON > STR,Proposed
+O-207,Beekeeper,Agriculturalist,0,1,2,0,2,0,0,5,DEX > PER > CON > DEX > PER,Proposed
+O-208,Agricultural Technician,Agriculturalist,1,0,2,2,0,0,0,5,DEX > INT > STR > DEX > INT,Proposed
+O-209,Homesteader,Agriculturalist,2,2,1,0,0,0,0,5,CON > STR > DEX > CON > STR,Proposed
+O-210,Aquaculture Farmer,Agriculturalist,0,2,2,0,1,0,0,5,CON > DEX > PER > CON > DEX,Proposed
+O-211,Emergency Food Producer,Agriculturalist,2,2,1,0,0,0,0,5,CON > STR > DEX > CON > STR,Proposed
+O-212,Community Gardener,Agriculturalist,1,2,2,0,0,0,0,5,CON > DEX > STR > CON > DEX,Proposed
+O-213,Independent Livestock Keeper,Agriculturalist,2,2,0,0,1,0,0,5,STR > CON > PER > STR > CON,Proposed
+O-214,Agricultural Recovery Specialist,Agriculturalist,1,2,0,2,0,0,0,5,CON > INT > STR > CON > INT,Proposed
+O-215,Seed Steward,Agriculturalist,0,0,2,1,2,0,0,5,PER > DEX > INT > PER > DEX,Proposed
+O-216,Emergency Irrigation Specialist,Agriculturalist,2,0,2,1,0,0,0,5,STR > DEX > INT > STR > DEX,Proposed
+O-217,Homesteader,Agriculturalist,2,2,1,0,0,0,0,5,CON > STR > DEX > CON > STR,Proposed
+O-218,Subsistence Farmer,Agriculturalist,2,2,1,0,0,0,0,5,CON > STR > DEX > CON > STR,Proposed
+O-219,Market Gardener,Agriculturalist,1,2,2,0,0,0,0,5,CON > DEX > STR > CON > DEX,Proposed
+O-220,Livestock Keeper,Agriculturalist,2,2,0,0,1,0,0,5,STR > CON > PER > STR > CON,Proposed
+O-221,Shepherd,Agriculturalist,1,2,0,0,2,0,0,5,CON > PER > STR > CON > PER,Proposed
+O-222,Dairy Farmer,Agriculturalist,2,2,1,0,0,0,0,5,STR > CON > DEX > STR > CON,Proposed
+O-223,Poultry Keeper,Agriculturalist,0,2,1,0,2,0,0,5,CON > PER > DEX > CON > PER,Proposed
+O-224,Orchard Keeper,Agriculturalist,2,2,1,0,0,0,0,5,CON > STR > DEX > CON > STR,Proposed
+O-225,Beekeeper,Agriculturalist,0,1,2,0,2,0,0,5,DEX > PER > CON > DEX > PER,Proposed
+O-226,Seed Keeper,Agriculturalist,0,0,2,1,2,0,0,5,PER > DEX > INT > PER > DEX,Proposed
+O-227,Agricultural Cooperative Manager,Agriculturalist,0,1,0,2,0,0,2,5,PRE > INT > CON > PRE > INT,Proposed
+O-228,Aquaculture Keeper,Agriculturalist,0,2,2,0,1,0,0,5,CON > DEX > PER > CON > DEX,Proposed
+O-229,Firefighter,Emergency Responder,2,2,0,0,0,1,0,5,STR > CON > WIL > STR > CON,Proposed
+O-230,Search and Rescue Specialist,Emergency Responder,2,2,0,0,0,1,0,5,CON > STR > WIL > CON > STR,Proposed
+O-231,Emergency Management Specialist,Emergency Responder,0,0,0,1,0,2,2,5,PRE > INT > WIL > PRE > WIL,Proposed
+O-232,Emergency Dispatcher,Emergency Responder,0,0,0,0,2,2,1,5,PER > WIL > PRE > PER > WIL,Proposed
+O-233,Humanitarian Aid Worker,Emergency Responder,1,2,0,0,0,0,2,5,PRE > CON > STR > PRE > CON,Proposed
+O-234,Hazardous Materials Technician,Emergency Responder,0,1,0,2,0,2,0,5,INT > WIL > CON > INT > WIL,Proposed
+O-235,Disaster Relief Coordinator,Emergency Responder,0,0,0,1,0,2,2,5,PRE > INT > WIL > PRE > WIL,Proposed
+O-236,Utility Emergency Responder,Emergency Responder,2,1,2,0,0,0,0,5,STR > DEX > CON > STR > DEX,Proposed
+O-237,Disaster Response Coordinator,Emergency Responder,0,1,0,0,0,2,2,5,PRE > WIL > CON > PRE > WIL,Proposed
+O-238,Evacuation Coordinator,Emergency Responder,0,0,0,0,1,2,2,5,PRE > WIL > PER > PRE > WIL,Proposed
+O-239,Emergency Shelter Manager,Emergency Responder,0,2,0,0,0,1,2,5,PRE > CON > WIL > PRE > CON,Proposed
+O-240,Relief Distribution Specialist,Emergency Responder,1,2,0,0,0,0,2,5,CON > PRE > STR > CON > PRE,Proposed
+O-241,Community Rescue Worker,Emergency Responder,2,2,0,0,0,1,0,5,CON > STR > WIL > CON > STR,Proposed
+O-242,Crisis Communications Dispatcher,Emergency Responder,0,0,0,0,2,2,1,5,PER > WIL > PRE > PER > WIL,Proposed
+O-243,Community Fire Warden,Emergency Responder,1,2,0,0,0,0,2,5,PRE > CON > STR > PRE > CON,Proposed
+O-244,Settlement Emergency Coordinator,Emergency Responder,0,1,0,0,0,2,2,5,PRE > WIL > CON > PRE > WIL,Proposed
+O-245,Rescue Specialist,Emergency Responder,2,2,0,0,0,1,0,5,CON > STR > WIL > CON > STR,Proposed
+O-246,Humanitarian Organizer,Emergency Responder,0,1,0,0,0,2,2,5,PRE > WIL > CON > PRE > WIL,Proposed
+O-247,Community Safety Inspector,Emergency Responder,0,1,0,2,2,0,0,5,PER > INT > CON > PER > INT,Proposed
+O-248,Disaster Recovery Coordinator,Emergency Responder,0,1,0,2,0,0,2,5,PRE > INT > CON > PRE > INT,Proposed
+O-249,Burglar,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-250,Con Artist,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-251,Smuggler,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-252,Criminal Fixer,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-253,Organized Crime Associate,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-254,Cybercriminal,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-255,Illegal Gambling Operator,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-256,Fence,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-257,Black Market Trader,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-258,Underground Fixer,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-259,Independent Smuggler,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-260,Opportunistic Criminal,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-261,Criminal Organizer,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-262,Black Market Merchant,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-263,Smuggler,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-264,Raider,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-265,Outlaw,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-266,Criminal Broker,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-267,Underground Organizer,Criminal,0,0,0,0,0,3,2,5,WIL > PRE > WIL > PRE > WIL,Proposed
+O-268,Historian,Academic & Researcher,0,0,0,2,2,1,0,5,INT > PER > WIL > INT > PER,Proposed
+O-269,Archaeologist,Academic & Researcher,1,2,0,0,2,0,0,5,PER > CON > STR > PER > CON,Proposed
+O-270,Anthropologist,Academic & Researcher,0,0,0,1,2,0,2,5,PRE > PER > INT > PRE > PER,Proposed
+O-271,Professor,Academic & Researcher,0,0,0,2,0,1,2,5,INT > PRE > WIL > INT > PRE,Proposed
+O-272,Teacher,Academic & Researcher,0,0,0,2,0,1,2,5,PRE > INT > WIL > PRE > INT,Proposed
+O-273,Librarian,Academic & Researcher,0,0,0,2,2,1,0,5,INT > PER > WIL > INT > PER,Proposed
+O-274,Archivist,Academic & Researcher,0,0,0,2,2,1,0,5,PER > INT > WIL > PER > INT,Proposed
+O-275,Linguist,Academic & Researcher,0,0,0,2,1,0,2,5,INT > PRE > PER > INT > PRE,Proposed
+O-276,Sociologist,Academic & Researcher,0,0,0,1,2,0,2,5,PRE > PER > INT > PRE > PER,Proposed
+O-277,Political Scientist,Academic & Researcher,0,0,0,2,1,0,2,5,INT > PRE > PER > INT > PRE,Proposed
+O-278,Theologian,Academic & Researcher,0,0,0,1,0,2,2,5,WIL > PRE > INT > WIL > PRE,Proposed
+O-279,Knowledge Preservation Specialist,Academic & Researcher,0,0,0,2,2,1,0,5,PER > INT > WIL > PER > INT,Proposed
+O-280,Emergency Educator,Academic & Researcher,0,0,0,1,0,2,2,5,PRE > WIL > INT > PRE > WIL,Proposed
+O-281,Crisis Social Researcher,Academic & Researcher,0,0,0,1,2,0,2,5,PRE > PER > INT > PRE > PER,Proposed
+O-282,Records Coordinator,Academic & Researcher,0,0,0,2,2,1,0,5,PER > INT > WIL > PER > INT,Proposed
+O-283,Interpreter,Academic & Researcher,0,0,0,2,1,0,2,5,PRE > INT > PER > PRE > INT,Proposed
+O-284,Knowledge Keeper,Academic & Researcher,0,0,0,2,0,2,1,5,WIL > INT > PRE > WIL > INT,Proposed
+O-285,Settlement Teacher,Academic & Researcher,0,0,0,2,0,1,2,5,PRE > INT > WIL > PRE > INT,Proposed
+O-286,Vocational Instructor,Academic & Researcher,0,0,2,1,0,0,2,5,PRE > DEX > INT > PRE > DEX,Proposed
+O-287,Historian,Academic & Researcher,0,0,0,2,2,1,0,5,INT > PER > WIL > INT > PER,Proposed
+O-288,Settlement Archivist,Academic & Researcher,0,0,0,2,2,1,0,5,PER > INT > WIL > PER > INT,Proposed
+O-289,Cultural Scholar,Academic & Researcher,0,0,0,1,2,0,2,5,PRE > PER > INT > PRE > PER,Proposed
+O-290,Independent Scholar,Academic & Researcher,0,0,0,2,1,2,0,5,INT > WIL > PER > INT > WIL,Proposed
+O-291,Chef,Civilian,1,2,2,0,0,0,0,5,DEX > CON > STR > DEX > CON,Proposed
+O-292,Baker,Civilian,1,2,2,0,0,0,0,5,DEX > CON > STR > DEX > CON,Proposed
+O-293,Butcher,Civilian,2,1,2,0,0,0,0,5,STR > DEX > CON > STR > DEX,Proposed
+O-294,Restaurant Manager,Civilian,0,2,0,0,0,1,2,5,PRE > CON > WIL > PRE > CON,Proposed
+O-295,Business Owner,Civilian,0,0,0,2,0,1,2,5,PRE > INT > WIL > PRE > INT,Proposed
+O-296,Accountant,Civilian,0,0,0,2,1,2,0,5,INT > WIL > PER > INT > WIL,Proposed
+O-297,Attorney,Civilian,0,0,0,2,0,1,2,5,PRE > INT > WIL > PRE > INT,Proposed
+O-298,Administrator,Civilian,0,0,0,2,0,1,2,5,PRE > INT > WIL > PRE > INT,Proposed
+O-299,Retail Worker,Civilian,0,2,0,0,1,0,2,5,PRE > CON > PER > PRE > CON,Proposed
+O-300,Warehouse Worker,Civilian,2,2,1,0,0,0,0,5,STR > CON > DEX > STR > CON,Proposed
+O-301,Logistics Coordinator,Civilian,0,0,0,2,1,0,2,5,INT > PRE > PER > INT > PRE,Proposed
+O-302,Truck Driver,Civilian,0,2,0,0,2,1,0,5,CON > PER > WIL > CON > PER,Proposed
+O-303,Pilot,Civilian,0,0,0,1,2,2,0,5,PER > WIL > INT > PER > WIL,Proposed
+O-304,Maritime Worker,Civilian,2,2,1,0,0,0,0,5,CON > STR > DEX > CON > STR,Proposed
+O-305,Artist,Civilian,0,0,2,0,2,0,1,5,DEX > PER > PRE > DEX > PER,Proposed
+O-306,Author,Civilian,0,0,0,2,0,2,1,5,INT > WIL > PRE > INT > WIL,Proposed
+O-307,Musician,Civilian,0,0,2,0,0,1,2,5,DEX > PRE > WIL > DEX > PRE,Proposed
+O-308,Photographer,Civilian,0,0,2,0,2,0,1,5,PER > DEX > PRE > PER > DEX,Proposed
+O-309,Social Worker,Civilian,0,0,0,0,1,2,2,5,PRE > WIL > PER > PRE > WIL,Proposed
+O-310,Clergy Member,Civilian,0,0,0,1,0,2,2,5,PRE > WIL > INT > PRE > WIL,Proposed
+O-311,Homemaker,Civilian,0,2,1,0,0,0,2,5,CON > PRE > DEX > CON > PRE,Proposed
+O-312,Student,Civilian,0,0,0,2,1,2,0,5,INT > WIL > PER > INT > WIL,Proposed
+O-313,General Laborer,Civilian,2,2,1,0,0,0,0,5,STR > CON > DEX > STR > CON,Proposed
+O-314,Government Administrator,Civilian,0,0,0,2,0,1,2,5,PRE > INT > WIL > PRE > INT,Proposed
+O-315,Unemployed,Civilian,0,1,0,1,1,1,1,5,WIL > CON > PRE > INT > PER,Proposed
+O-316,Retiree,Civilian,0,1,0,1,1,1,1,5,WIL > CON > PRE > INT > PER,Proposed
+O-317,Emergency Kitchen Manager,Civilian,0,2,0,0,0,1,2,5,PRE > CON > WIL > PRE > CON,Proposed
+O-318,Community Cook,Civilian,1,2,2,0,0,0,0,5,DEX > CON > STR > DEX > CON,Proposed
+O-319,Food Preservation Specialist,Civilian,0,2,2,1,0,0,0,5,DEX > CON > INT > DEX > CON,Proposed
+O-320,Emergency Logistics Coordinator,Civilian,0,1,0,2,0,0,2,5,PRE > INT > CON > PRE > INT,Proposed
+O-321,Independent Transporter,Civilian,0,2,0,0,2,1,0,5,CON > PER > WIL > CON > PER,Proposed
+O-322,Community Organizer,Civilian,0,1,0,0,0,2,2,5,PRE > WIL > CON > PRE > WIL,Proposed
+O-323,Relief Administrator,Civilian,0,0,0,2,0,1,2,5,PRE > INT > WIL > PRE > INT,Proposed
+O-324,Independent Merchant,Civilian,0,0,0,1,2,0,2,5,PRE > PER > INT > PRE > PER,Proposed
+O-325,Community Caregiver,Civilian,1,2,0,0,0,0,2,5,CON > PRE > STR > CON > PRE,Proposed
+O-326,Displaced Civilian,Civilian,0,1,0,1,1,1,1,5,WIL > CON > PRE > INT > PER,Proposed
+O-327,Crisis Administrator,Civilian,0,0,0,2,0,1,2,5,PRE > INT > WIL > PRE > INT,Proposed
+O-328,Community Counselor,Civilian,0,0,0,0,1,2,2,5,PRE > WIL > PER > PRE > WIL,Proposed
+O-329,Settlement Cook,Civilian,1,2,2,0,0,0,0,5,DEX > CON > STR > DEX > CON,Proposed
+O-330,Baker,Civilian,1,2,2,0,0,0,0,5,DEX > CON > STR > DEX > CON,Proposed
+O-331,Butcher,Civilian,2,1,2,0,0,0,0,5,STR > DEX > CON > STR > DEX,Proposed
+O-332,Food Preserver,Civilian,0,2,2,1,0,0,0,5,DEX > CON > INT > DEX > CON,Proposed
+O-333,Merchant,Civilian,0,0,0,1,2,0,2,5,PRE > PER > INT > PRE > PER,Proposed
+O-334,Caravan Master,Civilian,1,2,0,0,0,0,2,5,PRE > CON > STR > PRE > CON,Proposed
+O-335,Teamster,Civilian,2,2,0,0,1,0,0,5,STR > CON > PER > STR > CON,Proposed
+O-336,Boatman,Civilian,1,2,2,0,0,0,0,5,CON > DEX > STR > CON > DEX,Proposed
+O-337,Quartermaster,Civilian,0,1,0,2,0,0,2,5,INT > PRE > CON > INT > PRE,Proposed
+O-338,Settlement Administrator,Civilian,0,0,0,2,0,1,2,5,PRE > INT > WIL > PRE > INT,Proposed
+O-339,Community Leader,Civilian,0,0,0,0,1,2,2,5,PRE > WIL > PER > PRE > WIL,Proposed
+O-340,Mediator,Civilian,0,0,0,0,1,2,2,5,PRE > WIL > PER > PRE > WIL,Proposed
+O-341,Innkeeper,Civilian,1,2,0,0,0,0,2,5,PRE > CON > STR > PRE > CON,Proposed
+O-342,General Laborer,Civilian,2,2,1,0,0,0,0,5,STR > CON > DEX > STR > CON,Proposed
+O-343,Community Caregiver,Civilian,1,2,0,0,0,0,2,5,CON > PRE > STR > CON > PRE,Proposed
+O-344,Artisan,Civilian,2,0,2,0,1,0,0,5,DEX > STR > PER > DEX > STR,Proposed
+O-345,Storyteller,Civilian,0,0,0,0,2,1,2,5,PRE > PER > WIL > PRE > PER,Proposed
+O-346,Musician,Civilian,0,0,2,0,0,1,2,5,DEX > PRE > WIL > DEX > PRE,Proposed
+O-347,Spiritual Leader,Civilian,0,0,0,1,0,2,2,5,PRE > WIL > INT > PRE > WIL,Proposed
+O-348,Settlement Diplomat,Civilian,0,0,0,1,2,0,2,5,PRE > INT > PER > PRE > PER,Proposed
+O-349,Independent Survivor,Civilian,0,1,0,1,1,1,1,5,WIL > CON > PRE > INT > PER,Proposed
+O-350,Refugee,Civilian,0,1,0,1,1,1,1,5,WIL > CON > PRE > INT > PER,Proposed
+O-351,Apprentice,Civilian,0,0,2,2,0,1,0,5,DEX > INT > WIL > DEX > INT,Proposed
+O-352,Retired Specialist,Civilian,0,1,0,1,1,1,1,5,WIL > CON > PRE > INT > PER,Proposed

@@ -1,0 +1,571 @@
+# Construction
+
+Original approval and playtest statuses retained. All values are fictional tabletop references. Later approved rulings govern earlier working defaults. Historical analysis does not establish gameplay completeness. The 17 material forms, four existing conversions, six equipment records and their pricing dependencies remain pending structured-data reconciliation with the three era inventories.
+
+Source: [Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md) · blob `37ac516f202282d4e9e65955cac39a3eb9680fc1`.
+
+# F22 Construction and Settlements
+
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F22, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
+
+## Settlement record
+Stable ID, location/map, population, leadership, housing, water, sanitation, food, energy, healthcare, workshops, storage, education, trade, labor, morale and infrastructure. Separate installed capacity, operational capacity, demand and actual service. Ownership/access and stock reference F17/F20. No prescribed political system.
+## Construction and operations
+**Named facilities.** For a named facility (the 14 mapped in F22D), the hours, crew, scale and stages come from [Construction](#1-extension-of-the-approved-ladder) (F22D) (author decision DR-09, 2026-12-09); the generic size classes in the restated §7.4 rule apply only where F22D has no mapping.
+Use F21 project contract with land/access, dependencies, labor, materials, tools, elapsed minimum, inspection and handover. Completed construction creates facility record, not automatic service. Operational capacity=min(installed capacity, staffing-supported capacity, input-supported capacity) in consistent service units; unavailable prerequisite can reduce to0. Demand shortfall=max(0,demand−delivered), delivered=min(demand,operational capacity). Declare staffing and upkeep per interval; no double-booked workers or stock. Maintenance/repair uses F21. Population changes through recorded arrivals, departures and other fictional events; no negative population, no automatic demographic rates.
+## Governance and modes
+Leadership/authority F16, factions F23, markets F18, world events F24. Standard summary and project queue; Advanced capacity, labor and upkeep; Simulation linked production and population trends. Example clinic installed capacity10, staffing6, supplies4 delivers at most4 service units; construction alone does not create care. Settlement sheet, map, facility and population tracker. Provisional capacity abstraction requires F36 calibration; actual construction and service tables remain production content.
+
+## Approved calibration (2026-11-25)
+The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.4 (construction)). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
+
+## Construction, facilities and other rules
+
+F21 governs project requirements, labor and completion. F22 records the resulting facility and assesses its operating service separately; a completed facility keeps its identity during disruption and is configured separately for operation. F17 and F20 govern materials and supplies. Never book a worker twice across a project and a facility, or charge upkeep twice. F11 governs time, F13 harm, F16 authority, F18 trade and F23 factions. A service shortfall is recorded; it does not by itself cause casualties, damage, population change, morale penalties, faction consequences or political control. F23 may use a recorded facility service without debiting facility resources again. F22A applies these capacity and project records to individual and shared premises.
+
+## Current calibration pointer (2026-11-30 reconciliation)
+[Property and Facilities](Property%20and%20Facilities.md) contains the owner-approved working service-unit, service-rating, labor, upkeep, morale and review defaults. Use them where applicable rather than assuming generic unit conversion or upkeep is absent. These are fictional abstractions, playtest required; specialized facility inputs, detailed yields and scenario-specific service data remain production work. No changes to the numerical defaults. A service shortfall alone does not automatically create casualties, hostility or population change; apply the recorded review rules and actual fictional events.
+
+## Maintenance interval pointer (2026-12-07)
+Routine maintenance is annual, 10% of construction labor hours, labor only, with the backlog and recovery procedure of Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md. DESIGN-NOTES 8.4 was amended to match by author decision.
+
+
+---
+
+Source: [Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md) · blob `aade12c70f20e24630f66c8acb4b0bfbe70781e5`.
+
+# F22D — Construction scale extension and facility mapping (PROPOSED, D7)
+
+Status: **Proposed (P) for section 6. Scales 8 to 10, supervising leads, mandatory stages from scale 8, the 14 facility mappings, 2.0 hours per square foot and the complexity factors were approved by the author on 2026-12-07 as adjustable defaults; section 6 (crew valuation, era mechanization, infrastructure) is not canonical.** Developed under the author's decision of 2026-12-07 ("approved to develop, not automatically approved as final mechanics"). DESIGN-NOTES 7.4 is not edited. Every typical area and complexity factor is an ASSUMPTION for approval; facilities are illustrative sizes, not canon.
+
+## 1. Extension of the approved ladder
+The original scale 7 ceiling was 1,200 labor hours, six workers and competency V. The approved adjustable extension (§6) follows.
+| Scale | Labor hours | Max workers | Competency | Example |
+|---:|---:|---:|---|---|
+| 8 | 3,000 | 8 | V | family house, barn, workshop, office |
+| 9 | 8,000 | 12 | V, plus a supervising lead | clinic, school, kitchen or restaurant, hall, warehouse |
+| 10 | 20,000 | 20 | V, plus a supervising lead | multi-unit residence, industrial hall |
+Scales 8 to 10 follow the existing rules unchanged: elapsed minimum = hours / crew (up to the maximum) plus curing; one D100 per declared stage; the competency gate and one level short under supervision at -10. A supervising lead (for scale 9 and above) holds competency V in the lead discipline or DZ-P-001 Reconstruction engineering practice (P). Stages are required at scale 8 and above (F21 already allows them from scale 5): site and foundation, structure, enclosure, services, finish. No percentages are fixed.
+
+## 2. Hours per facility
+Labor hours = typical floor area x hours per square foot x complexity factor.
+- Hours per square foot: **2.0 for low-mechanization hand building (ASSUMPTION within the 2 to 2.5 range reported for hand-built houses; Open Source Ecology, a secondary source)**. The mechanized figure is **0.82** (SOURCE: US Bureau of Labor Statistics 1969, 1,337 on-site man-hours for a 1,622 sq ft new house). The mechanized figure is shown for comparison only, because Dead Zone is low-mechanization.
+- Complexity factor (ASSUMPTION): 0.75 simple shells (hut, storage, barn, warehouse), 1.00 ordinary enclosed buildings, 1.25 buildings with equipment or services (workshop, school), 1.50 service-loaded buildings (kitchen, clinic, industrial hall).
+
+| Facility | Typical area (sq ft) | Factor | Labor hours | Mechanized comparison | Scale | Crew max | Full-crew workdays (exact ratio and estimate) | Annual upkeep hours (F22C) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Shelter hut | 150 | 0.75 | 225 | 92 | 6 | 4 | 225 / 32 ≈ 7.0 | 22.5 |
+| Small dwelling | 400 | 1.00 | 800 | 328 | 7 | 6 | 800 / 48 ≈ 16.7 | 80 |
+| Family house | 1,000 | 1.00 | 2,000 | 820 | 8 | 8 | 2000 / 64 ≈ 31.2 | 200 |
+| Granary or storage | 600 | 0.75 | 900 | 369 | 7 | 6 | 900 / 48 ≈ 18.8 | 90 |
+| Barn | 2,000 | 0.75 | 3,000 | 1,230 | 8 | 8 | 3000 / 64 ≈ 46.9 | 300 |
+| Workshop | 800 | 1.25 | 2,000 | 820 | 8 | 8 | 2000 / 64 ≈ 31.2 | 200 |
+| Office | 800 | 1.00 | 1,600 | 656 | 8 | 8 | 1600 / 64 ≈ 25.0 | 160 |
+| Kitchen or restaurant | 1,200 | 1.50 | 3,600 | 1,476 | 9 | 12 | 3600 / 96 ≈ 37.5 | 360 |
+| Clinic | 1,500 | 1.50 | 4,500 | 1,845 | 9 | 12 | 4500 / 96 ≈ 46.9 | 450 |
+| School | 1,500 | 1.25 | 3,750 | 1,538 | 9 | 12 | 3750 / 96 ≈ 39.1 | 375 |
+| Warehouse | 3,000 | 0.75 | 4,500 | 1,845 | 9 | 12 | 4500 / 96 ≈ 46.9 | 450 |
+| Community hall or headquarters | 2,500 | 1.00 | 5,000 | 2,050 | 9 | 12 | 5000 / 96 ≈ 52.1 | 500 |
+| Multi-unit residence (8 units) | 4,800 | 1.00 | 9,600 | 3,936 | 10 | 20 | 9600 / 160 ≈ 60.0 | 960 |
+| Industrial hall | 6,000 | 1.50 | 18,000 | 7,380 | 10 | 20 | 18000 / 160 ≈ 112.5 | 1,800 |
+
+Eleven of the fourteen exceed the original scale 7 ceiling of 1,200 hours. Infrastructure without floor area has its own labor basis in section 6.4.
+
+## 3. Competencies, materials and equipment (existing records only)
+- **Competencies:** Carpentry G-041, Masonry G-042, Plumbing fundamentals G-043, Roofing G-044, Insulation and weatherproofing G-046, Building maintenance G-047 (the natural lead for F22C routine maintenance), Site measurement G-050, Earthen construction DZ-G-050, Dry stone construction DZ-G-051, Reconstruction engineering practice DZ-P-001. The governing skill is Construction (INT). Ownership of tools confers no competency.
+- **Materials already catalogued:** softwood MAT-001, hardwood MAT-002, plywood MAT-003, wood screw MAT-012, nail MAT-016, hinge MAT-018, mild steel stock MAT-006, prepared paint MAT-035, prepared clay MAT-046, sand MAT-047, gravel MAT-048, prepared mortar material MAT-049, stone stock MAT-050, process water MAT-077. No quantities are proposed here; they belong to the construction materials reconciliation block.
+- **Later F22H reconciliation.** The earlier gaps in roofing, insulation, glazing, plumbing, power, binders, fixtures, structural sections and ventilation now have forms MAT-086–102. See F22H §§8–9 for the limits of approval. Forms alone supply neither quantities nor stock.
+- **Equipment already catalogued:** 25 ft tape measure TL-0014, 48-inch box level TL-0015, 12-inch combination square TL-0016, 18-inch hand saw TL-0022, nonstructural masonry hand tool set CT-014 (Proposed), plus hammer, shovel, wheelbarrow, ladder, axe and chisel entries in the market tools file. **Absent:** scaffolding, hoist, formwork, crowbar, mattock, trowel, plane. The 13 specialist crafting tools remain Proposed and are not used here.
+
+## 4. Consequences for the author
+1. In Dead Zone the labor-only cost of a family house at the required level wage is up to 3,000 BVU (2,000 hours at the competency V wage of 12 BVU per 8-hour day; an upper bound because crews can be mixed), against starting funds of 100 BVU. Ownership by purchase or building from funds is out of reach for starting characters; custody, shared construction and agreements are the realistic routes. This is a consequence, not a price anchor.
+2. A 2,000-hour house has a 200-hour annual reference only in optional F22C detail, before the household exemption. Standard uses §6d without an annual ledger.
+3. Use [Property and Facilities](Property%20and%20Facilities.md) F22F §§8–10 for utility needs, operation and function-specific capacities.
+
+## 5. Open decisions
+Approved: scales, the 2.0 hours per square foot, complexity factors, typical areas, supervising leads. See DR-06 for crew mix, DR-07 for era, site and curing defaults and DR-08 for provisional infrastructure rates. The service-unit rule is replaced by the function-specific capacities of block D.
+
+## 6. Crew valuation, era mechanization and infrastructure (PROPOSED, added 2026-12-07)
+The author approved scales 8, 9 and 10, supervising leads at 9 and 10, mandatory declared stages from scale 8, the 14 facility mappings, 2.0 hours per square foot (low mechanization) and the complexity factors as **adjustable defaults**. This section adds the pieces the author required. Crew shares, era factors, site factors, curing days and infrastructure rates began as assumptions subject to the decisions below (the Core factor is the BLS 1969 ratio, 0.82 / 2.0).
+
+### 6.1 Five things kept apart
+**Labor hours** (work content), **elapsed time** (labor hours divided by crew, at 8 hours per worker-day, plus curing and waiting that more workers cannot shorten), **crew availability** (the ladder maximum is a ceiling, not a promise), **equipment and materials** (needed before a stage starts; a missing one blocks the stage, it does not add hours), and **site conditions and complexity** (multiply labor hours: easy 0.90, ordinary 1.00, difficult 1.25, severe 1.50, on top of the facility complexity factor). Curing defaults: timber frame 0 days, masonry or mortar 7, earthen 14, concrete 28.
+
+### 6.2 Mixed-competency crew value (Dead Zone BVU)
+Valuing every hour at the specialist wage overstates cost. Standard crew mix by labor hours: **15% lead at the required level, 35% skilled one level below, 50% general labor at level 2**. With wages 2, 3, 5, 8, 12 BVU per 8-hour day the blended wage per worker-day is level 1: 2.50, level 2: 2.65, level 3: 3.30, level 4: 4.45, level 5: 6.10 BVU. A family house (2,000 hours) is 1525 BVU at this mix against 3000 BVU if every hour were paid at level 5. Starting funds (100 BVU) still cannot buy it, so custody, shared construction and agreements remain the realistic routes. The mix is an **adjustable default** (author decision DR-06, 2026-12-08), not a mandatory distribution. A crew with a different composition uses its own shares with the same approved wage table: wage per worker-day = lead share × wage of the required level + skilled share × wage one level below (never below level 1) + general-labor share × wage of level 2; value = labor hours ÷ 8 × that wage. Shares must be exactly lead, skilled and labor, none negative, totalling 100%.
+
+Pricing does not establish crew eligibility. Check the competency gate and supervision separately, including the supervising lead at scales 9 and 10. A zero lead share in a valuation supplies no permission to bypass those requirements.
+
+Worked example, family house (2,000 hours, 250 worker-days, required level 5; wages 12, 8 and 3 BVU for lead, skilled and general labor): the default 15/35/50 gives 1.8 + 2.8 + 1.5 = 6.10 BVU a day and **1,525 BVU**. A non-default 30/30/40 gives 3.6 + 2.4 + 1.2 = 7.20 BVU a day and **1,800 BVU**. Boundaries: 100% lead gives 12.00 a day and 3,000 BVU (the all-specialist upper bound); 50% skilled and 50% general labor with no lead gives 5.50 a day and 1,375 BVU. That last figure is a cost comparison only. Under R-03.1 a gated stage cannot proceed without its required qualified lead and supervision.
+
+**Recorded finding RF-32 (unresolved; not a decision that the table is wrong).** In the approved wage table general labor (level 2, 3 BVU a day) is paid more than the lead and skilled roles at required level 1 (lead 2, skilled 2), and more than the skilled role at required level 2 (lead 3, skilled 2). Blended wages for levels 1 and 2 (2.50 and 2.65) include this effect. No economic explanation is assumed and it is not assumed to be intentional. No wage floor, new wage or balancing change is made. The final comprehensive audit must determine whether the inversion is intentional, economically justified, or caused by inconsistent source tables.
+
+### 6.3 Era mechanization
+Hours in section 2 are the low-mechanization (Dead Zone) base. Multiply by the era factor: **Core 0.41** (powered tools, delivered materials, machine excavation (BLS 1969 mechanized house 0.82 h/sq ft)), **Signal Lost 0.70** (some powered tools and salvaged machinery, fuel and parts uncertain (ASSUMPTION)), **Dead Zone 1.00** (hand tools and draft animals; the 2.0 h/sq ft low-mechanization base). The ladder scale is read from the **era-adjusted** hours. **The crew maximum is that scale's own** (N-1, author direction 2026-12-09): an era factor that moves a project to a lower scale gives it that scale's smaller crew maximum, one that moves it to a higher scale the larger, and the same crew maximum is used for every scheduling and elapsed-time figure. Hours, the ladder and curing are unchanged. A Dead Zone community that regains machinery earns the Signal Lost factor for projects that use it, which is a campaign fact the table does not decide.
+
+| Facility | Scale (base) | Core hours | Signal Lost hours | Dead Zone hours | DZ mixed-crew BVU | DZ all-specialist BVU | DZ elapsed days at max crew |
+|---|---:|---|---|---|---:|---:|---:|
+| shelter hut | 6 | 92 (s5) | 158 (s6) | 225 (s6) | 125 | 225 | 7.0 |
+| small dwelling | 7 | 328 (s6) | 560 (s7) | 800 (s7) | 610 | 1200 | 16.7 |
+| family house | 8 | 820 (s7) | 1400 (s8) | 2000 (s8) | 1525 | 3000 | 31.2 |
+| granary or storage | 7 | 369 (s6) | 630 (s7) | 900 (s7) | 686 | 1350 | 18.8 |
+| barn | 8 | 1230 (s8) | 2100 (s8) | 3000 (s8) | 2288 | 4500 | 46.9 |
+| workshop | 8 | 820 (s7) | 1400 (s8) | 2000 (s8) | 1525 | 3000 | 38.2 |
+| office | 8 | 656 (s7) | 1120 (s7) | 1600 (s8) | 1220 | 2400 | 25.0 |
+| kitchen or restaurant | 9 | 1476 (s8) | 2520 (s8) | 3600 (s9) | 2745 | 5400 | 44.5 |
+| clinic | 9 | 1845 (s8) | 3150 (s9) | 4500 (s9) | 3431 | 6750 | 53.9 |
+| school | 9 | 1538 (s8) | 2625 (s8) | 3750 (s9) | 2859 | 5625 | 46.1 |
+| warehouse | 9 | 1845 (s8) | 3150 (s9) | 4500 (s9) | 3431 | 6750 | 46.9 |
+| community hall or headquarters | 9 | 2050 (s8) | 3500 (s9) | 5000 (s9) | 3812 | 7500 | 59.1 |
+| multi-unit residence | 10 | 3936 (s9) | 6720 (s9) | 9600 (s10) | 7320 | 14400 | 67.0 |
+| industrial hall | 10 | 7380 (s9) | 12600 (s10) | 18000 (s10) | 13725 | 27000 | 140.5 |
+
+### 6.3a Era and site factors: author decision DR-07 and worked comparison
+**Decision (DR-07, 2026-12-08, Option B).** The era multipliers (Core 0.41, Signal Lost 0.70, Dead Zone 1.00), the site factors (easy 0.90, ordinary 1.00, difficult 1.25, severe 1.50), the curing durations (0, 7, 14, 28 days) and the stacking calculation (facility complexity already in the base hours, then era, then site, each multiplying, no cap) are **adjustable defaults**. They are not universally validated construction productivity rates. Approved with five unresolved findings (RF-33 to RF-37); not fully validated or publication-ready. No cap, revised multiplier or new mechanic is added.
+
+**Labor hours and elapsed time stay separate.** Final labor hours = baseline hours × era factor × site factor (rounded once to a whole hour). Curing is calendar waiting. It is added to elapsed time only and is **never** added to labor hours, never paid as labor and never enters the BVU crew value of DR-06. Elapsed time is given below only at the maximum crew of the ladder scale read from the final era-adjusted hours (F22D 6.3, N-1), the one crew size the existing rules state for that scale; crew availability is a ceiling, not a promise, and no other crew size is assumed. Earlier versions of this table used the base scale's crew (8 workers) for every era; the Core rows that changed are listed in 6.3b.
+
+Same baseline project, 2,000 hours (family house, timber frame, curing 0 days; and workshop, masonry or mortar, curing 7 days):
+
+| Era (factor) | Site (factor) | Final labor hours | Crew at scale | Labor days at that crew | Elapsed, family house | Elapsed, workshop |
+|---|---|---:|---|---:|---:|---:|
+| Core (0.41) | easy (0.90) | 738 | 6 (scale 7) | 15.4 | 15.4 | 22.4 |
+| Core (0.41) | ordinary (1.00) | 820 | 6 (scale 7) | 17.1 | 17.1 | 24.1 |
+| Core (0.41) | severe (1.50) | 1,230 | 8 (scale 8) | 19.2 | 19.2 | 26.2 |
+| Signal Lost (0.70) | easy (0.90) | 1,260 | 8 (scale 8) | 19.7 | 19.7 | 26.7 |
+| Signal Lost (0.70) | ordinary (1.00) | 1,400 | 8 (scale 8) | 21.9 | 21.9 | 28.9 |
+| Signal Lost (0.70) | severe (1.50) | 2,100 | 8 (scale 8) | 32.8 | 32.8 | 39.8 |
+| Dead Zone (1.00) | easy (0.90) | 1,800 | 8 (scale 8) | 28.1 | 28.1 | 35.1 |
+| Dead Zone (1.00) | ordinary (1.00) | 2,000 | 8 (scale 8) | 31.2 | 31.2 | 38.2 |
+| Dead Zone (1.00) | severe (1.50) | 3,000 | 8 (scale 8) | 46.9 | 46.9 | 53.9 |
+
+Stacking is shown without any cap: on a 1,000-hour baseline the lowest combination (Core, easy) gives 369 hours and the highest (Dead Zone, severe) gives 1,500, a spread of about 4.07 times. The difficult factor 1.25 is applied the same way. Elapsed-time figures for the Dead Zone ordinary rows equal the section 6.3 table (31.2 and 38.2 days).
+
+**Findings (all unresolved for final publication review; no evidence, explanation or justification is invented):** RF-33 limited evidentiary basis for Core 0.41 (one 1969 house figure, 0.82 h per sq ft against 2.0, not validated against broader data); RF-34 no source for Signal Lost 0.70; RF-35 no source for the site factors; RF-36 no source for the curing durations; RF-37 uncapped stacking of modifiers. The final comprehensive audit must evaluate the evidentiary basis, cross-era consistency, stacking behavior and practical gameplay consequences.
+
+### 6.3b N-1: crew maximum follows the era-read scale (author direction 2026-12-09)
+**Direction.** F22D 6.3 reads the ladder scale from the era-adjusted hours; the elapsed-time tables had used the crew maximum of the base (Dead Zone) scale instead. They now use the crew maximum of the scale actually read. Hours, the ladder (scales 1 to 10), the worker-day rule (labor hours / (crew x 8)), curing and the era and site factors are unchanged; no crew size or multiplier is added.
+
+**Core family house.** 2,000 x 0.41 = 820 hours is scale 7 (1,200 hours, 6 workers): 820 / (6 x 8) = **17.1 days**, curing 0. The earlier 12.8 days was 820 / (8 x 8), the crew of scale 8. Signal Lost (1,400 hours, scale 8) and Dead Zone (2,000 hours, scale 8) are unchanged, 21.9 and 31.2 days. All 14 Dead Zone figures are unchanged (the era-read scale is the base scale); 17 of the 28 Core and Signal Lost figures change, listed here (only these):
+
+| Facility | Era | Era hours | Scale | Crew at scale | Previous elapsed days (base-scale crew) | Corrected elapsed days |
+|---|---|---:|---:|---:|---:|---:|
+| shelter hut | Core | 92 | 5 | 3 | 2.9 | 3.8 |
+| small dwelling | Core | 328 | 6 | 4 | 6.8 | 10.2 |
+| family house | Core | 820 | 7 | 6 | 12.8 | 17.1 |
+| granary or storage | Core | 369 | 6 | 4 | 7.7 | 11.5 |
+| workshop | Core | 820 | 7 | 6 | 19.8 | 24.1 |
+| office | Core | 656 | 7 | 6 | 10.2 | 13.7 |
+| office | Signal Lost | 1120 | 7 | 6 | 17.5 | 23.3 |
+| kitchen or restaurant | Core | 1476 | 8 | 8 | 22.4 | 30.1 |
+| kitchen or restaurant | Signal Lost | 2520 | 8 | 8 | 33.2 | 46.4 |
+| clinic | Core | 1845 | 8 | 8 | 26.2 | 35.8 |
+| school | Core | 1538 | 8 | 8 | 23.0 | 31.0 |
+| school | Signal Lost | 2625 | 8 | 8 | 34.3 | 48.0 |
+| warehouse | Core | 1845 | 8 | 8 | 19.2 | 28.8 |
+| community hall or headquarters | Core | 2050 | 8 | 8 | 28.4 | 39.0 |
+| multi-unit residence | Core | 3936 | 9 | 12 | 31.6 | 48.0 |
+| multi-unit residence | Signal Lost | 6720 | 9 | 12 | 49.0 | 77.0 |
+| industrial hall | Core | 7380 | 9 | 12 | 74.1 | 104.9 |
+
+The required competency level of a scale that changes with the era (for example the hut, scale 5 level III in Core and scale 6 level IV in Dead Zone) is not addressed here and is not changed.
+
+### 6.4 Infrastructure without floor area
+Infrastructure is measured in its own unit with low-mechanization hours per unit (ASSUMPTION), then adjusted by era and site like any facility. Examples use a stated quantity.
+
+| Item | Unit | Hours per unit | Example quantity | Example hours (DZ) | Example hours (Core) | Lead competency | Level | Mixed-crew BVU (DZ) |
+|---|---|---:|---:|---:|---:|---|---:|---:|
+| hand-dug well, lined | foot of depth | 10 | 40 | 400 | 164 | G-043 or DZ-G-051 | 3 | 165 |
+| water distribution, trenched | foot of line | 0.60 | 500 | 300 | 123 | G-043 | 3 | 124 |
+| latrine pit and shelter | each | 24 | 1 | 24 | 10 | G-041 | 2 | 8 |
+| septic or sanitation system | each | 80 | 1 | 80 | 33 | G-043 | 4 | 44 |
+| small power installation | kW installed | 40 | 3 | 120 | 49 | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | 4 | 67 |
+| power wiring run | foot of run | 0.10 | 300 | 30 | 12 | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | 3 | 12 |
+| gravel track or road | foot of length at 10 ft width | 0.60 | 500 | 300 | 123 | G-050 | 2 | 99 |
+| post-and-rail fence | foot of length | 0.30 | 1000 | 300 | 123 | G-041 | 1 | 94 |
+
+F22H §§8–9 now identify pipe, building wire and sanitary forms and the applicable pricing rules. The labor rates do not specify required quantities. Report a labor-only floor until all required quantities and valuations are known. That floor cannot clear a material shortage. Power installations above a few kW and large water systems are not mapped.
+
+### 6.4a Infrastructure rates: author decision DR-08, worked examples and findings
+**Decision (DR-08, 2026-12-08, Option B; provisional).** All eight rates in 6.4 are retained without modification as **unsourced, adjustable gameplay defaults**. They are not verified engineering or construction standards. No rate, modifier, multiplier or mechanic is added. The infrastructure subsystem is **not** declared reconciled, gameplay-complete or publication-ready.
+
+**Worked examples.** Each uses the existing formula: baseline hours = rate × quantity; era hours = baseline × era factor (Core 0.41, Signal Lost 0.70, Dead Zone 1.00), rounded to a whole hour; site factor ordinary 1.00 except the last column, which applies the severe site factor 1.50 to the Dead Zone figure. **The quantities are example inputs only, not canonical requirements.**
+
+| Item | Unit | Example input quantity | Hours per unit | Baseline hours | Core hours | Signal Lost hours | Dead Zone hours | Dead Zone, severe site |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| hand-dug well, lined | foot of depth | 40 | 10 | 400 | 164 | 280 | 400 | 600 |
+| water distribution, trenched | foot of line | 500 | 0.60 | 300 | 123 | 210 | 300 | 450 |
+| latrine pit and shelter | each | 1 | 24 | 24 | 10 | 17 | 24 | 36 |
+| septic or sanitation system | each | 1 | 80 | 80 | 33 | 56 | 80 | 120 |
+| small power installation | kW installed | 3 | 40 | 120 | 49 | 84 | 120 | 180 |
+| power wiring run | foot of run | 300 | 0.10 | 30 | 12 | 21 | 30 | 45 |
+| gravel track or road | foot of length at 10 ft width | 500 | 0.60 | 300 | 123 | 210 | 300 | 450 |
+| post-and-rail fence | foot of length | 1000 | 0.30 | 300 | 123 | 210 | 300 | 450 |
+
+Values in BVU at the DR-06 default crew mix are in the 6.4 table and are unchanged.
+
+**Competency mapping review.** Read the original coverage notes below with §6.4b. The D1 assignments govern. Related IDs are not substitutes.
+
+| Item | Mapped lead competency | Assessment | Registry note | Related ids in the registry |
+|---|---|---|---|---|
+| hand-dug well, lined | G-043, DZ-G-051 | mismatch in part | G-043 is Plumbing fundamentals (not excavation); DZ-G-051 Dry stone construction fits the lining only | DZ-G-019 |
+| water distribution, trenched | G-043 | consistent | G-043 Plumbing fundamentals fits pipe laying | none |
+| latrine pit and shelter | G-041 | partial | G-041 Carpentry fits the screen and shelter, not the pit or lining | DZ-G-022 |
+| septic or sanitation system | G-043 | consistent in part | G-043 Plumbing fundamentals fits tank connections and field piping; sanitation competencies also exist | DZ-G-021 |
+| small power installation | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | remapped (D1) | D1 (2026-12-09) maps electrical work to G-071 Electrical fundamentals, DZ-G-047 Low-power electrical distribution (Dead Zone) and SL-G-011 Temporary power distribution (Signal Lost); G-043 no longer applies | G-071, DZ-G-047, SL-G-011, G-073, G-074 |
+| power wiring run | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | remapped (D1) | D1 (2026-12-09) maps electrical work to G-071 Electrical fundamentals, DZ-G-047 Low-power electrical distribution (Dead Zone) and SL-G-011 Temporary power distribution (Signal Lost); G-043 no longer applies | G-071, DZ-G-047, SL-G-011 |
+| gravel track or road | G-050 | partial | G-050 is Site measurement (measuring, not grading or surfacing) | DZ-G-053 |
+| post-and-rail fence | G-041 | consistent | G-041 Carpentry fits posts, rails and fixing | none |
+
+**Material dependencies (reference only; no quantity, price or record is created or duplicated).**
+
+For detailed procurement, leave undefined quantities open. The provisional labor rates do not establish material quantities or approve proposed stock. DR-14 approves forms and unit definitions only within its scope. Use §9 for later pricing decisions.
+
+| Item | Materials already named in existing or Proposed records, and what is undefined |
+|---|---|
+| hand-dug well, lined | lining stone MAT-050 and mortar MAT-049 exist; binder MAT-100 is a DR-14 form; quantity per foot undefined |
+| water distribution, trenched | pipe MAT-093 and MAT-094 have approved forms under DR-14; quantity per foot of line undefined |
+| latrine pit and shelter | timber MAT-001 and nail MAT-016 exist; no lining or fixture requirement stated; MAT-096 is a DR-14 fixture form |
+| septic or sanitation system | no tank record; MAT-093 and MAT-094 pipe and MAT-096 fixture have approved forms; no quantities |
+| small power installation | building wire MAT-095 has a DR-14 form. The power source, battery and control equipment appear only in market catalogues and F22D does not say whether they are part of the installation |
+| power wiring run | building wire MAT-095 has a reference of 1 BVU per foot under RF-05; quantity per foot of run undefined |
+| gravel track or road | gravel MAT-048 exists (trade unit cubic yard in F22H); depth of surfacing undefined, so volume cannot be computed |
+| post-and-rail fence | timber MAT-001 (board foot is a Proposed trade unit) and nail MAT-016 exist; posts and rails per foot undefined; no fence wire record |
+
+**Historical findings (RF-38 to RF-43), before D1, DR-14 and RF-05/07.** D1 settles RF-39/40. For RF-41 the forms and applicable pricing decisions above supersede the original status. RF-42 quantities and RF-43 method applicability remain separate. Original review follows. RF-38 the eight labor rates are unsourced. RF-39 the electrical items (small power installation, power wiring run) are mapped to G-043 Plumbing fundamentals and no electrical competency is mapped although electrical competencies exist in the registry; this is blocking for gameplay completeness and publication readiness but does not block the provisional approval of the rate table. RF-40 the well, latrine and gravel track mappings cover only part of the work. RF-41 pipe, building wire and sanitary materials exist only as Proposed F22H records and are not approved. RF-42 no per-unit material quantities are defined for any of the eight items. RF-43 the era and site factors are applied to infrastructure as if it were a facility, though some rates are method-specific (a hand-dug well has no machine-dug alternative in Core).
+
+### 6.4b Competency mapping: author decision D1 (2026-12-09)
+**Decision (D1, approved).** Electrical work (small power installation, power wiring run) is led by an existing electrical competency by era: G-071 Electrical fundamentals (any era, the Core and Signal Lost default), SL-G-011 Temporary power distribution (Signal Lost temporary installations) and DZ-G-047 Low-power electrical distribution (Dead Zone). No competency is created. Required levels, hours, rates and mixed-crew values are unchanged.
+
+**Excavation and grading are general labor under the designated lead.** Digging the well shaft, the latrine pit and trenches, and grading a gravel track need no competency of their own; they are done by the general-labor share of the crew (6.2) under the lead competency in the 6.4 table (well: G-043 or DZ-G-051; latrine pit: G-041; gravel track: G-050). The lead competency governs the check for the whole project, and no excavation gate is added.
+
+**Dead Zone maintenance note.** Once built, a Dead Zone well, latrine and track are kept up by the existing maintenance competencies: DZ-G-019 Manual well maintenance (well), DZ-G-022 Composting sanitation (latrine pit) and DZ-G-053 Community road maintenance (gravel track). They are maintenance competencies and do not lead construction.
+
+Findings RF-39 and RF-40 are closed by this decision.
+
+### 6.5 DESIGN-NOTES 7.4 reconciliation
+After verification, DESIGN-NOTES 7.4 carries a pointer that the 1,200-hour ceiling is the **approved ladder**, and that scales 8 to 10 and the crew, era and infrastructure procedures here extend it as author-approved defaults. The approved rows and the rule text are unchanged.
+
+### 6.5a Source authority and generic size-class reconciliation (author decision DR-09, 2026-12-09)
+**Decision (DR-09, Option B).** F22D is confirmed as the authoritative source for named-facility construction requirements. The generic classes in DESIGN-NOTES 7.4 remain rough defaults for structures without an applicable approved mapping. Approved F22D values and the 7.4 values are both unchanged; no value is replaced, no formula added. Approved with documented unresolved findings (RF-44 to RF-48); not fully reconciled or publication-ready.
+
+**Precedence note.** F22D governs a named facility. Section 6 here is still Proposed; the precedence applies to the approved parts (scales 8 to 10 and the 14 mappings, section 1 and 2).
+
+**Precedence.** 1. The approved F22D named-facility mapping. 2. Applicable approved structure-specific rules (the only one found is the F22D 6.4 infrastructure rates, provisional under DR-08). 3. The generic 7.4 size class when no authoritative mapping exists. A generic value remains appropriate for structures such as the cabin and shed that have no F22D row. **The shed is therefore mapped (RF-46):** generic Small class, 40 base hours, crew 2, with era hours and the ladder scale read from the 6.5b table (Small row) exactly as for any unmapped structure; no F22D row or new value is needed. F22D rows carry no separate identifier, so the row name is used below.
+
+| Structure | F22D row | Generic class | Generic hours | F22D hours (Dead Zone base) | Difference | Percent of generic | Crew generic / F22D | Authority |
+|---|---|---|---:|---:|---:|---:|---|---|
+| latrine | F22D 6.4 item: latrine pit and shelter | Small | 40 | 24 | −16 | −40.0% | 2 / not stated | F22D 6.4 item (rate provisional under DR-08; example quantity one) |
+| workshop | workshop | Medium | 400 | 2,000 | +1,600 | +400.0% | 6 / 8 | approved F22D named-facility mapping |
+| clinic | clinic | Large | 2,000 | 4,500 | +2,500 | +125.0% | 12 / 12 | approved F22D named-facility mapping |
+| barn | barn | Large | 2,000 | 3,000 | +1,000 | +50.0% | 12 / 8 | approved F22D named-facility mapping |
+
+Percent is (F22D − generic) ÷ generic. The latrine comparison uses the F22D 6.4 rate for one unit (provisional, example quantity of one).
+
+**Not comparable or unmapped.** Section 7.4 names the shed and the defensive wall; F22D has no mapping for either, so the generic default applies by precedence 3.
+
+| Structure | Generic class | Generic hours | Generic crew | Why no comparison |
+|---|---|---:|---:|---|
+| shed | Small | 40 | 2 | no F22D row or item named shed |
+| cabin | Medium | 400 | 6 | no F22D row named cabin (small dwelling and shelter hut are not declared equivalents) |
+| water system | Major | 8,000+ | 30 | F22D 6.4 has per-unit items only (well, line, septic); comparison needs a quantity that no source states |
+| defensive wall | Major | 8,000+ | 30 | no F22D row or per-length item for a defensive wall (the post-and-rail fence is not one) |
+
+**Era factors.** The generic classes state no era or mechanization level. F22D 6.3 says its hours are the low-mechanization (Dead Zone) base and multiplies them by the era factors (Core 0.41, Signal Lost 0.70, Dead Zone 1.00); F22G uses the era-adjusted F22D hours. No source says whether the generic class hours are era-neutral, a Dead Zone base or something else, and no factor is applied to them here. Applying the F22D factors does not reproduce the generic values in any single era:
+
+| Structure | Generic hours | Core (percent of generic) | Signal Lost | Dead Zone |
+|---|---:|---|---|---|
+| latrine | 40 | 10 (−75.0%) | 17 (−57.5%) | 24 (−40.0%) |
+| workshop | 400 | 820 (+105.0%) | 1,400 (+250.0%) | 2,000 (+400.0%) |
+| clinic | 2,000 | 1,845 (−7.8%) | 3,150 (+57.5%) | 4,500 (+125.0%) |
+| barn | 2,000 | 1,230 (−38.5%) | 2,100 (+5.0%) | 3,000 (+50.0%) |
+
+**Findings (all unresolved for final publication review; not downgraded because the calculations pass):** RF-44 the generic classes and the approved F22D values disagree for the named facilities above; RF-45 the application of era factors to the generic classes is undefined; RF-46 no F22D mapping for the shed; RF-47 no F22D mapping for the defensive wall, whose generic class is open-ended (8,000+ hours) with a crew of 30 against a ladder maximum of 20; RF-48 F21 and F22 do not point to F22D and a duplicate of the generic bullet in the gap register carries no pointer.
+
+### 6.5b Generic size classes: base, eras and the wall (author decision D2, 2026-12-09)
+**Decision (D2, approved with consistency verification).** The generic hours in DESIGN-NOTES 7.4 (Small 40, Medium 400, Large 2,000, Major 8,000+) are the **Dead Zone low-mechanization base**, the same base as every F22D named-facility value. For an unmapped structure the era hours are the base hours times the approved era factor (Core 0.41, Signal Lost 0.70, Dead Zone 1.00; site factors as in 6.3a), rounded to a whole hour. The ladder scale and its crew maximum are then read from the era hours (6.3b). A named facility still follows precedence 1 in 6.5a (its F22D row), so the disagreement in 6.5a between a generic value and a named-facility value is settled by that precedence, not by averaging. No factor, hour or crew value is added.
+
+| Generic class | Dead Zone base hours | Core hours (scale, crew max) | Signal Lost hours (scale, crew max) | Dead Zone hours (scale, crew max) |
+|---|---:|---|---|---|
+| Small (shed, latrine) | 40 | 16 (3, 2) | 28 (4, 2) | 40 (4, 2) |
+| Medium (cabin, workshop) | 400 | 164 (6, 4) | 280 (6, 4) | 400 (6, 4) |
+| Large (clinic, barn) | 2,000 | 820 (7, 6) | 1,400 (8, 8) | 2,000 (8, 8) |
+| Major (water system, defensive wall) | 8,000 | 3,280 (9, 12) | 5,600 (9, 12) | 8,000 (9, 12) |
+
+**Defensive wall and other open-ended Major projects.** The wall has no F22D row and no per-length rate. Its Dead Zone base hours are **declared once**, before work begins, in the project record (at least 8,000), with the stage plan required at scale 8 and above (section 1). This declaration is the only definition of the hours; every later procedure (era hours, scale, crew, elapsed days, cost in 6.2) refers to the declared figure and does not restate or re-derive it. The era hours then follow the rule above. The crew maximum is the ladder maximum of the scale read, which reaches 20 only at scale 10 (era hours above 8,000 up to 20,000); no crew above 20 exists.
+
+**Consistency verification and reported conflicts (not changed here).**
+1. The crew of 20 is consistent with the approved crew model: it is the scale 10 maximum of 6.3b and section 1, and the unmapped Major example (8,000 hours, scale 9) has a crew maximum of 12, not 20.
+2. DESIGN-NOTES 7.4 prints crew 6, 12 and 30 for Medium, Large and Major. Against the ladder at the Dead Zone base the crew maxima are 4, 8 and 12. The approved 7.4 text is not edited and this procedure does not use its printed crews; elapsed time follows 6.3b. Which crew governs is reported to the author for decision.
+3. The ladder has no scale above 10. A wall whose era hours exceed 20,000 is outside the ladder, and no source says how it is staged or timed. Reported to the author; no rule is added.
+
+Findings RF-44 and RF-45 are closed by this decision. RF-47 remains open for the reported conflicts above.
+
+### 6.5c Ladder governs crews; projects above scale 10 are divided (author decision 2026-12-09, RF-47)
+**Decision.** The F22D ladder (section 1 and 6.3b) governs crew size for every structure. Where DESIGN-NOTES 7.4 prints a different crew (6, 12 and 30 for Medium, Large and Major), **the ladder crew applies and the 7.4 figure is superseded**; the 7.4 text is not edited. The standard maximum crew is **20** (scale 10).
+
+**Projects above scale 10.** A project whose era hours exceed 20,000 is **divided into independently executable subprojects**, each at most 20,000 era hours, each with its own declared hours (declared once, 6.5b), its own stage plan, its own crew of at most 20 and its own checks, using the existing procedure of section 7 unchanged. The whole is finished when every subproject is finished; subprojects may run one after another or at the same time with separate crews. No scale above 10, no crew above 20 and no productivity formula is added. Example: a defensive wall of 30,000 Dead Zone base hours is two subprojects of 15,000 hours (scale 10, crew 20, 93.8 days each at full crew).
+
+Findings RF-47 is closed by this decision (the printed crews are superseded and the open-ended case is divided).
+
+## 7. Block 3: ordinary construction at the table (author direction 2026-12-09)
+This section is the standard procedure. It changes no value; sections 1 to 6 are the lookups and the optional detail behind it.
+
+1. **What.** Name the structure: one of the 14 facilities of section 2, an infrastructure item of 6.4, or an unmapped structure (a generic class, 6.5b).
+2. **Materials.** Gather the structure's recorded materials (F22H and the catalogue records of section 3). Where no quantity is recorded, the GM records the list once before work starts; it is never recomputed. Use the stage record below. A recorded requirement does not mean it has been supplied.
+3. **Competency.** The lead competency at the listed level (section 2, 6.4, 6.4b). One level short is allowed under supervision at -10; ownership of tools confers no competency. Check R-03.1 before crediting hours.
+4. **Time.** Use the era hours and crew ceiling in 6.3–6.3b, applying any site adjustment to baseline hours under DR-07. Record the final labor hours. Day estimates throughout these tables are for planning. Divide hours by eight times the actual crew within the ceiling. Halving the crew doubles only this work time. Add waiting and curing once (timber 0, masonry 7, earthen 14, concrete 28 days). At ordinary Dead Zone rates the hut needs 225 ÷ 32 = 7.03125 workdays. The house and workshop each need 2,000 ÷ 64 = 31.25 workdays. With seven days of curing the masonry workshop takes 38.25 days.
+5. **Checks and result.** One D100 per stage; stages are required only for major projects (scale 8 and above: site and foundation, structure, enclosure, services, finish), because each stage is a real decision about what to build first and what to leave unfinished. Success gives a usable structure with its function (F22F); a failed stage costs time or materials as the GM rules; quality or condition is recorded as usable, degraded, unusable or destroyed (F22C).
+   **Default for a failed stage** (used only when no more specific established rule or previously announced consequence applies; an announced consequence always wins): (1) time and materials already spent remain spent; (2) the stage is recorded **Failed / Pending Rework**; (3) work may continue to later stages without automatically repeating the failed check, subject to existing completion requirements and prerequisites (competency, structural dependence of later stages); (4) the group may **redo that stage** as a new attempt, paying its applicable time and material costs again; (5) the stage is **unusable** or **destroyed** only when an existing authoritative rule requires it, when that result was announced beforehand, or on a natural 100 under the critical-failure rule. **A Failed / Pending Rework stage does not count as a successfully completed stage.** The structure receives the function of F22F only when every required stage has succeeded, so a project with a Failed / Pending Rework stage is not complete until that stage is redone and succeeds; meanwhile the GM may rule that a later stage cannot proceed where it structurally depends on the failed one. The default adds no number and bypasses no competency gate.
+   *Stage status and building condition are different records.* "Failed / Pending Rework" is the status of a construction stage. **Degraded** is reserved for the F22C building-condition classification (enclosure or services damaged or lost, foundation and structure sound; half capacity), and F22C's Unusable and Destroyed classifications are unchanged. A stage status never sets a building condition by itself; the building condition is classified only by the F22C criteria.
+
+**Three sizes.** A *small repair* (scale 1 to 3) is one check with no stages. *Ordinary construction* (scale 4 to 7) is one check. A *major project* (scale 8 and above, including a fortified compound, a workshop complex or infrastructure) is staged and keeps the full lookup depth above.
+
+**Optional detail, not required for play.** The mixed-crew BVU valuation (6.2), era and site factor arithmetic (6.3a), crew-maximum productivity (6.3b), the generic class table (6.5b) and the infrastructure labor rates (6.4a) remain for a GM who wants to price or plan a project; the standard procedure never needs them.
+
+### 7a. Crew and stage record (R-03.1, 2, 5 and 6)
+
+**Before work.** Record property and permission, task, applicable scale, stage or single check, prerequisite stages, approved time, workers, qualified lead and required supervisor. For gated work the lead must be appropriately qualified. Preserve the one-level-short option under qualified supervision at −10. At scales 9–10 a supervising lead remains mandatory. Do not impose a new competency on general labor. If required supervision lapses, pause the affected work, retain completed progress and record when valid supervision resumes. Independent work still needs its own prerequisites. A wage share or an extra worker cannot confer eligibility.
+
+**Materials.** Use one list across modes. Standard records what each stage needs in broad terms, where it comes from and whether it is covered, short or unknown. For example, a household supplies the frame stock but still lacks the agreed roofing lot. Record the frame against structure and the shortage against enclosure. Advanced itemizes the same list by catalogue ID, unit and quantity. Simulation also tracks orders, transit, delivery and lot consumption. On changing detail, match earlier receipts and spent material to the same stage before any new purchase.
+
+1. Write the mandatory needs once using §7. Assign each need to one stage. Split shared lots by actual allocations. For a major project use site and foundation, structure, enclosure, services and finish. The material categories below never add rolls.
+2. Check usable stock and D13 recoveries by condition, suitability and custody. Count a recovered lot once. If restoration is needed, use the existing time, parts and checks before crediting the restored result. A condition discount gives no physical yield.
+3. Obtain the shortfall through F18. Separate ordered from delivered. Buy permitted whole packages, keep the remainder in F17, and reserve only eligible stock. A mandatory shortage or unverified requirement blocks the affected stage. Never treat a quote, plan or provisional CMU as delivered stock.
+4. Record actual time and consumed material once. Subtract spent amounts from reservations, retain unused stock and apply §7 on failure. On rework carry forward usable work and obtain the required new time and inputs. Release unspent reservations when work ends. Check function, utilities and condition under F22F/C before offering service.
+
+### Paper continuation for §7a · one project, one material account
+
+Copy the headings needed for the selected detail level. Keep the project and stage identifiers on each line. In Standard use the coverage states in §7a without requiring a bill of quantities. When tracking quantities, keep units identical within each balance.
+
+| Stage and prior stage | Required lead and supervision | Actual crew hours credited / remaining | Check and disposition | Work retained or paused |
+|---|---|---|---|---|
+| | | | | |
+
+| Need and source | Coverage or verified quantity | Order outstanding | Delivered lot and condition | Reserved | Consumed | Released |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+**Reservation check.** Suppose a qualifying lot contains 10 units. Reserve 6 for a stage. Four remain free. Issue 4 from the reservation. Physical stock now equals 6, including the 2 still reserved, so free stock is still 4. Release those 2 when work ends and all 6 are free. A delivery or compatible recovery already in that lot receives no second credit. These example quantities demonstrate bookkeeping only.
+
+If the required supervisor leaves after the issue, retain completed progress and the issued quantity. Pause affected work. On resumption verify authority, remaining inputs and prior results before the next entry. Refer operating eligibility to [Property and Facilities](Property%20and%20Facilities.md). A completed shell alone does not establish an operating service.
+5. Keep labor, consumed materials, reusable equipment and property acquisition separate. A purchase debits funds once. A later issue from stock records use without a second payment. An inclusive contract cannot also generate an itemized charge for the same supply.
+
+**Paper line** — Stage ___ • lead / supervisor ___ • dependency ___ • required ___ • held ___ • ordered ___ • received ___ • reserved ___ • spent ___ • remainder ___ • labor credited ___ • check / condition ___ • pause or next step ___.
+
+### 7b. Optional material planning exercise (provisional R-03.3–4 and 7–10)
+
+Use this worksheet only for provisional planning. The approved ordinary procedure above works without it. Select the **base** scale before labor adjustments. Scales 1 through 10 use 1, 2, 4, 8, 16, 32, 64, 128, 256 and 512 construction material units (CMUs) for comparison. The labor scale still controls crew and checks. Faster labor alone cannot reduce the materials. For instance, the same house still has 128 planning units at 820, 1,400 or 2,000 ordinary-site hours.
+
+Read all seven entries in order. Keep fractions on the plan, never as authorization to split a seller's package.
+
+| Profile | Structural | Foundation | Enclosure | Fixtures and fittings | Utilities | Finishing | General consumables |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| R residential | 30% | 15% | 25% | 10% | 10% | 5% | 5% |
+| W workshop | 35% | 20% | 20% | 5% | 10% | 5% | 5% |
+| A agricultural | 35% | 20% | 25% | 5% | 5% | 5% | 5% |
+| I institutional | 25% | 15% | 20% | 10% | 20% | 5% | 5% |
+
+Profile assignments are illustrative. Shed and cabin areas are proposed. Their hours follow the generic classes. Named facilities retain §2 priority, including the 800 sq ft workshop.
+
+| Structure | Sq ft | Base hours | Base scale | Profile | CMUs | Seven shares in column order above |
+|---|---:|---:|---:|---|---:|---|
+| Shed | 80 | 40 | 4 | A | 8 | 2.8 / 1.6 / 2 / 0.4 / 0.4 / 0.4 / 0.4 |
+| Cabin | 300 | 400 | 6 | R | 32 | 9.6 / 4.8 / 8 / 3.2 / 3.2 / 1.6 / 1.6 |
+| Shelter hut | 150 | 225 | 6 | R | 32 | 9.6 / 4.8 / 8 / 3.2 / 3.2 / 1.6 / 1.6 |
+| Small dwelling | 400 | 800 | 7 | R | 64 | 19.2 / 9.6 / 16 / 6.4 / 6.4 / 3.2 / 3.2 |
+| Family house | 1,000 | 2,000 | 8 | R | 128 | 38.4 / 19.2 / 32 / 12.8 / 12.8 / 6.4 / 6.4 |
+| Granary or storage | 600 | 900 | 7 | A | 64 | 22.4 / 12.8 / 16 / 3.2 / 3.2 / 3.2 / 3.2 |
+| Barn | 2,000 | 3,000 | 8 | A | 128 | 44.8 / 25.6 / 32 / 6.4 / 6.4 / 6.4 / 6.4 |
+| Workshop | 800 | 2,000 | 8 | W | 128 | 44.8 / 25.6 / 25.6 / 6.4 / 12.8 / 6.4 / 6.4 |
+| Office | 800 | 1,600 | 8 | W | 128 | 44.8 / 25.6 / 25.6 / 6.4 / 12.8 / 6.4 / 6.4 |
+| Kitchen or restaurant | 1,200 | 3,600 | 9 | I | 256 | 64 / 38.4 / 51.2 / 25.6 / 51.2 / 12.8 / 12.8 |
+| Clinic | 1,500 | 4,500 | 9 | I | 256 | 64 / 38.4 / 51.2 / 25.6 / 51.2 / 12.8 / 12.8 |
+| School | 1,500 | 3,750 | 9 | I | 256 | 64 / 38.4 / 51.2 / 25.6 / 51.2 / 12.8 / 12.8 |
+| Warehouse | 3,000 | 4,500 | 9 | I | 256 | 64 / 38.4 / 51.2 / 25.6 / 51.2 / 12.8 / 12.8 |
+| Community hall or headquarters | 2,500 | 5,000 | 9 | I | 256 | 64 / 38.4 / 51.2 / 25.6 / 51.2 / 12.8 / 12.8 |
+| Multi-unit residence (8 units) | 4,800 | 9,600 | 10 | R | 512 | 153.6 / 76.8 / 128 / 51.2 / 51.2 / 25.6 / 25.6 |
+| Industrial hall | 6,000 | 18,000 | 10 | W | 512 | 179.2 / 102.4 / 102.4 / 25.6 / 51.2 / 25.6 / 25.6 |
+
+**Reading the budget.** For each category write the share beside its actual requirements, marking the covered scope and outstanding needs. Use project evidence for quantities. A 32-unit house enclosure is a planning share, never 32 panels or 32 BVU. Use the same categories to compare like projects only. No conversion from a category total to stock, labor or money is approved.
+
+- Structural and foundation candidates include MAT-001–003, 006, 046–050, 100–102. Enclosure can use 086–092. Check the precise form and dimensions first.
+- For doors, stalls, partitions, shelving and counters check actual assemblies or their recorded components (such as MAT-001, 003, 012, 016, 018 and 019). A hinge is not a door. No standard complete assembly quantity follows. Use MAT-093–099 for matching services and fittings, 034–035 for finishes and 077 for process water. Assign a fastener or consumable to one line only.
+- The infrastructure list in §6.4 still needs project quantities for lining, pipe, tanks, wire and fencing. No matching tank or standard complete assembly is established by these forms. Record a project-specific need under §7 or leave detailed procurement pending. Do not issue a new MAT identifier by analogy.
+
+**Proposed bulk lots (R-03.9).** MAT-001, 002, 003 and 050 each 100 lb (1,600 oz). MAT-046–049 each 50 lb (800 oz). MAT-012 and 016 each 100 count. MAT-018 ten count. MAT-035 80 oz by weight. MAT-077 five US gallons (640 fl oz). Preserve existing sale units. In particular the proposed 100 lb plywood lot is not a whole number of 1,120 oz reference sheets. Do not substitute weight lots for boards, sheets or volume lots without an established equivalent and seller terms.
+
+
+---
+
+Source: [Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md) · blob `6fd00453923ab255df8018c922ba75c17c44ba48`.
+
+# F22H — Construction materials, trade units and equipment (PROPOSED)
+
+**Mixed status.** The overall set remains proposed. Apply §8 to the 17 forms and their package definitions, then §9 to exact unit pricing. Net and shipping mass estimates are separate from authorized unit definitions. The table below rounds some prices for display. Use §9 for calculations.
+
+## 1. Reuse before adding
+Existing records stay: softwood MAT-001, plywood MAT-003, sand MAT-047, gravel MAT-048, mild steel MAT-006, steel sheet MAT-007, nails MAT-016, mortar MAT-049, paint MAT-035. In Dead Zone the existing catalogue valuations are reused where an item exists: glass panes DZ-LOCAL-064, copper wire DZ-LOCAL-031, pipe fittings DZ-LOCAL-106, scrap steel DZ-LOCAL-134, tarpaulins DZ-LOCAL-151, planks and timber, straw, hand-forged and used nails, pulley wheels DZ-LOCAL-111. A crowbar already exists (SKU-EQ-034). Steel sections are a **form** of the steel family, not a new family. Seventeen forms are added (ids MAT-086 to MAT-102); no duplicate of an existing record is created.
+
+## 2. Forms, trade units and packages
+Each trade unit has a stated dimension basis and its own mass, so **no universal mass conversion** is used. **Net** quantity is the mass of the material; **shipping** mass adds crating, pallet or packaging (the shipping factor). A **bulk package** is a number of trade units sold as a lot (a pallet, a bundle); a **small crafting package** is the smallest purchase for a repair or craft.
+
+| Id | Family | Form | Trade unit | Net oz per unit | Shipping oz per unit | Bulk / small (units) | DZ BVU per unit | Availability (SL/DZ) |
+|---|---|---|---|---:|---:|---|---:|---|
+| MAT-086 | Roofing | Asphalt shingle | bundle (one bundle covering about 33 square feet) | 1040.0 | 1092.0 | 40 / 1 | 2.25 | C/C |
+| MAT-087 | Roofing | Clay roof tile | square foot of coverage (one square foot of finished roof) | 160.0 | 200.0 | 100 / 10 | 0.75 | C/C |
+| MAT-088 | Insulation | Fibre batt insulation | roll (one roll covering about 40 square feet) | 160.0 | 168.0 | 10 / 1 | 1.88 | C/C |
+| MAT-089 | Insulation | Loose-fill insulation | bag (one bag of 25 lb net) | 400.0 | 408.0 | 20 / 1 | 1.00 | C/C |
+| MAT-090 | Weatherproofing | Weather membrane | roll (one roll covering 150 square feet) | 192.0 | 201.6 | 4 / 1 | 2.25 | C/C |
+| MAT-091 | Weatherproofing | Sealant cartridge | cartridge (one 10 fl oz cartridge) | 14.4 | 15.8 | 12 / 1 | 0.75 | C/Ra |
+| MAT-092 | Glazing | Window glass sheet | square foot (one square foot of 1/8 inch sheet) | 26.2 | 34.1 | 102 / 6 | 0.625 | C/Ra |
+| MAT-093 | Pipe | Copper pipe, 1/2 inch | foot (one foot of 1/2 inch nominal pipe) | 4.6 | 5.1 | 100 / 10 | 0.25 | C/Ra |
+| MAT-094 | Pipe | Plastic pipe, 1/2 inch | foot (one foot of 1/2 inch nominal pipe) | 2.6 | 2.9 | 100 / 10 | 0.19 | C/Ra |
+| MAT-095 | Building wire | Building wire, 12 AWG cable | foot (one foot of insulated twelve-gauge cable) | 0.5 | 0.5 | 250 / 25 | 1.00 | C/Ra |
+| MAT-096 | Sanitary fittings | Toilet fixture | each (one complete fixture) | 1120.0 | 1288.0 | 4 / 1 | 7.50 | C/Ra |
+| MAT-097 | Sanitary fittings | Lavatory basin | each (one basin with fittings) | 480.0 | 552.0 | 4 / 1 | 5.00 | C/Ra |
+| MAT-098 | Ventilation | Duct section | each (one 6 inch by 5 foot sheet-metal duct) | 64.0 | 70.4 | 20 / 1 | 1.88 | C/Ra |
+| MAT-099 | Ventilation | Louvred vent | each (one wall or roof vent) | 48.0 | 52.8 | 20 / 1 | 0.75 | C/C |
+| MAT-100 | Binder | Portland cement | bag (one 94 lb bag) | 1504.0 | 1549.1 | 40 / 1 | 16.00 | C/Ra |
+| MAT-101 | Binder | Hydrated lime | bag (one 50 lb bag) | 800.0 | 824.0 | 40 / 1 | 6.25 | C/Ra |
+| MAT-102 | Structural steel | Structural steel angle, 2 x 2 x 1/4 inch | foot (one foot of angle) | 51.0 | 52.0 | 100 / 6 | 3.99 | C/Ra |
+
+Existing records get trade-unit conversions by dimension and density:
+
+| Id | Material | Trade unit | Net oz per unit | DZ BVU per unit | Packages |
+|---|---|---|---:|---:|---|
+| MAT-001 | Untreated softwood stock | board foot (144 cubic inches) | 35 | 0.056 | bulk = bundle of 1,000 board feet; small = existing 160 oz reference package (4.5 board feet) |
+| MAT-003 | Plywood stock | sheet (4 ft x 8 ft x 3/4 in) | 1120 | 2.500 | bulk = bundle of 20 sheets |
+| MAT-047 | Sand stock | cubic yard (27 cubic feet) | 43200 | 1.000 | bulk = 1 cubic yard |
+| MAT-048 | Gravel stock | cubic yard (27 cubic feet) | 43200 | 1.500 | bulk = 1 cubic yard |
+
+The 160 oz reference package of softwood is 4.5 board feet, so a house frame of about 15,000 board feet is 15 bulk bundles, not 3,450 small packages.
+
+## 3. Dead Zone BVU (approved framework only)
+Where the catalogue already values an item, that valuation is used (4 points = 1 BVU). Otherwise the value is a **labor-content value**: hours of production or recovery at the approved wage of the work's level (2, 3, 5, 8, 12 BVU per 8-hour day). No dollar price is converted. The scale matches the approved catalogue: plank 2.5 BVU = 6.7 h; timber piece 3 BVU = 8.0 h; glass pane 3.75 BVU = 10.0 h; tarpaulin 7 BVU = 18.7 h. Glass panes now have an approved six-square-foot reference; the building-wire catalogue mapping remains as established in section 9.
+
+## 4. Equipment
+| Id | Item | Description | Weight oz | Lead competency | DZ BVU | Availability | Note |
+|---|---|---|---:|---|---:|---|---|
+| EQ-C01 | Scaffold section | one 6 ft bay with planks and braces | 1920 | G-041 | 10.00 | C/Ra | needed for work above 8 ft |
+| EQ-C02 | Block and tackle hoist | pulley set with 50 ft rope | 400 | G-041 | 3.75 | C/Ra | DZ-LOCAL-111 pulley wheels supply the sheaves; rope DZ-LOCAL-120 |
+| EQ-C03 | Formwork panel set | reusable panels for 20 square feet of concrete or earth form | 1280 | G-042 | 9.00 | C/C | form qualifier for wall and slab work |
+| EQ-C04 | Mattock | digging and grubbing tool | 96 | G-041 | 1.50 | C/C | hand excavation; infrastructure labor basis in F22D section 6.4 |
+| EQ-C05 | Masonry trowel | hand trowel | 16 | G-042 | 0.75 | C/C | complements CT-014 masonry tool set; do not duplicate its content |
+| EQ-C06 | Hand plane | smoothing plane | 48 | G-041 | 5.00 | C/C | carpentry finish |
+
+## 5. Historical eligibility and availability
+Availability follows the approved R11 category defaults, applied as Proposed: durable general goods C/C (Signal Lost / Dead Zone), specialist and powered goods C/Ra. In Dead Zone the manufactured materials (cement, plastic pipe, fixtures, glass) are salvage or special-order; Dead Zone date eligibility for each remains with F17B. Core and Signal Lost actual transaction prices remain governed by F18 quotes; the approved derived reference valuations and explicit quote requirements are in section 9.
+
+## 6. Check against the property model
+A one-thousand-square-foot Dead Zone house takes off at about 3050 BVU of materials, or 1550 BVU if the 1,500 feet of building wire (valued at the catalogue's 1 BVU per foot) is left out, against 1525 BVU of mixed-crew labor. Materials are therefore 1.02 times labor without wiring and 2.00 times with it. This is larger than the 50% sensitivity used in F22G, so F22G's labor-only rents are a floor and Dead Zone replacement values are materially higher; the wire valuation is the largest single line and is flagged for review.
+
+## 7. Decision history
+The original questions covered forms, masses, packages, hours, valuation, date eligibility and merger. Apply §§8–9 in date order. Unapproved takeoffs, shipping assumptions, availability and eligibility remain separate from price decisions.
+
+## 8. Decision of 2026-12-09 (DR-14)
+The author approved the 17 material forms (MAT-086 to MAT-102), their trade-unit and measurement definitions, and their bulk and small-package definitions (section 2). **Held, not approved:** every price and valuation, including the Dead Zone BVU per unit, the wire valuation and Core dollar package prices; net and shipping masses and labor hours remain ASSUMPTION; availability remains Proposed under the R11 defaults; the equipment records and Dead Zone date eligibility stay Proposed. The records stay in the separate proposed file (DR-22). No price was invented, and no existing material, price or construction cost changed. Verification: the 17 identifiers are contiguous and unused in the approved materials file; every form states a trade unit, a unit definition and both package sizes; no universal mass conversion is used.
+
+## 9. Pricing completion (author directive 2026-12-10, RF-05 and RF-07)
+Construction materials are pricing class **materials** (RF-106): a Dead Zone purchase is the exact reference BVU of the trade unit times the settlement's materials factor, applied once, rounded once to a quarter BVU. Whole packages (bulk or small) are paid in full and the remainder is stock; a merchant- or GM-quoted item carries the quote with no factor. **Applied by existing authority:** building wire (MAT-095) is the catalogue copper wire, 4 base points a foot divided by K=4, 1 BVU a foot, and structural steel angle (MAT-102) is scrap steel 5 points a pound divided by 4 times 3.19 lb a foot, 3.9875 BVU a foot; RF-05 is closed because the wire value is that authority and its weight in the take-off comes from the assumed 1,500 ft quantity. **Applied by creator decision (RF-07 pricing slice):** the fourteen labor-content valuations use exact assumed hours divided by eight times the approved wage; these hours are economic assumptions, not crafting or installation durations. Displayed values in section 2 remain rounded reference displays. **Applied by creator decision (RF-07 second pricing slice):** glass has a six-square-foot reference pane, 3.75 BVU per pane and 0.625 BVU per square foot; whole-pane purchases round up before settlement adjustment. Small package: one pane (6 sq ft); bulk package: 17 panes (102 sq ft). These are purchase quantities, not changes to the proposed house's consumed area. Five Core/Signal Lost dollar references are approved derived material valuations, not retail prices; twelve remaining forms require explicit GM quotes. Missing quotes are not zero. The proposed family-house take-off is not approved by this pricing decision. Pricing details are in Rf05 Rf07 Construction Pricing 2026 12 10 (historical source file, not included in this edition) as one decision table, and the forms stay Proposed (RF-07 stays open).
+
+### Exact price lookup for §9
+
+Pinned RF05-RF07-CONSTRUCTION-PRICING-2026-12-10, blob 62d3f8e. Read the price decision after the earlier holds. Use §2 for forms, §5 for era restrictions and F18 for the transaction. The dollar column is a valuation reference only. Quote requires an explicit amount. Package counts are in the row's trade unit.
+
+| ID | Form | Trade unit | Bulk / small | Exact DZ BVU per unit | Core / Signal Lost per unit |
+|---|---|---|---:|---:|---:|
+| MAT-086 | Asphalt shingle | bundle | 40 / 1 | 2.25 | Quote |
+| MAT-087 | Clay roof tile | square foot of coverage | 100 / 10 | 0.75 | Quote |
+| MAT-088 | Fibre batt insulation | roll | 10 / 1 | 1.875 | Quote |
+| MAT-089 | Loose-fill insulation | bag | 20 / 1 | 1 | Quote |
+| MAT-090 | Weather membrane | roll | 4 / 1 | 2.25 | Quote |
+| MAT-091 | Sealant cartridge | cartridge | 12 / 1 | 0.75 | Quote |
+| MAT-092 | Window glass sheet | square foot | 102 / 6 | 0.625 | Quote |
+| MAT-093 | Copper pipe, 1/2 inch | foot | 100 / 10 | 0.25 | $4.31 |
+| MAT-094 | Plastic pipe, 1/2 inch | foot | 100 / 10 | 0.1875 | Quote |
+| MAT-095 | Building wire, 12 AWG cable | foot | 250 / 25 | 1 | $0.47 |
+| MAT-096 | Toilet fixture | each | 4 / 1 | 7.5 | Quote |
+| MAT-097 | Lavatory basin | each | 4 / 1 | 5 | Quote |
+| MAT-098 | Duct section | each | 20 / 1 | 1.875 | $21.32 |
+| MAT-099 | Louvred vent | each | 20 / 1 | 0.75 | $15.99 |
+| MAT-100 | Portland cement | bag | 40 / 1 | 16 | Quote |
+| MAT-101 | Hydrated lime | bag | 40 / 1 | 6.25 | Quote |
+| MAT-102 | Structural steel angle, 2 x 2 x 1/4 inch | foot | 100 / 6 | 3.9875 | $12.11 |
+
+For example, a recorded seven square feet of glazing needs two small panes if purchased from zero stock. Twelve square feet purchased at the reference gives 7.50 BVU before any applicable settlement adjustment. Five square feet remain if usable. The seven consumed square feet have a reference value of 4.375 BVU before adjustment. Do not charge both figures.
+
+### Calibration limits
+
+The proposed family-house comparison in §6 is a sensitivity check only. Pinned construction families blob afcd9d7 reports 1,550 BVU without wire and 3,050 with it against 1,525 labor. Its displayed material lines actually sum to 1,551 and 3,051 respectively. Keep the one-BVU discrepancy visible pending unrounded quantities and costs. Do not interpret those line values as physical counts. The assumed 1,500-foot wire line accounts for 1,500 BVU at reference despite an unchanged 128-CMU plan. A workshop has the same planning total but a different mix. Similarly the shed and cabin have an eightfold difference in CMUs against a tenfold labor difference. Neither labor nor area establishes material yield. Compare actual recorded lists at like market conditions before adopting a curve. No universal rate or approved takeoff follows.
+
+
+---
+
+## Construction quantity and valuation assumptions — Proposed
+
+- **Status** — Proposed; author-authorized development 2026-12-07
+
+### Reference Details
+
+| ID | Mass Basis | Shipping Factor | Bulk Net Oz | Availability Category | Availability Basis | Note | DZ BVUMethod | Material ID |
+|---|---|---|---|---|---|---|---|---|
+| MAT-086 | ASSUMPTION typical bundle mass | 1.05 | 41600 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | bulk = one pallet of 40 bundles | labor content: 6 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
+| MAT-087 | ASSUMPTION fired clay tile | — | 16000 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | fragile; shipping includes crating | labor content: 1.2 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-088 | — | 1.05 | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | compressed for shipping | labor content: 5 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
+| MAT-089 | ASSUMPTION typical bag | — | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | natural fills (straw, DZ-LOCAL-149) use the straw record | labor content: 4 hours of production or recovery at level 1 (2 BVU per 8-hour day) | — |
+| MAT-090 | — | 1.05 | 768 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | in Dead Zone a tarpaulin (DZ-LOCAL-151) is the local analogue | labor content: 6 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
+| MAT-091 | — | 1.10 | 173 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | shelf life limited | labor content: 2 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
+| MAT-092 | SOURCE computed: glass density about 2.5 g/cm3 x 3.2 mm | 1.30 | 2672 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | approved 6 sq ft pane; bulk 17 panes, small 1 pane | existing catalogue valuation DZ-LOCAL-064 (15 points per pane); approved 6 sq ft per pane | — |
+| MAT-093 | ASSUMPTION typical type L wall | 1.10 | 460 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | salvage normal in Dead Zone; DZ-LOCAL-106 fittings are a separate lot | labor content: 0.4 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-094 | — | 1.10 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | not produced locally in Dead Zone; salvage only | labor content: 0.3 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-095 | — | 1.05 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | DZ catalogue values copper wire per foot with no stated gauge: gauge and insulation must be declared | existing catalogue valuation DZ-LOCAL-031 (4 points per ft); trade unit mapping needs a declared size | — |
+| MAT-096 | — | 1.15 | 4480 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | needs pipe; counts as one fitting | labor content: 12 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-097 | — | 1.15 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | needs pipe | labor content: 8 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-098 | — | 1.10 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | made from steel sheet MAT-007 | labor content: 3 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-099 | — | 1.10 | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | — | labor content: 2 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
+| MAT-100 | SOURCE standard US bag | 1.03 | 60160 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | kiln product; in Dead Zone only from salvage or a working kiln | labor content: 16 hours of production or recovery at level 4 (8 BVU per 8-hour day) | — |
+| MAT-101 | SOURCE standard US bag | 1.03 | 32000 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | usable as mortar or render binder | labor content: 10 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-102 | SOURCE AISC shape table | — | 5100 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | value follows scrap steel per lb (DZ-LOCAL-134) times 3.19 lb per foot | existing catalogue valuation DZ-LOCAL-134 (5 points per lb, 4 points = 1 BVU) x 3.19 lb | — |
+| — | ASSUMPTION species-dependent: about 26 lb per cubic foot | — | — | — | — | — | labor content: 0.15 hours at level 2 | MAT-001 |
+| — | ASSUMPTION about 2.2 lb per square foot | — | — | — | — | — | labor content: 4 hours at level 3 | MAT-003 |
+| — | ASSUMPTION loose dry sand | — | — | — | — | — | labor content: 4 hours at level 1 | MAT-047 |
+| — | ASSUMPTION loose crushed gravel | — | — | — | — | — | labor content: 6 hours at level 1 | MAT-048 |
+| EQ-C01 | — | — | — | specialist_power | — | — | labor content: 16 hours at level 3 | — |
+| EQ-C02 | — | — | — | specialist_power | — | — | labor content: 6 hours at level 3 | — |
+| EQ-C03 | — | — | — | durable_general | — | — | labor content: 24 hours at level 2 | — |
+| EQ-C04 | — | — | — | durable_general | — | — | labor content: 4 hours at level 2 | — |
+| EQ-C05 | — | — | — | durable_general | — | — | labor content: 2 hours at level 2 | — |
+| EQ-C06 | — | — | — | durable_general | — | — | labor content: 8 hours at level 3 | — |
+
+### Calibration
+
+
+#### Plank
+
+- **ID** — DZ-LOCAL-108
+- **BVU** — 2.5
+- **Implied Hours At Level2** — 6.7
+
+#### Timber piece
+
+- **ID** — DZ-LOCAL-153
+- **BVU** — 3
+- **Implied Hours At Level2** — 8.0
+
+#### Glass pane
+
+- **ID** — DZ-LOCAL-064
+- **BVU** — 3.75
+- **Implied Hours At Level2** — 10.0
+
+#### Tarpaulin
+
+- **ID** — DZ-LOCAL-151
+- **BVU** — 7
+- **Implied Hours At Level2** — 18.7
+
+## Author rulings D9 (2026-12-13)
+
+- **No qualifying lead:** work that requires a lead or supervising lead cannot start until one is present. Pricing a crew gives no permission.
+- **Missing bill of materials:** the GM sets the quantities from the actual assembly before work starts and records them on the project. Those quantities apply to that project only; they create no standard conversion.

@@ -1,0 +1,514 @@
+# Game Foundations
+
+**Reading F20A references.** Two original subjects share the identifier. Food production, household labor, yields and livestock use [F20A (Agriculture)](Agriculture.md). Illness profiles D-01–D-12 and epidemic clocks use [F20A (Disease)](Disease.md). The subject in parentheses identifies the reference, without changing its original number.
+
+Migration status: approved design principles retain their status; historical notes are not current mechanics. The historical foundation summary is included below for provenance and orientation, not as a separate numerical rules authority.
+
+Source: [Rules/Foundation/F01-GAME-IDENTITY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Foundation/F01-GAME-IDENTITY.md) · blob `841c3438ee28867f3683496279c0c6196e5d8271`.
+
+## F01 — Game identity and design philosophy
+
+**Status (reconciled 2026-11-27):** Approved design philosophy. Detailed mechanics now reside in the current F07–F28 rules and Design Notes; historical development-order and pending-mechanics statements below are preserved as original decisions, not live task status.
+
+### F01.01 — C: Modern investigation and survival RPG (Approved)
+One original classless, skill-based modern RPG: investigation, mystery, human conflict, survival and adaptation in a living world. Three environments: Blackbox Protocol (contemporary, starting 2026), Signal Lost (transition/crisis), Dead Zone (post-collapse). Zero Day is the starter adventure. Collapse is not inevitable; alternate timelines and recovery are possible. Ordinary people in extraordinary circumstances; grounded human advancement; linear, branching, sandbox, episodic, persistent, generational, one-shot and optional solo/GM-less campaigns; no mandatory party composition; character continuity across settings; meaningful failure; player-defined success; hope and reconstruction; no mandatory metaplot; relevant scales from individual to global; supernatural optional. Original mythology, not required Lovecraft lore.
+
+### F01.02 — D: Adaptive modular realism (Approved)
+Standard, Advanced and Simulation levels independently configurable per system. Realistic consequences at every level; no unnecessary routine rolls; meaningful detail; manual compatibility; GM override; consistent mechanics; customizable setting presets; midcampaign adjustment with data continuity; research-informed abstraction. Default presets (BP/SL/DZ): investigation A/S/S; psychology A/A/A; combat S/S/S; medical S/A/A; survival S/A/A; infrastructure S/A/A; agriculture S/S/A; settlements S/A/A; economy S/A/A; crafting S/S/A. Simulation available, not mandatory.
+
+### F01.03 — D: Independent tabletop (Approved)
+Traditional paper tabletop play is independently viable. All procedures must be manually playable, with printable materials, GM override and continuity between rules versions. Development order: foundation, core tabletop, settings, physical materials, Zero Day, playtest/refine, tabletop release candidate, expansion. Materials: character sheets, occupation cards/logos, GM screen, campaign/NPC worksheets, evidence cards, case folders, suspect profiles, mission/condition/equipment cards, resource/settlement/faction/world trackers, event tables, journals, homebrew worksheets, pregens and quickstart. Outcome interpretation distinguishes mandatory rules from optional complications, opportunities, narrative suggestions, references and proposed state changes; no silent invented rules or state changes.
+
+### F01.04 — C: Occupation foundation with unrestricted evolution (Approved)
+Occupations are starting backgrounds, not classes. Preserve starting occupation and history while allowing current/multiple roles, qualifications, specialization, education, leadership, reputation, financial/social/personal/community/knowledge growth. Identity includes attributes, skills, traits, relationships, beliefs, motivations, goals, affiliations, conditions, assets and responsibilities; not all numeric. No occupation skill locks or mandatory alignment; custom occupations/backgrounds and unemployment supported. Personal goals coexist with group goals; player controls personality and may revise beliefs, goals and affiliations. Grounded capabilities, weaknesses as roleplay not punishment; record achievements and failures. Retirement, succession and generational play; successors may inherit assets, relationships and duties, not skills. Active/inactive/retired/NPC by agreement/missing/deceased/successor states. No mandatory archetype.
+
+### F01.05 — C: Modular genre integration (Approved)
+Grounded core: crime, mystery, conspiracy, espionage, psychological/action/political thriller, disaster, survival, post-apocalypse, reconstruction, exploration, social drama, trade/economics, military fiction. Optional: psychological/cosmic/paranormal/technological/biological/environmental/folk horror, cryptids, speculative SF, dystopia. Zombies supplemental only, never inherent. Other possible supplements: extraterrestrial contact, AI catastrophe, occult, alternate dimensions, extreme climate, nuclear aftermath, advanced dystopia. Genres coexist across settings; tone independent (grounded, cinematic, gritty, suspenseful, dark, bleak, hopeful, heroic, procedural, atmospheric). Unified mechanics, no conversion; midcampaign introduction; explicit dependencies; homebrew; disabled mechanics have no effect; GM overrides lore; content boundaries; non-supernatural horror; natural tone shifts; hope/recovery; no mandatory antagonist; supplements do not invalidate campaigns; tabletop compatibility. BP emphasizes investigation/mystery; SL crisis, disaster, conspiracy and political intrigue; DZ survival, exploration, reconstruction and trade; social drama all.
+
+### F01.06 — D: Unified modular mechanics (Approved)
+Four layers: universal dice/attributes/skills/difficulty; core combat/investigation/health/advancement/social/inventory; specialized agriculture/infrastructure/manufacturing/settlements/economics/factions; optional expansions/homebrew. Presets Quick Start, Casual, Standard, Advanced, Simulation, Custom; independently adjustable. Rule format: purpose, applicability, inputs, procedure, modifiers, outcomes, example, complexity variants, GM guidance, related rules. Reuse universal mechanics; no duplication; accessible Standard; higher levels extend; independent toggles; explicit dependencies/prerequisites; essential rules need alternatives before disabling; customizable presets; avoid routine rolls and needless bookkeeping; quick references/examples; consistent terminology and conflict resolution; manual calculations; continuity on changes; disabled modules inert; clear gameplay purpose; integrate existing attributes/skills; GM fallback; versioned references; playtest complexity.
+
+### F01.07 — D: Narrative and simulation integration (Approved)
+Neither narrative nor simulation automatically prevails. Independent NPC/faction objectives and world developments, persistent consequences, failure creates opportunities, no predetermined outcomes, structured and sandbox play, relevant simulation scales. GM-directed, event-driven, time-driven and integrated progression (recommended default). Seconds through years, downtime activities, positive and negative developments. Separate objective truth, GM knowledge, individual character knowledge and public knowledge; misinformation and incomplete information supported; no automatic sharing. Respect valid rolls normally, GM final authority, adventures accommodate failure; simulation must not interrupt story unnecessarily; narrative respects world conditions unless overridden; independent player goals; all manually playable.
+
+### F01.08 — D: Progressive accessibility (Approved)
+No prior RPG experience or specialized real-world knowledge required; same core for novice and expert; optional depth; progressive learning: introduction, Zero Day, independent play, expanded play, mastery/customization (not mandatory gates). Pregens/custom characters; teach through gameplay; comprehensive new-GM guidance and expert freedom. Support solo and cooperative GM-less optional rules, 1+GM, recommended 3–5+GM, larger groups with guidance; no required occupations. Short sessions to generational campaigns; adventures identify audience/difficulty and scaling. Configurable content boundaries, no mandatory graphic content, accessibility throughout; alternative puzzle routes/hints, character knowledge supplements player knowledge; consistent printed terminology; no mandatory purchases of all supplements; essential core rules; independent learning; diverse playtesters; accessibility without removing depth. Group sizes/durations and tutorial sequence require playtesting.
+
+### F01.09 — D: Official foundation with native homebrew (Approved)
+"This is their campaign in our world." Official core -> settings -> supplements -> homebrew -> campaign overrides. Official canon, official optional, campaign canon, homebrew distinct. GM can create or modify all content including monsters, NPCs, scenarios, occupations, skills, settings and rules. Complete official foundation; coexistence; no mandatory lore outcomes; preserve official sources; explicit overrides, dependencies, independent versions, conflict warnings; templates and balance guidance; independent toggles; modify adventures; all settings and traditional tabletop;  authorship and attribution; respect third-party IP; no forced updates; reuse/share packages separately from campaign records; basic creator guidance in core, standalone Creator's Guide; consider community/commercial licensing in F30. Homebrew types cosmetic, narrative, addition, extension, modification, replacement, total conversion.
+
+### F01.10 — D: Living game with stable foundation (Approved)
+Long-term IP; stable versioned core; expansion rather than replacement; existing campaigns supported; independent rules/content versions; justified changes; backward compatibility and migration; experimental rules labeled; structured playtesting; feedback informs but does not automatically override design; documented credible research; gameplay value over realism; contributor guardrails; decision register; single authoritative mechanic; consistent terminology; multiple campaign styles; independent adventures/supplements; ongoing homebrew; tabletop first; original IP; optional cross-project fictional references; no forced updates; quality and sustainability over frequency.
+Quick-Start Rules and comprehensive Core Rulebook approved; same rules and transferable characters. Publication families: core/setting rules, GM/player handbooks, field manuals, case files, operations, campaigns, regional sourcebooks, scenario collections, anomaly/equipment compendiums, expansions, starter sets, creator resources. Semantic versioning strategy; errata, clarifications, balance adjustments, optional extensions, content expansions, revisions and editions distinguished. Lifecycle: propose, research, design, review, prototype, playtest, refine, approve, publish, maintain.
+Research library: investigation, forensics, psychology, medicine, law, economics, agriculture, livestock, food science, engineering, communications, emergency management, sociology, politics, weather, geography, manufacturing, survival, history, mathematics. Research informs gameplay, not professional training.
+
+### Approved development guardrails
+G01 consult existing rules; G02 no duplicate systems; G03 identify dependencies; G04 preserve approved decisions unless explicitly revised; G05 document reasoning; G06 evaluate probability/balance; G07 worked examples; G08 playtest significant changes; G09 preserve compatibility; G10 migration guidance; G11 distinguish official/optional/experimental; G12 verify research; G13 original IP and attribution; G14 tabletop independent; G15 reuse proven technology; G16 audit compatibility/security/licensing; G17 no mandatory internet; G18 consistent terminology; G19 no silent changes; G20 single authoritative mechanic.
+
+
+
+### Current rules reconciliation — 2026-11-27
+
+- **Authority:** F01 defines intent, not mechanics. The current procedure is in the file listed for its code in [Where each rule code lives](#where-each-rule-code-lives). Do not revive superseded numerical proposals from foundation prose.
+- **Dice:** Blackbox tabletop checks and opposed actions use D100; harm uses D20 under F12/F13, and encounter initiative is D20 plus a modifier under F11 section 4.1. The standalone multi-system dice tray may support other dice without changing Blackbox rules.
+- **Characters:** Occupations remain backgrounds, not classes (F08); thirty shared skills and bounded competencies follow F09; advancement, retraining and context-specific adaptation follow F10. The original F01 ideals remain unchanged.
+- **Psychology:** F14's pressure/stress and recovery rules preserve agency; no mandatory sanity or involuntary personality control.
+- **Complexity:** Standard/Advanced/Simulation remain design goals, but a foundation preset is not evidence that every optional rule has been calibrated or playtested (F28).
+- **Publishing:** F29 locks the initial twelve publication titles. The Player's Handbook/core manuscript is in development; manuscript completeness and human playtesting are not certified. Existing simulations and targeted mathematical checks are not human playtests.
+- **Remaining work:** Rules verification, ammunition/environmental calibration, cross-references, manuscript completion, GM references and human tabletop playtesting remain subject to the current roadmap and evidence. This reconciliation changes documentation status only, not game rules.
+
+
+---
+
+Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Foundation/F02-SETTING-STRUCTURE.md) · blob `dd9e28e2cd6df8c74cb52c2ae5c4df31a7f605d3`.
+
+## F02 — Setting structure and timeline continuity
+
+**Status (reconciled 2026-11-27):** Approved setting principles. Some historical rules questions below were subsequently resolved in F07–F14 and Design Notes; for era transitions, the 0–6 regional indicator scale is provisional, the regional eligibility thresholds are approved and the GM controls every transition. Consult the current rules rather than treating every original “pending” note as active.
+
+### Preliminary cross-cutting decisions
+- Approved: three settings form a forward-only campaign timeline (Blackbox Protocol → Signal Lost → Dead Zone); new campaigns may start in any setting; collapse remains optional for contemporary campaigns. Reconstruction does not reverse the timeline.
+- Approved: transitioning characters face meaningful deficits in skills and abilities required by unfamiliar circumstances. Prior experience is not automatically equivalent to new competencies. Dead Zone must provide broader opportunities to learn diverse survival, production and reconstruction skills. Distinguish native starting characters from transitioning survivors. Exact deficit, retraining, transfer and advancement mechanics pending.
+- Approved: starting skill percentage equals floor(governing attribute’s Base/2) before occupational bonuses and personal skill points. See [Attributes](Attributes.md) and [Skills](Skills.md) for current limits.
+- Approved: flexible career paths, grounded professional advantages, D20 secondary circumstance system, deterioration and reconstruction as meaningful gameplay. GM tracks world state with printable tabletop trackers.
+- User proposes separate Dead Zone starting rules and a cross-setting transition guide; working title Transition Handbook proposed, final scope/name pending.
+- Fourteen main occupations requested earlier; specific roster, backgrounds, universal skill list, signature perk rules, pressure and injury mechanics remain unresolved. Return to F02 before continuing F08.
+
+### F02.02 — Official world history and canon
+- Approved Option D: real-world foundation with flexible fictional canon. Default starting year 2026, recognizable real geography, maps, infrastructure, technology and historical context. GM may change the year, including earlier playable prequels or Session Zero. Fictional campaign events and organizations need not bind other campaigns.
+- Confirmed separate native-start and transitional character experiences, with mechanics appropriate to the character's timeline entry and adaptation; detailed mechanics pending. User agrees to additional publications including a transition guide.
+- Proposed distinction between Session Zero, playable prequel and opening adventure; prequel outcomes may carry forward into campaign history. Detailed procedures pending.
+- Fifteen canon principles from F02.02, subsequently approved 2026-11-25 (see [Session Zero](#f0202-canon-principles-and-session-zero)): flexible starting year; real history as context; distinguish fiction from fact; no mandatory ideology, political outcome or global conspiracy; GM selects official events; divergent campaign timelines; regional/national/global collapse; recurring fictional organizations that may evolve or disappear; optional fictional CindrixOps; optional supernatural explanations; original alternate histories; supplements do not invalidate campaigns; campaign history is authoritative for that campaign.
+
+### F02.03 — Geographic scope
+- Approved Option D: global framework with phased regional development; US baseline for initial core book and research, worldwide play using local geography, institutions, laws and infrastructure. International events affect domestic campaigns; international operations, intelligence and security contractor arcs, one-offs and regional supplements supported.
+- Approved five map types: strategic, regional/county, community, location, settlement. Printable maps, annotations and overlays.
+- Approved twenty geographic principles: worldwide rules; US initial research; real or fictional locations; 2026 baseline; historical adjustments; geographic continuity; evolving infrastructure; climate/terrain effects; regional agriculture; uneven resources; uneven collapse; functional local communities; regional travel differences; evolving boundaries/authority; fictional regions; multiple map scales; adventure geographic requirements; public/private/GM-only information; printable maps/trackers; offline mapping.
+- Firefights and armed conflict are supported across settings, particularly Signal Lost and Dead Zone; no mandatory combat-centric campaign. Lawlessness may vary regionally.
+- User authorized Markdown files for approved publications. Twelve initial publication outlines created (including Zero Day and provisional Transition Handbook). These are not completed rulebooks.
+
+### F02.04 — Collapse causes and initiating events
+- Approved Option D: modular collapse framework, with official scenarios and GM-created or combined initiating events.
+- All twenty principles approved: no mandatory collapse event; selectable/combinable/custom causes; contemporary campaigns need not collapse; sudden or gradual onset; independent infrastructure failures; cascading secondary disasters; regional variation; institutional response may succeed or fail; player mitigation; no automatic character knowledge; GM concealment; international consequences; recovery possible at every stage; armed conflict possible but not inevitable; variable lawlessness; functioning communities coexist with collapsed regions; optional supernatural causes; scenario assumptions and dependencies documented; printable trackers; GM-controlled tracking and adjudication.
+- Proposed supporting classifications, configuration parameters and awareness levels remain design material pending detailed rules.
+- Publication scope locked to the twelve existing initial publication files (including Zero Day). Defer specialized books and additional publication development until these twelve are completed; retain future ideas in design notes.
+
+### F02.05 — Setting transition requirements
+- Approved Option D: conditional progression with GM authorization. World conditions inform eligibility; no automatic transitions.
+- All 25 principles approved: GM authorization; world-state eligibility; no mandatory dates; independent infrastructure deterioration; duration distinguishes temporary and sustained collapse; regional variation; localized disasters do not automatically transition campaigns; preserve character records and knowledge; new competencies require learning; no replacement starting gear; wealth/resources may lose value; authority may diminish; relationships and affiliations evolve; introduce mechanics as relevant; native setting creation; dedicated transitional adaptation; reconstruction never reverses timeline; manual tracking; record transitions; GM may postpone; preparation through gameplay; individual/group/community transitions; Transition Handbook worked examples for both transitions.
+- The twelve indicators are confirmed. [World Simulation](World%20Simulation.md) owns the provisional 0–6 regional indicator scale (playtest required) and the approved regional transition eligibility thresholds (2026-11-25; historical §8.1). The GM controls era transitions: reaching a threshold does not transition a region, and recovery does not reverse an established era. Detailed procedures and worksheets must follow the current owning rules.
+
+
+### F02.06–10
+Persistent native/transitional character paths, transferable learning, competency deficits, retained history, independent regional world state, persistent calendar, flexible time scales, reconstruction and independent or forward-only transitional campaigns.
+
+
+### Current decisions and superseded pending notes — 2026-11-27
+
+- **Continuity:** Blackbox Protocol → Signal Lost → Dead Zone remains a forward-only optional campaign progression. Starting directly in any setting is supported. The 0–6 regional indicator scale is provisional and the regional transition eligibility thresholds are approved, both in [World Simulation](World%20Simulation.md) (historical §8.1). The GM controls era transitions; reaching a threshold causes no automatic transition and recovery no automatic reversal.
+- **Character creation:** The original “rounding, allocation and caps pending” and “fourteen occupations unresolved” statements are historical. Current character creation is governed by [F07](Character%20Creation.md#f07--character-creation), [F08](Occupations.md#f08--occupational-framework-and-structural-audit) and [F09](Skills.md#f09--skills-and-specializations-framework-and-catalogue-arithmetic-audit). F08 records fourteen occupation *families* and 352 catalogue profiles across settings; these are not fourteen individual occupations. F09 sets thirty shared skills, a governing-attribute/2 base floor, creation cap 85, advancement cap 99, and competency progression. Do not infer additional starting grants from this document.
+- **Adaptation and advancement:** [F10](Advancement%20and%20Training.md#f10--advancement-and-career-evolution) defines context-specific adaptation milestones and retraining; transition preserves history and does **not** award a fresh creation budget or automatically remove underlying skills. F09/F10 no longer impose a global cumulative CDR training gate. Resource/qualification requirements still apply.
+- **Conflict and harm:** [F12](Combat.md#f12--combat) uses D100 checks/opposed actions and D20 harm; [F13](Injuries%20and%20Recovery.md#f13--damage-injuries-and-recovery) owns injury, environmental harm, illness and recovery. The historical “D20 secondary circumstance system” refers to optional R04 consequences. The separately approved [GM chance roll](Resolution.md#gm-chance-roll) covers only circumstances outside character ability and existing procedures. [F14](Psychology.md#f14--psychological-mechanics) owns psychological pressure.
+- **World and publications:** F19–F26 own travel, resources, settlements, factions and world simulation. F29 retains the original twelve publication scopes, including Transition Handbook, plus the expressly approved free thirteenth promotional supplement; their outlines are not completed manuscripts and are outside this edition.
+- **Still open:** playtesting of the provisional indicator scale and human playtesting generally. Historical proposals below are retained for traceability, not reapproved.
+
+### Campaign overlay concordance — 2026-12-03
+This file records the default dated chronology (historical §8.2): Core 2026–2030, Signal Lost 2031–2045, Dead Zone begins in 2046. Alternate dates may be expressly chosen by the GM; no date or indicator score automatically changes the campaign era. Established campaign outcomes are not official setting canon. F24 owns event resolution and F10 character continuity.
+
+
+---
+
+Source: [Rules/CANON-AND-SESSION-ZERO.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/CANON-AND-SESSION-ZERO.md) · blob `bc853179a4fb3380953306220f59342c42ec3aff`.
+
+## F02.02 canon principles and Session Zero
+
+### Part 1 — The fifteen canon principles (approved 2026-11-25)
+
+Status: **Approved.** The original thirteen semicolon-separated clauses are preserved in meaning; the combined fourth clause is separated into three distinct principles. This resolves the historical fifteen-versus-thirteen discrepancy without adding new setting commitments.
+
+Historical source: DESIGN-NOTES, F02.02 (also Rules/Foundation/F02-SETTING-STRUCTURE.md). The original combined wording was: “no mandatory ideology, political outcome or global conspiracy.”
+
+1. Flexible starting year.
+2. Real history as context.
+3. Distinguish fiction from fact.
+4. No mandatory ideology.
+5. No mandatory political outcome.
+6. No mandatory global conspiracy.
+7. GM selects official events.
+8. Divergent campaign timelines.
+9. Regional/national/global collapse.
+10. Recurring fictional organizations that may evolve or disappear.
+11. Optional fictional CindrixOps.
+12. Optional supernatural explanations.
+13. Original alternate histories.
+14. Supplements do not invalidate campaigns.
+15. Campaign history is authoritative for that campaign.
+
+**Editorial clarification:** Items 4–6 were formerly one compound clause, not three newly invented policies. The list above is the authoritative numbered interpretation; the earlier thirteen-item presentation is superseded.
+
+### Part 2 — Session Zero (approved 2026-11-25)
+
+Status: **Approved by Jason as a recommended campaign-preparation procedure, not a mandatory gameplay requirement.** Sources: F02.02, F03, F26, F28. Owning books: GM Handbook (full procedure and worksheet), Core Rulebook (short summary).
+
+Session Zero is a conversation, held before play, where the group agrees how the campaign will work. It is optional and can be short. Nothing agreed is permanent: groups revisit it any time (F03). The GM keeps final adjudication; players keep ownership of their characters' choices.
+
+**Distinction from other early play (F02.02).** *Session Zero* is the planning conversation, with no play. A *playable prequel* is an earlier-dated adventure that is played; its outcomes may carry forward into campaign history. An *opening adventure* (such as Zero Day) is the first scenario of the campaign itself.
+
+### Worksheet topics
+| Topic | Questions to settle | Related rules |
+|---|---|---|
+| Setting | Which era to start in, the starting year (default 2026), real or fictional geography, optional collapse scenario | F02, 8.1–8.3 |
+| Tone | Grounded, tense, hopeful, dark; how serious or light | F01 |
+| Realism | How strictly to apply injury, shortage and logistics | F28 modes |
+| Complexity | Standard, Advanced or Simulation; which optional modules to enable | F28 |
+| Player expectations | Investigation, survival, politics, combat, trade or a mix; how much combat | F01, CCDD-15 |
+| Character relationships | How the characters know each other and why they work together; no mandatory party roles | F07 |
+| Content boundaries | Topics to avoid or handle off-screen; safety tools the group uses; consent | F03 |
+| Optional horror and anomalies | Whether anomalies are in play and which readings (grounded, ambiguous, supernatural) | F25, [Anomaly catalogue](Optional%20Rules.md#anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25) |
+| Campaign objectives | Short case, long campaign, sandbox; whether the group wants a transition between eras | F26, F02.05 |
+| Character continuity | New characters or persistent ones; how deaths, retirement and successors are handled; carrying records between eras | F10, Section 5 |
+| Table logistics | Dice, paper materials and schedule | Game Foundations |
+
+### Output
+A one-page **campaign agreement**: era and date, tone, modes and modules, boundaries, resource tier (constrained, ordinary or well-supported, Section 2.6), objectives, and any house rules. The GM keeps it and updates it when the group changes it (F27 campaign overrides).
+
+**GM Handbook production:** GM-16 provides the proposed printable worksheet and full facilitation procedure, preserving the approved questions. GM-14 covers first-session readiness.
+
+
+---
+
+Source: [Rules/Foundation/FOUNDATION-SUMMARY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Foundation/FOUNDATION-SUMMARY.md) · blob `fa8e26f1508ddaf3b07dea7277b4cfafe8f82ffd`.
+
+# Blackbox Protocol — Foundation Summary
+
+**Status (reconciled 2026-11-27):** Approved design history and cross-system orientation, **not** the authority for current numerical mechanics. Original 2026-11-24 authorization remains preserved below; later approved rules and audits supersede historical “pending” statements.
+
+
+## Consolidated foundation authorization — 2026-11-24
+User authorizes recommended options and supporting principles consistent with established direction, subject to review of the consolidated summary. This approves design direction, not untested mechanics.
+- F02.06: Option D persistent characters with adaptive development and all 30 previously proposed principles; native/transitional paths, retained knowledge, competency deficits, transferable learning, voluntary career evolution, multiple learning methods, expanded Dead Zone competencies, optional skill degradation, manual tracking.
+- F02.07–10: independent regional world-state indicators, cascading deterioration and recovery; persistent calendar and flexible time scales; sustainable reconstruction; independent and forward-only transitional campaigns.
+- F03: player agency and GM sovereignty.
+- F04–10: approved/delegated working character defaults exist in Design Notes; audit corrections and outstanding items govern remaining development.
+- F11: flexible time/action economy; track detail only when relevant.
+- F12: consequential combat, firearms/melee/ranged, movement, cover, defense, nonlethal options.
+- F13: contextual injury, illness, treatment, recovery, adjustable complexity.
+- F14: stress, fear, fatigue, trauma, resilience, recovery; no mandatory supernatural sanity.
+- F15: evidence, interviews, forensics, deduction, puzzles, case boards, multiple essential clue routes.
+- F16: relationships, negotiation, reputation, authority, preserve agency.
+- F17: inventory, accessibility, condition, capacity, maintenance, consumables.
+- F18: currency, employment, shortages, inflation, barter, emerging economies.
+- F19: travel, terrain, weather, navigation, fuel, exposure.
+- F20: food, water, shelter, sanitation, agriculture, livestock, preservation, energy, sustainable resources.
+- F21: tools, materials, knowledge, time, repairs, fabrication, manufacturing.
+- F22: construction, settlements, infrastructure, population, labor.
+- F23: factions with goals, resources, leadership, relationships, territory and influence.
+- F24: persistent independent events, NPCs, infrastructure, resources, migration, factions and reconstruction.
+- F25: optional original anomalies and horror; zombies supplemental only.
+- F26: one-shots, cases, operations, branching, sandbox, persistent and generational campaigns.
+- F27: native homebrew, preserve official sources, explicit overrides, versioned content.
+- F28: independently configurable Standard/Advanced/Simulation and introductory/custom presets.
+- F29: twelve initial publications only; defer expansions until completed.
+- F30: original IP, verify third-party rights; commercial homebrew licensing unresolved.
+- F36: probability analysis, scenario testing, diverse groups, tabletop first.
+- F37: all twenty approved guardrails; authoritative mechanics, dependencies, research, versioning, no duplication or silent changes.
+Exact procedures, numerical balance, research and publication manuscripts remain unfinished. No new specialized publications authorized.
+
+**Historical sources.** A citation marked "historical" or "historical source" names where a rule came from; it does not control. The owning tabletop file governs. The [Design Notes and Decision Register](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) stays unchanged in the original repository. Open findings are in the [Migration Register](../Archive/Migration%20History/Migration%20Register.md).
+
+## Foundation review
+- User accepts consolidated sections I, III, V and VI; section IV accepted in direction, with publication content subject to user reading and feedback. Section II working defaults are established; audit items remain under delegated development.
+- Physical dice are sufficient for play.
+- Fourteen families and 352 setting entries provisionally approved; seven attributes, half-attribute skill base, creation and advancement working defaults documented. Core resolution audit items 2.1–2.6 resolved at working-default level; further audit items remain.
+
+
+## Reconciled current-state summary — 2026-11-27
+
+| Area | Current authority and state |
+|---|---|
+| Identity and eras | [F01](#f01--game-identity-and-design-philosophy), [F02](#f02--setting-structure-and-timeline-continuity): approved philosophy, optional forward-only BP → SL → DZ continuity; provisional 0–6 indicator scale, approved regional eligibility thresholds, GM-controlled transitions with no automatic transition or reversal |
+| Creation, occupation, skills | [F07–F10](#where-each-rule-code-lives): creation, occupation, competency and advancement rules; fourteen occupation families, 352 profiles, thirty shared skills; no automatic new starting budget on transition |
+| Dice and action | [F11](Time%20and%20Actions.md), [F12](Combat.md#f12--combat): D100 checks and opposed actions; D20 harm; no obsolete smaller harm dice |
+| Injury and psychology | [F13](Injuries%20and%20Recovery.md#f13--damage-injuries-and-recovery), [F14](Psychology.md#f14--psychological-mechanics): injury, recovery, environmental harm, illness and stress; preserve player agency |
+| World systems | [F15–F26](#where-each-rule-code-lives): investigation, social, inventory, economy, travel, survival, crafting, construction, factions, world events, modules |
+| Publication | F29: twelve publication scopes locked; books are outside this edition |
+| Governance | F27–F37: applicable tabletop design references and audits; no blanket claim of full certification |
+| Verification | Desk and mathematical checks only; human tabletop playtesting has not been performed |
+
+**Interpretation:** Earlier statements below such as “numerical mechanics pending,” “fourteen occupations,” “CDR gate pending,” or “exact procedures unfinished” describe their historical drafting moment, not blanket current status. The relevant current F-rule and its latest approved addenda take precedence. Do not reinterpret the F01/F02 approvals as new numerical rules.
+
+
+---
+
+# Glossary and rules index (historical source: DESIGN-NOTES 9.3 and 9.4)
+
+Status: **Approved sequencing 2026-11-25; approved definitions plus marked Proposed references.** Definitions restate the owning rules and add none. Terminology: "Blackbox" is the game, the contemporary era is "the Blackbox Protocol era" (9.1, 9.2).
+
+## Part 1 — Glossary
+| Term | Definition | Source |
+|---|---|---|
+| Adaptation milestone | A GM-approved demonstration of improved performance in an unfamiliar application of a skill; each removes 5 deficit points. | 5.1 |
+| Alternative attribute | A justified different governing attribute for one task; adjustment floor(alt/2) − floor(default/2). | 3.1, R03 |
+| Armor rating | 0–3 protection against the harm types it covers; several worn pieces add together, capped at 3 (approved; playtest required). | 4.2 |
+| Assistance | Up to two helpers each +5 (total +10). | R02 |
+| Attribute | One of STR, CON, DEX, INT, PER, WIL, PRE; creation Base total 350 (345 by [one of three methods](Attributes.md) + five primary), each 15 + award through 80. | 1.1 |
+| Occupational attribute points | Full [primary O-ID row](Occupational%20Attribute%20Development.md) at native creation only. Secondary contribution zero. | F07/F08 |
+| Base | Permanent attribute including primary points and earned advancement. | F07 |
+| Modifier (attribute) | Net authorized temporary adjustment after stacking limits. Situational check penalties stay separate unless explicitly authorized. | F07 |
+| Effective attribute | Base + Modifier, calculated for direct checks and attribute inputs to derived statistics below. | F07, R01 |
+| Blackbox Protocol era | The contemporary era (default year 2026). | 9.1 |
+| Carry reference | STR × 1.10231 lb (original definition STR × 0.5 kg); not a hard maximum. | 3.4 |
+| CCDD | Career and Competency Development system. | CCDD-01 |
+| CDR | Accumulated non-spendable development rating awarded on approved competency completion; determines additional concurrent learning slots, never individual competency eligibility. | CCDD-12 |
+| Chance roll | GM sets probability for an otherwise ungoverned circumstance independent of ability. Unmodified D20 ≤ target means the event occurs. | [Resolution](Resolution.md#gm-chance-roll) |
+| Circumstance die | Optional D20 for an independent uncertainty. | R04 |
+| Competency | A learnable named capability with levels I–V. | CCDD-02 |
+| Critical failure / success | Natural 100 / natural 01. | R01–R06 |
+| Deficit | Contextual penalty (0–25) for unfamiliar application after an era change. | 5.1–5.3 |
+| Deprived / Severely deprived | Conditions from the shortage counter. | 7.3 |
+| Difficulty ladder | +30 to −40 modifiers, the only difficulty scale. | R03 |
+| Effective target | Final D100 target, clamped 1–99. | R01 |
+| Era | Blackbox Protocol era, Signal Lost or Dead Zone. | F02.01 |
+| Extended task | Progress-based task with target 3, 6 or 10. | R02 |
+| Faction | An organization with goals, resources and territory, recorded per F23. | F23 |
+| Faction standing | Integer −10 to +10 for one faction toward one named audience; bands Hostile −10 to −6, Wary −5 to −2, Neutral −1 to +1, Receptive +2 to +5, Supportive +6 to +10; moves ±1/±2/±3 on evidenced events. | F16, F23, 8.4 |
+| Governing attribute | The attribute whose half sets a skill's base. | 3.1 |
+| GM | The player who adjudicates the world. | F03 |
+| Health (HP) | floor((STR+CON)/10), min 1; 0 means incapacitated. | 3.4, 4.3 |
+| Harm die | D20 base harm 1–4 plus Low/Moderate/High/Extreme profile +0/+1/+2/+3. | 4.2 |
+| Indicator | One of twelve 0–6 world-state ratings. | F02.07, 8.1 |
+| Initiative | floor((DEX+PER)/2) stat. Encounter initiative score = D20 + IM, IM=floor((Initiative−50)/10). | 3.4, 4.1A |
+| Surprise (round 1) | Surprised participants lose main action, movement and reaction in round 1 only. | 4.1A |
+| Injury severity | Minor 1, moderate 2–3, severe 4–6, critical 7+ post-protection loss. | 4.3 |
+| Language modality | Expressive, receptive, reading, writing, each 0–5 (standard mechanic). | F07B |
+| Means | Optional 0–6 simplified wealth rating. | 7.2 |
+| Movement index | floor((STR+DEX+CON)/3). | 3.4 |
+| Native / transitional character | Created in an era vs. moved between eras. | F02.02, 5.4 |
+| Pressure event | A distinct fictional stress event, intensity low 5, moderate 10, high 20. | 4.4 |
+| Push | Once-per-failed-check reroll with declared extra risk. | R02 |
+| Recovery index | floor((2×CON+WIL)/3). | 3.4 |
+| Resilience | floor((WIL+CON)/2), a pressure reference. | 3.4 |
+| Round | Six seconds. | 4.1 |
+| Shortage counter | Per-category count of unmet daily needs. | 7.3 |
+| Signal Lost | Crisis and infrastructure deterioration era. | F02.01 |
+| Skill | One of 30 general skills; base = floor(governing attribute’s Base/2). | 1.3 |
+| Stamina | floor((CON+WIL)/2), spendable physical reserve. | 3.4 |
+| Stress | 0–100 pressure record, separate from HP and stamina. | 4.4 |
+| Dead Zone | Sustained collapse and reconstruction era. | F02.01 |
+| Unstable | Zero-HP state with three deterioration boxes. | 4.3 |
+| Zero Day | The contemporary starter adventure. | F26 |
+
+## Part 2 — Rules index and owning book
+One owning book per mechanic. Other books summarize and reference; they never restate numbers.
+
+| Mechanic | Owning book | Source |
+|---|---|---|
+| Dice, targets, degrees, difficulty, opposed checks, assistance, retries, extended tasks, D20 | Core Rulebook | R01–R06 |
+| Attributes, derived statistics, health scale, languages | Core Rulebook | Section 3 |
+| Combat, harm, injury, recovery, stress | Core Rulebook | Section 4 |
+| Character creation, occupations, competencies, advancement | Core Rulebook | Sections 1, 2, 5, CCDD |
+| Adaptation deficits and transition procedure | Transition Handbook | Section 5 |
+| Equipment record format and general rules | Core Rulebook | F17, 7.1 |
+| Item catalogue, prices, vehicles | Equipment Compendium | 7.1, 7.2 |
+| Currency, prices, markets and barter procedure | Core Rulebook | F18, 7.2 |
+| Crisis economy | Signal Lost | 7.2 |
+| Collapse economy | Dead Zone | 7.2 |
+| Time and action economy | Core Rulebook | F11 |
+| Foot travel and exertion | Core Rulebook | F19, F19B |
+| Animal travel | Survival Handbook | F19A |
+| Survival consumption and deprivation | Survival Handbook | F20, 7.3 |
+| Crafting and repair | Survival Handbook | F21, 7.4 |
+| Construction and settlements | Dead Zone (primary handbook; the rules apply in every era, see the F22 family below) | F22, 7.4, 8.4 |
+| Factions | GM Handbook | F23, 8.4 |
+| World state, events, simulation | GM Handbook | F24, 8.1 |
+| Collapse scenario framework | GM Handbook | 8.3 |
+| Crisis-era setting treatment | Signal Lost | F02, 8.3 |
+| Dead Zone timeframe | Dead Zone | 8.2 |
+| Investigation and evidence | Investigation Handbook | F15 |
+| Anomalies | Anomaly Compendium | F25, [Anomaly catalogue](Optional%20Rules.md#anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25) |
+| Starter adventure | Zero Day | F26, [Zero Day](../Adventures/Zero%20Day.md) |
+| Homebrew and packages | Homebrew Creator's Guide | F27 |
+| Complexity modes | Core Rulebook | F28 |
+
+### Historical section numbers
+
+Older text cites section numbers from the unmigrated design notes, for example "Section 5.3 table". Find the current rule here. Where a file has its own numbered section with that number, the citation means that section.
+
+| Cited section | Subject | Current tabletop location |
+|---|---|---|
+| 1.7, 5.1–5.3 | Adaptation deficits and transitions | [Advancement and Training](Advancement%20and%20Training.md) |
+| 2.2, 2.5 | Occupation roster, qualifications, advantages | [Occupations](Occupations.md) |
+| 2.3, 5.4, 6.1 | Skill points, identity, origin era, occupation and career IDs | [Character Creation](Character%20Creation.md) |
+| 2.6 | Starting packages and resource tier | [Character Creation](Character%20Creation.md) |
+| 3.2 | Skills | [Skills](Skills.md) |
+| 3.3 | Languages | [Character Creation](Character%20Creation.md) |
+| 3.4 | Derived statistics | [Character Creation](Character%20Creation.md), [Game Foundations](Game%20Foundations.md) |
+| 3.5, 4.3 | Health, injury and recovery | [Injuries and Recovery](Injuries%20and%20Recovery.md) |
+| 4.1, 4.2 | Combat and harm | [Combat](Combat.md) |
+| 4.4 | Stress | [Psychology](Psychology.md) |
+| 5.6 | Attributes and their advancement | [Attributes](Attributes.md) |
+| 5.7 | Shared development ledger | [Advancement and Training](Advancement%20and%20Training.md) |
+| 7.1 | Equipment records and load | [Inventory Rules](Inventory%20Rules.md) |
+| 7.2 | Currency, funds and markets | [Economics and Trade](Economics%20and%20Trade.md) |
+| 7.2a | Dice | [Resolution](Resolution.md) |
+| 7.3 | Supplies and deprivation | [Survival](Survival.md) |
+| 7.4 | Crafting and construction | [Crafting](Crafting.md), [Construction](Construction.md) |
+| 8.3 | Campaign scenarios | [Campaign Management](../Game%20Master/Campaign%20Management.md) |
+| 8.4 | Faction and community projects | [Factions and Followers](Factions%20and%20Followers.md) |
+| 6.5 | Source editorial plan for occupation profiles | No separate tabletop rule |
+
+### Where each rule code lives
+
+Rules are cited by code. Look the code up here.
+
+| Code | Tabletop file |
+|---|---|
+| R01–R06 | [Resolution](Resolution.md) |
+| F01, F02 | [Game Foundations]() |
+| F03 (agency and GM authority) | [Game Foundations]() (F03 line of the foundation authorization) |
+| F04–F06 (early character defaults) | [Character Creation](Character%20Creation.md); encounter movement is owned by [Time and Actions](Time%20and%20Actions.md) |
+| F07, F07A, F07B | [Character Creation](Character%20Creation.md); attribute allocation in [Attributes](Attributes.md) |
+| F08 | [Occupations](Occupations.md) |
+| F09, F09B | [Skills](Skills.md), [Competencies](Competencies.md) |
+| F10, F10A–F10C | [Advancement and Training](Advancement%20and%20Training.md) |
+| F11, F11A | [Time and Actions](Time%20and%20Actions.md) |
+| F12, F12A–F12C | [Combat](Combat.md) |
+| F13, F13A | [Injuries and Recovery](Injuries%20and%20Recovery.md) |
+| F14, F14A | [Psychology](Psychology.md) |
+| F15, F15A–F15C | [Investigation](Investigation.md) |
+| F16, F16A | [Social Interaction](Social%20Interaction.md) |
+| F17, F17A–F17D | [Inventory Rules](Inventory%20Rules.md) |
+| F18, F18A–F18C | [Economics and Trade](Economics%20and%20Trade.md) |
+| F19, F19A–F19D | [Travel and Environment](Travel%20and%20Environment.md) |
+| F20, F20B, F20C | [Survival](Survival.md) |
+| F20A (agriculture), F20D | [Agriculture](Agriculture.md) |
+| F20A (disease) | [Disease](Disease.md) |
+| F21 | [Crafting](Crafting.md) |
+| F22, F22D, F22H | [Construction](Construction.md) |
+| F22A–F22C, F22E–F22G | [Property and Facilities](Property%20and%20Facilities.md) |
+| F23, F23A | [Factions and Followers](Factions%20and%20Followers.md) |
+| F24 | [World Simulation](World%20Simulation.md) |
+| F25, F27, F28, F28A, F28B | [Optional Rules](Optional%20Rules.md) |
+| F26 | [Campaign Management](../Game%20Master/Campaign%20Management.md), [Zero Day](../Adventures/Zero%20Day.md) |
+| F29, F30, F37 (publication and governance) | No play rule; see the foundation authorization in this file |
+| F33, F35, F36 (playtest and service labels) | No separate tabletop rule; F36 is human playtesting |
+| GM-01 | [Resolution](Resolution.md) |
+| GM-02 (Proposed) | [Encounter danger](../Game%20Master/Game%20Master%20Rules.md#gm-02--encounter-danger-proposed) |
+| GM-03, GM-04, GM-06 to GM-12, GM-14, GM-16 to GM-18 | Headed sections carrying that code, in the subject files and the Game Master folder |
+| GM-05 | [NPCs](../Game%20Master/NPCs.md) |
+| GM-13 | [Zero Day](../Adventures/Zero%20Day.md) |
+
+## 2026-11-26 rule update
+The former global CDR eligibility matrix is retired. Supporting-prerequisite equivalency is a GM-approved, evidence-backed waiver scoped to one prerequisite and target competency/level; it grants no level, CDR, hours, bonus or license. [Competencies](Competencies.md) and [Advancement and Training](Advancement%20and%20Training.md) are authoritative.
+
+## Block 3 glossary supplement (P)
+
+Source definitions, not new mechanics. (P) denotes Proposed source rules; approved sources retain their status.
+
+| Term | Definition | Source |
+|---|---|---|
+| Age review / successor (P) | Optional aging review and replacement character without inherited skill or CDR | F07A |
+| Language ceiling | Lowest required modality limits uncertain feasible checks. Numerical values provisional (P); playtest required | F07B |
+| Aim / Help / Hide / Take cover / Use item / Operate (P) | Standard action options | F11A |
+| Delay / Ready / Joiner | Initiative handling for later actions, triggers and new participants | F11 |
+| Range band (P) | Engaged, near, far or out of reach; class-dependent modifiers | F12A |
+| Harm profile | Low, Moderate, High or Extreme adjustment to D20 base | F12 |
+| Armor coverage | Applicable harm type; stacked total capped once | F12, F12A |
+| Capacity / reload / rapid-fire tag (P) | Equipment-specific ammunition and action attributes | F12A |
+| Prone (P) | Position affecting attack and evasion | F12B |
+| Dim light / Dark (P) | Reduced visibility | F12B |
+| Blinded / Deafened (P) | Sight or hearing restriction | F12B |
+| Dazed (P) | Temporary check and reaction impairment | F12B |
+| Burning (P) | Recurring environmental harm until ended | F12B |
+| Held / Restrained | Grappling states restricting feasible movement or actions | F12 |
+| Suppressed | Temporary pressure on attacks | F12 |
+| Exhausted | Zero stamina prevents strenuous activity | F13 |
+| Helpless / Unconscious (P) | Inability to act or react; consciousness tracked separately | F12B |
+| Area effect / Reach / Rider (P) | Shared effect, Contained/Wide/Massive reach, additional condition | F12B |
+| Hull (P) | Vehicle durability record | F12B |
+| Minor NPC / NPC Group | Owner-approved optional streamlined human NPC resolution; playtest required | F12C |
+| Force clash (P) | Optional large-group abstraction; numerical proposals remain under review | F12C |
+| Lingering injury (P) | Optional reassessed functional condition; lasting traits require agreement | F13A |
+| Distinct pressure event | Meaningful new exposure, not unchanged repetition | F14, F14A |
+| Composed / Strained / Pressured / Overwhelmed | Stress bands | F14 |
+| Barrier / Detection / Response / Security grade (P) | Abstract fictional security classification | F15A |
+| System grade / Reach / Foothold / Objective / Cover (P) | Abstract technology access stages | F15B |
+| Alert (P) | Quiet, Noticed or Locked down | F15B |
+| Preparation / Beat / Fallback (P) | Optional infiltration planning and execution records | F15C |
+| Legal severity / Legal ladder (P) | Fictional enforcement consequences | F16A |
+| Load band (P) | Normal, burdened or heavily burdened | F17 |
+| Lifestyle / Net income band | Approved fictional monthly economy references | F18A |
+| Gait / Animal stamina (P) | Animal travel pace and exertion; only horses support riding | F19A |
+| Terrain / Pace / Travel day | Approved strategic travel references | F19B |
+| Exposure interval (P) | Declared consequential hazard interval | F19C, F13 |
+| Potency / Incubation / Contagion (P) | Fictional illness exposure and progression | F20A (Disease) |
+| Unwell / Ill / Weakened / Sleepless (P) | Proposed illness conditions | F20A (Disease) |
+| Contact / Ally / Hireling / Follower (P) | Helper relationships and obligations | F23A |
+| Resolve / Team Resolve (P) | Optional resource only; no Core hero pool | F28A |
+| Tone / Lethality dial | Approved campaign settings, playtest required | F28B |
+| Preparation checklist / Desk reference (P) | First-session and resolution aids | GM-14, GM-01 |
+| Encounter danger (P) | Qualitative warning, not challenge rating | [GM-02](../Game%20Master/Game%20Master%20Rules.md#gm-02--encounter-danger-proposed) |
+| Session Zero | Optional planning conversation | [Session Zero](#f0202-canon-principles-and-session-zero), GM-16 |
+| Random table / Reward size (P) | GM inspiration and reward guidance | GM-11, GM-12 |
+| Handout / Clue route | Player-facing evidence and independent discovery routes | GM-13, F15 |
+
+## Block 3 ownership expansion (P)
+
+Each line has one owning book. These subdivide the broad index entries, not relocate mechanics. Other books reference the owning source.
+
+| Mechanic or aid | Owning book | Source |
+|---|---|---|
+| Identity, age and succession | Core Rulebook | F07A |
+| Languages | Core Rulebook | F07B |
+| General skill examples | Core Rulebook | F09B |
+| Post-play corrections | Core Rulebook | F10 |
+| Advancement checkpoints, attribute advancement ledger (P) | Core Rulebook | F10B |
+| Standard actions and initiative | Core Rulebook | F11, F11A |
+| Generic weapon and combat conditions | Core Rulebook | F12A, F12B |
+| Specific equipment catalogue statistics | Equipment Compendium | F12A, F17 |
+| Optional Minor NPCs, NPC Groups and force clashes | GM Handbook | F12C |
+| Lingering injuries and less-lethal agreement | Core Rulebook | F13, F13A, F07A |
+| Pressure examples | Core Rulebook | F14A |
+| Physical security, technology intrusion and infiltration | Investigation Handbook | F15A, F15B, F15C |
+| Legal consequences | GM Handbook | F16A |
+| Lifestyle and income | Core Rulebook | F18A |
+| Core hazard procedure | Core Rulebook | F19C |
+| Hazard and animal catalogue | Survival Handbook | [Hazards and Animals](../Worldbuilding/Hazards%20and%20Animals.md), F19A |
+| Disease catalogue | Survival Handbook | F20A (Disease) |
+| Helpers | GM Handbook | F23A |
+| Optional Resolve | Core Rulebook | F28A |
+| Tone and lethality | Core Rulebook | F28B |
+| NPC templates | GM Handbook | GM-05 |
+| Session Zero full procedure and worksheet | GM Handbook | GM-16 |
+| Random tables and rewards | GM Handbook | GM-11, GM-12 |
+| Handout creation procedure | GM Handbook | GM-13 |
+| First-session checklist and desk reference | GM Handbook | GM-14, GM-01 |
+| Dead Air scenario and specific handouts | Zero Day | F26, GM-13 kit |
+
+F20A (Disease) Sleepless remains Proposed, requiring owner review; F14 remains authoritative. Dead Zone history deferred by Jason.
+
+**Judgment-call register:** (P) Glossary wording and ownership subdivisions only, no numerical changes. Not playtested; F36 must test lookup usability.
+
+## Handbook rule references (2026-12-03)
+Inventory, lots, custody, unique SKU and shared stock: F17. Carry capacity and encumbrance: F17A. Availability codes and era access: F17D (numbered F17A before 2026-12-09). Retail, resale, negotiation, barter, job compensation, banking: F18; lifestyle F18A; financing and repossession F18B; checkout working defaults: [Fictional marketplace operations](Economics%20and%20Trade.md#fictional-marketplace-operations). Missions and employment: F26 and F18; time/split party F11/GM-18. Communications and fictional service restrictions: F33/F35. Condition Rating is a **retired term** (creator decision 2026-12-06, N-011): there is no standalone Condition Rating mechanic; injury, stress, exposure, deprivation, deterioration, stabilization, recovery, incapacitation and era effects are owned by the rules listed under [N-011](Resolution.md#n-011--condition-rating-retirement-approved-2026-12-06). Do not create a separate Condition Rating track.
+
+## Proposed rule references (2026-12-07; none approved unless stated)
+Identifiers are unique. **F18B** is purchase financing ([Economics and Trade](Economics%20and%20Trade.md)). The Signal Lost market procedure was renumbered **F18C** on 2026-12-07 to remove a duplicate F18B.
+
+| Id | Subject | Status | Tabletop file |
+|---|---|---|---|
+| F17B | Dead Zone campaign-date applicability | Proposed | [Inventory Rules](Inventory%20Rules.md) |
+| F17C | Dead Zone local candidates: assessment and activation | Proposed | [Inventory Rules](Inventory%20Rules.md) |
+| F18C | Signal Lost market procedure (dollars only) | Proposed | [Economics and Trade](Economics%20and%20Trade.md) |
+| F20A (Agriculture) | [Agricultural production](Agriculture.md) | Reference parameters, conversion method, shortage handling and livestock structure approved. Food values in §§5a/5c and biological figures in §6 remain proposed except where separately approved. | Rules/World-Systems/F20A-Agricultural-Production-Procedure.md |
+| F20A (Disease) | [Disease catalogue](Disease.md) | Retention of D-01–D-12 approved. Granular procedures and epidemic clocks proposed. F13 and F14 govern existing effects and recovery. | [Disease](Disease.md) |
+| F22 | Construction and settlements | Approved | [Construction](Construction.md) |
+| F22A | Property and headquarters | Approved scope | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22B | Property acquisition and operating costs (lease formula withdrawn) | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22C | Maintenance and deterioration (annual interval approved) | Proposed backlog procedure | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22D | Construction scale extension, crew, era, infrastructure (scales approved) | Proposed section 6 | [Construction](Construction.md) |
+| F22E | Ownership and claims (bases approved) | Proposed ladder details | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22F | Facility service capacity | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22G | Property valuation and rental reference | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22H | Construction materials, trade units, equipment | Proposed | [Construction](Construction.md) |
+

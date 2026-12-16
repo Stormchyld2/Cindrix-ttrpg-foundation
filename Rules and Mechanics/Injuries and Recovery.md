@@ -1,0 +1,214 @@
+# Injuries and Recovery
+
+Source approval and playtest statuses retained. All values are fictional game abstractions, not medical or real-world harm guidance.
+
+Source: [Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md) · blob `bc8f7469b9c1989a9c5407c5eabfa77c3252359d`.
+
+# F13 — Damage, Injuries and Recovery
+
+Fictional game mechanics only, not medical advice. This file is the tabletop authority, with [Attributes](Attributes.md) for derived statistics (historical source: DESIGN-NOTES Section 3 and 4.2–4.3, not compared line by line); F11 clock, F12 harm, F14 stress. Preserve approved numerical defaults.
+
+## Health and injury
+Hmax=max(1,floor((effective STR+effective CON)/10)) for living characters. Integer current HP 0..Hmax. Max changes clamp current down, never refill. F12 supplies post-protection harm. Severity based on post-protection harm before current-HP clamp (excess may inform severity): 0 none, 1 minor, 2–3 moderate, 4–6 severe, 7+ critical. This interpretation reconciles the earlier excess-harm rule with severity independent of current HP; record both penetrating harm and actual pool decrement. GM may escalate for documented fictional circumstances. Minor no automatic penalty; moderate -10, severe -20, critical -30 or infeasible for directly affected tasks. Apply highest relevant injury penalty once; no duplicate effective-attribute impairment. In the **Quick Start, Casual and Standard presets**, injury, stress and condition penalties are cumulative but their combined modifier is capped at −30 (Advanced and Simulation stay cumulative without the cap; Custom follows its modules), with task difficulty separate and feasibility judged first on the raw sum (F12B "Penalty cap and evaluation order"). Illness, exposure and fatigue retain distinct causes and records; F19/F20 own exposure and deprivation triggers, no arbitrary injury rolls.
+
+**Health scale note.** Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §3.5 (provisional). Creation HP runs from 3 to 16 (attributes 15–80), with 20 at the natural attribute cap. The low end is deliberately vulnerable: one severe hit can take a 3 HP character to zero. This does not establish weapon or armor balance; test HP 3, 8, 16 and 20 before publication.
+
+## Zero HP and deterioration
+Zero HP incapacitates, not automatic death. Severe/critical injury or established ongoing life-threatening condition makes character unstable; otherwise stable incapacitated. Three abstract deterioration boxes by default; F28B sets four for Forgiving or two for Unforgiving. Mark one at the end of each subsequent unresolved unstable round, not the initial depletion round. At the configured limit resolve the chosen F07A mortality alternative, or death under Standard mortality. Stabilization follows the single procedure in "Saving a fallen teammate" below (the authoritative statement; GM-02 and GM-03 only point to it). New actual harm can reopen instability; retain boxes until definitive care resolves episode. Campaign-agreed less lethal variant selected before play. No real medical timetable implied.
+
+
+## Saving a fallen teammate (existing stabilization rules)
+*Authoritative stabilization procedure.* Other documents point here and do not restate it.
+
+When a character reaches zero HP, mark them incapacitated and determine whether they are stable or unstable using the injury and ongoing-threat criteria above. A teammate with applicable medical training (an appropriate Medicine check) and suitable available supplies may spend their **main action** attempting stabilization. Use the existing D100 Medicine resolution: success stabilizes; ordinary failure consumes the action and resources without stabilizing; critical failure also adds one deterioration box. **Trauma kit use (author decision A-8, 2026-12-10).** Each stabilization attempt that relies on a trauma kit (EQ-056) consumes **one** kit, whether the attempt succeeds or fails; one kit supports one attempt. The first aid kit (EQ-055) stays limited to its daily-care function (one care-use per daily assessment) and is not a stabilization supply. Another eligible teammate may attempt care on a later turn if the patient remains alive and the circumstances permit. Other teammates can protect the patient, bring supplies or facilitate withdrawal through normal actions; these do not automatically stabilize the patient. Stabilization halts deterioration but does not restore HP, consciousness, or combat readiness. Routine and impossible attempts follow the shared dice rules. Do not add a rescue roll, bonus, free action or new die. Track the unstable round and deterioration boxes as usual.
+
+## Falls and environmental harm (D20 conversion)
+
+Falls use the **same single D20 harm roll** as other environmental hazards: D20 faces 1–5 = base 1, 6–10 = 2, 11–15 = 3, 16–20 = 4; add Low +0, Moderate +1, High +2 or Extreme +3. There is no success-degree bonus on environmental harm. Apply protection only if fictionally applicable; ordinary worn combat armor does not automatically mitigate impact from a fall. Classify injury using the resulting harm bands above.
+
+For a simple reference: under 2 m generally no harm unless a hazardous landing is established; 2–4 m Moderate; 4–8 m High; 8–12 m Extreme; 12–20 m Extreme with **+2 situational harm**. These are game abstractions, not real-world fall-survival predictions. Aware characters with a feasible means to affect the landing may attempt one ordinary D100 Athletics check; success reduces severity by one profile band (Extreme to High, High to Moderate, Moderate to Low); failure leaves the hazard unchanged. Soft landing surfaces or genuine fall protection may mitigate or prevent harm as the fiction establishes. Do not stack the same mitigation twice.
+
+**Exact fall bands (2026-12-06 boundary reconciliation; no harm values changed).** Measure the vertical drop in metres; metres govern and the feet column is a reference only. Every distance falls in exactly one row. A band includes its lower distance and excludes its upper distance, except the 12–20 m band, which includes 20 m (the ruling below applies only to drops of **more than** 20 m).
+
+| Vertical drop | Approx. feet | Harm profile | Situational harm |
+|---|---|---|---|
+| 0 m up to but not including 2 m | 0–6.6 ft | None unless a hazardous landing is established | None |
+| 2 m up to but not including 4 m | 6.6–13 ft | Moderate | None |
+| 4 m up to but not including 8 m | 13–26 ft | High | None |
+| 8 m up to but not including 12 m | 26–39 ft | Extreme | None |
+| 12 m up to and including 20 m | 39–66 ft | Extreme | +2 situational harm |
+| More than 20 m | Over 66 ft | Exceptional-fall ruling below | See ruling |
+
+Examples: exactly 4 m is High; exactly 8 m is Extreme; exactly 12 m is Extreme with +2; exactly 20 m is Extreme with +2; 20.1 m uses the exceptional-fall ruling; 1.9 m is under the 2 m threshold.
+
+For a fall over 20 m, resolve the fictional circumstances before rolling. If there is no credible mitigating circumstance, treat it as a life-threatening event causing zero HP and instability under the existing deterioration rules, **not automatic death**. If substantial mitigation is established, use the Extreme D20 profile and existing situational adjustments instead. This is an exceptional hazard ruling, not a general override of the D20 harm procedure.
+
+## Poison, toxins, and illness (D100 resistance; D20 harm)
+
+Define an exposure by its route, onset, potency (Low/Moderate/High/Extreme), duration or number of intervals, and available treatment. Give meaningful warning or discovery opportunities when fictionally plausible. At each consequential interval, make **one D100 CON resistance check** using the ordinary attribute-check procedure. On strong or better success, no harm; on standard success, take half of the **single D20 environmental harm result** rounded down; on failure, take the full result. A critical failure can establish a serious fictional complication but does **not** automatically add an extra damage interval. No extra dice or separate resistance ladder.
+
+Use the D20 base and profile adjustments above, with **no degree bonus**; armor applies only if it genuinely protects against the specific exposure. A toxin may instead cause a defined functional condition or noninjurious stamina effect, not both by default. The GM sets intervals and duration according to the fictional exposure; do not add automatic daily damage or a universal poison counter. A qualified Medicine check with suitable supplies may stop or reduce further effects when treatment is feasible; success does not automatically restore lost HP. Extreme or explicitly life-threatening exposure at zero HP causes instability under the ordinary rules. Persistent illness uses the existing condition, reassessment and recovery framework rather than an independent injury system.
+
+*Optional:* F13A (proposed) lists lingering injuries and how they clear; F20A Disease (approved twelve-profile catalogue; unreviewed granular values remain proposed) lists illnesses that use the poison and illness procedure.
+
+## Recovery
+R=floor((2 effective CON+effective WIL)/3). Stable eligible rest per24h restores1 HP if R<60, otherwise2. One qualified care assessment per24h can add1 on strong or better with adequate resources; ordinary success/failure no bonus; critical failure declared fictional setback, not automatic harm. Max3 per interval, clamp Hmax. No recovery while unstable/deteriorating. No duplicate helpers or assessments. Minimum eligible rest intervals for reassessment: minor1, moderate3, severe7, critical14 days; not automatic clearance. **Ending an injury penalty (author decision A-7):** an injury penalty ends only when **both** conditions hold: (1) current HP has returned to maximum, and (2) the minimum eligible rest period for that injury's severity has elapsed. Neither alone ends it; HP at maximum before the rest period elapses leaves the penalty in place, and a completed rest period with HP below maximum does the same. Persistent conditions that reassessment finds unresolved continue to apply their own effects. This adds no recovery rate: HP recovery and the rest period run together (a critical injury needs 14 eligible days regardless of how quickly HP returns). Persistent conditions require appropriate reassessment and may last longer. Track eligible intervals separately from calendar elapsed; interruptions do not grant unearned rest. F11 governs time and resources.
+
+## Stamina and fatigue
+Smax=floor((effective CON+effective WIL)/2). Quiet eligible rest restores max(1,floor(Smax/4)) per hour capped at Smax; adequate eight-hour sleep restores remaining stamina if eligible, instead of hourly recovery for same interval. Zero stamina blocks strenuous actions, no automatic HP loss. F19/F20 own exertion and deprivation costs. Stress is separate F14 pool; no duplicate impairment penalties.
+
+## Modes and records
+Standard HP and most consequential unresolved condition; Advanced individual injury IDs, cause, severity, affected functions, stability, boxes, care and eligible rest; Simulation adds provider capacity, supplies and time ledger. Same outcome rules. Record consciousness separately. Care availability varies by actual setting conditions, not era label. Injury record fields: ID, character, source event, penetrating harm, actual HP decrement, severity, affected tasks, stability, deterioration episode, care assessment ID, eligible rest, reassessment and resolution. No automatic recovery from a change of mode or transition.
+
+## Analytical validation and dependencies
+Boundary tests cover HP3/8/16/20, severity thresholds, deterioration, stabilization and retained boxes, recovery caps, stamina and sleep. Low HP can reach zero from a single abstract harm event; severity is not reduced merely by low remaining HP. F36 must test mortality pacing, care access, participation during recovery and rest availability. F17 equipment, F19/F20 environment and F14 psychology remain separate. No source numerical changes or real clinical claims.
+
+## Optional less-lethal table (approved 2026-12-01; playtest required)
+At Session Zero, a table may choose a less-lethal campaign (the Gentle and No death variants in F07A section 3.1, approved as optional rules on 2026-12-01) and record it alongside the F28B lethality dial. Favor feasible noninjurious objectives, restraint, surrender and withdrawal under F12; genuinely noninjurious effects use stamina, not HP. For mortality alternatives use F07A's optional Gentle or No death choices only by explicit table agreement; these alternatives were approved on 2026-12-01 and remain subject to playtest. The F28B dial governs instability settings, and the chosen F07A alternative governs the outcome where enabled. Neither intent nor a label converts a harmful act into safe harm. Default F13 harm, recovery and mortality remain unchanged.
+
+**Judgment-call register:** (P) Cross-reference and explicit agreement procedure only; no new mechanic or number. **Acceptance:** Not playtested; F36 must test whether the variant supports the agreed tone without removing meaningful consequences.
+
+
+---
+
+Source: [Rules/Combat-and-Health/F13A-Lingering-Injuries.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F13A-Lingering-Injuries.md) · blob `016240cf574a9d6f3282a857438c78ece4bd3a96`.
+
+# F13A — Lingering Injuries (optional addendum)
+
+Fictional game mechanics only, not medical advice. Addendum to F13. **Status: Proposed, optional, playtest required.** F13 has HP, severity, injury penalties and reassessment, but no list of what a badly hurt character is left with. This file adds one optional list and one recovery procedure that reuse F13's own pieces. It adds no new die beyond a D20 table pick, no pool and no permanent loss by default.
+
+Canon kept: harm and recovery numbers are F12 and F13's; stress is separate (F14) and stays fully recoverable. A table that does not want lingering injuries ignores this file and nothing else changes.
+
+**Marking.** *(P)* marks a new number or judgment call; section 6 lists them.
+
+## 1. When it applies *(P)*
+
+A **lingering injury** can arise when an injury episode ends in one of these ways:
+
+- The character took **critical** harm (7 or more penetrating harm in one event, F13).
+- The character reached **zero HP and gained two or more deterioration boxes** before being stabilized.
+- The GM judges a specific event (a crush, a severe fall, a serious burn) warrants one and says so before it happens.
+
+At the end of the episode (when the character is stable and above zero HP, or the scene ends), the GM either picks an entry from section 2 that fits the fiction or **rolls one D20** on the table. At most **one** lingering injury arises per episode. If the table prefers drama over variety, the GM always picks.
+
+## 2. The list
+
+Each entry is a functional effect on specific tasks. It uses the existing **−10** moderate injury penalty size, applies only to directly affected tasks, and counts as the character's **one** injury penalty for those tasks (it does not stack with an ordinary F13 penalty; apply the larger).
+
+| D20 | Lingering injury | Affected tasks (−10) | Notes |
+|---|---|---|---|
+| 1–2 | **Weakened arm or hand** | Heavy lifting, Close Combat with that hand, tasks needing a firm grip | Left or right as the fiction chooses |
+| 3–4 | **Damaged leg or foot** | Athletics, running, climbing; and the walking allowance is reduced by 1 m (minimum 1) *(P)* | Leg splint or support can reduce to −5 during use |
+| 5–6 | **Torso strain** | Endurance and strenuous tasks; stamina recovery per hour is reduced by 1 (minimum 1) *(P)* | |
+| 7–8 | **Head injury** | Concentration tasks (INT checks needing sustained effort) and WIL checks against stress | Not a mental illness; a physical injury with agreed support (F14) |
+| 9–10 | **Sight impairment** | Sight-based tasks | Corrective equipment can remove the penalty |
+| 11–12 | **Hearing impairment** | Hearing-based tasks | Equipment can reduce it |
+| 13–14 | **Fine control loss** (tremor, numbness) | DEX tasks needing fine control (Crafting, Firearms, Electronics) | |
+| 15–16 | **Chronic pain** | Any check made after strenuous exertion, until the character has rested an hour | Eases with rest and care |
+| 17–18 | **Scarring or disfigurement** | PRE checks where appearance matters (GM call; rarely) | Often a story choice, not a roll |
+| 19–20 | **Complication** | The GM chooses a setback tied to the event: an infection scare (F20A Disease), a medication dependency, a nerve problem | Resolves as an ordinary condition |
+
+## 3. Recovery *(P)*
+
+Lingering injuries are not permanent by default. They are **persistent conditions** in the F13 and F14 sense: they clear through reassessment, not through the passage of time alone.
+
+- **Recovery progress.** A lingering injury needs **3 progress** to resolve.
+- **Reassessment interval.** Each **28 days** of eligible rest (F13), the patient may attempt **one** recovery check. Qualified care adds to the check; without it the check is harder.
+- **The check.** If a qualified provider is available with adequate supplies, they make **one Medicine check** at standard difficulty. If not, the patient makes **one CON check** at challenging (−10). A strong or better success gives **2 progress**, a standard success **1**, a failure **0**. A critical failure is a declared setback (the injury needs one more progress), never a new injury.
+- **Partial relief.** At 1 or 2 progress, the effect is **halved** (−5 instead of −10, a reduction of 1 m becomes 0 for walking after the first progress).
+- **At 3 progress** the injury resolves and is removed.
+- **No double credit.** One reassessment per interval; no repeated rolls for the same interval (F13).
+- **Support and aids.** Equipment, therapy and workarounds (a cane, corrective lenses, a brace) can reduce the effect immediately while the character is using them. They do not count as progress.
+
+## 4. Optional: table-agreed lasting effect
+
+Where the player and the GM both want a lasting consequence (the character wants to keep a limp, a scar or a disability as part of who they are), they may agree to record it as a **permanent trait** instead of using section 3. In that case:
+
+- The functional effect is at most **−10** on the named tasks and the character can still do those tasks with the penalty. Accommodations (tools, help) may reduce it.
+- It is written on the character record as an agreed trait with the player's consent, not as a punishment.
+- It is **never** automatic, never from a roll, and never forces the player to change what the character does.
+
+This keeps the game's rule that lingering consequences are agreed, not imposed, while still letting a table choose permanence.
+
+## 5. Worked example
+
+A character takes 8 penetrating harm in one event (critical), is stabilized with two boxes and is then at 1 HP. After the scene the GM rolls D20: 6 (torso strain). The character has −10 on Endurance and strenuous tasks and stamina recovers 1 less per hour. After 28 days of rest with a competent medic (Medicine 55, standard), the check succeeds on a standard result: 1 progress, effect halves to −5. After another 28 days a strong result gives 2 progress, reaching 3: resolved.
+
+## 6. Judgment-call register
+
+1. Trigger conditions: critical harm, two or more deterioration boxes, or GM judgment.
+2. The ten entries and their D20 spread, and the −10 functional penalty size.
+3. The walking allowance reduction of 1 m (minimum 1) and the stamina recovery reduction of 1 per hour (minimum 1).
+4. Recovery: 3 progress, 28-day interval, Medicine standard with care or CON challenging without.
+5. Halving at partial progress.
+6. Optional agreed permanent trait capped at −10 and never imposed.
+
+## 7. Acceptance
+
+Not playtested; F36 must test whether lingering injuries slow play or add stories.
+
+
+---
+
+# GM-03 — Injury, Dying and Recovery Reference
+**Status:** Working canonical quick reference; numeric calibration remains provisional pending playtest.
+
+## Injury from penetrating harm
+| Post-protection harm before HP clamp | Injury severity | Directly affected task penalty |
+|---|---|---|
+| 0 | No automatic wound | None |
+| 1 | Minor | No automatic penalty |
+| 2–3 | Moderate | −10 |
+| 4–6 | Severe | −20 |
+| 7+ | Critical | −30 or infeasible where justified |
+
+Classify by **penetrating harm before the current-HP clamp**, not raw damage or the actual HP decrement. Record both values. For example, 5 penetrating harm against 2 remaining HP causes a severe injury and reduces HP by 2. Use only the **highest applicable injury penalty once** on a task (in the Quick Start, Casual and Standard presets, injury, stress and condition penalties together are capped at −30; feasibility is judged on the raw sum first; see GM-01); do not duplicate it through attribute impairment. HP stays between 0 and maximum.
+
+## At zero HP
+| Condition | Procedure |
+|---|---|
+| Zero HP, no severe/critical harm or ongoing life-threatening cause | Stable incapacitated; no ordinary actions |
+| Zero HP following severe/critical harm or established life-threatening cause | Unstable; start with the configured deterioration limit (three boxes by default; F28B: Forgiving four, Unforgiving two) |
+| End of each **subsequent** round while unstable | Mark one box; **do not tick in the initial depletion round** |
+| Configured box limit reached | Death under Standard mortality; apply selected F07A Gentle or No death alternative where enabled |
+| Stabilization attempt, success, failure, critical failure | One procedure: F13 "Saving a fallen teammate"; one trauma kit EQ-056 consumed per attempt, success or failure |
+| Stable at zero | Still incapacitated until eligible HP recovery; consciousness is separate |
+| New harm | May reopen instability; no reset of old boxes until definitive care resolves episode |
+
+Deterioration (Standard example): □ □ □ — Use two, three or four boxes per F28B. Mark at the end of each subsequent unresolved round. No real-world medical timetable is implied.
+
+## Recovery
+| Recovery circumstance | Canonical rate / limit |
+|---|---|
+| Stable, eligible rest, recovery index below 60 | +1 HP per 24 hours |
+| Stable, eligible rest, recovery index 60 or above | +2 HP per 24 hours |
+| Qualified Medicine care, strong or better, adequate resources | +1 additional HP for that 24-hour interval |
+| Medicine standard success | Normal rest recovery only |
+| Medicine failure | No care bonus |
+| Medicine critical failure | Declared fictional setback; no automatic additional injury |
+| Total HP recovery | Maximum **3 HP per day** |
+| Unstable or deteriorating | No HP recovery |
+| Eligible quiet rest | Restore floor(max stamina / 4), minimum 1, per hour |
+| Adequate 8-hour sleep | Restore remaining stamina if no ongoing condition prevents it; **do not double count rest hours** |
+
+Recovery index = floor((2×CON + WIL)/3). One qualified care assessment per 24-hour recovery interval; no repeated bonus farming.
+
+## Injury reassessment
+| Injury | Provisional minimum eligible rest before reassessment |
+|---|---:|
+| Minor | 1 day |
+| Moderate | 3 days |
+| Severe | 7 days |
+| Critical | 14 days |
+
+**Injury penalty ends only when both** current HP is at maximum **and** the minimum eligible rest for the injury's severity has elapsed (A-7). These are **not automatic cures**. Conditions may persist; record function, care, resources and reassessment. Same rates across all eras, but care availability changes.
+
+## Worked case
+A character with recovery index **65**, stable and eligible to rest, gains **2 HP** after 24 hours. A qualified Medicine check at **strong** success with supplies adds **1 HP**, totaling **3 HP** that day. A second helper cannot add another recovery bonus.
+
+**GM fields:** Character ____ | HP ____/____ | Injury severity ____ | Stability ____ | Boxes marked ____ / configured limit ____ | Care/resource ____ | Next recovery review ____ | Next injury reassessment ____.
+
+## Illness and exposure record (F20A Disease)
+Use the existing D-01–D-12 catalogue; do not copy its disease-specific values here. Record exposure, infection check, incubation end, next resistance interval, intervals remaining, recovery progress and target, active effect, care/supplies and reassessment. For open-ended or settlement-scale entries use their specific end conditions rather than inventing an interval count. Apply the highest injury-type penalty once. Eligible rest restores stress normally under F14; illness can prevent eligibility or affect physical recovery. The remaining proposed values in [F20A (Disease)](Disease.md) retain their source status.
+
+Character ____ | Illness ID ____ | Exposure/date ____ | Infection result ____ | Incubation ends ____ | Next interval ____ | Progress ____ / ____ | Effect ____ | Care/supplies ____ | End/review ____.
