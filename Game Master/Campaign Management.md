@@ -883,3 +883,209 @@ Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/b
 **Not included by default:** a climate/compound-disaster scenario and an anomalous cause. The GM can build these from the same template, and the anomalous cause belongs to the Anomaly Compendium.
 
 **GM ONLY — END**
+
+
+
+---
+
+Source: [Economics and Trade.md](../Rules%20and%20Mechanics/Economics%20and%20Trade.md) (source lines 1586–1713 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+
+# GM-10 — Economy, Scarcity and Monthly Finances
+**Status:** Simplified economic method approved 2026-11-26; numeric salary and lifestyle calibration approved in F18A on 2026-11-30; playtest required.
+
+## Starting funds (contemporary US baseline, 2026)
+| Entry | Rule |
+|---|---|
+| Total starting accessible funds | **$2,500** |
+| Physical cash + bank deposits | Must sum to **$2,500**; not separate grants |
+| Extra assets/debts | Require documented background and GM approval |
+| Occupational equipment | Separate; never convert kit to free money |
+| SL / DZ transition | No new $2,500 grant; retain only actual accessible assets |
+
+**Example:** $400 physical cash + $2,100 bank = **$2,500 total**.
+
+## Once-per-month accounting
+| Field | Amount |
+|---|---:|
+| Net monthly occupational/established income | ____ |
+| One monthly lifestyle expense | − ____ |
+| Significant debt payments | − ____ |
+| **Monthly remainder** | **____** |
+
+**Remainder = net income − lifestyle − significant debt payments.** Ordinary recurring purchases are covered by lifestyle; track exceptional purchases separately. Income stops or changes when the source does. No separate tax, credit-score, household/dependent or missed-payment mini-game in Standard mode.
+
+| Lifestyle tier | Monthly reference cost |
+|---|---|
+| Poverty | **See F18A** |
+| Modest | **See F18A** |
+| Comfortable | **See F18A** |
+| Affluent | **See F18A** |
+| Wealthy | **See F18A** |
+
+**Figures:** F18A gives Poverty $1,400, Modest $2,600, Comfortable $4,200, Affluent $7,500 and Wealthy $15,000 per month, with net-income bands. Approved by Jason 2026-11-30; playtest required.
+
+## Scarcity and access (F18)
+| Signal Lost market state | Price factor |
+|---|---|
+| Surplus | ×0.75 |
+| Normal | ×1.00 |
+| Limited | ×1.25 |
+| Shortage | ×1.50 |
+| Critical | ×2.00 |
+| Unavailable | No ordinary purchase |
+
+These are the approved F18C states (DR-20, 2026-12-09) and apply to Signal Lost only; the earlier ×2–5 and ×5–20 ranges are superseded, and ×3 or ×10 are exceptional crisis options (F18C section 2). Core and Dead Zone use explicit local quotes (F18). Confirm stock, accepted tender, access and agreement before transactions. In Signal Lost, currency works only where accepted. In Dead Zone, barter, labor and local accounting are defaults; no universal exchange rate. Record both sides of barter.
+
+## Optional Means alternative (never combine with cash accounting)
+| Means tier | Label | Reference 2026 USD price tier |
+|---:|---|---|
+| 0 | Destitute / trivial | Under $10 |
+| 1 | Struggling / cheap | $10–50 |
+| 2 | Getting by / moderate | $50–250 |
+| 3 | Comfortable / expensive | $250–1,000 |
+| 4 | Prosperous / major | $1,000–5,000 |
+| 5 | Wealthy / asset | $5,000–50,000 |
+| 6 | Rich / institutional | Over $50,000 |
+
+Below Means: routine; at Means: roughly once monthly without strain; above Means: needs arrangement, savings, credit or sale. Means changes with documented events, not minor purchases. Choose **Means or currency**, never both for the same character.
+
+## Local market card
+Market ____ | Era/date ____ | Accepted tender ____ | Item ____ | Stock ____ | Market state ____ | Quote ____ | Access ____ | Counterparty ____ | Trade result ____.
+
+## Purchase financing quick reference (F18B)
+Cindrix Financial is available across eligible retailers in Core. Proposed working defaults, pending explicit numerical ratification and playtest: 10% minimum down, 25% combined debt-to-net-income cap, 10% flat financed charge; affordability after lifestyle and debts required. Add payment once to monthly expenses; remove at payoff. Paper note: asset / payment / remaining installments. No credit score or additional character-sheet section. Notice at one overdue payment, suspend new financing at two, default at three with GM discretion; no automatic seizure or extra interest. See F18B for terms and era rules.
+
+## Exceptional repossession (F18B §7)
+After three currently unpaid monthly installments, the GM may choose REPO on the individual agreement in the character's financial modal; two unpaid installments suspend new financing but do not permit repossession. Confirm actual recovery and use existing custody rules; record REPO history, settle the agreement and stop installments under the owner-approved simple closure default (2026-12-03), or explicitly agree any residual obligation. No automatic seizure or credit score. Future financing requires discretionary GM review; larger down payment, normal approval or refusal are options. History is campaign + character scoped, not player scoped. Fresh campaigns/characters do not inherit it.
+
+## Basic banking quick reference
+Deposit: subtract cash, add bank. Withdraw: subtract bank, add cash. Transfer: debit sender bank and credit recipient bank atomically within campaign. Debit purchases use bank where accepted. Direct deposit already included in monthly accounting. Verify access, authorization and funds; no savings account or extra interest. See F18.
+
+## Unified monthly finance reminder
+Use F18 Unified financial procedure: show planned remainder, post salary once and actual expenses once. Never post remainder again, overdraw or silently use cash. GM handles unpaid obligations. Banking transfers are not income. First installment next regular cycle; outages defer rather than automatically cause default. Two outstanding installments block new financing; three on the specific agreement permit discretionary REPO.
+
+## Optional business demand (approved 2026-11-30)
+Use F22A's optional D20 table only for uncertain customer demand during a meaningful operating period. Established demand needs no roll. Determine available capacity and actual completed and paid transactions, deduct actual expenses once, then record any agreed distribution. Do not confuse receipts, receivables and personal net income. No guaranteed profit or mandatory business simulation. F22A owns the table; use existing property and business records in GM-17.
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## Fictional marketplace operations
+
+Proposed campaign defaults for GM review and F18/F36 calibration. Not playtested. All payments, orders and shipments are fictional.
+
+## Checkout defaults
+All figures below are proposed fictional defaults, configurable per campaign. F18 local quotes and GM overrides prevail. Tax off by default; when enabled use a configurable destination rate, initial sample 6% general merchandise, 0% grocery and medical. These are fictional simplifications, not real tax law. Tax applies to discounted taxable merchandise only, not shipping, under default policy. Round half-up to integer cents once per tax class per seller order. No tax on barter unless GM explicitly defines one.
+
+| Class | Standard fee | Standard delivery | Expedited |
+|---|---:|---|---|
+| Parcel | $5.99 plus $0.40 per lb above 5 lb | 3–5 business days | $12.99 plus $0.75 per lb above 5 lb; 1–2 days |
+| Heavy parcel | $24.99 plus $0.60 per lb above 40 lb | 5–8 business days | GM quote |
+| Freight | $89 plus $0.35 per lb above 70 lb | 7–14 business days | GM quote |
+| Local collection | $0 | 1–3 business days to prepare | Not offered |
+| Controlled collection | $0 | GM approval then 1–3 business days | Not offered |
+
+Round billable parcel weight up to next whole pound, including packing allowance: max(4 oz, ceil(merchandise oz × 0.10)) per shipment; freight packing allowance 5% rounded up. Split by seller and shipping class; controlled and local collection lines are separate. Freight above 500 lb, vehicles, animals and unusual destinations require explicit GM quote or collection; do not calculate a misleading automatic freight fee. Freight availability is not guaranteed. Standard parcel shipping free on eligible seller subtotal of $75 or more after discounts. Cindrix Plus proposed $9.99 per 30 campaign days, free standard parcel shipping on Cindrix Market and $5.99 expedited base fee plus normal weight surcharge; no benefits at other stores. No automatic renewal unless opted in. No stacking shipping discounts. Store pickup is free where GM confirms stock and access.
+
+## Logistics
+Each retailer has a virtual national warehouse network and regional outlets. Initial stock per SKU is a scenario seed, not unlimited inventory. GM assigns region, facility, accessible stock, service coverage, working days and local lead-time modifier. No exact facility locations are canon yet. Standard delivery defaults to upper end of quoted window for deterministic simulation; GM can set exact arrival. Order states: draft, quoted, reserved, paid, processing, dispatched, delivered, collected, cancelled, failed, returned. Collection skips dispatch. Quote expires after one campaign day by default. Validate stock, funds, restrictions, destination, service and consent at confirmation. Record payment and stock reservation together under one unique transaction ID. Confirm only once. On dispatch move reserved stock to shipment; on delivery or collection transfer once to inventory. No inventory transfer at payment. Cancel before dispatch releases stock and refunds payment; after dispatch GM adjudicates loss or return. Default return window 30 campaign days for unused eligible merchandise; consumables opened, controlled goods and special orders require GM review. Refund actual paid merchandise and applicable tax; original shipping refunded only for seller fault by default. No real calendar dependency.
+
+## Era behavior
+BP: normal service unless scenario overrides. SL: GM enables only surviving regions, facilities, payment methods and routes; use explicit local quotes, revised stock and delivery estimates. No automatic universal inflation or guaranteed shipping. DZ: storefronts offline by default; browse archived catalogue for reference, not live orders. Local trade uses F18 accepted units and barter; no automatic USD conversion. Existing orders and currency ownership persist as records even when fulfillment or acceptance fails.
+
+## Cross-system reconciliation addendum
+
+F17: catalogue ounces convert to kilograms at 0.028349523125 kg/oz for existing STR×0.5 kg reference; packaging is shipping mass only, unless retained and carried. Commercial condition (new/used/salvaged) is separate from functional condition (usable/degraded/unusable). F18: Means and cash are mutually exclusive; Means purchases require GM adjudication and do not debit a cash wallet. Local quotes override reference prices; Signal Lost prices use the F18C market states, set by the GM from events. DZ barter has no universal USD conversion. Starting occupational kits are not charged to wallets; no duplicate secondary kit. F20: retail package is not a ration/use conversion; require explicit GM or approved resource mapping before consumption, no implicit replenishment. F21: purchase supplies into F17 ledger once; reserve/consume only at declared project stages; no automatic recipe from product name. F22: purchased facility equipment is stock, not installed capacity; require construction, handover, staffing and inputs. No automatic resale at retail price or profitable purchase/resale loop; local quote and consent required. Tax and shipping defaults remain configurable and untested.
+
+## Cindrix Financial purchase financing (2026-12-03)
+
+F18B governs cross-retailer financing and supersedes any implication that checkout must be entirely wallet-funded. Eligible durable purchases only; quote/confirm through the existing transaction and stock flow; down payment and nonfinanced costs from wallet, lender-funded remainder recorded against seller order, no player cash grant. Count each monthly installment once in existing expenses.
+
+## Repossession history and subsequent financing
+
+Under F18B §7, a completed repossession within the active campaign and character requires discretionary GM review of later financed orders even if ordinary affordability passes. No cross-campaign or global player credit flags, no automated surcharge, no impact on cash purchases. Record repossession under F17 custody.
+
+## Basic banking checkout
+
+Use F18 existing physical cash and bank balances for cash/debit purchases and eligible financed down payments. Validate correct balance and authorized access; record once in shared ledger. No extra wallet or duplicate monthly direct deposit.
+
+## Unified financial transaction boundary
+
+F18 Unified financial procedure governs selected cash/bank funding, access, actual receipts/outflows and no duplicate monthly posting. Checkout confirmation is not a second income source or an inventory grant; first financing installment follows next regular cycle per F18B. No silent fallback to inaccessible funds.
+
+F17 owns stock and custody, F18 trade/resale/barter and compensation, F18B financing. No second inventory ledger in finance or marketplace. Shipping/tax/financing defaults remain proposed unless separately approved.
+**GM ONLY — END**
+
+---
+
+# Restricted GM reference — Economics and Trade
+
+Source: [Economics and Trade.md](../Rules%20and%20Mechanics/Economics%20and%20Trade.md) (source lines 29–33 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+
+**GM ONLY — BEGIN**
+
+For the [Dead Zone local references](../Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
+
+**GM ONLY — END**
+
+---
+
+# 5. GM worksheet — copied reference
+
+Source: [Economics and Trade.md](../Rules%20and%20Mechanics/Economics%20and%20Trade.md) (source lines 312–321 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+
+## 5. GM worksheet
+
+For each market, list the categories that matter in the campaign and fill one row. The state is read from section 1; the limit is read from section 3.
+
+| Market | Category | Route | Local supply | State | Funds held | Note (event that last changed it) |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+An override of a state, factor or limit is written in the Note column so it persists.
+
+---
+
+# 5. The GM's authority — copied reference
+
+Source: [Inventory Rules.md](../Rules%20and%20Mechanics/Inventory%20Rules.md) (source lines 216–218 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+
+## 5. The GM's authority
+The GM keeps authority over the campaign **within canon**. Where the records are silent the GM may decide a factor, but the decision is written on the settlement record with its source (a rule, the settlement's anchor, a chronology entry or a stated campaign choice), and it must not contradict the approved settlement history or economic anchor. The GM cannot mark an item Active with no evidence on factors 1, 2, 4, 5 and 6, and cannot place an item in a settlement before its founding year.
+
+---
+
+# Restricted GM reference — World Simulation
+
+Source: [World Simulation.md](../Rules%20and%20Mechanics/World%20Simulation.md) (source lines 47–64 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+
+**GM ONLY — BEGIN**
+
+## Event tables (F24, optional)
+Roll a D20 or choose. Each entry lists an indicator effect (F02.07, 0–6). The GM applies it only if it fits the region's state (the restated §8.1 rule) and records the event (F24). Effects are one step unless stated.
+
+**Blackbox Protocol era**
+1 Local power outage (grid −1 for a day) · 2 Heavy storm warning · 3 Road closure for repairs · 4 Hospital capacity alert (healthcare −1) · 5 Phone or network outage (communications −1) · 6 Water main break (water −1) · 7 Contract dispute at a utility · 8 Election or council fight · 9 Factory layoff (economy −1) · 10 Rumor of a data breach · 11 Fire at a warehouse · 12 Volunteer drive · 13 Fuel price spike · 14 Freight delay (food distribution −1) · 15 Missing person report · 16 Public safety campaign · 17 Heat wave or cold snap · 18 Opportunity: a new training grant · 19 Local festival boosts trade · 20 Quiet week.
+
+**Signal Lost**
+1 Rolling blackout (grid −1) · 2 Fuel convoy delayed (transport −1) · 3 Water pressure drops (water −1) · 4 Clinic runs out of a key supply (healthcare −1) · 5 Radio net restored (communications +1) · 6 Evacuee arrival (population stability −1 locally) · 7 Looting rumor (public order −1) · 8 Shared shelter formed (population stability +1) · 9 Market opens on barter · 10 Rumor of outside aid · 11 Official orders conflict · 12 Generator breaks down · 13 Food hoarding dispute · 14 Volunteer team formed (emergency services +1) · 15 Bridge or road washed out · 16 Insurance or bank limit announced (economy −1) · 17 Neighbor town asks for help · 18 Opportunity: a depot with spare parts · 19 Quiet, tense night · 20 Short-lived return of power.
+
+**Dead Zone**
+1 Harvest comes in light (food −1) · 2 Harvest comes in strong (food +1) · 3 Water source fouled (water −1) · 4 Source repaired (water +1) · 5 Salvage find: a warehouse · 6 Trader caravan arrives (economy +1) · 7 Disease cluster (healthcare strain) · 8 Raider sighting on the road (public order −1) · 9 Settlement dispute over labor hours · 10 Tool or part failure in a key workshop · 11 New arrivals ask to join (population stability ±) · 12 Council election or leadership change · 13 Winter stores run short · 14 School or clinic opens (relevant service +1) · 15 Radio contact with another settlement (communications +1) · 16 Fire in the settlement · 17 Animal sickness · 18 Opportunity: a skilled stranger offers training · 19 Quiet season · 20 Old-world cache discovered (GM decides content).
+
+
+Approved direction, 2026-11-25. Optional tables remain provisional.
+
+**GM ONLY — END**
+
+---
+
+# Adjudicating world events — copied reference
+
+Source: [World Simulation.md](../Rules%20and%20Mechanics/World%20Simulation.md) (source lines 23–26 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+
+## Adjudicating world events
+
+Resolve due events in order, check their prerequisites, adjudicate simultaneous events together and give each event one identifier, cause and visibility. F11 owns the campaign clock; F17, F20, F22 and F23 own their records, and events change those records rather than copies. A blocked event needs an explicit decision to reschedule or abandon it. Hidden events give players no GM-only knowledge.
