@@ -261,7 +261,7 @@ Use the **existing** NPC-03 record: STR55 CON55 DEX50 INT40 PER55 WIL50 PRE45; H
 | Negotiation, exit or surrender option | __________________________ |
 | Consequence / follow-up | __________________________ |
 
-**GM boundary:** No challenge rating, encounter-level math, automatic aggression or separate NPC progression. Use F11–F14 for actions, harm, conditions and stress. Existing archetypes are a prep aid, not a restriction on character concepts.
+**GM boundary:** No challenge rating, encounter-level math that changes resolution, automatic aggression or separate NPC progression. OD-30 GM-02A supplies the optional danger-preparation benchmark; GM-05A supplies generic builds. Use F11–F14 for actions, harm, conditions and stress. Existing archetypes are a prep aid, not a restriction on character concepts.
 
 
 
@@ -362,3 +362,24 @@ Force clashes are a story tool for the GM to decide *who wins and what it costs*
 Items 4–6 are retained as approved for provisional tabletop use during publication readiness; approval does not constitute balance validation. No numerical changes were made.
 
 **GM ONLY — END**
+
+---
+
+## GM-05A — Generic actor and creature quick builds (OD-30)
+
+**Owner-approved working calibration; F36 required.** Use for new generic NPCs and fictional creatures only. Existing 36 named archetype defaults remain provisional and unchanged; no new creature progression or setting canon. Record seven attributes in order STR CON DEX INT PER WIL PRE, all 15–80. A human generalist uses the 350-point baseline; a creature's totals are not a character-creation budget. A template is a fictional profile, not a real animal statistic.
+
+| Template | STR | CON | DEX | INT | PER | WIL | PRE | Lead target | Support target |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| General adult NPC | 50 | 50 | 50 | 50 | 50 | 50 | 50 | 50 | 35 |
+| Small elusive creature | 20 | 30 | 70 | 25 | 65 | 40 | 25 | 50 | 35 |
+| Medium active creature | 50 | 50 | 60 | 25 | 60 | 50 | 25 | 55 | 40 |
+| Large powerful creature | 75 | 70 | 35 | 25 | 50 | 50 | 30 | 60 | 45 |
+
+Choose one lead and up to four support skills by plausible capabilities (e.g. Close Combat, Athletics, Search, Stealth, Survival). The displayed targets are complete baseline skill targets, not bonuses; no stacking with preset competency values. To create a full record, separate Base-derived skill and learned allocation, select eligible competency and apply the normal target formula; never add the quick-build target again. Use normal attributes for raw checks, ordinary governing attribute for an applicable skill, and existing modifiers/clamp. For skills outside the chosen lead/support set, use the ordinary half-governing-Base skill foundation (floor), plus only actual learned bonuses and eligible competency if recorded; no automatic skill allocation. A capability remains impossible if anatomy, knowledge, access or context prevents it. Non-sapient creatures need not possess human competencies, language, equipment or social authority.
+
+Derive HP, stamina, resilience, initiative, movement and recovery by F06/common rules. Examples (HP/stamina/resilience/initiative/movement index/walk metres per round/recovery): adult 10/50/50/50/50/10/50; small 5/35/35/67/40/8/33; medium 10/50/50/60/53/10/50; large 14/60/60/42/60/12/63. Assign no automatic armor. Existing appropriate harm profile is selected from F12 by fictional capability (default Low for small, Moderate for medium or large natural attacks; no weapon or extra harm by size alone). Use existing cover, harm, armor and condition rules, and recorded gear. Larger or supernatural creatures outside these bounds require setting-specific approval, not extrapolation. No automatic hostility or special action count. Record motive, habitat/context, awareness, feasible movement, current HP/stamina, action capability, attack/defense targets, retreat threshold as narrative, and interaction possibilities; check GM-02A before play. Animal travel uses F19A approved animal records, not these encounter templates.
+
+**Worked check:** medium creature with Close Combat target 55, one viable attack, counts 2 budget weight; ordinary D100, damage under F12, no separate creature die.
+
+Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/46ddcc41ba676cdf3f78d9ea7015c11f6630ed33), owner-authorized universal synchronization, 2026-12-18; F36 pending.

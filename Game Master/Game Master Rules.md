@@ -287,7 +287,7 @@ Reuse GM-09 resource ledger, GM-17 property/project/organization records and eve
 
 # GM-02 — Encounter danger (Proposed)
 
-Status: **Proposed, playtest required** (drafted under author decision D-P4-01, 2026-12-14). Fictional tabletop guidance. It adds no number, roll, rating or balance formula, and it is not required: use it to think about a scene before and during play.
+Status: **Proposed, playtest required** (drafted under author decision D-P4-01, 2026-12-14). Fictional tabletop guidance. This historical guidance adds no number, roll, rating or balance formula itself; GM-02A below is the later owner-approved optional preparation budget. Use both without changing resolution.
 
 ## Six questions
 
@@ -1254,3 +1254,45 @@ Vehicles are equipment (A1) with extra fields. Mass, price and capacity values c
 Approved direction, 2026-11-25. Provisional historical format. See the separate travel calibration for later guidance.
 
 **GM ONLY — END**
+
+---
+
+## GM-02A — Encounter generation and danger budgeting (OD-30)
+
+**Owner-approved working rules, 2026-12-18; F36 calibration required.** GM preparation aid, applicable in every setting. No encounter levels, automatic hostility, rewards per kill, new combat modifiers or guarantee of a fair fight. Existing F11–F14 mechanics govern resolution. GM-02's six questions, danger labels and informed-choice warnings remain controlling; this adds a repeatable starting budget. Existing RT tables remain usable; no second roll for the same event.
+
+### 1. Generate a scene
+
+1. Choose a situation (settlement, journey, wilderness, interior or ongoing campaign event), time segment and purpose. Honor established schedules and hazards first; do not roll away a scheduled or already observed event. For a meaningful unplanned segment with uncertain occurrence, the optional GM chance roll uses one D20: quiet 2 (10%), ordinary 5 (25%), eventful 10 (50%). Choose before the roll from fiction; use one check per agreed travel leg or distinct scene window, not each hour, square or character. For long journeys agree on windows before departure. No event on failure; advance time normally.
+2. If an event occurs, choose or roll a D20 below once. Use an existing setting table instead where relevant (e.g. RT-05 travel event); do not roll both for one event. Results generate fiction, not automatically danger or loot. If a result cannot occur, select the nearest plausible alternative without another roll.
+3. Define an objective, participants or obstacle, motive, approaching clue or sign, meaningful choice, consequence, and what permits resolution or exit. Select relevant records, resources and affected skill. Reveal obvious facts without a check. Resolve negotiation, investigation, travel, hazard, or combat using its owner; only consequential uncertainty requires a check.
+
+| D20 | Encounter seed |
+|---:|---|
+| 1–3 | Opportunity: information, shelter or lawful trade |
+| 4–6 | Social: request for aid, misunderstanding or negotiation |
+| 7–9 | Environmental obstacle or delay |
+| 10–12 | Discovery: evidence, landmark or resource lead |
+| 13–15 | Rival or competing objective; may remain peaceful |
+| 16–18 | Hazard, distressed participant or rescue opportunity |
+| 19–20 | Potential confrontation; opposing motive and exit required |
+
+### 2. Combat preparation benchmark
+For a scene that could become combat, count **P**, the number of present party-side participants with independent effective main actions and a viable contribution (willing helpers included once; not every follower in a roster). Use current HP, available resources and actual conditions. Count opposition units by independent main actions, including independently acting creatures, not initiatives or body count in an optional group abstraction. For a participant likely to make consequential attacks, determine its effective attack target before rolling, with relevant existing permanent and known situational modifiers; exclude speculative assistance. At an uncertain range use the most likely initial consequential attack. Define weight w=1 at target at most 40, w=2 at 41–65, w=3 at 66+. Count an active non-attacking obstacle that consumes an independent party action per round as weight 1 only if it is not already counted as a participant; hazards not assigned actions are danger flags instead. Sum opposition weights B. Sum equivalent party weights A for viable participants (a purely supportive participant able to contribute a meaningful independent action is weight 1). Use at least A=1 if there is a viable party; with no viable party, do not prepare a fight as balanced.
+
+| Preliminary benchmark | Condition |
+|---|---|
+| Manageable | B ≤ floor(A/2) and opposition effective main actions ≤ P |
+| Serious | B ≤ A and opposition effective main actions ≤ P+1, not Manageable |
+| Grave | B > A or opposition effective main actions > P+1 |
+
+For noncombat obstacles use GM-02 directly: manageable reversible cost, serious meaningful loss, grave credible irreversible loss or no viable exit. The score is a prep classification, not a roll modifier. Never award extra actions because of a rating. Check actual maximum plausible penetrating harm, armor, range, current HP, conditions, recovery, sustained hazard, objective, terrain and exit. Upgrade one band for a material disadvantage not captured in the benchmark (e.g. depleted party, sustained damaging hazard or major defensive asymmetry); set Grave immediately if credible single-hit incapacitation, no practical exit/treatment or other irreversible loss. Do not downgrade a Grave fiction by budget. Opponents with incompatible attack range or no plausible access cannot count as active attacks until conditions change. Reassess if state changes. Optional F12C grouping is excluded from this calculation until separately calibrated; count individual potential attacks conservatively.
+
+Example: four viable party actors at 50/55/60/35 have A=7, P=4. Two opposition actors at 45/50 yield B=4, Serious; one at 50 gives B=2 Manageable if no escalation flag; four at 70 give B=12, Grave. If a single actor can plausibly drop a party member from current HP with one hit, classify Grave even at B=2. An encounter can be unfair intentionally if its danger is telegraphed and alternatives are meaningful.
+
+### 3. Resolve and record
+Use established scene/initiative rules; no duplicate time, resource or reward charge. Morale remains GM judgment: establish motive, willingness, conditions for withdrawal or surrender and reassess when fiction changes. No mandatory morale roll or compelled player action. After resolution record result, actual time, costs, injury, evidence, standing and campaign consequences once under their owners. For F36 log intended vs observed danger, actions per side, actual rounds, HP/stress/resource costs, exit opportunities, and whether players accurately understood stakes.
+
+**Encounter worksheet:** scene ID | time/window | location and context | chance target/roll or chosen event | seed | objective/motive | warning | party P/A | opponent actions/B | danger flags/final band | exit/alternatives | governing resolution | outcome and event IDs.
+
+Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/46ddcc41ba676cdf3f78d9ea7015c11f6630ed33), owner-authorized universal synchronization, 2026-12-18; F36 pending.

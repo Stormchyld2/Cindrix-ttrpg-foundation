@@ -464,3 +464,14 @@ The water rulings for RF-103 and RF-104 do not affect A1; RF-105 stays closed. *
 **Dice:** the GM rolls and records every roll at the table; this kit supplies none.
 
 **GM ONLY — END**
+
+---
+
+## OD-30 Package 2 prospective F36 exercises (not yet performed)
+
+1. Run quiet/ordinary/eventful travel windows and a known event; confirm no duplicate roll, time or supplies. Compare intended danger versus actual outcome using 1/4/6 party actors, low HP, one strong opponent, and parity/multiple-action cases. Check informed alternatives and noncombat outcomes. Test creature derived values and ordinary checks.
+2. In fictional social scenes test refusal on impossible scope, agreed offer, one resisted check, one resource transfer, separate evidence/standing/recognition and resolved legal case. Test one willing question and one resisted question; essential clue fallback; check dubious representation, no automatic identity reveal; no forced player action.
+3. Only by consent, elect F14B and test capped exposure, unique pressure event, one eligible recovery review and R3 threshold; compare ordinary recovery without module, opt-out, no double impairment. No real medical conclusions.
+4. Test fictional air and water journey, loading and delay, crew/resource feasibility, fractional cumulative charge, same-domain chase, damage/disabled interruption and single incident harm. No actual operation or clinical exercise. Record selected modes, starting/ending values, play time, unintended consequences and player feedback; F36 remains pending.
+
+Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/46ddcc41ba676cdf3f78d9ea7015c11f6630ed33), owner-authorized universal synchronization, 2026-12-18; F36 pending.

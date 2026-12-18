@@ -43,7 +43,7 @@ Source: [Rules/World-Systems/F16A-Law-and-Legal-Consequences.md](https://github.
 
 # F16A — Law and Legal Consequences
 
-Fictional tabletop reference. Companion to F16 (authority and standing), F18 (obligations and fines), F23 (factions), F15 (evidence) and F11 (clock). **Status: six-step fictional legal procedure and era adaptation owner-approved (Block 4, decision 7); OD-29 (2026-12-18) approves the existing §§1–9 severity, legal ladder and clock, defense and adviser reference as working game rules; playtest required.** Prior (P) notes in F16A refer to historical proposed status. No real law or new wanted/notoriety track. F16 covers *authority* (who may do or order what). It has no answer to "what happens when a character breaks a rule or is accused of it". This file gives a generic, fictional procedure. It describes no real law, court or statute and gives no legal guidance.
+Fictional tabletop reference. Companion to F16 (authority and standing), F18 (obligations and fines), F23 (factions), F15 (evidence) and F11 (clock). **Status: six-step fictional legal procedure and era adaptation owner-approved (Block 4, decision 7); OD-29 (2026-12-18) approves the existing §§1–9 severity, legal ladder and clock, defense and adviser reference as working game rules; playtest required.** Prior (P) notes in F16A refer to historical proposed status. No real law. OD-30 F16B adds scoped recognition, not a second legal consequence track. F16 covers *authority* (who may do or order what). It has no answer to "what happens when a character breaks a rule or is accused of it". This file gives a generic, fictional procedure. It describes no real law, court or statute and gives no legal guidance.
 
 Source: [owner-approved tabletop OD-29](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/2098e1e8971a0068089db2eefc2a8a04bd32610d), adopted in Cindrix Foundations by owner direction 2026-12-18; playtest required.
 
@@ -199,3 +199,26 @@ Establish jurisdiction/interest, evidence and severity before selecting a respon
 | 6 | Sanction | Major standing change −3; applicable F10/F24 consequence |
 
 Minor, serious and grave cases typically reach steps 3, 5 and 6 respectively with solid evidence. Context may change severity by one step. Resolve defense and appeals using F16A; do not escalate automatically. Record enforcer/jurisdiction, evidence reference, severity, current step, obligation or clock, and next review on the existing case or campaign record. Apply standing changes once per event. Adapt authority and procedure to the era.
+
+---
+
+## F16B — Offers, corruption and scoped notoriety (OD-30)
+
+**Owner-approved working rules; F36 required.** Fictional social scenes only, not real legal or financial advice. No universal price, real-world method, involuntary player action, or automatic conversion of money into authority.
+
+### Material offers and corruption
+Use the ordinary F16 interaction procedure for permitted bargaining; an illicit offer is a fictional event subject to F16A. State the fictional requested concession, actual resource, recipient's authority, willingness, boundaries, possible refusal and consequences. If impossible, prohibited by the NPC's established boundary, or outside authority, refuse without rolling; if freely agreed and feasible, record agreement without rolling. For genuine uncertainty, use one Persuasion check (or Deception for a materially false claim), opposed by the appropriate NPC skill or raw WIL only where there is an actual active contest; otherwise use one R03 difficulty: favorable +10 for a modest aligned concession, standard 0 for a meaningful ordinary exchange, difficult −20 for material risk or conflicting duty, severe −30 for substantial fictional risk. Do not double-count standing, offer value or stakes. The GM declares a game resource amount in the setting's existing currency/barter ledger before the check, based on the fictional value of the concession; no fixed real-world price or payment multiplier. Agreement cannot create missing authority or information.
+
+On success obtain the declared feasible agreement; strong or better may provide a clearer term or longer validity if declared and mutually agreed, never a larger concession automatically. Failure: no agreement; critical failure: the declared fictional setback (e.g. refusal or an evidence event), not automatic guilt. Transfer actual agreed resources once when due; failed attempts do not consume an untransferred offer. A recorded transfer is not proof of legality or performance. Record offer ID, scoped recipient, terms, cost, timing, result, actual delivery, and evidenced consequences once through F18/F15/F16A. No retry without changed circumstances (R02).
+
+### Notoriety / wanted status
+Separate **recognition** from relational standing and factual guilt. One per named jurisdiction/community, subject and topic; state integer N=0–3, initialized 0 unless agreed evidenced history. This is a scoped visibility marker, not global fame or a new punishment.
+| N | Recognition state | Fictional effect |
+|---:|---|---|
+| 0 | Unknown | No recognition effect |
+| 1 | Mentioned | Notice possible if relevant witnesses or records exist |
+| 2 | Recognized | Relevant local observers may recognize subject in a plausible scene |
+| 3 | Widely recognized | Appropriate informed local observers recognize obvious identifiers without a roll |
+Only evidence of actual dissemination increases N: minor circulation +1, significant +2, major +3, cap 3, once per unique dissemination event. A rumor remains rumor; no automatic identification where observer lacks access, or where identity is uncertain. At N1/2, if recognition is consequential and uncertain, use one relevant Search/Research/PER check at ordinary declared R03 difficulty; N3 does not reveal hidden identity or guilt. No universal recognition modifier. Record source, audience, reliability, date, and legal status (none, inquiry, active case, resolved), derived exclusively from F16A actual obligations and decisions. No separate wanted score. When an existing notification, inquiry or consequence genuinely ends or information is no longer circulated, GM may reduce N by one at a meaningful review (no more than once per in-game week, only on evidence of changed circulation); correction of a genuinely mistaken record may update it directly with rationale. No automatic decay, duplicate legal clock, standing change or reset of obligations. A resolved case may remain widely known. Example N0 + significant public event → N2; investigation resolved, N2 persists until changed circulation.
+
+Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/46ddcc41ba676cdf3f78d9ea7015c11f6630ed33), owner-authorized universal synchronization, 2026-12-18; F36 pending.

@@ -796,3 +796,11 @@ A-02 and A-05 now follow Jason's approved recovery reconciliation: eligible F14 
 - F27 dependency checks pin canonical owner/prerequisite revisions, validate transitive package dependencies and conflicts, reject missing/unapproved dependencies and cycles, and preserve the Core → settings → supplements → homebrew → campaign precedence.
 
 Record the compatible version range for each dependency, configuration and changes to existing records. Preview the effects on characters and preserve a copy of the campaign before applying the approved changes together. Before disabling homebrew, check which records would lose a required reference. Keep historical records and their pinned versions.
+
+---
+
+## OD-30 Package 2 preset integration
+
+GM-02A encounter generation and GM-05A generic quick builds are optional GM preparation aids available in every preset, with no extra action or resolution modifiers. F16B offers/recognition and F15D fictional questioning/representation apply only to relevant scenes. In Quick Start and Casual, use only the agreed scene-relevant procedure; keep recognition records only for actual recurring consequences, not automatic daily checks. F19E applies only where such vehicles exist and the campaign needs them; simplify the ledger as the active mode permits, never waive feasibility or duplicate resources. F14B dependence is **off in all six presets** by default, expressly elect at Session Zero only with player consent; it does not activate other Proposed health modules. No change to F28A Resolve, F12C, lingering injury, disease values, or any other Proposed item. F36 remains required.
+
+Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/46ddcc41ba676cdf3f78d9ea7015c11f6630ed33), owner-authorized universal synchronization, 2026-12-18; F36 pending.

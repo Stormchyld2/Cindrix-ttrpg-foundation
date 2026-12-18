@@ -422,7 +422,7 @@ All values are approved judgment calls (P), on the same 2–20 range as characte
 
 **Example.** On an unrestricted route, a Highway passenger car (EQ-111) can break contact with an Urban all-terrain vehicle (EQ-115) without rolling. On a constrained route where the GM declares both vehicles limited to Urban, neither has the two-class advantage. Resolve a consequential contest under [Chases](#chases-existing-subsystem-d100).
 
-**Hull states.** At half Hull or less the vehicle is **damaged**: −10 to Vehicle Operation. At zero Hull it is **disabled**: it coasts to a stop within the round and the chase ends; repair uses F21 and Mechanics. Wrecked (not repairable by ordinary means) is a GM judgment for demolition and fire. Hull recovers only through repair.
+**Hull states.** At half Hull or less the vehicle is **damaged**: −10 to Vehicle Operation. At zero Hull it is **disabled**: on the ground it coasts to a stop within the round and the chase ends; expanded air/water classes use the fictional interruption rule in [F19E](Travel%20and%20Environment.md#f19e--expanded-vehicle-classes-and-journeys-od-30). Repair uses F21 and Mechanics. Wrecked (not repairable by ordinary means) is a GM judgment for demolition and fire. Hull recovers only through repair.
 
 **Shooting from a vehicle.** A passenger attacks with their weapon at −20 from a moving vehicle (−10 if the vehicle is Slow, no penalty if stationary). The driver cannot make a ranged attack from a moving vehicle with a two-handed weapon; a one-handed weapon takes the same penalty and costs the driver's main action. (P)
 

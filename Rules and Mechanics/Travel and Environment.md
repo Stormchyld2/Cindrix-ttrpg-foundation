@@ -507,3 +507,29 @@ Vehicles are equipment (A1) with extra fields. Mass, price and capacity values c
 Approved direction, 2026-11-25. Provisional historical format. See the separate travel calibration for later guidance.
 
 **GM ONLY — END**
+
+---
+
+## F19E — Expanded vehicle classes and journeys (OD-30)
+
+**Owner-approved fictional working calibration, F36 required.** Generic classes, not model specifications or real operation advice. Existing other-transport planning averages remain controlling (F19 Core Travel and Transportation); no new speeds. These vehicles remain subject to setting availability, appropriate competencies, crew, route and access. Use F19 journey time = distance / adjusted planning speed plus stops, loading, access and delay. Vehicle Operation for consequential piloting/navigation of the vehicle; Navigation for route finding; Mechanics for qualified repairs; existing specialized competencies apply. Feasibility and crew must be established; skill cannot substitute for missing authorization or equipment. 
+
+The following game-class cargo is additional to listed people and their worn/carried gear, capacity in pounds, not real load ratings. Planning speed in km/h comes from existing table; F12B speed classes are relative fictional encounter bands only, not actual velocity. Commercial large vehicles use representative scene-scale Hull capped at 20 for the abstract record; not structural engineering. GM declares exceptional capacity or availability before play and records reason.
+
+| Class | People incl. crew | Min crew | Cargo lb | Planning km/h | Hull | Armor | Top class | Cover |
+|---|---:|---:|---:|---:|---:|---:|---|---|
+| Light fixed-wing | 4 | 1 | 300 | 210 | 10 | 0 | Highway | Enclosed |
+| Light rotary-wing | 5 | 1 | 500 | 190 | 12 | 0 | Highway | Enclosed |
+| Passenger transport aircraft | 100 | 2 | 4,000 | 800 | 20 | 0 | Highway | Enclosed |
+| Cargo transport aircraft | 6 | 2 | 20,000 | 640 | 20 | 0 | Highway | Enclosed |
+| Sailing vessel | 8 | 2 | 1,500 | 9 | 12 | 0 | Urban | Open |
+| River barge | 8 | 2 | 40,000 | 11 | 18 | 1 | Urban | Open |
+| Ferry | 60 | 3 | 20,000 | 22 | 20 | 1 | Road | Enclosed |
+| Cargo ship | 20 | 4 | 100,000 | 33 | 20 | 2 | Road | Enclosed |
+| Passenger ship | 200 | 6 | 20,000 | 37 | 20 | 1 | Road | Enclosed |
+
+**Supply and crew:** before departure record feasible crew, qualifications, route, capacity, usable condition, and a scenario-defined resource allowance for planned moving hours (fuel/power or supplies as appropriate; one game travel-use per moving hour as a generic default, no real volume). Record actual fractional moving time, charge the difference between ceil(cumulative eligible moving hours) and uses already charged, preserving the continuous movement ledger so splitting does not charge twice. A sail-only leg has no propulsion fuel cost; normal provisions apply. No departure without feasible resources; planned hours do not spend resources until used. Check only on a consequential uncertainty: poor fictional conditions, an obstruction, unavailable infrastructure or a fault. Declare feasible outcome, difficulty, time, mitigation and consequence before the single eligible check. On failure apply declared delay, diversion, lost resource or existing damage if fiction supports; critical failure creates declared complication, never an automatic crash. Infeasible route stops travel; no real navigation, piloting or emergency instructions.
+
+**F12B integration:** Hull armor applies only as F12B, at half Hull damaged −10 to Vehicle Operation; at zero Hull disabled. For aircraft underway in the air and vessels underway in water, the ground vehicle 'coasts to a stop within the round' clause is replaced by the fictional situation: no continued powered pursuit or normal journey, GM describes a feasible safe interruption or threatened emergency; resolve one consequential existing Vehicle Operation check only if plausible control remains, otherwise apply declared fictional incident and existing F12 environmental collision or F13 exposure once. No automatic occupant harm merely for Hull loss. Collision uses actual feasible class, not strategic speed; no cross-domain speed comparison (land/water/air routes are not interchangeable). Chase only where both can contest the same fictional route; same-domain F12 rules otherwise. Existing repair, condition and stock procedures apply, actual repair requires access and eligible project. No automatic crash/sinking on a check or real emergency procedure. Note crew, passengers, cargo custody, power use, route, actual clock, condition, Hull, risk and resolved events. Example ferry 44 km at 22 km/h = 2 moving hours + stops; two generic propulsion uses, not a fuel volume.
+
+Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/46ddcc41ba676cdf3f78d9ea7015c11f6630ed33), owner-authorized universal synchronization, 2026-12-18; F36 pending.
