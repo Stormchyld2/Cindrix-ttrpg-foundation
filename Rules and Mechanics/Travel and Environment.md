@@ -31,9 +31,11 @@ Source: [Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md](https://github.co
 
 # F19A — Mounts and Animal Travel
 
-Fictional tabletop reference. Companion to F19 (travel and environment), F20 (supplies), F17 (load) and the animal records ([Hazards and Animals](../Worldbuilding/Hazards%20and%20Animals.md), AN-01 to AN-12). **Status: horses-only riding-animal restriction owner-approved; detailed mounted and animal travel mechanics remain proposed, playtest required.** F19B now supplies approved fictional foot-speed calibration. The proposed mounted and animal travel rules express speeds as **ratios to the foot speed for the segment**; they do not replace the F19B baseline. Animal numbers are fictional gameplay statistics, not zoological data.
+Fictional tabletop reference. Companion to F19 (travel and environment), F20 (supplies), F17 (load) and setting-specific animal records when available. **Status: F19A §§1–8 owner-approved working procedure by OD-29 (2026-12-18), playtest required; horses-only restriction and RF-104 unchanged.** Earlier (P) labels in F19A are historical within this approval. No additional animal or mount profiles approved. F19B now supplies approved fictional foot-speed calibration. The approved mounted and animal travel rules express speeds as **ratios to the foot speed for the segment**; they do not replace the F19B baseline. Animal numbers are fictional gameplay statistics, not zoological data.
 
-It adds no die and no new pool except the animal's own **stamina**, which reuses the F13 stamina arithmetic. **Marking.** *(P)* marks a new number or judgment call; section 7 lists them.
+Source: [owner-approved tabletop OD-29](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/2098e1e8971a0068089db2eefc2a8a04bd32610d), adopted in Cindrix Foundations by owner direction 2026-12-18; playtest required.
+
+It adds no die and no new pool except the animal's own **stamina**, which reuses the F13 stamina arithmetic. **OD-29 integration clarification.** For animal travel, v is the terrain/weather-adjusted unburdened Steady foot reference; apply the animal's own load factor once, not the rider's personal foot burden again. The table-specific light pack factor ×1 for dogs and goats/sheep overrides the generic ×3; draft cattle use twice the ×3 reference for suitable drawn loads. Apply §1 gait stamina rates to the animal(s) actually working at that gait, with the applicable load factor affecting cost as in §3; only horse riders use the mounted rider costs in F19B. Use cumulative fractional accounting for continuous movement as F19B, converting the gallop rate to 24 per movement hour solely for accounting. Do not treat a gallop as a sustained travel pace. Broken terrain forbids gallop regardless of §4's difficulty examples; a rideable rough segment is distinguished from broken terrain by declared feasibility. At exhaustion, neither movement nor automatic HP conversion occurs; resume after at least an hour of eligible rest and at least one quarter of maximum stamina recovered (integer threshold rounded up). No independent new animal HP/maintenance system, no real animal-care claims.
 
 ## Owner ruling — horses only
 
@@ -301,7 +303,7 @@ Source: [Rules/World-Systems/F19D-Exploration-and-Extended-Activities.md](https:
 
 # F19D — Exploration and extended activities
 
-Status: scope approved by Jason; working applications proposed for tabletop playtest. R01–R06, F11, F15, F16, F19, F20, F23 and F26 remain authoritative. No new skill, difficulty ladder, dice, point pool or mandatory check frequency.
+Status: existing F19D §§1–8 applications approved as written by Jay under OD-29 (2026-12-18); playtest required. No new check cadence, pool, skill, or encounter-generation system. R01–R06, F11, F15, F16, F19, F20, F23 and F26 remain authoritative. No new skill, difficulty ladder, dice, point pool or mandatory check frequency.
 
 ## 1. Exploration activities (Block 6.1)
 

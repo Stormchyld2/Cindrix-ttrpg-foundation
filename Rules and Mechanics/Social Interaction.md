@@ -43,9 +43,11 @@ Source: [Rules/World-Systems/F16A-Law-and-Legal-Consequences.md](https://github.
 
 # F16A — Law and Legal Consequences
 
-Fictional tabletop reference. Companion to F16 (authority and standing), F18 (obligations and fines), F23 (factions), F15 (evidence) and F11 (clock). **Status: six-step fictional legal procedure and era adaptation owner-approved (Block 4, decision 7); granular numeric subproposals not expressly reviewed remain proposed; playtest required.** F16 covers *authority* (who may do or order what). It has no answer to "what happens when a character breaks a rule or is accused of it". This file gives a generic, fictional procedure. It describes no real law, court or statute and gives no legal guidance.
+Fictional tabletop reference. Companion to F16 (authority and standing), F18 (obligations and fines), F23 (factions), F15 (evidence) and F11 (clock). **Status: six-step fictional legal procedure and era adaptation owner-approved (Block 4, decision 7); OD-29 (2026-12-18) approves the existing §§1–9 severity, legal ladder and clock, defense and adviser reference as working game rules; playtest required.** Prior (P) notes in F16A refer to historical proposed status. No real law or new wanted/notoriety track. F16 covers *authority* (who may do or order what). It has no answer to "what happens when a character breaks a rule or is accused of it". This file gives a generic, fictional procedure. It describes no real law, court or statute and gives no legal guidance.
 
-It adds no die or track. Consequences use F16 standing, F23 clocks and F18 obligations. **Marking.** *(P)* marks a new number or judgment call; section 8 lists them.
+Source: [owner-approved tabletop OD-29](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/2098e1e8971a0068089db2eefc2a8a04bd32610d), adopted in Cindrix Foundations by owner direction 2026-12-18; playtest required.
+
+It adds no die or track. Consequences use F16 standing, F23 clocks and F18 obligations. **OD-29 clarification.** Select and record severity, evidence, authority and each actual event. The legal standing changes in §4 are specific event applications of F16, not automatic additive penalties from unrelated records; do not award a second standing change for the same event. A successful defense, settlement or justified abandonment may stop escalation; no legal clock compels automatic guilt or resets other obligations. The paid settlement +1 maximum applies once to that evidenced event. A qualified adviser contributes +5 only as an eligible R02 helper inside the existing +10 combined cap, never a bonus for mere presence. F16A is a purely fictional framework.
 
 ## 1. Principles
 

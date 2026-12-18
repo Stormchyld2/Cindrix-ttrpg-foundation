@@ -49,6 +49,10 @@ Source: [Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md](
 
 # F28 Complexity and Optional Rules
 
+**OD-29 approval boundary update (2026-12-18).** F19A mounted/animal travel and F19D exploration/extended activity applications, F23A helper procedure and F16A granular fictional law now have owner-approved working calibration subject to their owning clarifications and F36. These apply when relevant, not as mandatory features of unrelated scenarios; optional regional map exploration remains elected. Previous Proposed-status rows and descriptions in the historical draft matrices for these subjects are superseded on classification only; they do not set new complexity assignments or enable unrelated modules. F15A–C bounded abstract approvals follow Investigation's OD-29 declaration; remaining technical and source-only proposals are excluded. No approval of Resolve, lingering injuries, disease catalogue values, human threat groups, optional force clash or NPC numerical presets. All other preset and consent boundaries remain unchanged.
+
+Source: [owner-approved tabletop OD-29](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/2098e1e8971a0068089db2eefc2a8a04bd32610d), adopted in Cindrix Foundations by owner direction 2026-12-18; playtest required.
+
 This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F28, not compared line by line); delegated working foundation. Existing approved decisions preserved.
 
 ## Presets

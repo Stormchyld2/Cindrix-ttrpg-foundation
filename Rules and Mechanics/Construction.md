@@ -39,7 +39,22 @@ Source: [Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-a
 Status: **Proposed (P) for section 6. Scales 8 to 10, supervising leads, mandatory stages from scale 8, the 14 facility mappings, 2.0 hours per square foot and the complexity factors were approved by the author on 2026-12-07 as adjustable defaults; section 6 (crew valuation, era mechanization, infrastructure) is not canonical.** Developed under the author's decision of 2026-12-07 ("approved to develop, not automatically approved as final mechanics"). DESIGN-NOTES 7.4 is not edited. Every typical area and complexity factor is an ASSUMPTION for approval; facilities are illustrative sizes, not canon.
 
 ## 1. Extension of the approved ladder
-The original scale 7 ceiling was 1,200 labor hours, six workers and competency V. The approved adjustable extension (§6) follows.
+**OD-29 — owner-directed source recovery.** The original scales 1–7 are restored exactly from [DESIGN-NOTES §7.4](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md#74-crafting-and-construction-math-approved-2026-11-25--user-decision-provisional-calibration-playtest-required), blob `e6530996cc1ce96d8a65fa3802650baa477e73e5` (approved 2026-11-25; provisional calibration). The later approved scales 8–10, actual era/site-adjusted hours, crew maxima, competency and mandatory major-stage rules remain controlling. Use the first scale whose labor-hour ceiling covers final labor hours; the ceiling is not a requirement to spend that many hours. The superseded source generic crew sizes and older repair/quality wording are not reactivated.
+
+| Scale | Labor-hour ceiling | Max workers | Required competency level |
+|---:|---:|---:|---|
+| 1 | 2 | 1 | None |
+| 2 | 6 | 1 | I |
+| 3 | 16 | 2 | II |
+| 4 | 40 | 2 | III |
+| 5 | 120 | 3 | III |
+| 6 | 400 | 4 | IV |
+| 7 | 1,200 | 6 | V |
+
+The approved adjustable extension follows; its Labor hours column is likewise a ceiling.
+
+Source: [owner-approved tabletop OD-29](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/2098e1e8971a0068089db2eefc2a8a04bd32610d), adopted in Cindrix Foundations by owner direction 2026-12-18; playtest required.
+
 | Scale | Labor hours | Max workers | Competency | Example |
 |---:|---:|---:|---|---|
 | 8 | 3,000 | 8 | V | family house, barn, workshop, office |
