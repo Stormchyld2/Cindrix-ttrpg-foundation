@@ -519,27 +519,30 @@ The trade is the same size in both directions, so no band is worth more. Moving 
 
 ## 3. Death, retirement and the successor
 
+OD-32 approves §§3.2–3.4 as existing working continuity rules; F36 calibration required. No change to age, other identity prompts, creation budgets or mortality defaults. The original pending status remains applicable to other Proposed sections.
+
+
 ### 3.1 Defaults
 F13 governs instability at zero HP; three deterioration boxes by default, with the configured F28B limit applying when a different lethality setting is selected. F13 allows a less lethal variant chosen **before play**; Session Zero already asks the question. The campaign agreement records the choice.
 
 | Variant | What it means |
 |---|---|
 | **Standard** | A character who reaches the configured deterioration limit (three boxes by default) dies. The player creates a successor. |
-| **Gentle** *(optional rule, approved 2026-12-01)* | At the configured deterioration limit the GM may offer **taken out** instead: the character is captured, lost, left for dead or forced to withdraw. They are out of the scene and may return as an NPC contact or in a later scene by agreement. If the table prefers consequence, they return with an agreed lingering injury instead of dying; F13A's detailed optional procedure remains proposed. |
+| **Gentle** *(optional rule, approved 2026-12-01)* | At the configured deterioration limit the GM may offer **taken out** instead: the character is captured, lost, left for dead or forced to withdraw. They are out of the scene and may return as an NPC contact or in a later scene by agreement. If the table prefers consequence, they return with an agreed lingering injury instead of dying; F13A is an approved optional procedure only where explicitly elected (OD-31). |
 | **No death** *(optional rule, approved 2026-12-01)* | Characters cannot die from harm. They are taken out as above. Death only by the player's choice. |
 
-### 3.2 Making the successor *(P)*
+### 3.2 Making the successor (OD-32 approved working procedure; F36 required)
 1. **Create** a new character with the standard creation procedure (F07.1) and the same point budget as the original starting characters. No free competency levels and no CDR carry over; CDR accrues only from completed levels (F10 and CCDD-19).
 2. **Introduce** the successor within **one scene or one session** of the death, when the fiction allows. The GM and player choose the hook; nothing forces a replacement to be a relative or a friend of the fallen character.
-3. **Allow a short training lead-in** so the new character is not behind on day one: the GM may allow up to **14 active days of training before the first session** under the normal F10 hour rules (so a standard 8 qualifying hours per day gives up to 112 hours). That is hours, not free levels; assessment still applies. *(P)*
+3. **Allow a short training lead-in** so the new character is not behind on day one: the GM may allow up to **14 active days of training before the first session** under the normal F10 hour rules (so a standard 8 qualifying hours per day gives up to 112 hours). That is hours, not free levels; assessment still applies. Only documented feasible eligible prior training counts, using F10's qualifying-hour and assessment rules; the allowance is not automatic and never advances the campaign clock twice. *(P)*
 4. **Gear and holdings.** A fallen character's shared equipment stays with the party per F17 custody. Personal gear goes to the successor only if the fiction allows (an heir, a friend, a will).
-5. **Relationships.** Standing and obligations tied to the fallen character move to the successor only if the fiction connects them: if so, each standing entry carries over at **half its absolute value, rounded toward zero**, with the same sign (so +5 becomes +2 and −7 becomes −3). The successor may build the rest from scratch. *(P)*
+5. **Relationships.** Standing and obligations tied to the fallen character move to the successor only if the fiction connects them: if so, only the relevant standing entry may carry over at **half its absolute value, rounded toward zero**, with the same sign (so +5 becomes +2 and −7 becomes −3). The successor may build the rest from scratch. *(P)*
 6. **No inherited stress or injury.** The successor starts at stress 0 unless the table agrees otherwise.
 
-### 3.3 Retirement
+### 3.3 Retirement (OD-32 approved)
 A player may retire a character at any point for any reason. Record the character's competencies and holdings; they become an NPC contact at the player's choice, with the same F16 and F23 records as any other NPC. A retired character may return only by agreement and re-enters at their recorded state. Era transitions (F10 section 1.7) are not retirement.
 
-### 3.4 Scheduling
+### 3.4 Scheduling (OD-32 approved)
 The Session Zero agreement ([worksheet](Game%20Foundations.md#f0202-canon-principles-and-session-zero)) is where the table chooses a death variant, how successors enter and whether the "taken out" option is used. This file supplies the answers; the table makes the choice.
 
 ## 4. Quick reference
