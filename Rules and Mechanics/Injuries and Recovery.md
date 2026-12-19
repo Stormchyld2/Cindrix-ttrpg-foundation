@@ -75,7 +75,7 @@ Source: [Rules/Combat-and-Health/F13A-Lingering-Injuries.md](https://github.com/
 
 # F13A — Lingering Injuries (optional addendum)
 
-Fictional game mechanics only, not medical advice. Addendum to F13. **Status: Proposed, optional, playtest required.** F13 has HP, severity, injury penalties and reassessment, but no list of what a badly hurt character is left with. This file adds one optional list and one recovery procedure that reuse F13's own pieces. It adds no new die beyond a D20 table pick, no pool and no permanent loss by default.
+Fictional game mechanics only, not medical advice. Addendum to F13. **Status: OD-31 owner-approved optional working module (2026-12-18); F36 playtest required. Off in every preset unless expressly elected by table agreement at Session Zero (Custom).** F13 has HP, severity, injury penalties and reassessment, but no list of what a badly hurt character is left with. This file adds one optional list and one recovery procedure that reuse F13's own pieces. It adds no new die beyond a D20 table pick, no pool and no permanent loss by default.
 
 Canon kept: harm and recovery numbers are F12 and F13's; stress is separate (F14) and stays fully recoverable. A table that does not want lingering injuries ignores this file and nothing else changes.
 
@@ -106,17 +106,17 @@ Each entry is a functional effect on specific tasks. It uses the existing **−1
 | 13–14 | **Fine control loss** (tremor, numbness) | DEX tasks needing fine control (Crafting, Firearms, Electronics) | |
 | 15–16 | **Chronic pain** | Any check made after strenuous exertion, until the character has rested an hour | Eases with rest and care |
 | 17–18 | **Scarring or disfigurement** | PRE checks where appearance matters (GM call; rarely) | Often a story choice, not a roll |
-| 19–20 | **Complication** | The GM chooses a setback tied to the event: an infection scare (F20A Disease), a medication dependency, a nerve problem | Resolves as an ordinary condition |
+| 19–20 | **Complication** | The GM chooses a setback tied to the event: an infection scare (F20A Disease), a medication dependency, a nerve problem | Resolves as an ordinary condition; neither illness nor dependence starts automatically, and either separate module requires its own eligibility and agreement |
 
 ## 3. Recovery *(P)*
 
 Lingering injuries are not permanent by default. They are **persistent conditions** in the F13 and F14 sense: they clear through reassessment, not through the passage of time alone.
 
-- **Recovery progress.** A lingering injury needs **3 progress** to resolve.
+- **Recovery progress.** A lingering injury starts with a target of **3 progress** to resolve; record target and accumulated progress separately.
 - **Reassessment interval.** Each **28 days** of eligible rest (F13), the patient may attempt **one** recovery check. Qualified care adds to the check; without it the check is harder.
 - **The check.** If a qualified provider is available with adequate supplies, they make **one Medicine check** at standard difficulty. If not, the patient makes **one CON check** at challenging (−10). A strong or better success gives **2 progress**, a standard success **1**, a failure **0**. A critical failure is a declared setback (the injury needs one more progress), never a new injury.
-- **Partial relief.** At 1 or 2 progress, the effect is **halved** (−5 instead of −10, a reduction of 1 m becomes 0 for walking after the first progress).
-- **At 3 progress** the injury resolves and is removed.
+- **Partial relief.** At any positive progress below the current target, the effect is **halved** (−5 instead of −10, a reduction of 1 m becomes 0 for walking after the first progress).
+- **At or above the current target** the injury resolves and is removed. Critical failure raises the target by one, without erasing prior progress. Only the highest applicable injury penalty applies; halve the listed one-unit movement/stamina reductions to zero upon partial relief.
 - **No double credit.** One reassessment per interval; no repeated rolls for the same interval (F13).
 - **Support and aids.** Equipment, therapy and workarounds (a cane, corrective lenses, a brace) can reduce the effect immediately while the character is using them. They do not count as progress.
 
@@ -209,6 +209,6 @@ A character with recovery index **65**, stable and eligible to rest, gains **2 H
 **GM fields:** Character ____ | HP ____/____ | Injury severity ____ | Stability ____ | Boxes marked ____ / configured limit ____ | Care/resource ____ | Next recovery review ____ | Next injury reassessment ____.
 
 ## Illness and exposure record (F20A Disease)
-Use the existing D-01–D-12 catalogue; do not copy its disease-specific values here. Record exposure, infection check, incubation end, next resistance interval, intervals remaining, recovery progress and target, active effect, care/supplies and reassessment. For open-ended or settlement-scale entries use their specific end conditions rather than inventing an interval count. Apply the highest injury-type penalty once. Eligible rest restores stress normally under F14; illness can prevent eligibility or affect physical recovery. The remaining proposed values in [F20A (Disease)](Disease.md) retain their source status.
+Use the existing D-01–D-12 catalogue; do not copy its disease-specific values here. Record exposure, infection check, incubation end, next resistance interval, intervals remaining, recovery progress and target, active effect, care/supplies and reassessment. For open-ended or settlement-scale entries use their specific end conditions rather than inventing an interval count. Apply the highest injury-type penalty once. Eligible rest restores stress normally under F14; illness can prevent eligibility or affect physical recovery. OD-31 approves the generic case procedure and provisional fictional GM calibration; see [F20A (Disease)](Disease.md).
 
 Character ____ | Illness ID ____ | Exposure/date ____ | Infection result ____ | Incubation ends ____ | Next interval ____ | Progress ____ / ____ | Effect ____ | Care/supplies ____ | End/review ____.

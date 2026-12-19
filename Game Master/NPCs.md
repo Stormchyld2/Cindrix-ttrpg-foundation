@@ -1,6 +1,6 @@
 # NPC archetypes — 12 archetypes at three tiers, 36 baseline profiles
 
-Status: **Approved by Jason 2026-11-25 (format and content direction); numbers are provisional until playtested. No human playtesting has taken place.** Owning book: GM Handbook (adversaries and NPCs), reused by Zero Day, Signal Lost and Dead Zone. Generated from the formulas below; if the formulas change, regenerate.
+Status: **Approved by Jason 2026-11-25 (format and content direction); OD-31 approves the 36 existing numeric profiles as GM working defaults. Calibration remains provisional pending F36; no human playtesting has taken place.** Owning book: GM Handbook (adversaries and NPCs), reused by Zero Day, Signal Lost and Dead Zone. Generated from the formulas below; if the formulas change, regenerate.
 
 ## How NPC profiles work
 NPCs use the same rules as player characters: seven attributes, the Section 3.4 derived statistics, general skills, and Chapter 2 resolution. There is no separate NPC advancement or combat system. NPCs fight, take harm and recover with Section 4 as written.
@@ -269,9 +269,30 @@ Use the **existing** NPC-03 record: STR55 CON55 DEX50 INT40 PER55 WIL50 PRE45; H
 
 # Restricted GM reference — Combat
 
-Source: [Combat.md](../Rules%20and%20Mechanics/Combat.md) (source lines 227–317 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+Source: [Combat.md](../Rules%20and%20Mechanics/Combat.md) (source lines 227–317 at the import baseline). OD-31: this GM-only F12C section is the controlling procedure; the former player file retains a navigation pointer.
 
 **GM ONLY — BEGIN**
+
+# F12C — Minor NPCs, NPC Groups and Group Conflict
+
+Fictional tabletop reference. Companion to F12, F12A, F12B and F23. **Status: Optional, owner-approved Block 4 decisions on Minor NPCs and NPC Groups; playtest required.** Stage 1 owner approval retains the existing optional force-clash numerical values without expansion; balance remains subject to playtesting. Detailed strategic and mass-play systems are reserved for the future supplement after the initial twelve planned books. Historical references to the former terms refer to the same mechanics. F12 deliberately has no numeric multiple-opponent bonus, and this file keeps that. It gives the GM two speed tools for human opposition whose individual records are not needed (**minor NPCs** and **NPC Groups**) and one optional abstraction for larger clashes (**forces**). Combat stays one D100 check, one D20 harm roll and one reaction per round. No new die is added.
+
+**Marking.** *(P)* marks a new number or judgment call; section 6 lists them.
+
+## 1. Minor NPCs *(P)*
+
+A **minor NPC** is an NPC the GM designates as a human NPC whose role in the current encounter warrants simplified resolution: an unnamed guard, a hired opponent or a frightened person caught up in the conflict. A minor NPC is built like any NPC (Novice tier, [NPC archetypes](../Game%20Master/NPCs.md#gm-05--npc-quick-build-and-archetype-reference)). Only two things differ:
+
+- **One-hit rule.** The first time a minor NPC takes harm after armor (1 or more), it is **out of the fight**. It is not necessarily dead: it falls, flees, surrenders, or is incapacitated. Roll no HP. The GM decides which, from the fiction and the harm profile.
+- **No heroics.** Simplified resolution concerns the immediate encounter, not the person's motives or agency: if half or more of their group are down, remaining minor NPCs may flee or surrender (GM's call, not a roll).
+
+Named NPCs, rivals and anyone the story cares about are never minor NPCs. The GM may switch a Minor NPC to a full NPC record whenever their role warrants it.
+
+
+The minor NPC simplification is available in every preset at GM discretion; group and force procedures remain optional. No mass combat system is authorized.
+
+---
+
 
 ## F12C — Optional group procedures
 
@@ -367,7 +388,7 @@ Items 4–6 are retained as approved for provisional tabletop use during publica
 
 ## GM-05A — Generic actor and creature quick builds (OD-30)
 
-**Owner-approved working calibration; F36 required.** Use for new generic NPCs and fictional creatures only. Existing 36 named archetype defaults remain provisional and unchanged; no new creature progression or setting canon. Record seven attributes in order STR CON DEX INT PER WIL PRE, all 15–80. A human generalist uses the 350-point baseline; a creature's totals are not a character-creation budget. A template is a fictional profile, not a real animal statistic.
+**Owner-approved working calibration; F36 required.** Use for new generic NPCs and fictional creatures only. Existing 36 named archetype defaults are owner-approved provisional working defaults and numerically unchanged; no new creature progression or setting canon. Record seven attributes in order STR CON DEX INT PER WIL PRE, all 15–80. A human generalist uses the 350-point baseline; a creature's totals are not a character-creation budget. A template is a fictional profile, not a real animal statistic.
 
 | Template | STR | CON | DEX | INT | PER | WIL | PRE | Lead target | Support target |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|

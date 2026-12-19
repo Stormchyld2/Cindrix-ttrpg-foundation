@@ -691,7 +691,7 @@ A character with recovery index **65**, stable and eligible to rest, gains **2 H
 **GM fields:** Character ____ | HP ____/____ | Injury severity ____ | Stability ____ | Boxes marked ____ / configured limit ____ | Care/resource ____ | Next recovery review ____ | Next injury reassessment ____.
 
 ## Illness and exposure record (F20A Disease)
-Use the existing D-01–D-12 catalogue; do not copy its disease-specific values here. Record exposure, infection check, incubation end, next resistance interval, intervals remaining, recovery progress and target, active effect, care/supplies and reassessment. For open-ended or settlement-scale entries use their specific end conditions rather than inventing an interval count. Apply the highest injury-type penalty once. Eligible rest restores stress normally under F14; illness can prevent eligibility or affect physical recovery. The remaining proposed values in [F20A (Disease)](../Rules%20and%20Mechanics/Disease.md) retain their source status.
+Use the existing D-01–D-12 catalogue; do not copy its disease-specific values here. Record exposure, infection check, incubation end, next resistance interval, intervals remaining, recovery progress and target, active effect, care/supplies and reassessment. For open-ended or settlement-scale entries use their specific end conditions rather than inventing an interval count. Apply the highest injury-type penalty once. Eligible rest restores stress normally under F14; illness can prevent eligibility or affect physical recovery. OD-31 approves fictional GM defaults subject to F36.
 
 Character ____ | Illness ID ____ | Exposure/date ____ | Infection result ____ | Incubation ends ____ | Next interval ____ | Progress ____ / ____ | Effect ____ | Care/supplies ____ | End/review ____.
 
@@ -840,7 +840,7 @@ Source: [Psychology.md](../Rules%20and%20Mechanics/Psychology.md) (source lines 
 
 Clamp current Stress to **0–100**. Do not add a D20 pressure roll.
 
-**Examples by intensity:** F14A (proposed) lists worked examples for 5, 10 and 20 to help choose the tier.
+**Examples by intensity:** F14A (GM guidance) lists worked examples for 5, 10 and 20 to help choose the tier.
 
 ## 3. Apply the current band
 | Band | When Stress is… | Relevant-task penalty |
@@ -1174,7 +1174,7 @@ Carrying reference uses F17A effective capacity C′, including its Athletics ad
 F19A owns gait, animal stamina, load, handling, feed and rest; F19B owns foot speed and exertion. Horses are the only supported mounts (owner-approved); cattle remain draft animals and dogs/goats/sheep retain non-mounted roles. Organize entries by riding, pack, draft and herd travel, with a route record and cross-reference to F17 load and F20 supplies. F19A existing values are approved working calibration under OD-29; no new species or travel calibration.
 
 ### Disease and illness
-Use the existing D-01–D-12 entries in [F20A (Disease)](../Rules%20and%20Mechanics/Disease.md). Catalogue fields: fictional exposure route, potency, contagion difficulty, incubation, interval/count, effect, treatment, prevention and ends/reassessment. Refer to F13 for resistance/harm and recovery, F20 for resources, F24 for settlement events and F14 for stress. No medical guidance or new real-world statistics. The twelve disease profiles are owner-approved; unreviewed granular parameters remain proposed. Under the approved recovery reconciliation, normal F14 stress recovery applies whenever rest qualifies. Sleepless may prevent eligible rest; its proposed halved eight-hour stamina recovery is physical only, not a stress-recovery exception. F36 tests interval pacing, recovery and supply choices. No new diseases, thresholds or effects.
+Use the existing D-01–D-12 entries in [Disease Profiles](Disease%20Profiles.md); player procedure is [F20A (Disease)](../Rules%20and%20Mechanics/Disease.md). Catalogue fields: fictional exposure route, potency, contagion difficulty, incubation, interval/count, effect, treatment, prevention and ends/reassessment. Refer to F13 for resistance/harm and recovery, F20 for resources, F24 for settlement events and F14 for stress. No medical guidance or new real-world statistics. The twelve disease profiles are owner-approved; unreviewed granular parameters remain proposed. Under the approved recovery reconciliation, normal F14 stress recovery applies whenever rest qualifies. Sleepless may prevent eligible rest; its proposed halved eight-hour stamina recovery is physical only, not a stress-recovery exception. F36 tests interval pacing, recovery and supply choices. No new diseases, thresholds or effects.
 
 ## Blocks 5–6 applications
 Use F19D exploration and regional map guidance for unfamiliar terrain, F10A for work and learning during downtime, and F22A for homes, farms and workshops. F19/F20/F21/F22 retain travel, supplies, production and service ownership. Do not duplicate movement rates or introduce a new regional currency.
