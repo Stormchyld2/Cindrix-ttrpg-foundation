@@ -1,5 +1,10 @@
 # Human playtest package
 
+## Foundation application — U01–U15
+
+This existing playtest kit is a Blackbox-derived reference scenario, not a universal mandatory setting. Test shared mechanics using the owning Foundation rules and selected game configuration. Theater of the Mind only. No successful documentation check constitutes human playtesting or numerical balance validation.
+
+
 **Edition note (2026-12-14).** This kit cites GM-15 (a desk reference) in places. GM-15 is not part of this edition and states no rules of its own; use [GM-01 — Difficulty and Checks Quick Reference](../Rules%20and%20Mechanics/Resolution.md#gm-01--difficulty-and-checks-quick-reference) instead.
 
 **Print with the legacy trackers.** Include the [tracker corrections and continuation fields](../Characters/Character%20Sheets.md) with pages 1, 2 and 4. For Standard check half supply and just below half separately. The first counts as supplied and the second incurs one shortage day and the applicable 5 stamina loss. Record any participant who instead follows the older footer. Test whether a second GM can resume the same development project without repeating its award.
