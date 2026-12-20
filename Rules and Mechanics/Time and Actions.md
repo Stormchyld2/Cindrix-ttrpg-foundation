@@ -1,5 +1,13 @@
 # Time and Actions
 
+## U07 — Rebuilt universal procedures
+
+### Universal time and action procedure
+One campaign clock; calendars setting-defined, day86400 seconds, months setting-specific. Session gaps do not advance time automatically. Round six seconds unless shorter interval recorded by GM. Main, movement and reaction each round; main converts to second movement, not reaction. Incidental feasible actions free; no banking. Initiative I=floor((effective DEX+PER)/2), modifier floor((I−50)/10), D20 once; descending, ties higher I then PER then simultaneous. Retain original die on changes. Walking max1 floor(M/5) metres for mobile characters; immobile0. Narrative positions and distances only. Preserve approved assisted movement OD32/F36: >150% load restrictions, >200% immobility, shared load counted once, slowest carrier. Existing attack/grapple/move/dash/stand/defend/observe/stabilize actions retained. F11A aim+10, help+5 max10, hide opposed, cover−10/−20, hunker main, item/interact variable remain proposed where originally proposed. Surprise first round loses actions, not extra round; delay/ready optional advanced, joiners provisional. New spell, channel, command, activation and movement modes require explicit profiles. Concurrent time union, exclusive work cannot overlap, passive processes not active training; interruptions preserve earned progress. Six configurations, Quick Start/Casual details retain proposal status; initiative calibration playtest pending.
+
+Reconstructed from retained owner decisions and existing source rules; preserve original classifications and detailed source procedures. Original transcript parity not certified.
+
+
 ## Owner-approved universal application — U07
 
 One campaign clock, setting calendars, six-second rounds, main/movement/reaction; main converts to movement only, no banking. Initiative floor((DEX+PER)/2), D20+floor((I−50)/10), existing ties. Walking max1 floor(M/5) metres if mobile. Theater of the Mind only, narrative distances, no grids. Species, mounted, vehicle, flight and supernatural actions need explicit profiles. Preserve action library and provisional surprise/ready/delay status. Concurrent elapsed time union, exclusive work cannot overlap, interruptions preserve progress. Six configurations and printable records.
