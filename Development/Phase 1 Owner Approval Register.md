@@ -1,0 +1,338 @@
+# Phase 1 — Owner Approval Register
+
+Recorded 2026-12-20 from Jay's explicit approvals in the Foundation design conversation. Scope: Cindrix TTRPG Foundation only. All U01–U14 packages are owner-approved design direction; implementation and substantive verification remain pending. This register is a consolidated decision record, not a verbatim transcript or replacement rules authority. Existing approved rules, source data, historical records, provisional classifications and playtest requirements must be preserved. New module provisions authorize development, not unreviewed numerical rules.
+
+## Binding cross-package correction
+
+Theater of the Mind is the universal gameplay standard. No hex grids, square grids, grid-based resolution, or tactical map/miniature/token requirements. Geographic maps and location illustrations are informational only. Apply this to U01, U07, U08 and U14; supersedes earlier U14-20 mapping-format proposal. No Codex or model switching without owner instruction. Implement and verify each approved package before proceeding; no changes to Blackbox.
+
+## U01 — Game Identity and Design Principles
+
+Owner approved; implementation pending.
+
+- U01-01: Universal identity.
+- U01-02: tabletop independence.
+- U01-03: D100/D20.
+- U01-04: seven attributes.
+- U01-05: skill-based development.
+- U01-06: class/subclass/specialization/occupation/classless support.
+- U01-07: modular mechanics.
+- U01-08: six complexity configurations.
+- U01-09: genre independence.
+- U01-10: player agency.
+- U01-11: GM authority.
+- U01-12: persistent worlds.
+- U01-13: accessibility.
+- U01-14: homebrew.
+- U01-15: single authority.
+- U01-16: independent games.
+- U01-17: independent worldbuilding.
+- U01-18: configurable realism.
+- U01-19: version stability.
+- U01-20: controlled development.
+
+## U02 — Attributes and Derived Statistics
+
+Owner approved; implementation pending.
+
+- U02-01: Seven attributes.
+- U02-02: three generation methods.
+- U02-03: existing numerical defaults.
+- U02-04: primary creation award generalized.
+- U02-05: derived formulas retained.
+- U02-06: explicit physiological exceptions.
+- U02-07: species life stages.
+- U02-08: Base/Modifier distinction.
+- U02-09: natural ceiling 100.
+- U02-10: Luck separate.
+
+## U03 — Dice, Resolution and Difficulty
+
+Owner approved; implementation pending.
+
+- U03-01: D100/D20.
+- U03-02: success degrees.
+- U03-03: difficulty.
+- U03-04: checks.
+- U03-05: opposed checks and assistance.
+- U03-06: retries and push.
+- U03-07: extended and combined checks.
+- U03-08: chance and circumstances.
+- U03-09: modifiers and complexity penalties.
+- U03-10: shared engine unless approved exception.
+- U03-11: neutral examples.
+- U03-12: Condition Rating retired.
+
+## U04 — Character Creation
+
+Owner approved; implementation pending.
+
+- U04-01: Configurable creation sequence.
+- U04-02: optional species and culture.
+- U04-03: class/occupation/classless/hybrid pathways.
+- U04-04: shared advancement.
+- U04-05: existing attribute defaults.
+- U04-06: background and personal allocations.
+- U04-07: competency budgets configurable.
+- U04-08: optional abilities and qualifications.
+- U04-09: dossier.
+- U04-10: setting-specific resources.
+- U04-11: ownership distinctions.
+- U04-12: validation.
+- U04-13: version and exception records.
+
+## U05 — Skills, Competencies and Occupations
+
+Owner approved; implementation pending.
+
+- U05-01: Retain 30 skills.
+- U05-02: selectable expandable catalogues.
+- U05-03: formulas and attributes.
+- U05-04: competency levels and complexity.
+- U05-05: bonuses costs prerequisites.
+- U05-06: retain 550 competencies.
+- U05-07: applicability classification.
+- U05-08: training and assessment.
+- U05-09: occupation framework.
+- U05-10: retain 352 occupations.
+- U05-11: expandable families.
+- U05-12: classes distinct.
+- U05-13: templates.
+- U05-14: preserve IDs sources statuses.
+- U05-15: open learning equivalency nonstacking.
+- U05-16: distinguish skills competencies class abilities.
+- U05-17: structured class pathways.
+- U05-18: balanced class/occupation coexistence.
+- U05-19: class ability eligibility without general skill locks.
+- U05-20: classless without substitute class.
+
+## U06 — Advancement and Training
+
+Owner approved; implementation pending.
+
+- U06-01: Skill advancement.
+- U06-02: attribute advancement.
+- U06-03: competency training.
+- U06-04: multipliers.
+- U06-05: prerequisites assessment equivalency.
+- U06-06: CDR and capacity.
+- U06-07: no mandatory XP or levels.
+- U06-08: class ability acquisition.
+- U06-09: supernatural and technology training.
+- U06-10: competency unlocks.
+- U06-11: career/class evolution.
+- U06-12: adaptation.
+- U06-13: ledgers and downtime.
+- U06-14: no duplicate credit.
+- U06-15: preserve defaults status history.
+
+## U07 — Time and Action Economy
+
+Owner approved; implementation pending.
+
+- U07-01: One clock.
+- U07-02: setting calendars.
+- U07-03: six-second rounds.
+- U07-04: action budget.
+- U07-05: initiative.
+- U07-06: baseline movement.
+- U07-07: species movement.
+- U07-08: standard action library.
+- U07-09: magic and supernatural actions.
+- U07-10: mounted vehicle technology actions.
+- U07-11: concurrency and interruptions.
+- U07-12: downtime training.
+- U07-13: six configurations.
+- U07-14: printable records.
+- U07-15: preserve numbers and status.
+- U07-16: authorized balanced exceptions.
+
+## U08 — Combat and Defense
+
+Owner approved; implementation pending.
+
+- U08-01: D100 combat.
+- U08-02: opposed defense.
+- U08-03: D20 harm.
+- U08-04: four harm profiles.
+- U08-05: success bonuses.
+- U08-06: armor limits.
+- U08-07: standardized equipment records.
+- U08-08: harm types.
+- U08-09: conditions.
+- U08-10: area effects.
+- U08-11: grappling restraint chase.
+- U08-12: natural attacks.
+- U08-13: magic.
+- U08-14: technology.
+- U08-15: mounted vehicle mass combat.
+- U08-16: nonlethal outcomes.
+- U08-17: preserve records values statuses.
+- U08-18: balance exceptions.
+
+## U09 — Injury, Recovery and Disease
+
+Owner approved; implementation pending.
+
+- U09-01: HP.
+- U09-02: injury severity.
+- U09-03: incapacitation deterioration.
+- U09-04: mortality options.
+- U09-05: natural recovery.
+- U09-06: stamina.
+- U09-07: treatment framework.
+- U09-08: distinct treatment outcomes.
+- U09-09: species exceptions.
+- U09-10: poison toxin exposure.
+- U09-11: twelve disease profiles.
+- U09-12: affliction records.
+- U09-13: supernatural technological afflictions.
+- U09-14: optional lingering injuries.
+- U09-15: prosthetics regeneration.
+- U09-16: optional resurrection restoration.
+- U09-17: GM classifications.
+- U09-18: numerical defaults statuses.
+- U09-19: balance exceptions.
+
+## U10 — Psychology, Stress and Fear
+
+Owner approved; implementation pending.
+
+- U10-01: Independent health stamina stress.
+- U10-02: stress 0–100.
+- U10-03: resilience.
+- U10-04: pressure intensities.
+- U10-05: D100 WIL.
+- U10-06: bands penalties.
+- U10-07: recovery.
+- U10-08: agency consent.
+- U10-09: persistent conditions.
+- U10-10: optional dependence.
+- U10-11: genre pressure.
+- U10-12: supernatural fear.
+- U10-13: distinguish corruption.
+- U10-14: psychic afflictions.
+- U10-15: setting recovery.
+- U10-16: no duplicate penalties.
+- U10-17: no mandatory sanity pool.
+- U10-18: six configurations.
+- U10-19: preserve defaults sources statuses.
+
+## U11 — Investigation and Social Interaction
+
+Owner approved; implementation pending.
+
+- U11-01: Investigation evidence.
+- U11-02: independent clue routes.
+- U11-03: truth evidence interpretation.
+- U11-04: security grades.
+- U11-05: alert states.
+- U11-06: optional operations.
+- U11-07: magical barriers.
+- U11-08: D100 social.
+- U11-09: standing −10 to +10.
+- U11-10: separate reputation trust relationships.
+- U11-11: authority rank.
+- U11-12: distinguish class occupation rank authority.
+- U11-13: legal stages.
+- U11-14: setting laws.
+- U11-15: severity clocks.
+- U11-16: recognition.
+- U11-17: negotiation corruption.
+- U11-18: questioning disguise fictional records.
+- U11-19: magical investigation influence.
+- U11-20: agency consent.
+- U11-21: abstract security GM classifications.
+- U11-22: preserve defaults statuses.
+
+## U12 — Inventory and Equipment
+
+Owner approved; implementation pending.
+
+- U12-01: Inventory accounting.
+- U12-02: definitions versus inventory.
+- U12-03: ownership custody access location.
+- U12-04: categories.
+- U12-05: records.
+- U12-06: STR capacity.
+- U12-07: Athletics bonus.
+- U12-08: encumbrance.
+- U12-09: movement thresholds.
+- U12-10: species exceptions.
+- U12-11: condition maintenance.
+- U12-12: quality.
+- U12-13: distinct quality condition rarity magic.
+- U12-14: availability.
+- U12-15: historical applicability.
+- U12-16: technology region.
+- U12-17: magic equipment.
+- U12-18: advanced technology.
+- U12-19: shared inventory conservation.
+- U12-20: six configurations.
+- U12-21: food energy versus mass.
+- U12-22: preserve catalogue sources statuses.
+- U12-23: balance exceptions.
+
+## U13 — Economics and Trade
+
+Owner approved; implementation pending.
+
+- U13-01: Transactions.
+- U13-02: currencies.
+- U13-03: barter services.
+- U13-04: value price availability stock.
+- U13-05: scarcity configurations.
+- U13-06: market calibration.
+- U13-07: game-specific starting wealth.
+- U13-08: no duplicate wealth.
+- U13-09: employment.
+- U13-10: lifestyles.
+- U13-11: income expense accounting.
+- U13-12: accounting intervals.
+- U13-13: competency labor.
+- U13-14: separate costs.
+- U13-15: banking.
+- U13-16: credit debt finance.
+- U13-17: resale.
+- U13-18: businesses.
+- U13-19: regional trade.
+- U13-20: production settlement integration.
+- U13-21: optional Means 0–6.
+- U13-22: six configurations.
+- U13-23: preserve economic values configurations.
+- U13-24: GM classifications statuses.
+- U13-25: calibrate economies.
+
+## U14 — Travel and Exploration
+
+Owner approved; implementation pending.
+
+- U14-01: Route segments.
+- U14-02: distance speed time.
+- U14-03: encounter versus travel.
+- U14-04: foot calibration.
+- U14-05: terrain weather.
+- U14-06: paces.
+- U14-07: stamina.
+- U14-08: burden.
+- U14-09: fractional accounting.
+- U14-10: animal profiles.
+- U14-11: horses-only setting restriction.
+- U14-12: additional mounts.
+- U14-13: vehicles.
+- U14-14: naval aerial space.
+- U14-15: magical dimensional.
+- U14-16: transport records.
+- U14-17: exploration activities.
+- U14-18: structured locations.
+- U14-19: geography versus knowledge.
+- U14-20: Theater of the Mind only, no hex or square grids or tactical maps required or used for resolution.
+- U14-21: extended exploration.
+- U14-22: survival inventory time integration.
+- U14-23: six configurations.
+- U14-24: preserve values statuses.
+- U14-25: calibrate transport.
+
+## Remaining work
+
+U15–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
