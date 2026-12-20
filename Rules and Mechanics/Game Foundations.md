@@ -1,5 +1,10 @@
 # Game Foundations
 
+## Binding owner documentation and approval governance — 2026-12-20
+
+Complete documentation is mandatory by default. Never summarize, condense, abridge or omit approved material unless Jay explicitly requests it. Preserve every approved procedure, formula, table, definition, example, exception, restriction, prerequisite and design principle, with its original approval classification. Upon approval update both the owner approval register and appropriate authoritative repository documents; commit and verify both before advancing. Preserve existing source material and supersession history; no unauthorized deletion, replacement or interpretation. Identify contradictions and unresolved decisions for owner review. Compare the complete approved discussion against the committed documents before declaring completeness. No approved information may exist exclusively in conversations. A register entry, abbreviated application section, successful commit or passing test alone does not establish substantive completeness. No Codex or model switching without explicit instruction. Theater of the Mind remains mandatory. U16 is blocked until U01–U15 documentation remediation is complete.
+
+
 ## Owner-approved universal application — U01
 
 Standalone genre-independent tabletop foundation; each game inherits a version, selects modules, defines its own world and publishes independently. D100/D20, seven attributes, skill-based advancement, class/occupation/classless pathways, six complexity presets, agency, GM authority, persistent worlds, accessibility, homebrew, single authority and version stability. Theater of the Mind mandatory; no hex/square grids or tactical map resolution. Software never required. Owner approval requires register AND substantive rules documentation, committed and verified before proceeding.
