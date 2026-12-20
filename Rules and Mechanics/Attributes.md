@@ -1,5 +1,12 @@
 # Attributes
 
+## Owner-approved universal application — U02 (2026-12-20)
+
+Retain STR CON DEX INT PER WIL PRE; Base is permanent, Modifier temporary, Effective their sum. Skill base uses floor(Base/2); direct checks and derived statistics use Effective. Reference creation: 345 before one protected primary creation award of 5, final 350; allocation starts 30 each plus 135, reclaim up to 15 per initial score; array 65/60/55/50/45/40/30; random three complementary pairs (2D20+30 and 100 minus result), plus 45. Creation limits 15 plus protected award to 80; natural advancement ceiling 100. Primary award may come from a game-defined pathway rather than occupation; never duplicate it. Health max(1,floor((STR+CON)/10)); stamina floor((CON+WIL)/2); resilience floor((WIL+CON)/2); initiative floor((DEX+PER)/2); movement floor((STR+DEX+CON)/3); recovery floor((2CON+WIL)/3); carry STR×0.5 kg. Species life stages and physiological exceptions require explicit game profiles. Luck is a chance roll, not an attribute.
+
+This section establishes approved universal application; existing detailed procedures, source records, approval classifications and unresolved findings below are retained. Setting-specific examples are reference configurations, not mandatory universal content. Future module provisions are not executable new mechanics. See [Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 ## Reading the sheet — owner ruling, 2026-12-12
 
 In Core, Signal Lost and Dead Zone, record two fields per attribute.
