@@ -1,6 +1,6 @@
 # Phase 1 — Owner Approval Register
 
-Recorded 2026-12-20 from Jay's explicit approvals in the Foundation design conversation. Scope: Cindrix TTRPG Foundation only. All U01–U15 packages are owner-approved design direction; implementation and substantive verification remain pending. This register is a consolidated decision record, not a verbatim transcript or replacement rules authority. Existing approved rules, source data, historical records, provisional classifications and playtest requirements must be preserved. New module provisions authorize development, not unreviewed numerical rules.
+Recorded 2026-12-20 from Jay's explicit approvals in the Foundation design conversation. Scope: Cindrix TTRPG Foundation only. All U01–U15 packages are owner-approved design direction; universal application sections committed in 19 owning rules files; full integration and substantive verification remain pending. This register is a consolidated decision record, not a verbatim transcript or replacement rules authority. Existing approved rules, source data, historical records, provisional classifications and playtest requirements must be preserved. New module provisions authorize development, not unreviewed numerical rules.
 
 ## Binding cross-package correction
 
@@ -8,7 +8,7 @@ Theater of the Mind is the universal gameplay standard. No hex grids, square gri
 
 ## U01 — Game Identity and Design Principles
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U01-01: Universal identity.
 - U01-02: tabletop independence.
@@ -33,7 +33,7 @@ Owner approved; implementation pending.
 
 ## U02 — Attributes and Derived Statistics
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U02-01: Seven attributes.
 - U02-02: three generation methods.
@@ -48,7 +48,7 @@ Owner approved; implementation pending.
 
 ## U03 — Dice, Resolution and Difficulty
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U03-01: D100/D20.
 - U03-02: success degrees.
@@ -65,7 +65,7 @@ Owner approved; implementation pending.
 
 ## U04 — Character Creation
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U04-01: Configurable creation sequence.
 - U04-02: optional species and culture.
@@ -83,7 +83,7 @@ Owner approved; implementation pending.
 
 ## U05 — Skills, Competencies and Occupations
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U05-01: Retain 30 skills.
 - U05-02: selectable expandable catalogues.
@@ -108,7 +108,7 @@ Owner approved; implementation pending.
 
 ## U06 — Advancement and Training
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U06-01: Skill advancement.
 - U06-02: attribute advancement.
@@ -128,7 +128,7 @@ Owner approved; implementation pending.
 
 ## U07 — Time and Action Economy
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U07-01: One clock.
 - U07-02: setting calendars.
@@ -149,7 +149,7 @@ Owner approved; implementation pending.
 
 ## U08 — Combat and Defense
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U08-01: D100 combat.
 - U08-02: opposed defense.
@@ -172,7 +172,7 @@ Owner approved; implementation pending.
 
 ## U09 — Injury, Recovery and Disease
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U09-01: HP.
 - U09-02: injury severity.
@@ -196,7 +196,7 @@ Owner approved; implementation pending.
 
 ## U10 — Psychology, Stress and Fear
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U10-01: Independent health stamina stress.
 - U10-02: stress 0–100.
@@ -220,7 +220,7 @@ Owner approved; implementation pending.
 
 ## U11 — Investigation and Social Interaction
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U11-01: Investigation evidence.
 - U11-02: independent clue routes.
@@ -247,7 +247,7 @@ Owner approved; implementation pending.
 
 ## U12 — Inventory and Equipment
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U12-01: Inventory accounting.
 - U12-02: definitions versus inventory.
@@ -275,7 +275,7 @@ Owner approved; implementation pending.
 
 ## U13 — Economics and Trade
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U13-01: Transactions.
 - U13-02: currencies.
@@ -305,7 +305,7 @@ Owner approved; implementation pending.
 
 ## U14 — Travel and Exploration
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U14-01: Route segments.
 - U14-02: distance speed time.
@@ -335,7 +335,7 @@ Owner approved; implementation pending.
 
 ## U15 — Survival and Environmental Hazards
 
-Owner approved; implementation pending.
+Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
 
 - U15-01: Retain universal resource accounting.
 - U15-02: Retain existing resource classifications.
@@ -369,3 +369,27 @@ Retain human reference one food and one water ration daily; 2,000 kcal food conv
 ## Remaining work
 
 U16–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
+
+## Documentation implementation record
+
+- 67a70400ed54330e3e0c88570ded34b107ada992: Document U15 universal application in Survival.md
+- 3f9b3ffcdf19dcfa19e695fda027f0526f34fff5: Document U14 universal application in Travel and Environment.md
+- fcf0d8489e772749114ca91b29aa3ba95d66fcea: Document U13 universal application in Economics and Trade.md
+- 82e30b69aac26c02f4cdeca995e6670223e8ac5f: Document U12 universal application in Inventory Rules.md
+- 35cde36b860ef4d27ee0c0fddebea7175c7617ad: Document U11 universal application in Social Interaction.md
+- aa52f12503817ecbc259eda000e8142dce6f4b47: Document U11 universal application in Investigation.md
+- 99934fda2fe4170248e5e17fb41d43b5832bac12: Document U10 universal application in Psychology.md
+- 218f6286c3f50534c2af523ca18327df26c1284f: Document U09 universal application in Disease.md
+- d9485d296c173e8d36a0d8b3b9574f1a2f620048: Document U09 universal application in Injuries and Recovery.md
+- 3e06c572e753e5999e44b28a37e11fcf808ffc94: Document U08 universal application in Combat.md
+- 08baeadf041641a23f9947792d771f8dc12c7f95: Document U07 universal application in Time and Actions.md
+- 5bcb2da850fc2aa3df257e7df7827e83e2bd0f0d: Document U06 universal application in Advancement and Training.md
+- 2d1f2f5a74b21240d45dcd275c7b96e173f71db2: Document U05 universal application in Occupations.md
+- ba88bdbb0a6cc07be9aec6feec2888f3bb3d53ba: Document U05 universal application in Competencies.md
+- bda11a1776779375e2c33ef102b0c22025fe2713: Document U05 universal application in Skills.md
+- 78ddb4dd72071bf5fd2ab440887f460fb7820c72: Document U04 universal application
+- 40a984e786840ba4f7d4bda38529762486e38a8c: Document U03 universal application
+- 6aa80bbffa0510fe729d066d4987f30f9b12443b: Document U01 universal application
+- c37d0997f1440186e3cfcbbc6959cf9a4772967d: Document U02 approved universal application in Attributes.md
+
+Mandatory workflow: approval register and substantive owning-document updates are both required before advancing. Existing source text retained by additive edits. Full source parity, detailed integration, GM/reference synchronization and playtest validation are not certified.
