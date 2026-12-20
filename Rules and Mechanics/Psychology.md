@@ -1,5 +1,246 @@
 # Psychology
 
+## U10 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 5267–5716; explicit owner approval at line 5758. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+The Foundation should support psychological pressure, fear, exhaustion and emotional recovery across all genres.
+
+This is particularly important for Blackbox Protocol's survival horror and Avendria's Legacy's dark fantasy setting. Both can use the same psychological mechanics while introducing different sources of pressure and supernatural effects.
+
+### 1. Universal psychological system
+
+Retain the existing three independent character health components.
+
+| Component | Function |
+| --- | --- |
+| Health | Physical injury and survival |
+| Stamina | Physical exertion and fatigue |
+| Stress | Psychological pressure |
+
+Stress remains a rating from 0 to 100, starting at zero unless established character history provides otherwise.
+
+There is no mandatory separate sanity pool.
+
+### 2. Psychological resilience
+
+Retain the existing Resilience calculation.
+
+**Resilience:** `P = floor((WIL + CON) / 2)`.
+
+Resilience determines how much accumulated stress a character can withstand before experiencing functional penalties.
+
+Psychological resilience calculator
+
+Effective Willpower
+
+60
+
+Effective Constitution
+
+50
+
+Current stress
+
+35/100
+
+0
+
+100
+
+Composed
+
+Strained
+
+Pressured
+
+Overwhelmed
+
+Resilience
+
+55
+
+Current state
+
+Strained
+
+Relevant penalty
+
+-5
+
+### 3. Pressure and fear resolution
+
+Retain the existing three pressure intensities.
+
+| Intensity | Stress value | Illustrative event |
+| --- | --- | --- |
+| Low | 5 | Unsettling discovery |
+| Moderate | 10 | Serious personal danger |
+| High | 20 | Overwhelming supernatural encounter |
+
+The GM establishes intensity before the character makes a D100 Willpower check.
+
+| Check outcome | Low | Moderate | High |
+| --- | --- | --- | --- |
+| Critical success | 0 | 0 | 0 |
+| Exceptional success | 0 | 0 | 0 |
+| Strong success | 0 | 0 | 0 |
+| Standard success | 2 | 5 | 10 |
+| Failure | 5 | 10 | 20 |
+| Critical failure | 10 | 15 | 25 |
+
+Only meaningful, distinct pressure events trigger checks. Routine tension and repeated unchanged circumstances do not generate additional stress rolls.
+
+### 4. Universal stress bands
+
+| Psychological state | Relevant-task penalty |
+| --- | --- |
+| Composed | None |
+| Strained | −5 |
+| Pressured | −10 |
+| Overwhelmed | −20 |
+
+Retain the existing rules for applicable penalties, stacking and feasibility.
+
+Players retain control over their characters' emotional responses and decisions. Being overwhelmed does not automatically force a character to flee, attack someone or abandon their companions.
+
+### 5. Stress recovery
+
+Retain the existing recovery mechanics.
+
+| Recovery activity | Stress reduction |
+| --- | --- |
+| One eligible quiet hour | 5 |
+| Adequate eight-hour sleep | 20 |
+| Successful consensual supportive interaction | Additional 5, once daily |
+| Ongoing acute threat | None |
+
+The eight-hour sleep recovery replaces hourly recovery for the same period.
+
+Setting-specific recovery methods could include meditation, spiritual guidance, magical sanctuaries, psychological support or technological assistance.
+
+Their additional mechanical benefits, if any, must be explicitly defined.
+
+### 6. Genre-specific psychological pressures
+
+The Foundation retains the same pressure system while individual games define their own sources of stress.
+
+| Blackbox Protocol | Avendria's Legacy | Science fiction |
+| --- | --- | --- |
+| Social collapse | Ancient horrors | Alien encounters |
+| Isolation | Supernatural dread | Deep-space isolation |
+| Resource insecurity | Cursed locations | Life-support emergencies |
+| Loss of companions | Divine revelations | Loss of identity |
+| Environmental threats | Demonic presence | Unfamiliar dimensions |
+| Moral dilemmas | Forbidden knowledge | Artificial consciousness |
+
+These examples are illustrative and do not establish setting canon.
+
+### 7. Supernatural fear, corruption and madness
+
+For Avendria's Legacy, I recommend distinguishing ordinary psychological stress from genuine supernatural afflictions.
+
+| Mechanic | Governing system |
+| --- | --- |
+| Ordinary fear | Psychology |
+| Intimidation | Social interaction |
+| Supernatural dread | Psychology and magic |
+| Magical terror | Supernatural conditions |
+| Mind control | Magic or psychic abilities |
+| Spiritual corruption | Corruption module |
+| Possession | Supernatural module |
+| Forbidden knowledge | Psychology or a specialized affliction |
+| Psychological trauma | Persistent condition framework |
+
+A character encountering an ancient god might experience ordinary stress, while direct supernatural exposure could create a separate magical affliction.
+
+The two should not automatically duplicate penalties.
+
+This would allow us to establish the darker atmosphere of Avendria without treating supernatural corruption as ordinary mental illness or introducing a second mandatory sanity system.
+
+### 8. Persistent psychological conditions
+
+Retain the existing framework for agreed lasting psychological consequences.
+
+A persistent condition records its cause, specific triggers, functional effects, available support and reassessment requirements.
+
+Existing player-agency and consent requirements remain intact.
+
+Supernatural conditions that genuinely restrict a character's capabilities will be developed separately, with explicit resistance, duration and removal mechanics.
+
+### 9. Dependence and recovery
+
+Retain the existing F14B owner-approved optional module.
+
+Its existing provisions include:
+
+Four dependence intensities, from 0 to 3.
+
+Recovery progress from 0 to 3.
+
+Integration with the existing pressure system.
+
+No independent stacking dependence penalty.
+
+Agreed support and recovery procedures.
+
+Player consent and optional participation.
+
+This module remains disabled in every preset unless explicitly selected at Session Zero, including Simulation.
+
+### 10. Optional psychological complexity
+
+| Configuration | Psychological tracking |
+| --- | --- |
+| Quick Start | Essential stress checks and current state |
+| Casual | Simplified stress tracking |
+| Standard | Stress rating and applicable band |
+| Advanced | Individual events and persistent conditions |
+| Simulation | Longitudinal tracking and support availability |
+| Custom | Selected compatible modules |
+
+Quick Start and Casual descriptions are proposed universal extensions. The existing Standard, Advanced and Simulation procedures remain unchanged.
+
+### 11. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U10-01 | Retain independent health, stamina and stress systems. |
+| U10-02 | Retain the 0–100 stress rating. |
+| U10-03 | Retain existing psychological resilience calculations. |
+| U10-04 | Retain the three pressure intensities. |
+| U10-05 | Retain D100 Willpower pressure resolution. |
+| U10-06 | Retain existing stress bands and penalties. |
+| U10-07 | Retain existing stress recovery mechanics. |
+| U10-08 | Preserve player agency and consent requirements. |
+| U10-09 | Retain persistent psychological conditions. |
+| U10-10 | Retain the optional dependence and recovery module. |
+| U10-11 | Support genre-specific sources of psychological pressure. |
+| U10-12 | Support supernatural fear and magical terror. |
+| U10-13 | Distinguish psychological stress from supernatural corruption. |
+| U10-14 | Support psychic and supernatural affliction modules. |
+| U10-15 | Support setting-specific recovery methods. |
+| U10-16 | Prevent duplicated psychological and supernatural penalties. |
+| U10-17 | Exclude a mandatory separate sanity pool. |
+| U10-18 | Support all six complexity configurations. |
+| U10-19 | Preserve numerical defaults, source records and approval classifications. |
+
+My recommendation is to approve all nineteen decisions.
+
+Source reviewed: Psychology.md.
+
+The existing GM-only pressure examples are referenced but have not been independently reviewed in this package. Their content will be preserved.
+
+Supernatural terror, corruption, possession and psychic afflictions are new modular design provisions. Their detailed mechanics remain pending Phase 2. Existing psychological mechanics still require human playtesting.
+
+### Related authority and source qualifications
+
+GM-only pressure examples remain in [Pressure Examples](../Game%20Master/Pressure%20Examples.md).
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U10 — Rebuilt universal procedures
 
 ### Persistent pressure and optional dependence

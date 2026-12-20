@@ -1,5 +1,325 @@
 # Travel and Environment
 
+## U14 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 7699–8281; explicit owner approval at line 8353. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+**Binding owner amendment (source lines 8353–8368):** Theater of the Mind is mandatory across the Foundation. No hex grids or square grids, grid-based combat or movement, or required miniatures, tokens or battle maps. Resolve positioning, movement and environmental relationships narratively using existing mechanical measurements. Geographic maps and location illustrations are informational, not tactical gameplay surfaces.
+
+The Foundation should support exploration and transportation across different genres, environments and technological periods.
+
+Whether characters are exploring a dungeon in Avendria's Legacy, crossing abandoned territory in Blackbox Protocol or traveling between planets in a future science-fiction game, the underlying principles should remain consistent.
+
+Travel must integrate with the existing time, inventory, survival, stamina and world simulation systems rather than introducing duplicate mechanics.
+
+### 1. Universal travel framework
+
+Retain the existing route-segment model. Every meaningful journey establishes its route, distance, transportation method, terrain, weather, supplies, load and potential hazards.
+
+The fundamental calculation remains:
+
+**Travel time:** `Travel time = Distance / Effective speed`.
+
+Stops, delays and detours are added to actual elapsed time.
+
+Encounter movement and sustained travel speed remain separate mechanics. Routine travel does not require repeated skill checks.
+
+### 2. Terrain and movement
+
+Retain the existing baseline foot travel speed of 4 km/h and the eight-hour reference travel day.
+
+Standard daily travel distance
+
+Eight hours of steady, unburdened movement
+
+| Terrain | Speed factor | Eight-hour distance |
+| --- | --- | --- |
+| Road | ×1 | 32 km |
+| Trail | ×0.75 | 24 km |
+| Rough ground | ×0.5 | 16 km |
+| Difficult terrain | ×0.25 | 8 km |
+| Blocked | ×0 | 0 km |
+
+Weather and darkness can reduce the applicable terrain classification by one row when warranted. They do not introduce another stacking speed multiplier.
+
+Blocked terrain requires an alternative route or a feasible means of overcoming the obstruction.
+
+### 3. Travel pace and exertion
+
+Retain the four existing travel paces.
+
+| Pace | Speed multiplier | Stamina/hour | Restrictions |
+| --- | --- | --- | --- |
+| Easy | ×0.75 | 1 | None |
+| Steady | ×1.00 | 2 | None |
+| Hard | ×1.25 | 5 | Four hours without rest |
+| Forced | ×1.50 | 10 | Two hours per day |
+
+Retain the existing burden adjustments.
+
+| Burden | Speed | Stamina cost |
+| --- | --- | --- |
+| Normal | ×1.00 | ×1 |
+| Burdened | ×0.75 | ×2 |
+| Heavily burdened | ×0.50 | ×3 |
+
+These adjustments apply only when the applicable burden rules are active.
+
+### 4. Travel planning calculator
+
+Universal foot travel planner
+
+Route distance (km)
+
+24
+
+Terrain
+
+0.75
+
+Travel pace
+
+1
+
+Burden
+
+Normal
+
+Burdened
+
+Heavy
+
+Available stamina
+
+50
+
+Conditions double exertion cost
+
+Effective speed
+
+3.00 km/h
+
+Movement time
+
+8h 0m
+
+Total exertion
+
+16 stamina
+
+Distance before exhaustion
+
+75.0 km
+
+Planning estimate before stops, hazards and recovery. Select terrain after accounting for weather-related terrain reductions.
+
+Retain cumulative fractional-hour exertion accounting. Dividing a journey into smaller segments must not artificially increase stamina expenditure through repeated rounding.
+
+### 5. Universal transportation modules
+
+The Foundation should support multiple transportation methods through standardized profiles.
+
+| Transportation module | Applications |
+| --- | --- |
+| Foot travel | Walking, running, hiking |
+| Animal travel | Riding, pack and draft animals |
+| Wheeled transport | Wagons, carriages, bicycles |
+| Motorized transport | Cars, trucks, motorcycles |
+| Water transport | Canoes, sailing ships, motorboats |
+| Aerial transport | Aircraft, airships, flying creatures |
+| Subterranean travel | Tunnels, underground passages |
+| Magical transportation | Portals, teleportation, magical flight |
+| Space transportation | Spacecraft and orbital travel |
+| Dimensional travel | Supernatural realms and planar passages |
+
+Existing calibrated transportation profiles remain intact. New transportation methods require their own approved profiles.
+
+### 6. Mounts and animal transportation
+
+Retain the existing horse travel calibration.
+
+| Gait | Speed relative to foot reference | Animal stamina cost |
+| --- | --- | --- |
+| Walk | ×1.25 | 2/hour |
+| Trot | ×2 | 5/hour |
+| Gallop | ×4 | 4/10 minutes |
+
+Galloping remains a short-duration activity rather than a sustained travel pace.
+
+The existing horses-only riding restriction should become a Blackbox-specific configuration rather than a universal Foundation restriction.
+
+This allows Avendria to introduce additional riding creatures without changing Blackbox's approved animal rules.
+
+Future mount profiles should establish:
+
+Supported gaits and movement modes.
+
+Stamina and recovery.
+
+Carrying and pulling capacity.
+
+Rider eligibility and handling requirements.
+
+Food, water and care requirements.
+
+Terrain limitations.
+
+Mounted combat characteristics.
+
+Flying mounts and supernatural creatures will require separate mechanical calibration.
+
+### 7. Existing vehicle travel profiles
+
+Preserve the existing fictional travel speeds as reusable reference data.
+
+| Transportation | Reference conditions | Speed |
+| --- | --- | --- |
+| Walking | Clear road | 4 km/h |
+| Rowboat | Calm water | 4 km/h |
+| Bicycle | Clear road | 15 km/h |
+| Motorboat | Calm water | 15 km/h |
+| Farm tractor | Road | 20 km/h |
+| Motor vehicle | Ordinary road | 60 km/h |
+| Motor vehicle | Highway | 90 km/h |
+
+Vehicle cargo capacity, passenger capacity, fuel consumption and maintenance remain distinct properties.
+
+Personal encumbrance penalties do not automatically reduce motor vehicle speed when the vehicle remains within its supported cargo capacity.
+
+### 8. Universal exploration activities
+
+Retain the existing exploration activity framework and expand its genre applicability.
+
+| Activity | Governing mechanics |
+| --- | --- |
+| Navigation | Navigation and geography |
+| Scouting | Search and Surveillance |
+| Mapping | Navigation and Research |
+| Searching | Search and Investigation |
+| Gathering resources | Survival, Scavenging or Agriculture |
+| Studying discoveries | Research and relevant competencies |
+| Protecting companions | Leadership and relevant skills |
+| Maintaining equipment | Crafting and Mechanics |
+| Tending animals | Animal Husbandry |
+| Establishing camp | Survival and inventory |
+| Examining magical phenomena | Future magic competencies |
+
+These are activities, not mandatory permanent party roles.
+
+A character can change their activity at meaningful points during a journey. Activities requiring the party to stop must consume actual campaign time.
+
+### 9. Dungeon and location exploration
+
+This is an important expansion for Avendria's Legacy.
+
+The Foundation should support structured exploration of locations such as:
+
+| Location type | Potential applications |
+| --- | --- |
+| Dungeons | Underground complexes and prisons |
+| Ruins | Ancient cities and abandoned structures |
+| Caverns | Natural underground environments |
+| Fortifications | Castles, keeps and strongholds |
+| Settlements | Towns, cities and districts |
+| Facilities | Laboratories and industrial complexes |
+| Derelict vessels | Ships and spacecraft |
+| Supernatural locations | Sacred sites and other realms |
+
+The proposed location framework would include entrances, connected areas, access restrictions, observable features, concealed discoveries, hazards, inhabitants and environmental conditions.
+
+It should use the existing time and action economy rather than introducing a mandatory additional exploration turn system.
+
+Detailed dungeon-generation procedures will be developed separately during Phase 2.
+
+### 10. Geography and character knowledge
+
+Retain the distinction between actual geography and discovered geography.
+
+GM geography
+
+Actual routes, locations and undiscovered features.
+
+Character geography
+
+Discovered locations and established knowledge.
+
+Illustrative map-information separation, not setting canon. *The original illustration is not present in the text extraction.*
+
+Maps may be incomplete, outdated or inaccurate. Successful navigation does not automatically reveal every nearby location.
+
+> **Superseded original proposal (not approved):** The Foundation should accommodate regional maps, world maps, hex maps, dungeon maps, nautical charts and abstract route diagrams without requiring any particular mapping format.
+>
+> **Owner correction at line 8353:** Theater of the Mind only; geographic maps and location illustrations may be informational, but no hex/square grids or grid-based gameplay are permitted.
+
+### 11. Extended exploration and expeditions
+
+Retain existing extended-task resolution for activities that genuinely require multiple intervals.
+
+Examples include archaeological expeditions, surveying unexplored territory, researching ancient civilizations, scientific expeditions, locating missing persons and exploring supernatural phenomena.
+
+These activities use existing progress targets, time accounting, resource consumption, assistance and evidence rules.
+
+No separate exploration experience-point system is required.
+
+### 12. Travel and exploration complexity
+
+| Configuration | Travel procedure |
+| --- | --- |
+| Quick Start | Narrative travel and essential hazards |
+| Casual | Declared journey duration and major events |
+| Standard | Reference travel blocks, supplies and exertion |
+| Advanced | Route segments, terrain, pace and load |
+| Simulation | Detailed schedules, maintenance and logistics |
+| Custom | Selected compatible procedures |
+
+Quick Start and Casual retain feasibility adjudication without mandatory encumbrance calculations.
+
+### 13. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U14-01 | Retain the universal route-segment framework. |
+| U14-02 | Retain distance, speed and elapsed-time calculations. |
+| U14-03 | Separate encounter movement from sustained travel. |
+| U14-04 | Retain existing foot travel calibration. |
+| U14-05 | Retain terrain and weather adjustments. |
+| U14-06 | Retain the four travel paces. |
+| U14-07 | Retain stamina and exertion accounting. |
+| U14-08 | Retain burden adjustments and their activation rules. |
+| U14-09 | Retain cumulative fractional-hour accounting. |
+| U14-10 | Retain existing animal transportation profiles. |
+| U14-11 | Make the horses-only riding restriction setting-specific. |
+| U14-12 | Support additional species and mount profiles. |
+| U14-13 | Retain existing vehicle transportation profiles. |
+| U14-14 | Support naval, aerial and space transportation. |
+| U14-15 | Support magical and dimensional transportation. |
+| U14-16 | Establish standardized transportation records. |
+| U14-17 | Retain existing exploration activities. |
+| U14-18 | Support structured dungeon and location exploration. |
+| U14-19 | Separate actual geography from character knowledge. |
+| U14-20 | Superseded original wording: Support multiple tabletop mapping formats. **Amended at approval:** Theater of the Mind only; non-tactical informational geographic maps and illustrations only. |
+| U14-21 | Retain extended exploration and research procedures. |
+| U14-22 | Integrate travel with survival, inventory and time. |
+| U14-23 | Support all six complexity configurations. |
+| U14-24 | Preserve existing numerical values and approval statuses. |
+| U14-25 | Require explicit calibration of new transportation methods. |
+
+My recommendation is to approve all twenty-five decisions.
+
+Source reviewed: Travel and Environment.md.
+
+The source retrieval was partially truncated during F19D. Its remaining exploration and extended-activity provisions require verification before implementation. The older proposed annotation for F19C must also be reconciled with the later December 15 owner approval.
+
+Additional mounts, magical transportation, dungeon generation and space travel remain development provisions, not completed mechanics.
+
+### Related authority and source qualifications
+
+The original map-information illustration is not present in the text export. U14-20's unapproved pre-amendment wording is retained only for provenance; the owner's binding Theater of the Mind amendment governs.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U14 — Rebuilt universal procedures
 
 ### Strategic travel reference procedures

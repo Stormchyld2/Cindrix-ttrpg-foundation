@@ -1,5 +1,381 @@
 # Skills
 
+## U05 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 2197–2335, 2480–2624, 2652–2880, 2881–2911, 2914–3052, 3055–3141; explicit owner approval at line 3143. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+**Related owning provisions:** [Competencies](Competencies.md) · [Occupations](Occupations.md). The whole package is distributed across these files; consult the linked sections rather than creating another mechanical authority.
+
+This package is particularly important because skills and competencies are the backbone of character development throughout the Cindrix game line.
+
+My recommendation is to retain a common mechanical framework and a reusable library of skills and competencies, rather than requiring every game to use the entire Blackbox catalogue or develop a new catalogue from scratch.
+
+### 1. Existing mechanical inventory
+
+I reopened the three governing files in the Foundation repository.
+
+| Component | Existing quantity |
+| --- | --- |
+| General skills | 30 |
+| Named competencies | 550 |
+| General competencies | 355 |
+| Professional competencies | 195 |
+| Competency proficiency levels | 5 |
+| Competency complexity ratings | 7 |
+| Occupational profiles | 352 |
+| Occupational families | 14 |
+
+There is a substantial amount of reusable content here. We should preserve it rather than start over.
+
+### 2. General skill library
+
+I recommend retaining all thirty existing skills in the Foundation library, organized by functional category.
+
+| Category | Existing skills |
+| --- | --- |
+| Physical | Athletics, Endurance |
+| Combat | Close Combat, Firearms, Archery |
+| Movement | Stealth, Vehicle Operation |
+| Investigation | Search, Surveillance, Forensics, Research, Streetwise |
+| Technical | Electronics, Mechanics, Computing, Science, Communications |
+| Medical | Medicine |
+| Production | Crafting, Construction, Agriculture, Animal Husbandry |
+| Exploration and survival | Survival, Navigation, Scavenging |
+| Administration | Resource Management |
+| Social | Persuasion, Intimidation, Leadership, Deception |
+
+These categories are organizational proposals only. They do not change skill definitions or governing attributes.
+
+Each game selects the applicable skills from the library and develops additional ones as necessary.
+
+For example, Avendria would have little use for Computing or Electronics, but would need additional skills associated with magic and supernatural knowledge. A science fiction game might use all thirty and introduce additional technological skills.
+
+The Foundation should not impose a fixed number of active skills on individual games.
+
+### 3. Universal skill mechanics
+
+| Mechanic | Retained rule |
+| --- | --- |
+| Underlying skill base | Governing Base attribute ÷ 2, rounded down |
+| Starting skill ceiling | 85 |
+| Advancement ceiling | 99 |
+| Temporary attribute modifiers | Do not rewrite learned skill points |
+| Alternative governing attributes | Existing adjustment procedure |
+| Skill accessibility | No inherent class or occupation locks |
+| Resolution | Universal D100 engine |
+| Advancement | Existing training and development rules |
+
+Access to specialized applications may require qualifications, instruction, resources or other prerequisites. A character's class or occupation alone does not establish proficiency.
+
+### 7. Standardized content templates
+
+The Foundation should provide reusable record formats for creating additional content.
+
+| Skill template | Competency template | Occupation template |
+| --- | --- | --- |
+| Unique identifier | Unique identifier | Unique identifier |
+| Name | Name | Name |
+| Governing attribute | Governing skill | Occupational family |
+| Description | Complexity rating | Description |
+| Application scope | Prerequisites | Attribute awards |
+| Excluded applications | Proficiency levels | Skill allocations |
+| Alternative attributes | Training requirements | Competency grants |
+| Example checks | Required resources | Qualifications |
+| Applicable modules | Assessment criteria | Advantages |
+| Approval status | Approval status | Approval status |
+
+These templates will allow us to expand individual games without redesigning their underlying mechanics.
+
+### 8. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U05-01 | Retain the existing thirty skills in the reusable Foundation library. |
+| U05-02 | Allow individual games to select and expand their active skill catalogues. |
+| U05-03 | Retain existing governing attributes and skill formulas. |
+| U05-04 | Retain the five competency levels and seven complexity ratings. |
+| U05-05 | Retain existing competency bonuses, costs and prerequisites. |
+| U05-06 | Preserve all 550 existing competency records. |
+| U05-07 | Introduce competency applicability classifications. |
+| U05-08 | Preserve existing training and assessment records. |
+| U05-09 | Retain the universal occupational framework. |
+| U05-10 | Preserve all 352 occupational profiles as reusable or historical reference content. |
+| U05-11 | Allow individual games to establish additional occupational families. |
+| U05-12 | Keep occupations mechanically distinct from classes. |
+| U05-13 | Establish standardized skill, competency and occupation templates. |
+| U05-14 | Preserve existing identifiers, source references and approval statuses. |
+| U05-15 | Retain open learning, qualification equivalency and non-stacking rules. |
+
+My recommendation is to approve all fifteen decisions. (The five additional decisions U05-16–20 were subsequently included in the final approval.)
+
+The key principle here is that the Foundation should accumulate reusable mechanical content over time. If we develop a competency for Avendria that would also work in another fantasy or historical game, we can propose adding it to the Foundation library rather than developing it again later.
+
+Sources inspected:
+
+Skills.md · Competencies.md · Occupations.md
+
+The proposed categories and applicability classifications are new. Individual classification of all 550 competencies and 352 occupations remains pending, and existing working-draft records will not be promoted to approved status automatically.
+
+### Class-based and classless integration — approved clarification
+
+The distinction, Jay, is that in Avendria's Legacy, a class provides a structured development pathway rather than replacing the skill and competency system.
+
+We can retain the depth of our existing mechanics while giving classes the distinct identities and abilities players expect from a fantasy RPG.
+
+How the mechanical layers work
+
+Universal Foundation
+
+Seven attributes · D100 resolution · Skills · Competencies · Training
+
+Avendria's Legacy
+
+Species · Cultures · Magic · Fantasy skill catalogue
+
+Guardian
+
+Sacred warrior
+
+Wizard
+
+Arcane practitioner
+
+Unbound
+
+Classless character
+
+Individual character development
+
+Training · Competency advancement · Ability acquisition · Personal choices
+
+Example: The Guardian
+
+Using our previously approved Guardian concept, a Guardian would have a defined sacred warrior identity, but their actual capabilities would be developed through the Foundation mechanics.
+
+| Component | Illustrative Guardian implementation |
+| --- | --- |
+| Primary attributes | STR, CON, WIL |
+| General skills | Close Combat, Endurance, Leadership |
+| Additional skills | Divine Magic, proposed |
+| Competencies | Shield combat, heavy armor, defensive formations |
+| Class abilities | Sacred protection, defensive intervention |
+| Class requirements | Sacred oath and associated obligations |
+| Advancement | Training, practice and assessment |
+| Specializations | Different sacred defensive traditions |
+
+The Guardian's sacred abilities would be unlocked through specific prerequisites rather than reaching character level 5 or 10.
+
+For example:
+
+Guardian ability progression
+
+Illustrative only — not proposed as final Avendria canon
+
+| Level | Ability | Illustrative capability |
+| --- | --- | --- |
+| I | Sacred Ward | Fundamental protective ability |
+| II | Divine Shield | Improved personal protection |
+| III | Sacred Intervention | Protect an endangered ally |
+| IV | Consecrated Ground | Protect a designated area |
+| V | Sanctuary | Advanced collective protection |
+
+These would be competency or ability progression requirements, not overall character levels.
+
+What distinguishes classes?
+
+| Feature | Guardian | Wizard | Rogue | Unbound |
+| --- | --- | --- | --- | --- |
+| Shared attributes | Yes | Yes | Yes | Yes |
+| General skills | Yes | Yes | Yes | Yes |
+| Competencies | Yes | Yes | Yes | Yes |
+| Defined class pathway | Yes | Yes | Yes | No |
+| Class-specific abilities | Sacred | Arcane | Specialized | None inherently |
+| Personal skill choices | Yes | Yes | Yes | Yes |
+| Training-based advancement | Yes | Yes | Yes | Yes |
+| Overall character levels | No | No | No | No |
+
+A Wizard could learn swordsmanship. A Guardian could learn agriculture. A Rogue could learn medicine. Their class does not prevent them from developing ordinary skills outside their archetype.
+
+However, specialized class abilities can have their own eligibility requirements.
+
+How occupations fit into this
+
+Classes and occupations can coexist because they represent different things.
+
+| Class | Occupation |
+| --- | --- |
+| Guardian | Blacksmith |
+| Wizard | Scholar |
+| Rogue | Merchant |
+| Soldier | Farmer |
+| Druid | Herbalist |
+| Unbound | Chef |
+
+A Guardian who was a blacksmith before taking their sacred oath should retain that experience. Their class should not erase their personal history.
+
+The important mechanical consideration is that class and occupation grants must draw from defined creation budgets or separately balanced allowances. We cannot simply give characters two complete starting packages without considering the balance implications.
+
+What I would change in U05
+
+I would add five decisions before you approve this package.
+
+| ID | Additional proposed decision |
+| --- | --- |
+| U05-16 | Distinguish general skills, competencies and class-specific abilities as separate mechanical concepts. |
+| U05-17 | Allow classes to establish structured development pathways and ability prerequisites. |
+| U05-18 | Allow classes and occupations to coexist without duplicate or unbalanced grants. |
+| U05-19 | Allow class-specific ability restrictions without imposing universal general skill restrictions. |
+| U05-20 | Support classless characters without requiring a substitute class. |
+
+The detailed class mechanics, ability acquisition costs and balancing rules would be developed during E02.
+
+Ultimately, I want Avendria's Legacy to feel like a proper class-based dark fantasy RPG, not Blackbox Protocol with swords and magic bolted onto it. The underlying engine can be identical without the games feeling identical.
+
+These five additions are proposals requiring your approval. No existing rules or repository files have been changed.
+
+Essentially, yes, Jay. Although we wouldn't necessarily need to rename them every time.
+
+The skill and competency system remains universal. The catalogue of skills and competencies becomes game-specific.
+
+When developing a new game, we can retain, rename, adapt, exclude or introduce skills and competencies depending on the setting.
+
+For example:
+
+| Blackbox Protocol | Avendria's Legacy | Science fiction RPG |
+| --- | --- | --- |
+| Close Combat | Close Combat | Close Combat |
+| Firearms | Not used unless appropriate | Energy Weapons |
+| Archery | Archery | Projectile Weapons |
+| Medicine | Healing | Medicine |
+| Computing | Not used | Computing |
+| Mechanics | Mechanics | Mechanics |
+| Crafting | Crafting | Fabrication |
+| Science | Natural Philosophy | Science |
+| Not applicable | Arcane Magic | Psionics |
+| Not applicable | Divine Magic | Not applicable |
+
+The same applies to competencies.
+
+| General skill | Blackbox competency | Avendria competency |
+| --- | --- | --- |
+| Close Combat | Tactical knife combat | Longsword combat |
+| Crafting | Metal fabrication | Blacksmithing |
+| Medicine / Healing | Emergency trauma care | Herbal remedies |
+| Navigation | GPS navigation | Celestial navigation |
+| Animal Husbandry | Livestock management | Warhorse training |
+
+These are illustrative examples, not final catalogue decisions.
+
+Regardless of the game, we retain:
+
+Seven governing attributes.
+
+The underlying skill calculation.
+
+Five competency proficiency levels.
+
+Seven competency complexity ratings.
+
+Training and advancement mechanics.
+
+Competency bonuses and prerequisites.
+
+D100 resolution.
+
+Classes simply establish which skills, competencies and special abilities are associated with a particular character archetype.
+
+I would also preserve the entire existing skill and competency library in the Foundation. As we develop more Cindrix games, that library grows. Eventually, creating a new game's skill catalogue becomes largely a matter of selecting existing records and developing whatever is unique to that setting.
+
+We should only rename a skill when the terminology genuinely benefits the setting, and adapt its definition and prerequisites when its actual function changes.
+
+Same mechanical engine. Different content libraries. Different worlds.
+
+That's where the Foundation will really start saving us development time.
+
+Exactly, Jay. The skill and competency system would directly feed the advancement system in Avendria's Legacy.
+
+Instead of gaining experience points and advancing through overall character levels, characters develop their skills, competencies, spells and class abilities through training, practical experience and demonstrated proficiency.
+
+The class determines the available specialized development pathways, while the Foundation governs how characters progress through them.
+
+Example — Guardian advancement
+
+Class: Guardian
+
+Sacred warrior development pathway
+
+Martial development
+
+Close Combat
+
+Shield Combat
+
+Heavy Armor
+
+Defensive Formations
+
+Divine development
+
+Divine Magic
+
+Sacred Protection
+
+Divine Warding
+
+Protective Rituals
+
+Foundation advancement system
+
+Training hours · Complexity · Prerequisites · Practice · Assessment
+
+Character progression
+
+Improved proficiency · New abilities · Advanced spells · Specializations
+
+A Guardian might unlock sacred protection abilities as they develop the relevant competencies.
+
+| Competency level | Illustrative capability |
+| --- | --- |
+| I — Fundamentals | Basic protective blessing |
+| II — Basic practical | Personal sacred ward |
+| III — Independent | Protect another character |
+| IV — Advanced | Protect multiple allies |
+| V — Mastery | Powerful collective sanctuary |
+
+Each competency would have its own complexity rating, training requirements and prerequisites, using the existing Foundation advancement mechanics.
+
+A Wizard would develop differently from a Guardian, but both would use the same advancement engine.
+
+What this means for Avendria
+
+No overall character levels.
+
+No arbitrary experience-point thresholds.
+
+Classes retain distinct identities and specialized abilities.
+
+Spells and abilities unlock through relevant development.
+
+Characters can develop ordinary skills outside their class.
+
+Classless characters use the same advancement system.
+
+A Guardian could be a master swordsman but only a novice divine practitioner. Another Guardian could be exceptionally proficient in protective magic but less accomplished in martial combat.
+
+That gives us meaningful variation even between characters of the same class.
+
+The specific abilities above are illustrative, not approved Avendria mechanics. We still need to establish how class abilities and spells interact with competency progression, but we do not need to build a separate advancement engine for Avendria.
+
+That is precisely the kind of development work the Cindrix Foundation should eliminate.
+
+### Related authority and source qualifications
+
+The supporting explanations and example ability names above illustrate the approved Foundation interface; they establish no Avendria-specific spells, class ability balance, or final catalogue contents.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U05 — Rebuilt universal provisions
 
 ### Catalogue selection and adaptation

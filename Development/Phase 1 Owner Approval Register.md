@@ -1,5 +1,26 @@
 # Phase 1 — Owner Approval Register
 
+## Recovery from supplied original discussion — 20 December 2026
+
+The full textual design provisions for the fifteen owner-approved packages have been restored directly in the owning rules. See [Phase 1 Source Recovery](Phase%201%20Source%20Recovery.md) for exact source spans, approvals, owning-document paths and unresolved source limitations. Previous status entries below are retained as historical progress records; do not interpret earlier “pending documentation” as absence of the newly restored material. This recovery is not a certification of final mechanical integration, graphical source completeness, or playtesting. U16 remains unapproved and on hold.
+
+- U01: [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md) (owner approval: source line 1187).
+- U02: [Attributes](../Rules%20and%20Mechanics/Attributes.md) (owner approval: source line 1480).
+- U03: [Resolution](../Rules%20and%20Mechanics/Resolution.md) (owner approval: source line 1782).
+- U04: [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md) (owner approval: source line 2192).
+- U05: [Skills](../Rules%20and%20Mechanics/Skills.md) · [Competencies](../Rules%20and%20Mechanics/Competencies.md) · [Occupations](../Rules%20and%20Mechanics/Occupations.md) (owner approval: source line 3143).
+- U06: [Advancement and Training](../Rules%20and%20Mechanics/Advancement%20and%20Training.md) (owner approval: source line 3631).
+- U07: [Time and Actions](../Rules%20and%20Mechanics/Time%20and%20Actions.md) (owner approval: source line 4155).
+- U08: [Combat](../Rules%20and%20Mechanics/Combat.md) (owner approval: source line 4658).
+- U09: [Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md) · [Disease](../Rules%20and%20Mechanics/Disease.md) (owner approval: source line 5262).
+- U10: [Psychology](../Rules%20and%20Mechanics/Psychology.md) (owner approval: source line 5758).
+- U11: [Investigation](../Rules%20and%20Mechanics/Investigation.md) · [Social Interaction](../Rules%20and%20Mechanics/Social%20Interaction.md) (owner approval: source line 6388).
+- U12: [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md) (owner approval: source line 7057).
+- U13: [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md) (owner approval: source line 7694).
+- U14: [Travel and Environment](../Rules%20and%20Mechanics/Travel%20and%20Environment.md) (owner approval: source line 8353).
+- U15: [Survival](../Rules%20and%20Mechanics/Survival.md) (owner approval: source line 9117).
+
+
 Recorded 2026-12-20 from Jay's explicit approvals in the Foundation design conversation. Scope: Cindrix TTRPG Foundation only. All U01–U15 packages are owner-approved design direction; universal application sections committed in 19 owning rules files; full integration and substantive verification remain pending. This register is a consolidated decision record, not a verbatim transcript or replacement rules authority. Existing approved rules, source data, historical records, provisional classifications and playtest requirements must be preserved. New module provisions authorize development, not unreviewed numerical rules.
 
 ## Binding cross-package correction

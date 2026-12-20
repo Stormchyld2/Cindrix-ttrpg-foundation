@@ -1,5 +1,196 @@
 # Game Foundations
 
+## U01 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 864–1177; explicit owner approval at line 1187. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+**Binding owner amendment (source lines 8353–8368):** Theater of the Mind is mandatory across the Foundation. No hex grids or square grids, grid-based combat or movement, or required miniatures, tokens or battle maps. Resolve positioning, movement and environmental relationships narratively using existing mechanical measurements. Geographic maps and location illustrations are informational, not tactical gameplay surfaces.
+
+*Original proposal status at presentation: Proposed for owner approval. Owner approved the package at source line 1187.*
+
+Scope: Cindrix TTRPG Foundation only
+
+Source: Existing Game Foundations.md
+
+The existing F01 and F02 principles contain a considerable amount of reusable material alongside Blackbox-specific design decisions. We should retain their substance while establishing an independent Cindrix identity.
+
+### 1. Foundational design principles
+
+| ID | Principle | Proposed direction |
+| --- | --- | --- |
+| FP-01 | Universal identity | Genre-independent tabletop RPG development foundation. |
+| FP-02 | Tabletop independence | Every mechanic must be playable using traditional tabletop materials without software. |
+| FP-03 | Unified resolution | D100 primary resolution and D20 supporting mechanics. |
+| FP-04 | Universal attributes | Seven shared core attributes across the Cindrix game line. |
+| FP-05 | Skill-based development | Character capabilities develop through skills, competencies, training and experience. |
+| FP-06 | Character flexibility | Support classes, subclasses, specializations, occupations and classless characters. |
+| FP-07 | Modular mechanics | Individual games select the mechanical systems they require. |
+| FP-08 | Configurable complexity | Retain Quick Start, Casual, Standard, Advanced, Simulation and Custom presets. |
+| FP-09 | Genre independence | Support fantasy, science fiction, historical, modern, horror and other genres. |
+| FP-10 | Player agency | Preserve meaningful player choices and character ownership. |
+| FP-11 | GM authority | Preserve GM adjudication and campaign customization. |
+| FP-12 | Persistent worlds | Support evolving worlds, independent events and meaningful consequences. |
+| FP-13 | Progressive accessibility | Support inexperienced and experienced players using the same underlying engine. |
+| FP-14 | Native homebrew | Support additions, modifications and extensions without changing official source rules. |
+| FP-15 | Mechanical consistency | One authoritative procedure for each mechanic. |
+| FP-16 | Independent games | Every resulting Cindrix game must be independently playable. |
+| FP-17 | Worldbuilding independence | Each game establishes its own history, geography, cosmology and setting canon. |
+| FP-18 | Configurable realism | Individual games determine realism, lethality, tone and power scale. |
+| FP-19 | Version stability | Foundation updates never automatically alter existing games. |
+| FP-20 | Controlled development | Owner approval, documented decisions, source preservation and substantive validation. |
+
+### 2. Foundation boundaries
+
+The distinction between Foundation and individual game content needs to be explicit.
+
+| Foundation provides | Individual game provides |
+| --- | --- |
+| Attribute mechanics | Species-specific attribute modifiers |
+| Skill mechanics | Applicable skill catalogue |
+| Competency mechanics | Specific learnable competencies |
+| Class framework | Named classes and subclasses |
+| Species framework | Playable species |
+| Spellcasting mechanics | Spells and magical traditions |
+| Combat mechanics | Weapons and armor catalogue |
+| Economic mechanics | Currency and prices |
+| Religious development framework | Gods, religions and sacred orders |
+| Creature creation mechanics | Bestiary |
+| World simulation mechanics | Geography and civilizations |
+| Historical development templates | Actual world history |
+| Adventure development framework | Adventures and campaigns |
+
+### 3. Treatment of existing Blackbox material
+
+Nothing should be destroyed during universalization.
+
+| Existing material | Treatment |
+| --- | --- |
+| Approved universal mechanics | Retain in active Foundation |
+| Blackbox-specific mechanical parameters | Preserve as historical source material |
+| Blackbox eras and chronology | Archive outside active Foundation rules |
+| Blackbox publication plans | Archive |
+| Blackbox occupation catalogue | Archive |
+| Blackbox-specific examples | Replace with neutral or cross-genre examples where necessary |
+| Approved development guardrails | Retain |
+| Unresolved mechanical proposals | Preserve their proposed status |
+| Superseded mechanics | Retain in historical archive |
+
+This applies only to the Foundation repository. The Blackbox tabletop repository remains untouched.
+
+### 4. Mechanical inheritance
+
+I propose the following permanent development architecture.
+
+Cindrix TTRPG Foundation
+
+Versioned master template
+
+Blackbox Protocol
+
+Inherited mechanics
+
+Selected modules
+
+Worldbuilding
+
+Unique mechanics
+
+Independent RPG
+
+Avendria's Legacy
+
+Inherited mechanics
+
+Selected modules
+
+Worldbuilding
+
+Unique mechanics
+
+Independent RPG
+
+Future Cindrix Game
+
+Inherited mechanics
+
+Selected modules
+
+Worldbuilding
+
+Unique mechanics
+
+Independent RPG
+
+Individual games can extend or override inherited mechanics when their design requires it. Those changes must be documented within the individual game and do not automatically become Foundation rules.
+
+### 5. Universalization acceptance requirements
+
+Every subsequent universalization package must satisfy these requirements before closure:
+
+Preserve existing mechanical substance.
+
+Preserve approved numerical values unless explicitly authorized to change them.
+
+Remove mandatory setting-specific dependencies.
+
+Identify configurable game-specific parameters.
+
+Preserve original sources and approval status.
+
+Maintain valid internal references.
+
+Identify unresolved contradictions rather than silently resolving them.
+
+Verify substantive completeness against the original material.
+
+Obtain owner approval.
+
+### 6. Proposed Foundation mission statement
+
+The Cindrix TTRPG Foundation is a universal, modular tabletop roleplaying game development framework designed to serve as the shared mechanical foundation for all games published under the Cindrix TTRPG line.
+
+Its purpose is to eliminate redundant foundational mechanical development while preserving the creative and mechanical independence of each individual game.
+
+The Foundation provides established rules, configurable mechanical modules, development standards and reusable templates upon which individual games build their own worlds, histories, species, cultures, character archetypes and genre-specific mechanics.
+
+Each resulting game is an independent tabletop roleplaying game, requiring neither another Cindrix title nor the Foundation itself as a separate player-facing product.
+
+The Foundation shall remain setting-independent, tabletop-first, modular, extensible, version-controlled and subject to owner-approved development.
+
+### Related authority and source qualifications
+
+### Confirmed workflow and source limitations
+
+Jay's preceding directions (lines 339 and 463): lets universalize those blackbox specific mechanics first, then we can work our way down the list. the foundation should be just that a foundation that all games use in the cindrix games line, then we build genre specific rules on top and its own worldbuilding. This is more of a shortcut to the boring foundational mechanics work
+
+so i am thinking this would be my workflow. Duplicate the template repo for the base foundation mechanics, then worldbuild on top of that to include history, species, classes or classless whichever, etc and then from that derive the final rules and mechanics needed for that particular ttrpg
+
+The important principles
+
+Each game inherits a known, approved version of the Foundation.
+
+Each game selects only the mechanical modules relevant to its setting.
+
+Unused modules remain inactive rather than becoming unnecessary player-facing rules.
+
+Game-specific mechanics are developed within that game's repository.
+
+Improvements with universal applications can be proposed for incorporation into the Foundation.
+
+Updating the Foundation never automatically changes an existing game's approved rules.
+
+Every resulting game is independently playable without requiring another rulebook.
+
+This also reinforces what we're doing with Avendria: the worldbuilding should inform the game-specific mechanics, rather than the mechanics restricting the worldbuilding.
+
+This is a design proposal, not an implemented conversion. The FP identifiers are newly proposed, and the detailed source-preservation mapping will still need verification during implementation.
+
+The [development roadmap](../Development/Foundation%20Development%20Roadmap.md) preserves the planned phases and future modules; it does not approve their detailed mechanics.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U01 — Rebuilt universal provisions
 
 ### Foundation identity and boundaries

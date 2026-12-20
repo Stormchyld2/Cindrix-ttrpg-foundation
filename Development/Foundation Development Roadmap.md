@@ -1,0 +1,859 @@
+# Foundation Development Roadmap — recovered planning material
+
+Source: Jay-supplied discussion text, 20 December 2026, lines 1–857. This planning record is not an approval of new rules or a completed audit. The later owner-confirmed internal template workflow supersedes the initial idea of a separately published universal game. U01–U15 are approved; U16–U21 and E01–E18 remain pending. The Foundation is standalone in completeness, not a mandatory separate player-facing rulebook.
+
+## Initial breadth and candidate expansion scope
+
+1. Existing mechanical foundations
+
+These systems already have substantial material. Our primary task is to make them genre-independent and verify their completeness, not rebuild them.
+
+System
+
+Current status
+
+Seven attributes and derived statistics
+
+Established
+
+D100 resolution
+
+Established
+
+Skills and competencies
+
+Needs generalization
+
+Training and advancement
+
+Established
+
+Character creation
+
+Needs expansion
+
+Occupations and backgrounds
+
+Needs generalization
+
+Combat and action economy
+
+Needs expansion
+
+Injury, healing and mortality
+
+Established
+
+Psychology, fear and stress
+
+Established
+
+Disease and illness
+
+Established
+
+Social interaction and reputation
+
+Established
+
+Investigation and evidence
+
+Established
+
+Travel and exploration
+
+Needs expansion
+
+Survival and environmental hazards
+
+Established
+
+Crafting and manufacturing
+
+Needs reconciliation
+
+Economics and trade
+
+Needs generalization
+
+Construction and agriculture
+
+Established
+
+Property and settlements
+
+Established
+
+Factions, followers and hirelings
+
+Established
+
+World simulation
+
+Established
+
+Campaign management
+
+Established
+
+NPC and encounter generation
+
+Working rules exist
+
+Optional rules and complexity presets
+
+Established
+
+Established does not mean fully playtested or publication-ready.
+
+2. Character system expansion
+
+The Foundation must accommodate multiple styles of character development.
+
+Species, ancestry and physiology
+
+Cultures and backgrounds
+
+Classes, subclasses and specializations
+
+Classless character development
+
+Occupations and professions
+
+Talents, traits and abilities
+
+Advantages and disadvantages
+
+Character size and physical capabilities
+
+Languages and communication
+
+Character aging and succession
+
+Companions, familiars and mounts
+
+Classes should remain an optional layer over our existing skill-based system.
+
+3. Supernatural and magical systems
+
+This is probably our largest new mechanical development area.
+
+Module
+
+Scope
+
+Magic and spellcasting
+
+Casting, resources, effects, resistance and advancement
+
+Ritual magic
+
+Preparation, participants, components and extended casting
+
+Enchantment
+
+Magical objects, weapons and equipment
+
+Alchemy
+
+Potions, elixirs, reagents and magical substances
+
+Divine powers
+
+Miracles, blessings, sacred abilities and divine influence
+
+Psychic abilities
+
+Mental powers, telepathy and telekinesis
+
+Summoning
+
+Creatures, spirits, entities and control
+
+Transformation
+
+Shapeshifting and altered forms
+
+Curses and corruption
+
+Persistent supernatural consequences
+
+Necromancy
+
+Death-related magic and supernatural reanimation
+
+Supernatural travel
+
+Portals, dimensional travel and magical transportation
+
+Innate powers
+
+Species abilities, mutations and supernatural gifts
+
+These would establish mechanical rules, without defining which gods, spell names or forms of magic exist in a particular setting.
+
+4. Expanded combat systems
+
+Medieval and primitive combat
+
+Modern and futuristic combat
+
+Mounted combat
+
+Aerial combat
+
+Naval combat
+
+Vehicle combat
+
+Siege warfare
+
+Mass combat and armies
+
+Morale, surrender and retreat
+
+Supernatural combat
+
+Large creatures and exceptional size differences
+
+Environmental combat
+
+5. Creatures and adversaries
+
+We already have generic NPC and creature quick-build procedures, but they need expanding into a comprehensive system.
+
+Universal creature stat block
+
+Creature creation and balancing
+
+Natural weapons and armor
+
+Resistances, immunities and vulnerabilities
+
+Special abilities
+
+Creature intelligence and behavior
+
+Swarms and groups
+
+Elite enemies and bosses
+
+Encounter difficulty and threat assessment
+
+Animal training and domestication
+
+Individual games would provide their own bestiaries using these rules.
+
+6. Technology and equipment
+
+Technology levels
+
+Universal equipment creation standards
+
+Weapon and armor classification
+
+Materials and durability
+
+Equipment modification
+
+Magical equipment
+
+Cybernetics and augmentation
+
+Advanced technology
+
+Vehicles and transportation
+
+Resource and energy systems
+
+7. Game Master toolkit
+
+A complete standalone system also needs everything a GM requires to run a game.
+
+Adventure and campaign creation
+
+Encounter generation
+
+Dungeon and expedition design
+
+Traps, puzzles and hazards
+
+Treasure and reward generation
+
+Random event tables
+
+NPC and faction generation
+
+Settlement and world generation
+
+Downtime activities
+
+Campaign progression
+
+Optional horror and corruption systems
+
+Session Zero
+
+Homebrew creation and balancing
+
+Printable character sheets and GM worksheets
+
+Worked gameplay examples
+
+8. Final organization and validation
+
+Once everything is developed:
+
+Preserve all original migrated material and its approval status.
+
+Establish genre-independent mechanical authorities.
+
+Separate mandatory core rules from optional modules.
+
+Resolve outstanding proposals and contradictions.
+
+Perform a substantive completeness audit.
+
+Validate cross-module compatibility.
+
+Conduct mechanical and human playtesting.
+
+Produce a standalone System Reference Document.
+
+Freeze Cindrix TTRPG Foundation v1.0.
+
+Enable it as a GitHub template.
+
+## Owner-confirmed workflow and universalization scope
+
+lets universalize those blackbox specific mechanics first, then we can work our way down the list. the foundation should be just that a foundation that all games use in the cindrix games line, then we build genre specific rules on top and its own worldbuilding. This is more of a shortcut to the boring foundational mechanics work
+
+Exactly, Jay. The purpose is to avoid spending months reinventing the same mechanics every time we develop a new game.
+
+Build the engine once. Build the games on top of it.
+
+The three mechanical layers
+
+Layer
+
+Purpose
+
+Universal core
+
+Attributes, dice, resolution, skills, training, time, actions and other shared mechanics.
+
+Optional universal modules
+
+Magic, psychology, crafting, survival, mass combat, economics and other selectable systems.
+
+Individual game rules
+
+Setting-specific classes, species, equipment, spells, occupations, creatures and worldbuilding.
+
+For example, Avendria and Blackbox should use the same underlying crafting procedure. One character might forge a sword while another repairs an engine. The mechanics remain consistent; the recipes, materials and competencies differ.
+
+Universalization work packages
+
+I recommend proceeding in this order:
+
+Game foundations and design principles
+
+Attributes and derived statistics
+
+Resolution, dice and difficulty
+
+Character creation
+
+Skills, competencies and occupations
+
+Advancement and training
+
+Time, actions and combat
+
+Injuries, disease and psychology
+
+Exploration, investigation and social interaction
+
+Inventory, economics and trade
+
+Crafting, construction and agriculture
+
+Settlements, factions and world simulation
+
+Game Master systems
+
+Optional rules and configuration
+
+We'll finish universalizing these existing systems before developing new ones.
+
+Package 1 — Game foundations
+
+I've reviewed the existing Game Foundations.md. It still defines the system as a modern investigation and survival RPG and includes Blackbox's historical eras, collapse scenarios and publication plans.
+
+Here is what I propose changing:
+
+Existing Blackbox principle
+
+Universal Foundation equivalent
+
+Modern investigation and survival RPG
+
+Genre-independent tabletop RPG
+
+Three predefined eras
+
+Settings and eras defined by individual games
+
+Classless occupations
+
+Skill-based foundation supporting optional classes and occupations
+
+Grounded realism
+
+Configurable realism, from grounded to heroic fantasy
+
+Blackbox-specific complexity presets
+
+Configurable game and campaign presets
+
+Blackbox campaign history
+
+Independent setting and campaign canon
+
+Zero Day instructional adventure
+
+Game-specific introductory adventure
+
+Blackbox publication structure
+
+Independent publication structure for each game
+
+The following remain unchanged:
+
+Paper tabletop independence.
+
+Seven core attributes.
+
+D100 primary resolution.
+
+Skill-based character development.
+
+Training-based advancement.
+
+Modular complexity.
+
+Player agency.
+
+Persistent world consequences.
+
+Backward compatibility.
+
+Owner-controlled mechanical approval.
+
+We will also preserve the original source material, approved numerical values and decision history. No mechanical deletion or silent redesign.
+
+so i am thinking this would be my workflow. Duplicate the template repo for the base foundation mechanics, then worldbuild on top of that to include history, species, classes or classless whichever, etc and then from that derive the final rules and mechanics needed for that particular ttrpg
+
+That's exactly how I would structure it, Jay. It makes the Cindrix Foundation an internal game-development system rather than another game we have to publish.
+
+Cindrix TTRPG Foundation
+
+Approved universal mechanics and development standards
+
+Create new game repository from template
+
+Establish game identity and worldbuilding
+
+History, geography, cultures, species, religions, factions and technology
+
+Adapt mechanics to the world
+
+Select applicable modules, develop character options and establish game-specific rules
+
+Validate, balance and playtest
+
+Independent tabletop RPG
+
+Rulebooks, character sheets, adventures and supplements
+
+The important principles
+
+Each game inherits a known, approved version of the Foundation.
+
+Each game selects only the mechanical modules relevant to its setting.
+
+Unused modules remain inactive rather than becoming unnecessary player-facing rules.
+
+Game-specific mechanics are developed within that game's repository.
+
+Improvements with universal applications can be proposed for incorporation into the Foundation.
+
+Updating the Foundation never automatically changes an existing game's approved rules.
+
+Every resulting game is independently playable without requiring another rulebook.
+
+This also reinforces what we're doing with Avendria: the worldbuilding should inform the game-specific mechanics, rather than the mechanics restricting the worldbuilding.
+
+## Six-phase development plan (planning only)
+
+Based on your intended workflow, I would narrow the scope of the Cindrix TTRPG Foundation. We are building a reusable game-development template, not a universal game that we intend to publish independently. That distinction eliminates a considerable amount of unnecessary work.
+
+Phase 1 — Universalize the existing mechanics
+
+Our first priority is converting the material inherited from Blackbox into genuinely setting-independent mechanics.
+
+Package
+
+Systems
+
+U01
+
+Game identity and design principles
+
+U02
+
+Attributes and derived statistics
+
+U03
+
+Dice, resolution and difficulty
+
+U04
+
+Character creation
+
+U05
+
+Skills, competencies and occupations
+
+U06
+
+Advancement and training
+
+U07
+
+Time and action economy
+
+U08
+
+Combat and defense
+
+U09
+
+Injury, recovery and disease
+
+U10
+
+Psychology, stress and fear
+
+U11
+
+Investigation and social interaction
+
+U12
+
+Inventory and equipment
+
+U13
+
+Economics and trade
+
+U14
+
+Travel and exploration
+
+U15
+
+Survival and environmental hazards
+
+U16
+
+Crafting and manufacturing
+
+U17
+
+Construction, agriculture and property
+
+U18
+
+Settlements, factions and followers
+
+U19
+
+World simulation
+
+U20
+
+GM rules and campaign management
+
+U21
+
+Optional rules and complexity presets
+
+For each package, we preserve the existing mechanical substance, remove Blackbox dependencies from the active universal rules, and retain the original material in the historical archive.
+
+We are converting, not rebuilding.
+
+Phase 2 — Complete the missing universal mechanics
+
+Once the existing mechanics are universalized, we develop the additional systems necessary to support a broad range of genres.
+
+Package
+
+Systems to develop or expand
+
+E01
+
+Species, ancestry and physiology
+
+E02
+
+Classes, subclasses and specializations
+
+E03
+
+Talents, traits, advantages and disadvantages
+
+E04
+
+Magic and spellcasting
+
+E05
+
+Rituals and enchantment
+
+E06
+
+Divine and supernatural abilities
+
+E07
+
+Psychic abilities
+
+E08
+
+Summoning and transformation
+
+E09
+
+Alchemy, curses and corruption
+
+E10
+
+Creature and adversary creation
+
+E11
+
+Mounts, familiars and companions
+
+E12
+
+Mounted, aerial, naval and vehicle combat
+
+E13
+
+Mass combat and siege warfare
+
+E14
+
+Technology levels and advanced technology
+
+E15
+
+Cybernetics and augmentation
+
+E16
+
+Equipment creation and balancing
+
+E17
+
+Encounter generation and threat assessment
+
+E18
+
+Adventure, dungeon and campaign design
+
+These are generic mechanical systems, not setting content.
+
+For instance, the Foundation establishes how a spell is learned, cast, resisted and resolved. Avendria establishes what spells exist, where magic comes from and who can wield it.
+
+Phase 3 — Establish the template repository
+
+I recommend retaining the organizational work we've already completed rather than unnecessarily restructuring everything. The following represents the intended functional structure, subject to reconciliation with the existing repository.
+
+Cindrix TTRPG Foundation
+
+Core Mechanics
+
+Mandatory shared game engine
+
+Character Development
+
+Creation, skills, advancement and optional archetypes
+
+Mechanical Modules
+
+Magic, survival, technology, crafting and other systems
+
+Game Master
+
+Adjudication, encounters and campaign tools
+
+Worldbuilding
+
+Empty organizational structure and development templates
+
+History and Chronology
+
+Empty historical development templates
+
+Game-Specific Mechanics
+
+Reserved for individual game development
+
+Adventures
+
+Adventure development templates
+
+Publications
+
+Rulebook and manuscript structures
+
+Resources
+
+Character sheets, worksheets and reference templates
+
+Development
+
+Roadmaps, decisions, governance and validation
+
+Archive
+
+Historical sources and superseded material
+
+The template should contain no mandatory fictional history, named species, kingdoms, gods, corporations, equipment catalogues or other setting-specific content.
+
+Phase 4 — Create standardized development templates
+
+This is another opportunity to save considerable time on future games.
+
+We should establish reusable templates for:
+
+Worldbuilding
+
+Mechanical development
+
+Species
+
+Species mechanical profiles
+
+Cultures
+
+Classes and subclasses
+
+Religions
+
+Skills and competencies
+
+Kingdoms and nations
+
+Spells and abilities
+
+Factions
+
+Weapons and armor
+
+Settlements
+
+Equipment and items
+
+Historical events
+
+Creatures and adversaries
+
+Geography
+
+Crafting recipes
+
+Cosmology
+
+Environmental hazards
+
+Locations
+
+Encounters
+
+Significant characters
+
+NPC statistics
+
+Each template establishes what information needs to be developed without dictating the creative content.
+
+Phase 5 — Validation and release
+
+Before declaring the Foundation ready for use, we need to verify:
+
+No active dependencies on Blackbox-specific content.
+
+No missing foundational mechanics.
+
+No contradictory or duplicated mechanical authorities.
+
+No broken internal references.
+
+Compatibility between mandatory and optional modules.
+
+Preservation of existing approved decisions.
+
+Clear separation of approved and proposed mechanics.
+
+Mechanical validation and appropriate playtesting.
+
+Version control and inheritance procedures.
+
+Then we establish Cindrix TTRPG Foundation v1.0 as the approved GitHub template.
+
+Phase 6 — Your future game-development workflow
+
+1
+
+Create repository from Cindrix Foundation template
+
+2
+
+Define game identity and design principles
+
+3
+
+Develop cosmology, geography and history
+
+4
+
+Develop species, cultures, religions and civilizations
+
+5
+
+Develop character classes or classless options
+
+6
+
+Select applicable foundational modules
+
+7
+
+Develop game-specific rules and mechanical content
+
+8
+
+Perform completeness and compatibility audits
+
+9
+
+Playtest and refine
+
+10
+
+Produce and publish the tabletop RPG
+
+The source's earlier progress snapshots are historical and do not constitute current completion claims. See [Phase 1 Source Recovery](Phase%201%20Source%20Recovery.md).

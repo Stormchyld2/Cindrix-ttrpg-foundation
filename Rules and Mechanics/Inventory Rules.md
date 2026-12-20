@@ -1,5 +1,325 @@
 # Inventory Rules
 
+## U12 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 6393–7009; explicit owner approval at line 7057. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+The objective is to establish a universal inventory and equipment framework that accommodates everything from medieval weapons and alchemical ingredients to modern machinery, advanced technology and magical artifacts.
+
+The Foundation governs how equipment functions mechanically. Individual games determine which equipment exists, its availability, value and setting-specific properties.
+
+### 1. Universal inventory structure
+
+Retain the distinction between equipment definitions, actual possessions and marketplace stock.
+
+Foundation equipment framework
+
+Common statistics, properties and inventory rules
+
+Blackbox catalogue
+
+Avendria catalogue
+
+Future game catalogue
+
+Character inventory
+
+Party inventory
+
+Merchant stock
+
+Settlement storage
+
+Equipment definitions describe items. Inventory records establish actual ownership, quantity, condition and location.
+
+Each item or stock lot has one authoritative inventory record. Transfers cannot duplicate goods, and ownership does not automatically imply possession, permission or usability.
+
+### 2. Universal equipment categories
+
+I recommend establishing an expandable equipment classification library.
+
+| Category | Example contents |
+| --- | --- |
+| Weapons | Melee, ranged, supernatural |
+| Armor | Clothing, protective armor, shields |
+| Clothing | Everyday, ceremonial, environmental |
+| Tools | Professional, agricultural, crafting |
+| Medical | Medicine, surgical tools, remedies |
+| Consumables | Food, water, fuel, ammunition |
+| Materials | Timber, metals, textiles, minerals |
+| Containers | Bags, chests, barrels, storage vessels |
+| Exploration | Navigation, lighting, climbing |
+| Communications | Messengers' equipment, radios, transmitters |
+| Scientific | Research and analytical equipment |
+| Magical | Artifacts, enchanted objects, spell components |
+| Alchemical | Reagents, potions, preparations |
+| Technological | Electronics, computers, advanced devices |
+| Transportation | Vehicles, mounts, associated equipment |
+| Construction | Building supplies and machinery |
+| Personal | Books, instruments, jewelry, possessions |
+| Commercial | Trade goods and commodities |
+| Property | Buildings, land and facilities |
+| Specialized | Setting-specific equipment |
+
+Individual games select the categories they need and may introduce additional categories.
+
+### 3. Standardized equipment records
+
+Every equipment definition should support the following fields where applicable.
+
+| Field | Purpose |
+| --- | --- |
+| Unique ID | Stable catalogue reference |
+| Name | Setting-specific identity |
+| Category and subcategory | Classification |
+| Description | Function and appearance |
+| Mass and bulk | Carrying requirements |
+| Quantity and unit | Inventory accounting |
+| Condition | Current usability |
+| Durability | Applicable wear rules |
+| Governing skill | Equipment operation |
+| Competencies | Specialized use |
+| Requirements | Physical, professional or supernatural |
+| Compatibility | Associated equipment and components |
+| Mechanical properties | Applicable effects |
+| Resource consumption | Charges, fuel or other consumables |
+| Maintenance | Repair and servicing requirements |
+| Reference value | Economic valuation |
+| Availability | Acquisition classification |
+| Historical eligibility | When the item exists |
+| Provenance | Origin and manufacturing information |
+| Rule references | Authoritative mechanical sources |
+
+Not every item needs every field. A cooking pot does not need spellcasting prerequisites, and a magical scroll does not necessarily need a maintenance schedule.
+
+### 4. Universal carrying capacity
+
+Retain the existing Strength-based carrying capacity and Athletics adjustment.
+
+**Carrying capacity:** `C = STR_effective × 0.5 kg`; `C′ = C × (1 + A)`.
+
+| Underlying Athletics rating | Capacity bonus |
+| --- | --- |
+| 0–39 | 0% |
+| 40–54 | +5% |
+| 55–69 | +10% |
+| 70–84 | +15% |
+| 85–99 | +20% |
+
+The Athletics bonus remains capped at 20%. Competencies do not provide an additional stacking bonus.
+
+Individual species may establish explicitly defined physiological carrying adjustments.
+
+### 5. Encumbrance
+
+Retain the existing four encumbrance bands for Advanced and Simulation.
+
+| Load relative to capacity | Encumbrance | Skill penalties |
+| --- | --- | --- |
+| 0–50% | Unencumbered | None |
+| Over 50–75% | Encumbered | Stealth −10 |
+| Over 75–100% | Heavily encumbered | Stealth and Athletics −10 |
+| Over 100% | Overloaded | Stealth and Athletics −20; Close Combat and Firearms −10 |
+
+The Firearms penalty remains preserved in its applicable module. Additional weapon skills will require explicitly defined encumbrance effects rather than automatic reassignment.
+
+Carrying capacity and encumbrance calculator
+
+Effective Strength
+
+50
+
+Underlying Athletics
+
+60
+
+Current carried load
+
+40 lb
+
+Total carrying capacity
+
+60 lb 10 oz
+
+Athletics bonus
+
++10%
+
+Encumbered
+
+66.0%
+
+0%
+
+50%
+
+100%
+
+150%
+
+200%
+
+Movement consequences
+
+Normal movement.
+
+Existing movement thresholds, travel factors and rounding procedures remain unchanged.
+
+### 6. Equipment condition and maintenance
+
+Retain the existing three general equipment condition states.
+
+| Condition | Meaning |
+| --- | --- |
+| Usable | Performs its intended function |
+| Degraded | Operates with defined limitations |
+| Unusable | Cannot perform its intended function until restored |
+
+Equipment-specific wear and damage rules remain authoritative.
+
+There is no mandatory universal degradation rate. Equipment condition changes through established use, damage, environmental exposure or other defined events.
+
+Maintenance and repair require appropriate time, skills, materials and facilities.
+
+### 7. Equipment quality
+
+Retain the existing crafting quality classifications and extend their applicability where appropriate.
+
+| Quality | Classification |
+| --- | --- |
+| Standard | Ordinary manufactured or crafted quality |
+| Superior | Improved workmanship |
+| Excellent | Exceptional workmanship |
+
+Quality, condition, rarity and magical power should remain separate properties.
+
+An excellent-quality sword can be damaged. A rare artifact can be poorly constructed. An ordinary sword can be enchanted.
+
+We should not automatically convert higher quality into additional combat bonuses without approved mechanical calibration.
+
+### 8. Equipment availability
+
+Retain the existing availability classifications.
+
+| Code | Classification | Meaning |
+| --- | --- | --- |
+| C | Common | Ordinary acquisition when stock exists |
+| R | Restricted | Authorization or special access required |
+| Ra | Rare | Exceptional or limited sources |
+| U | Unavailable | No ordinary marketplace acquisition |
+
+These classifications can be used across all Cindrix settings.
+
+For Avendria, access might depend on guild membership, religious authority, regional resources or a particular artisan's capabilities.
+
+Availability does not automatically establish stock, price, legality or ownership.
+
+### 9. Historical and technological applicability
+
+Generalize the existing campaign-date applicability framework.
+
+Equipment availability may depend on:
+
+Campaign date and historical developments.
+
+Regional resources and manufacturing capabilities.
+
+Technological development.
+
+Magical knowledge and traditions.
+
+Settlement infrastructure.
+
+Trade networks and institutional access.
+
+Local supply and demand.
+
+An item cannot become available simply because it appears in a reference catalogue.
+
+For Avendria, this allows equipment, inventions and magical discoveries to emerge naturally through the world's history.
+
+The existing Blackbox-specific dates, settlement references and proposed local production assessments will be preserved separately rather than treated as universal rules.
+
+### 10. Magical and specialized equipment
+
+The Foundation should support additional equipment properties through optional modules.
+
+| Equipment type | Potential additional properties |
+| --- | --- |
+| Enchanted weapon | Enchantment, activation, magical effects |
+| Sacred relic | Divine eligibility, associated obligations |
+| Magical staff | Spellcasting focus, charges |
+| Potion | Effect, duration, consumption |
+| Cursed artifact | Trigger, affliction, removal conditions |
+| Cybernetic implant | Compatibility, installation, power |
+| Advanced device | Energy requirements, operating limitations |
+| Supernatural container | Internal capacity, dimensional properties |
+
+These are proposed equipment extensions, not approved item mechanics.
+
+For example, a magical container that alters carried weight would require an explicit exception to the encumbrance system.
+
+### 11. Inventory complexity configurations
+
+| Configuration | Inventory management |
+| --- | --- |
+| Quick Start | Essential equipment and limited consumables |
+| Casual | Important possessions and resources |
+| Standard | Item counts, relevant uses and condition |
+| Advanced | Mass, encumbrance, compatibility and maintenance |
+| Simulation | Component lots, reservations, storage and logistics |
+| Custom | Selected compatible procedures |
+
+Ordinary everyday equipment may remain grouped into kits. Items that meaningfully affect decisions are tracked individually.
+
+Food energy, physical mass and days of supply remain separate measurements. The existing ruling against establishing a universal mass per food ration is preserved.
+
+### 12. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U12-01 | Retain universal inventory and stock accounting. |
+| U12-02 | Separate equipment definitions from actual inventory. |
+| U12-03 | Retain ownership, custody, access and location distinctions. |
+| U12-04 | Establish expandable equipment categories. |
+| U12-05 | Establish standardized equipment records. |
+| U12-06 | Retain Strength-based carrying capacity. |
+| U12-07 | Retain Athletics capacity bonuses. |
+| U12-08 | Retain existing encumbrance bands and penalties. |
+| U12-09 | Retain movement and travel load thresholds. |
+| U12-10 | Support species-specific carrying exceptions. |
+| U12-11 | Retain equipment condition and maintenance mechanics. |
+| U12-12 | Preserve equipment quality classifications. |
+| U12-13 | Distinguish quality, condition, rarity and supernatural properties. |
+| U12-14 | Retain the four availability classifications. |
+| U12-15 | Generalize historical equipment applicability. |
+| U12-16 | Support technological and regional availability. |
+| U12-17 | Support magical and enchanted equipment. |
+| U12-18 | Support advanced technological equipment. |
+| U12-19 | Retain shared inventory and resource conservation. |
+| U12-20 | Support all six complexity configurations. |
+| U12-21 | Preserve food energy and physical mass distinctions. |
+| U12-22 | Preserve existing catalogue records, source references and approval statuses. |
+| U12-23 | Require explicit balancing of new equipment properties and exceptions. |
+
+My recommendation is to approve all twenty-three decisions.
+
+Source reviewed: Inventory Rules.md.
+
+The source contains historical Blackbox-specific catalogue references and older proposed procedures. The retrieval did not include the complete equipment reference section, and the crafting quality rules have not been independently reverified in this package. Both require verification before implementation.
+
+I recommend retaining the existing imperial recording convention as the reference default, while allowing individual games to present equivalent metric measurements without changing mechanical values. Magical equipment, species adjustments and advanced technology remain Phase 2 development provisions.
+
+### Related authority and source qualifications
+
+### Source conflict — workmanship (source lines 6741–6764 and 9277–9406)
+
+U12's three-tier summary (Standard, Superior, Excellent) is preserved above as the approved discussion text, but it was identified as inconsistent in the subsequent **unapproved U16 proposal**. [Crafting](Crafting.md) already contains the approved November 30 four-tier D100 roll-under workmanship procedure: Basic, Standard, Superior, Exceptional. That existing procedure remains the numerical authority; do not introduce a second quality system or rename its tiers through U12. The proposed U16-09 reconciliation remains pending owner approval. This note preserves both sources without choosing any new mechanic.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U12 — Recovered detailed provisions
 
 ### Encumbrance and stock detail

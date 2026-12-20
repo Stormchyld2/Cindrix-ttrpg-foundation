@@ -1,5 +1,58 @@
 # Competencies
 
+## U05 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 2337–2412; explicit owner approval at line 3143. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+**Related owning provisions:** [Skills](Skills.md) · [Occupations](Occupations.md). The whole package is distributed across these files; consult the linked sections rather than creating another mechanical authority.
+
+### 4. Competency framework
+
+Retain the existing five-level competency structure.
+
+| Level | Proficiency | Bonus |
+| --- | --- | --- |
+| I | Fundamentals | +0 |
+| II | Basic practical proficiency | +5 |
+| III | Independent proficiency | +10 |
+| IV | Advanced proficiency | +15 |
+| V | Mastery | +20 |
+
+Competency bonuses are applied once. Only the highest applicable competency contributes to a check.
+
+Retain complexity ratings 1–7, sequential prerequisites, assessment requirements, creation costs, training requirements and CDR calculations.
+
+CDR remains a development record, not a spendable currency or task modifier.
+
+### 5. Universal competency library
+
+Rather than archiving all 550 competencies simply because they originated in Blackbox, I recommend retaining them as a reusable content library.
+
+Each competency would have an applicability classification.
+
+| Classification | Example |
+| --- | --- |
+| Universal | General interviewing |
+| Technology-dependent | Computer network administration |
+| Profession-dependent | Clinical assessment |
+| Environment-dependent | Wilderness survival |
+| Setting-dependent | Blackbox-specific institutional procedures |
+| Supernatural | Future magical or psychic competencies |
+
+These classifications would determine whether a competency is relevant to a particular game, not whether a character is automatically eligible to learn it.
+
+Genuinely setting-specific records should be preserved in the archive or a clearly separated reference collection.
+
+All existing competency IDs, prerequisites, assessment records and approval classifications must be preserved.
+
+### Related authority and source qualifications
+
+See [Skills](Skills.md) for U05-01–20, unified content templates and the approved class/ability interface; [Advancement and Training](Advancement%20and%20Training.md) owns progression calculations.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U05 — Rebuilt universal provisions
 
 ### Competency catalogue and class interface

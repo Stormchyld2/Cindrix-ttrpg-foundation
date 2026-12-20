@@ -1,5 +1,178 @@
 # Character Creation
 
+## U04 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 1789–2168; explicit owner approval at line 2192. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+Source: Character Creation.md, reopened through GitHub.
+
+### 1. Universal character creation sequence
+
+The existing fourteen-stage creation process provides a good foundation. I recommend expanding it to accommodate species, cultures, classes and other optional character development systems.
+
+| Stage | Character creation step | Application |
+| --- | --- | --- |
+| 01 | Campaign configuration | Universal |
+| 02 | Character concept | Universal |
+| 03 | Species and ancestry | Configurable |
+| 04 | Culture and origin | Configurable |
+| 05 | Class, occupation or classless pathway | Configurable |
+| 06 | Attribute generation and allocation | Universal |
+| 07 | Age and life-stage adjustments | Configurable |
+| 08 | Derived statistics | Universal |
+| 09 | Background and pathway skill grants | Universal |
+| 10 | Personal skill allocation | Universal |
+| 11 | Competency selection | Universal |
+| 12 | Subclasses and specializations | Configurable |
+| 13 | Talents, traits and abilities | Configurable |
+| 14 | Languages and qualifications | Configurable |
+| 15 | Personal history and background advantages | Universal |
+| 16 | Starting equipment, funds and assets | Universal |
+| 17 | Character validation | Universal |
+| 18 | Character finalization | Universal |
+
+Configurable stages are used when the individual game supports the associated module.
+
+### 2. Character development pathways
+
+The Foundation should support three character development configurations.
+
+Class-based
+
+Classes
+
+Subclasses
+
+Specializations
+
+Class abilities
+
+Fantasy and other archetype-driven games
+
+Occupation-based
+
+Primary occupation
+
+Secondary backgrounds
+
+Qualifications
+
+Professional competencies
+
+Modern, historical and simulation-oriented games
+
+Classless
+
+Personal background
+
+Independent skills
+
+Competencies
+
+Custom character identity
+
+Unrestricted character development
+
+All three use the same attributes, skills, competencies, resolution and training mechanics.
+
+Individual games may also combine these configurations.
+
+Classes do not introduce mandatory character levels. Characters develop through training and demonstrated proficiency, regardless of their chosen pathway.
+
+### 3. Existing creation budgets
+
+Retain the existing numerical values as Foundation reference defaults.
+
+| Allocation | Default |
+| --- | --- |
+| Attributes before primary award | 345 |
+| Primary attribute award | 5 |
+| Final attribute total | 350 |
+| Background or pathway skill points | 100 |
+| Personal skill points | 100 |
+| Combined background points per skill | Maximum 30 |
+| Personal points per skill | Maximum 20 |
+| Starting skill ceiling | 85 |
+| Primary background advantage | 1 |
+
+The existing Blackbox background allocation configurations can be generalized.
+
+| Allocation | Primary only | Two backgrounds | Three backgrounds |
+| --- | --- | --- | --- |
+| Primary | 100 | 80 | 60 |
+| Secondary | — | 20 | 20 |
+| Additional secondary | — | — | 20 |
+| Total | 100 | 100 | 100 |
+
+The existing personal competency budgets of 10, 15 and 20 points become configurable reference values rather than being tied to particular eras.
+
+Existing exceptions and protected allocation limits remain intact.
+
+### 4. Character identity
+
+Every game should support a common narrative character dossier.
+
+| Category | Information |
+| --- | --- |
+| Identity | Name, age, appearance and personal identity |
+| Origins | Birthplace, species, culture and upbringing |
+| Background | Education, training and previous experience |
+| Personality | Traits, beliefs, values and limitations |
+| Motivations | Short-term and long-term objectives |
+| Relationships | Family, friends, allies, rivals and mentors |
+| Affiliations | Organizations, settlements and institutions |
+| Assets | Property, possessions and significant belongings |
+| History | Important personal experiences |
+| Reputation | Standing within relevant communities |
+
+Narrative identity does not automatically confer mechanical benefits. Those benefits must originate from authorized rules.
+
+### 5. Starting resources
+
+Remove mandatory references to specific currencies, equipment catalogues and Blackbox eras from active Foundation rules.
+
+Each individual game defines its starting funds, equipment kits, available assets, currency, economic restrictions and institutional access.
+
+Retain the existing distinction between personal ownership, borrowed equipment, shared resources, institutional access and restricted equipment.
+
+A character's class or occupation does not automatically grant wealth, authority, professional credentials or unrestricted access to equipment.
+
+### 6. Character validation
+
+The existing validation system remains universal, with additional checks for optional character modules.
+
+Validation must cover attributes, allocation budgets, prerequisites, species restrictions, class eligibility, skill and competency grants, duplicate benefits, derived statistics, equipment, starting resources and authorized exceptions.
+
+Errors prevent finalization. Warnings require review. Informational notices do not prevent finalization.
+
+Changes to earlier creation decisions must trigger revalidation of affected selections. Invalid selections must never be silently removed or replaced.
+
+### 7. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U04-01 | Adopt the expanded eighteen-stage character creation framework. |
+| U04-02 | Support class-based, occupation-based, classless and hybrid configurations. |
+| U04-03 | Retain skill-based and training-based advancement across all configurations. |
+| U04-04 | Retain existing numerical creation budgets as configurable defaults. |
+| U04-05 | Generalize primary and secondary background allocations. |
+| U04-06 | Support optional species, ancestry, culture and origin modules. |
+| U04-07 | Support optional classes, subclasses, talents and abilities. |
+| U04-08 | Establish a universal narrative character dossier. |
+| U04-09 | Generalize starting resources and equipment allocation. |
+| U04-10 | Retain character validation and dependency management. |
+| U04-11 | Retain ruleset version and authorized exception recording. |
+| U04-12 | Preserve Blackbox-specific creation content in the historical archive. |
+| U04-13 | Require all character development pathways to account for overlapping grants without unauthorized stacking. |
+
+My recommendation is to approve all thirteen decisions.
+
+The eighteen-stage sequence is a proposed expansion, not an existing approved rule. Detailed species and class grant mechanics will be developed during Phase 2, including how their benefits interact with existing creation budgets. Those interactions are not yet mechanically validated.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U04 — Rebuilt universal procedures
 
 ### Universal creation workflow

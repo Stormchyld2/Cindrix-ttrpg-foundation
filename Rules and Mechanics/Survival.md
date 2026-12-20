@@ -1,5 +1,303 @@
 # Survival
 
+## U15 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 8513–9085; explicit owner approval at line 9117. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+The Foundation should provide a universal survival system that can be used in historical, fantasy, contemporary, post-apocalyptic and science-fiction settings.
+
+The governing mechanics remain universal, while individual games determine their environmental conditions, available resources, species requirements and supernatural hazards.
+
+### 1. Universal resource system
+
+Retain the existing resource classifications and accounting procedures.
+
+| Resource classification | Examples |
+| --- | --- |
+| Finite | Minerals, fuel reserves |
+| Renewable | Forests, freshwater sources |
+| Recoverable | Salvaged materials, reusable equipment |
+| Manufacturable | Medicine, tools, processed food |
+| Environmental | Sunlight, wind, ambient energy |
+| Supernatural (new) | Magical energy, supernatural resources |
+
+Resource availability, replenishment, extraction and consumption must follow established world conditions. Renewable resources are not automatically unlimited.
+
+Supernatural resources would require their own approved production and replenishment mechanics.
+
+### 2. Food and water
+
+Retain the existing abstract ration system as the standard human reference configuration.
+
+| Resource | Daily reference requirement |
+| --- | --- |
+| Food | 1 ration unit |
+| Water | 1 ration unit |
+
+These are fictional gameplay units, not real-world physiological requirements.
+
+The existing food conversion of 2,000 kcal per ration and water planning convention of one US quart per ration remain preserved.
+
+Individual species may have different requirements.
+
+For Avendria, this could accommodate species that require less food, consume different substances or possess supernatural means of sustenance. These exceptions must be defined in their species profiles.
+
+### 3. Supply management
+
+Retain the existing days-of-supply procedure.
+
+Party supply planner
+
+Party members
+
+4
+
+Food ration units
+
+28
+
+Water ration units
+
+20
+
+Food supply
+
+7.0 days
+
+Water supply
+
+5.0 days
+
+Baseline supply estimate: 5.0 days before the first resource is exhausted. Assumes ordinary human reference requirements and no resupply.
+
+Days of supply remain a derived value from the authoritative inventory. There is no second resource inventory.
+
+### 4. Hunger, thirst and deprivation
+
+Preserve the existing deprivation thresholds.
+
+| Resource | First threshold | Second threshold | Third threshold |
+| --- | --- | --- | --- |
+| Water | 2 days | 3 days | 5 days |
+| Food | 4 days | 7 days | 21 days |
+
+Retain the existing rules:
+
+Five stamina lost per unmet resource category per day.
+
+Standard counts half a ration or more as supplied.
+
+Four consecutive fully supplied days remove one counted deprivation day.
+
+Advanced and Simulation retain fractional accounting.
+
+Recovery may be restricted by continuing deprivation.
+
+No automatic HP loss or universal mortality countdown.
+
+Actual injury and deterioration remain governed by U09.
+
+These thresholds are fictional reference mechanics and remain subject to existing playtest requirements.
+
+### 5. Environmental hazards
+
+Establish an expandable environmental hazard library.
+
+| Hazard category | Potential hazards |
+| --- | --- |
+| Temperature | Extreme heat, cold, freezing |
+| Atmospheric | Smoke, toxic air, insufficient oxygen |
+| Weather | Storms, blizzards, severe winds |
+| Geological | Earthquakes, unstable terrain, volcanic activity |
+| Aquatic | Flooding, submersion, currents |
+| Biological | Disease, parasites, contamination |
+| Chemical | Toxic substances, corrosive environments |
+| Radiation | Hazardous fictional radiation exposure |
+| Supernatural | Cursed terrain, magical storms, spiritual contamination |
+| Extraterrestrial | Vacuum, unusual gravity, alien environments |
+
+Existing calibrated hazards retain their mechanics. Additional categories require approved profiles.
+
+### 6. Standardized hazard records
+
+Every environmental hazard should support the following fields where applicable.
+
+| Field | Purpose |
+| --- | --- |
+| Hazard ID | Stable reference |
+| Classification | Environmental or supernatural category |
+| Intensity | Severity of exposure |
+| Exposure trigger | When the hazard applies |
+| Susceptibility | Affected species or entities |
+| Exposure interval | Frequency of assessment |
+| Resistance | Governing attribute or skill |
+| Difficulty | Applicable check modifier |
+| Consequences | Harm, stress, fatigue or conditions |
+| Protection | Applicable equipment or abilities |
+| Mitigation | Methods of reducing exposure |
+| Recovery | Conditions for removing effects |
+| Escalation | Defined worsening conditions |
+
+This allows future games to introduce new hazards without creating an entirely separate resolution system.
+
+### 7. Shelter and protection
+
+Retain contextual shelter and environmental protection mechanics.
+
+Shelter may provide protection from weather, temperature, contamination, hostile creatures and supernatural conditions.
+
+Its effectiveness depends on its construction, condition, location, capacity and applicable protective properties.
+
+| Blackbox Protocol | Avendria's Legacy | Science fiction |
+| --- | --- | --- |
+| Emergency tent | Wilderness campsite | Portable habitat |
+| Insulated building | Stone cottage | Climate-controlled shelter |
+| Reinforced bunker | Fortified keep | Protected research station |
+| Filtered shelter | Enchanted sanctuary | Sealed environmental chamber |
+
+Shelter does not automatically restore health or remove every environmental condition.
+
+### 8. Resource acquisition
+
+Retain the existing skill-based acquisition framework.
+
+| Activity | Governing mechanics |
+| --- | --- |
+| Hunting | Survival and applicable weapon skills |
+| Fishing | Survival and applicable competencies |
+| Foraging | Survival and botanical knowledge |
+| Scavenging | Search and Scavenging |
+| Water acquisition | Survival and environmental knowledge |
+| Agriculture | Agriculture |
+| Animal production | Animal Husbandry |
+| Resource extraction | Relevant technical competencies |
+| Magical acquisition | Future supernatural modules |
+
+Resources must actually exist within the environment. Successful checks cannot create nonexistent resources.
+
+Magical creation of resources requires explicitly defined costs, limitations and consequences.
+
+### 9. Sanitation and contamination
+
+Retain the existing distinctions between usable, degraded and contaminated resources.
+
+Sanitation failures and contamination may introduce disease exposure, environmental conditions or restrictions on resource usability.
+
+Treatment, purification and preservation require appropriate skills, equipment, time and resources.
+
+Magical purification and advanced technological treatment may be introduced through specialized modules without duplicating the existing disease system.
+
+### 10. Sustainable production
+
+Retain the resource-flow accounting model.
+
+**Resource flow:** `S_closing = S_opening + R + P − C − L − T`.
+
+Where:
+
+R
+
+R = received resources.
+
+P
+
+P = completed production.
+
+C
+
+C = consumption.
+
+L
+
+L = losses.
+
+T
+
+T = outgoing transfers.
+
+Production remains dependent on actual inputs, labor, time, facilities and environmental conditions.
+
+Detailed agriculture, livestock and construction mechanics will be addressed in U17.
+
+### 11. Species-specific survival
+
+The Foundation should accommodate different physiological requirements without replacing the universal survival system.
+
+| Species property | Configurable requirement |
+| --- | --- |
+| Nutrition | Food type and quantity |
+| Hydration | Water or alternative requirements |
+| Respiration | Breathable environments |
+| Temperature | Environmental tolerance |
+| Rest | Sleep and recovery requirements |
+| Disease | Susceptibility and resistance |
+| Habitat | Environmental compatibility |
+| Supernatural sustenance | Explicit magical requirements |
+
+These provisions will be particularly important when developing Avendria's species.
+
+No specific species bonuses, immunities or requirements are established by this package.
+
+### 12. Survival complexity configurations
+
+| Configuration | Survival management |
+| --- | --- |
+| Quick Start | Essential hazards and supplies |
+| Casual | Abstract supplies and significant shortages |
+| Standard | Days of supply and deprivation |
+| Advanced | Quantities, condition, expiry and exposure |
+| Simulation | Detailed production, consumption and replenishment |
+| Custom | Selected compatible procedures |
+
+Ordinary food, water and shelter may be covered by lifestyle expenses when access is reliable.
+
+The individual game or campaign determines when detailed survival tracking becomes necessary. The existing Blackbox era-specific requirements remain preserved as setting configurations.
+
+All exploration and environmental adjudication remains Theater of the Mind.
+
+### 13. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U15-01 | Retain universal resource accounting. |
+| U15-02 | Retain existing resource classifications. |
+| U15-03 | Support supernatural resource classifications. |
+| U15-04 | Retain abstract food and water rations. |
+| U15-05 | Preserve existing ration conversion values. |
+| U15-06 | Retain days-of-supply tracking. |
+| U15-07 | Maintain one authoritative inventory ledger. |
+| U15-08 | Retain existing deprivation thresholds. |
+| U15-09 | Retain shortage stamina and recovery mechanics. |
+| U15-10 | Preserve fractional and whole-day accounting procedures. |
+| U15-11 | Retain existing environmental hazard mechanics. |
+| U15-12 | Establish expandable hazard classifications. |
+| U15-13 | Establish standardized hazard records. |
+| U15-14 | Retain contextual shelter and protection. |
+| U15-15 | Retain skill-based resource acquisition. |
+| U15-16 | Retain sanitation and contamination mechanics. |
+| U15-17 | Integrate disease, injury and exposure systems. |
+| U15-18 | Retain sustainable resource production accounting. |
+| U15-19 | Support species-specific survival requirements. |
+| U15-20 | Support supernatural environmental hazards. |
+| U15-21 | Support magical and technological resource production. |
+| U15-22 | Support all six complexity configurations. |
+| U15-23 | Make survival tracking requirements setting-specific. |
+| U15-24 | Preserve existing values, source records and approval classifications. |
+| U15-25 | Require explicit calibration of new survival mechanics. |
+| U15-26 | Require Theater of the Mind for environmental adjudication. |
+
+My recommendation is to approve all twenty-six decisions.
+
+Source reviewed: Survival.md.
+
+The source retrieval was partially truncated. Detailed packaged-food records and referenced GM deprivation procedures still require verification. Existing Dead Zone subsistence decisions, deferred compensation proposals and unresolved economic findings must be preserved without making them universal requirements.
+
+No new numerical survival mechanics are proposed here.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U15 — Complete approved design provisions (20 December 2026)
 
 ### Resource classifications

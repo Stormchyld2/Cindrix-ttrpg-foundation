@@ -1,5 +1,252 @@
 # Injuries and Recovery
 
+## U09 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 4663–4952, 5076–5223; explicit owner approval at line 5262. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+**Related owning provisions:** [Disease](Disease.md). The whole package is distributed across these files; consult the linked sections rather than creating another mechanical authority.
+
+The objective is to establish a universal health system that supports different species, physiological characteristics, medical technologies and supernatural healing without requiring each game to develop independent health mechanics.
+
+In Avendria's Legacy, a healer, physician and divine practitioner should all interact with the same underlying health system, even though their treatment methods and capabilities differ.
+
+### 1. Universal health system
+
+Retain the existing Health Points (HP) calculation for living characters.
+
+**Maximum HP:** `HPmax = max(1, floor((STR + CON) / 10))`.
+
+Effective attributes are used in the calculation.
+
+Character health calculator
+
+Strength
+
+60
+
+Constitution
+
+60
+
+Willpower
+
+50
+
+Maximum HP
+
+12
+
+Stamina
+
+55
+
+Recovery rating
+
+56
+
+Existing baseline formulas, before any future species-specific exceptions.
+
+Individual species and creature modules may establish explicitly defined physiological exceptions for larger creatures, unusual anatomy, constructs, undead and supernatural entities.
+
+### 2. Injury severity
+
+Retain the existing injury classifications.
+
+| Penetrating harm | Severity | Applicable penalty |
+| --- | --- | --- |
+| 0 | None | None |
+| 1 | Minor | None |
+| 2–3 | Moderate | −10 |
+| 4–6 | Severe | −20 |
+| 7+ | Critical | −30 or infeasible |
+
+Injury severity is determined by penetrating harm before it is limited by remaining HP.
+
+Only the highest applicable injury penalty applies to an affected task. Existing combined injury, stress and condition penalty rules remain unchanged.
+
+### 3. Incapacitation and mortality
+
+Retain the existing deterioration system.
+
+Character reaches 0 HP
+
+Incapacitated — not automatically dead
+
+Stable
+
+No deterioration while stable.
+
+Eligible recovery required.
+
+Unstable
+
+Deterioration progresses.
+
+Three boxes by default.
+
+Recovery
+
+Rest, treatment and reassessment.
+
+Mortality outcome
+
+If the deterioration limit is reached before stabilization.
+
+Retain the existing mortality configurations:
+
+| Lethality configuration | Deterioration boxes |
+| --- | --- |
+| Forgiving | 4 |
+| Standard | 3 |
+| Unforgiving | 2 |
+
+The separately approved Gentle and No Death mortality alternatives remain optional campaign choices.
+
+### 4. Natural recovery
+
+Retain the existing Recovery Rating calculation.
+
+**Recovery rating:** `R = floor((2 × CON + WIL) / 3)`.
+
+| Recovery rating | HP restored per eligible 24 hours |
+| --- | --- |
+| Below 60 | 1 |
+| 60 or higher | 2 |
+| Qualifying successful care | Additional 1 |
+
+The care bonus requires a strong or better result with adequate resources. Maximum ordinary recovery remains 3 HP per eligible 24-hour interval.
+
+Injury penalties require both restored HP and the applicable minimum eligible rest period.
+
+Minimum injury recovery periods
+
+| Severity | Minimum eligible rest |
+| --- | --- |
+| Minor | 1 day |
+| Moderate | 3 days |
+| Severe | 7 days |
+| Critical | 14 days |
+
+Eligible rest days, not guaranteed recovery dates. Persistent conditions may require further reassessment.
+
+### 5. Universal treatment framework
+
+This is where the system becomes particularly useful across different genres.
+
+| Treatment category | Example application |
+| --- | --- |
+| Natural recovery | Rest and recuperation |
+| Conventional medicine | Physicians and medical practitioners |
+| Herbal medicine | Herbalists and healers |
+| Alchemical treatment | Potions and medicinal preparations |
+| Divine healing | Sacred healing abilities |
+| Arcane healing | Magical restoration |
+| Technological treatment | Advanced medical devices |
+| Regeneration | Species-specific natural abilities |
+| Mechanical repair | Constructs and artificial entities |
+
+Each treatment should explicitly define which aspects of health it affects.
+
+Restoring HP, stabilizing a character, removing an injury, curing a disease and restoring consciousness are distinct mechanical outcomes.
+
+For example, a healing spell that restores HP would not automatically remove a critical injury unless the spell explicitly provides that capability.
+
+This allows Avendria to have meaningful magical healing without making its ordinary medical and herbal practitioners irrelevant.
+
+### 6. Stamina and fatigue
+
+Retain the existing stamina calculation.
+
+**Maximum stamina:** `Smax = floor((CON + WIL) / 2)`.
+
+Retain the existing recovery rules:
+
+Eligible quiet rest restores one-quarter of maximum stamina per hour, rounded down, with a minimum of one.
+
+Adequate eight-hour sleep restores remaining stamina instead of duplicating hourly recovery.
+
+Zero stamina prevents strenuous activity.
+
+Stamina depletion does not automatically cause HP loss.
+
+Psychological stress remains a separate system.
+
+Future species modules can establish different sleep requirements, metabolic needs and recovery characteristics.
+
+### 9. Lingering injuries and permanent consequences
+
+Retain the existing owner-approved optional lingering injury module.
+
+Its current provisions include functional impairments, recovery progress, assistive equipment and agreed lasting character traits.
+
+It remains disabled by default in every preset unless expressly selected through table agreement.
+
+Future games may expand this framework to support prosthetics, magical restoration, regenerative abilities and other setting-specific accommodations.
+
+### 10. Death and resurrection
+
+The Foundation should distinguish between ordinary mortality and optional supernatural or technological restoration.
+
+| Mechanic | Availability |
+| --- | --- |
+| Incapacitation | Universal |
+| Stabilization | Universal where feasible |
+| Natural recovery | Applicable living characters |
+| Death | Standard mortality |
+| Resurrection | Optional supernatural module |
+| Reanimation | Optional supernatural module |
+| Cloning | Optional technology module |
+| Consciousness transfer | Optional technology module |
+| Construct reconstruction | Optional construct module |
+
+These additional capabilities are not automatically available in every Cindrix game.
+
+Avendria may support resurrection under carefully defined circumstances. Blackbox would not inherit supernatural resurrection simply because the Foundation supports it.
+
+### 11. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U09-01 | Retain existing Health Point calculations. |
+| U09-02 | Retain injury severity and penalty mechanics. |
+| U09-03 | Retain incapacitation and deterioration. |
+| U09-04 | Retain mortality configurations and optional alternatives. |
+| U09-05 | Retain natural recovery and injury reassessment. |
+| U09-06 | Retain stamina and fatigue mechanics. |
+| U09-07 | Establish a universal treatment framework. |
+| U09-08 | Distinguish HP restoration, stabilization, injury removal and disease treatment. |
+| U09-09 | Support species-specific physiological exceptions. |
+| U09-10 | Retain poison, toxin and exposure mechanics. |
+| U09-11 | Retain the twelve existing fictional disease profiles. |
+| U09-12 | Establish standardized disease and affliction records. |
+| U09-13 | Support supernatural and technological afflictions. |
+| U09-14 | Retain the optional lingering injury module. |
+| U09-15 | Support prosthetics and regenerative capabilities. |
+| U09-16 | Support optional resurrection and restoration modules. |
+| U09-17 | Preserve GM-only disease and epidemic content classifications. |
+| U09-18 | Preserve existing numerical defaults and approval statuses. |
+| U09-19 | Require explicit balancing of healing and physiological exceptions. |
+
+My recommendation is to approve all nineteen decisions.
+
+Sources reviewed:
+
+Injuries and Recovery.md
+
+Disease.md
+
+The GM-only individual disease profiles have not been independently reviewed in this package. Their existing content and classifications will be preserved. The source also contains an older reference describing lingering injuries as proposed; the later owner approval dated December 18 governs.
+
+Magical healing, resurrection, regeneration and nonhuman physiology are new design provisions, not completed mechanics. Their detailed rules and balance will be addressed during Phase 2.
+
+### Related authority and source qualifications
+
+See [Disease](Disease.md) for U09 sections 7–8 and the [GM-only disease profiles](../Game%20Master/Disease%20Profiles.md).
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U09 — Rebuilt universal procedures
 
 ### Recovery and mortality integration

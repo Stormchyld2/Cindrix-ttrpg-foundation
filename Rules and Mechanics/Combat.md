@@ -1,5 +1,267 @@
 # Combat
 
+## U08 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 4160–4622; explicit owner approval at line 4658. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+**Binding owner amendment (source lines 8353–8368):** Theater of the Mind is mandatory across the Foundation. No hex grids or square grids, grid-based combat or movement, or required miniatures, tokens or battle maps. Resolve positioning, movement and environmental relationships narratively using existing mechanical measurements. Geographic maps and location illustrations are informational, not tactical gameplay surfaces.
+
+The Foundation should provide a complete combat engine that supports medieval fantasy, modern warfare, historical settings and science fiction without requiring a separate combat system for each game.
+
+The underlying resolution mechanics remain universal. Weapons, armor, creatures, spells and specialized combat abilities become modular content.
+
+### 1. Universal combat resolution
+
+Retain the existing D100 opposed combat system.
+
+| Step | Procedure | Action |
+| --- | --- | --- |
+| 1 | Declare action | Establish intent, target and feasibility. |
+| 2 | Calculate attack target | Skill, competency and applicable modifiers. |
+| 3 | Declare defense | Eligible defender commits their reaction. |
+| 4 | Resolve D100 checks | Compare success degrees and signed margins. |
+| 5 | Determine harm | Successful harmful attacks use the D20 harm system. |
+| 6 | Apply consequences | Protection, injury, conditions and resource changes. |
+
+The attacker must succeed and strictly defeat the defender's result when opposed. A tie or mutual failure produces no hit.
+
+This same procedure can resolve sword attacks, unarmed combat, ranged attacks, offensive spells and other applicable abilities.
+
+### 2. Universal harm system
+
+Retain the existing D20 harm conversion.
+
+| D20 result | Base harm |
+| --- | --- |
+| 1–5 | 1 |
+| 6–10 | 2 |
+| 11–15 | 3 |
+| 16–20 | 4 |
+
+Retain the four harm profiles.
+
+Base harm profiles
+
+Standard success against an unarmored target
+
+| Profile | Standard-success unarmored harm |
+| --- | --- |
+| Low | 1–4 HP |
+| Moderate | 2–5 HP |
+| High | 3–6 HP |
+| Extreme | 4–7 HP |
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Success degrees contribute additional harm.
+
+| Success degree | Additional harm |
+| --- | --- |
+| Standard | +0 |
+| Strong | +1 |
+| Exceptional | +2 |
+| Critical | +3 |
+
+This eliminates the need for separate damage dice for every weapon or spell.
+
+### 3. Harm and protection calculator
+
+Universal combat harm calculator
+
+Harm profile
+
+Low
+
+Moderate
+
+High
+
+Extreme
+
+Attack success degree
+
+1
+
+D20 harm roll
+
+12
+
+Applicable armor rating
+
+2
+
+0123
+
+Gross harm
+
+6
+
+Penetrating harm
+
+4 HP
+
+3 base + 2 profile + 1 success − 2 protection
+
+Penetrating harm before the current-HP clamp. Applicable protection can reduce harm to zero.
+
+### 4. Universal weapon framework
+
+Weapons should use standardized mechanical records rather than being hardcoded into the combat engine.
+
+| Record field | Purpose |
+| --- | --- |
+| Identifier | Unique catalogue reference |
+| Weapon name | Setting-specific identity |
+| Weapon category | Functional classification |
+| Governing skill | Attack resolution |
+| Applicable competencies | Specialized proficiency |
+| Harm profile | Low through Extreme |
+| Harm type | Applicable protection |
+| Range | Feasible engagement distance |
+| Action requirements | Use and preparation costs |
+| Resource consumption | Ammunition, charges or other resources |
+| Properties | Special mechanical characteristics |
+| Prerequisites | Explicit usage requirements |
+
+The Foundation can maintain reusable weapon libraries covering different technological periods and genres.
+
+For example, Avendria would select medieval weapons and develop magical equipment, while Blackbox would use its existing equipment catalogue.
+
+### 5. Universal defense and armor
+
+Retain the existing defensive reaction and armor framework.
+
+| Defense | Mechanical treatment |
+| --- | --- |
+| Evasion | DEX-based opposed check |
+| Close combat defense | Applicable Close Combat check |
+| Armor | Applicable harm reduction |
+| Cover | Existing situational modifiers |
+| Shield defense | Future equipment-specific implementation |
+| Magical barriers | Future magic module |
+| Natural armor | Future species and creature modules |
+| Energy shields | Future technology module |
+
+The existing armor rating remains 0–3, with applicable stacked armor capped at 3.
+
+However, future modules must explicitly define how additional protection interacts with this cap. We should not automatically allow magical barriers, natural armor and technological shields to stack without limits.
+
+### 6. Harm types
+
+I recommend introducing an expandable harm-type library.
+
+| Classification | Illustrative harm types |
+| --- | --- |
+| Physical | Impact, cutting, piercing, projectile |
+| Environmental | Heat, cold, electrical, chemical |
+| Supernatural | Arcane, divine, necrotic, psychic |
+| Technological | Directed energy, radiation, exotic energy |
+
+These are proposed classifications, not approved resistance or damage rules.
+
+Each game would select the harm types it requires. The applicable armor, resistance, immunity or vulnerability rules would determine how those effects interact with a target.
+
+### 7. Combat conditions
+
+Retain the existing condition framework and its stacking and feasibility rules.
+
+| Existing conditions | Potential future additions |
+| --- | --- |
+| Prone | Petrified |
+| Dim light | Frozen |
+| Dark | Cursed |
+| Blinded | Silenced |
+| Deafened | Charmed |
+| Dazed | Possessed |
+| Burning | Paralyzed |
+| Held and Restrained | Electrified |
+| Suppressed | Banished |
+| Exhausted | Entangled |
+| Helpless | Frightened |
+| Unconscious | Transformed |
+
+Future conditions must have explicitly defined causes, effects, durations, removal requirements and stacking behavior.
+
+We should avoid duplicating existing conditions merely because a different setting introduces a new cause.
+
+### 8. Area effects
+
+Retain the existing universal area-effect procedure and its three abstract reach classifications. The extracted graphic is absent; the existing combat rules retain Contained, Wide and Massive.
+
+Abstract reach bands, not fixed physical distances.
+
+The same area-effect engine could support magical fire, divine protection, poisonous clouds, environmental hazards and technological effects.
+
+Individual effects establish their harm profile, reach, applicable resistance and additional conditions.
+
+### 9. Expanded combat modules
+
+The existing combat engine should support the following specialized modules without duplicating its fundamental mechanics.
+
+| Module | Intended coverage |
+| --- | --- |
+| Melee combat | Weapons, unarmed combat, grappling |
+| Ranged combat | Bows, firearms and other ranged weapons |
+| Magical combat | Spells, magical attacks and defenses |
+| Psychic combat | Mental attacks and resistance |
+| Creature combat | Natural attacks and unusual physiology |
+| Mounted combat | Riders, mounts and associated actions |
+| Vehicle combat | Ground, naval, aerial and spacecraft encounters |
+| Mass combat | Armies, formations and siege warfare |
+| Companion combat | Familiars, summoned entities and followers |
+| Nonlethal conflict | Restraint, surrender and incapacitation |
+
+Existing mechanics will be retained. Missing specialized mechanics will be developed during Phase 2.
+
+### 10. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U08-01 | Retain the universal D100 combat resolution system. |
+| U08-02 | Retain opposed attack and defense checks. |
+| U08-03 | Retain the single D20 harm conversion. |
+| U08-04 | Retain the four harm profiles. |
+| U08-05 | Retain success-degree harm bonuses. |
+| U08-06 | Retain existing armor ratings and stacking limits. |
+| U08-07 | Establish standardized weapon and protection records. |
+| U08-08 | Establish expandable harm-type classifications. |
+| U08-09 | Retain and expand the condition library. |
+| U08-10 | Retain the universal area-effect framework. |
+| U08-11 | Retain existing grappling, restraint and chase mechanics. |
+| U08-12 | Support natural attacks and species-specific protection. |
+| U08-13 | Support magical and supernatural combat. |
+| U08-14 | Support advanced technological combat. |
+| U08-15 | Support mounted, vehicle and mass combat modules. |
+| U08-16 | Preserve nonlethal conflict and nonviolent encounter outcomes. |
+| U08-17 | Preserve existing combat records, equipment values and approval statuses. |
+| U08-18 | Require explicit balancing of new combat capabilities and exceptions. |
+
+My recommendation is to approve all eighteen decisions.
+
+Source reviewed: Combat.md.
+
+The existing combat engine is suitable as our starting foundation, but its numerical balance has not been established for supernatural creatures, powerful magic or large-scale warfare. Those extensions will require separate design and playtesting. The existing GM-only group conflict procedures are referenced in the source but have not been independently reviewed in this package.
+
+### Related authority and source qualifications
+
+The source's area-effect diagram is not recoverable as a graphic from the supplied text. Existing approved F12A/B reach labels and rules are preserved below.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U08 — Rebuilt universal procedures
 
 ### Combat integration

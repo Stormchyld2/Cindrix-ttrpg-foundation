@@ -1,5 +1,156 @@
 # Resolution
 
+## U03 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 1485–1761; explicit owner approval at line 1782. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+This is arguably the most universal part of our existing system. Very little mechanical conversion is necessary. A sword attack, a computer repair and a magical ritual can all use the same underlying resolution engine.
+
+### 1. Universal dice system
+
+| Dice | Function |
+| --- | --- |
+| D100 | Attribute checks, skill checks, attacks and opposed checks |
+| D20 | Harm, initiative, chance rolls, random tables and optional independent circumstances |
+
+D100 and D20 remain the only required dice across the Cindrix game line.
+
+### 2. Degrees of success
+
+Retain the existing resolution mechanics without numerical changes.
+
+| Outcome | Roll requirement |
+| --- | --- |
+| Critical success | Natural 01 |
+| Exceptional success | Within the lowest 20% of the target |
+| Strong success | Within the lowest 50% of the target |
+| Standard success | At or below the target |
+| Failure | Above the target, through 99 |
+| Critical failure | Natural 100 |
+
+Higher degrees take precedence. Existing rounding rules remain unchanged.
+
+Universal resolution reference
+
+Effective D100 target
+
+60
+
+Critical success
+
+1%
+
+Exceptional success
+
+11%
+
+Strong success
+
+18%
+
+Standard success
+
+30%
+
+Failure
+
+39%
+
+Critical failure
+
+1%
+
+Total success probability
+
+60%
+
+Total failure probability
+
+40%
+
+### 3. Universal difficulty ladder
+
+| Difficulty | Modifier |
+| --- | --- |
+| Very easy | +30 |
+| Easy | +20 |
+| Favorable | +10 |
+| Standard | 0 |
+| Challenging | −10 |
+| Difficult | −20 |
+| Severe | −30 |
+| Extreme | −40 |
+
+Final D100 targets remain bounded between 1 and 99. Routine and impossible actions do not require rolls.
+
+### 4. Supporting resolution mechanics
+
+All of the following existing procedures should remain universal.
+
+| Mechanic | Existing procedure |
+| --- | --- |
+| Direct attribute checks | Full effective attribute |
+| Skill checks | Applicable skill and competency modifiers |
+| Opposed checks | Outcome degree, then signed margin |
+| Assistance | +5 per eligible helper, maximum +10 |
+| Retries | Changed circumstances or meaningful cost |
+| Pushing a check | Optional additional attempt with declared risk |
+| Extended tasks | Accumulated progress |
+| Combined skills | Lead skill or lowest applicable target when inseparable |
+| Chance rolls | Unmodified D20 against declared probability |
+| Circumstance rolls | Optional independent D20 consequence |
+| Modifier stacking | Apply each distinct modifier once |
+
+### 5. Extended task resolution
+
+This mechanic is particularly useful across different genres.
+
+| Task complexity | Default progress required |
+| --- | --- |
+| Simple | 3 |
+| Substantial | 6 |
+| Complex | 10 |
+
+| Check outcome | Progress |
+| --- | --- |
+| Critical success | +4 |
+| Exceptional success | +3 |
+| Strong success | +2 |
+| Standard success | +1 |
+| Failure | 0 |
+| Critical failure | 0, plus declared setback |
+
+The same procedure can support research, engineering, magical rituals, construction, investigation and other extended activities. Individual modules determine the applicable time, resources and prerequisites.
+
+### 6. Universalization decisions
+
+| ID | Proposed decision |
+| --- | --- |
+| U03-01 | Retain D100 and D20 as the only required dice. |
+| U03-02 | Retain all existing degrees of success and probabilities. |
+| U03-03 | Retain the difficulty ladder and target limits. |
+| U03-04 | Retain direct attribute and skill checks. |
+| U03-05 | Retain opposed checks and assistance. |
+| U03-06 | Retain retry and optional push procedures. |
+| U03-07 | Retain extended task and combined skill resolution. |
+| U03-08 | Retain independent chance and optional circumstance rolls. |
+| U03-09 | Retain existing modifier stacking and complexity-dependent penalty rules. |
+| U03-10 | Require new mechanical modules to use the universal resolution engine unless an explicit exception is approved. |
+| U03-11 | Replace Blackbox-specific references and examples with genre-independent equivalents. |
+| U03-12 | Preserve the retirement of the standalone Condition Rating mechanic. |
+
+My recommendation is to approve all twelve decisions. There is no reason to redesign a resolution engine we've already invested considerable time developing.
+
+Source: Resolution.md, previously inspected.
+
+### Related authority and source qualifications
+
+No numerical changes were proposed (source line 1780).
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U03 — Rebuilt universal procedures
 
 ### Resolution procedure

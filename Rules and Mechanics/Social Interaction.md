@@ -1,5 +1,205 @@
 # Social Interaction
 
+## U11 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 5952–6343; explicit owner approval at line 6388. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+**Related owning provisions:** [Investigation](Investigation.md). The whole package is distributed across these files; consult the linked sections rather than creating another mechanical authority.
+
+### 5. Universal social interaction
+
+Retain the existing D100 social resolution framework.
+
+| Social action | Governing skill |
+| --- | --- |
+| Persuade | Persuasion |
+| Negotiate | Persuasion |
+| Threaten | Intimidation |
+| Mislead | Deception |
+| Inspire | Leadership |
+| Coordinate | Leadership |
+| Evaluate circumstances | Applicable skill or attribute |
+| Establish credibility | Relevant expertise and evidence |
+
+The GM evaluates feasibility, motivation, authority, relationships and available leverage.
+
+Routine agreements require no roll. Impossible concessions cannot be achieved simply through a successful skill check.
+
+Ordinary social skills do not provide supernatural mind control.
+
+### 6. Relationships, reputation and standing
+
+Retain the existing contextual standing system.
+
+Faction and NPC standing
+
+Current standing
+
+0
+
+Neutral
+
+*Source slider text was extracted as `−100+10`; U11-09 and the existing standing rules specify −10 to +10.*
+
+Ordinary dealings without particular preference.
+
+Minor events ±1, significant events ±2, major events ±3. Changes require evidenced events and GM adjudication.
+
+Standing remains separate from reputation, trust, authority, affiliation, recognition and obligations.
+
+A character could be respected by a kingdom's military, distrusted by its nobility and considered an enemy by a religious organization.
+
+There is no mandatory global reputation or morality score.
+
+### 7. Authority, rank and social status
+
+Retain the existing contextual authority framework and expand its applicability.
+
+| Authority category | Examples |
+| --- | --- |
+| Political | Monarch, governor, elected official |
+| Military | Officer, commander, general |
+| Religious | Priest, bishop, high priest |
+| Professional | Physician, guild master, scholar |
+| Judicial | Magistrate, judge, appointed advocate |
+| Economic | Merchant, landowner, trade representative |
+| Community | Elder, council member, settlement leader |
+| Organizational | Corporate director, faction leader |
+
+Authority records should identify the issuing institution, jurisdiction, responsibilities, privileges, restrictions and validity.
+
+This is particularly useful for Avendria's class system. Being a Guardian does not automatically grant political authority, and being a Divine Practitioner does not automatically confer leadership over a religious institution.
+
+Class, occupation, rank and authority remain distinct.
+
+### 8. Universal law and justice
+
+Retain the existing six-stage legal consequence framework.
+
+| Stage | Consequence | Description |
+| --- | --- | --- |
+| 1 | Notice | An alleged violation becomes known. |
+| 2 | Contact | Warning, questioning or summons. |
+| 3 | Penalty | Fine, restriction or confiscation. |
+| 4 | Detention | Temporary custody where applicable. |
+| 5 | Charge or judgment | Hearing or formal adjudication. |
+| 6 | Sanction | Sentence or other enforceable consequence. |
+
+Escalation is not automatic. Evidence, jurisdiction, severity, defense and changing circumstances determine outcomes.
+
+Retain the existing legal severity and adjudication clocks.
+
+| Severity | Typical highest stage | Adjudication clock if opened |
+| --- | --- | --- |
+| Minor | 3 | 4 segments |
+| Serious | 5 | 6 segments |
+| Grave | 6 | 8 segments |
+
+Individual settings define their own laws and enforcement institutions.
+
+Avendria could have royal courts, religious tribunals, guild regulations, tribal customs and independent settlements, all using the same underlying consequence framework.
+
+### 9. Notoriety and wanted status
+
+Retain the existing owner-approved recognition system.
+
+| Rating | Recognition |
+| --- | --- |
+| 0 | Unknown |
+| 1 | Mentioned |
+| 2 | Recognized |
+| 3 | Widely recognized |
+
+Recognition remains specific to a jurisdiction, community, subject and topic.
+
+It is not automatically negative, does not establish guilt and does not duplicate legal consequences.
+
+A renowned adventurer might be widely recognized in one kingdom but entirely unknown on another continent.
+
+### 10. Negotiation, corruption and deception
+
+Retain the existing approved abstract procedures for:
+
+| Mechanic | Existing framework |
+| --- | --- |
+| Negotiation | Social interaction and obligations |
+| Material offers | Social interaction and economics |
+| Corruption | Social interaction and law |
+| Questioning | Investigation and social interaction |
+| Coercion | Abstract opposed resolution |
+| Disguise | Preparation and opposed scrutiny |
+| Fictional false records | Evidence and social interaction |
+| Infiltration | Optional abstract operation module |
+
+These procedures remain subject to their existing feasibility, consent, non-stacking and evidence requirements.
+
+### 11. Magical and supernatural social abilities
+
+Future modules should integrate with the universal social and investigation systems.
+
+| Ability | Intended mechanical relationship |
+| --- | --- |
+| Detect magic | Investigation |
+| Divination | Research and evidence |
+| Magical disguise | Disguise and scrutiny |
+| Illusion | Perception and supernatural resistance |
+| Truth enchantment | Questioning and magical resistance |
+| Telepathy | Psychic abilities |
+| Magical charm | Supernatural social effects |
+| Possession | Supernatural conditions |
+| Oaths and geases | Obligations and supernatural effects |
+
+These are proposed integration points, not completed abilities.
+
+Magical information gathering should not automatically eliminate investigative gameplay, and supernatural influence requires its own explicit rules and limitations.
+
+### 12. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U11-01 | Retain universal investigation and evidence mechanics. |
+| U11-02 | Retain independent essential-clue discovery routes. |
+| U11-03 | Preserve distinctions between truth, evidence and interpretation. |
+| U11-04 | Retain abstract security grades and resolution. |
+| U11-05 | Retain the three-state alert system. |
+| U11-06 | Retain the optional abstract operation framework. |
+| U11-07 | Support magical and supernatural barriers. |
+| U11-08 | Retain universal D100 social resolution. |
+| U11-09 | Retain contextual standing from −10 to +10. |
+| U11-10 | Retain separate reputation, trust and relationship records. |
+| U11-11 | Retain contextual authority and rank. |
+| U11-12 | Distinguish class, occupation, rank and authority. |
+| U11-13 | Retain the six-stage legal consequence framework. |
+| U11-14 | Support setting-specific laws and institutions. |
+| U11-15 | Retain legal severity and adjudication clocks. |
+| U11-16 | Retain scoped notoriety and recognition. |
+| U11-17 | Retain approved negotiation and corruption procedures. |
+| U11-18 | Retain questioning, disguise and fictional false-record mechanics. |
+| U11-19 | Support magical investigation and supernatural social abilities. |
+| U11-20 | Preserve player agency and consent safeguards. |
+| U11-21 | Preserve abstract security restrictions and GM-only classifications. |
+| U11-22 | Preserve existing numerical defaults and approval statuses. |
+
+My recommendation is to approve all twenty-two decisions.
+
+Sources reviewed:
+
+Investigation.md
+
+Social Interaction.md
+
+The source retrieval was partially truncated, so complete line-by-line verification remains necessary before implementation. Referenced GM rank tables have not been independently reviewed. Older proposed-status annotations must be reconciled against later owner approvals without removing their playtest requirements.
+
+Magical investigation, supernatural influence and magical barriers remain Phase 2 development provisions.
+
+### Related authority and source qualifications
+
+See [Investigation](Investigation.md) for U11 sections 1–4, evidence, security and alert procedures.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U11 — Rebuilt universal procedures
 
 ### Standing, authority and legal consequences

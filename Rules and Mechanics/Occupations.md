@@ -1,5 +1,48 @@
 # Occupations
 
+## U05 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 2414–2478; explicit owner approval at line 3143. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+**Related owning provisions:** [Skills](Skills.md) · [Competencies](Competencies.md). The whole package is distributed across these files; consult the linked sections rather than creating another mechanical authority.
+
+### 6. Occupational framework
+
+The existing fourteen occupational families should become an expandable library rather than mandatory categories.
+
+| Occupational family | Profiles |
+| --- | --- |
+| Civilian | 62 |
+| Tradesperson | 35 |
+| Agriculturalist | 28 |
+| Medical | 27 |
+| Academic & Researcher | 23 |
+| Scientist | 23 |
+| Outdoorsman | 21 |
+| Military | 20 |
+| Technology Specialist | 20 |
+| Engineer | 20 |
+| Emergency Responder | 20 |
+| Criminal | 19 |
+| Investigator | 17 |
+| Law Enforcement | 17 |
+
+Existing occupational library — 352 profiles
+
+Many of these occupations can be adapted across genres. A physician, farmer, investigator, carpenter or merchant can exist in numerous settings.
+
+Retain the existing mechanics governing primary and secondary backgrounds, fixed allocations, permitted alternative skills, custom occupations, status-only backgrounds, qualifications and occupational advantages.
+
+Classes will receive their own framework during Phase 2. Occupations and classes are not mechanically synonymous.
+
+### Related authority and source qualifications
+
+See [Skills](Skills.md) for U05-01–20 and templates for new occupation records; [Character Creation](Character%20Creation.md) owns grants and starting budgets.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U05 — Rebuilt universal provisions
 
 ### Occupation and class coexistence

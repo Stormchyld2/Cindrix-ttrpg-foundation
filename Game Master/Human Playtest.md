@@ -1,5 +1,9 @@
 # Human playtest package
 
+## U01–U15 — recovered rules references
+
+The recovered U01–U15 design provisions are now documented under their owning rules; use the [reconciliation index](../Development/Phase%201%20Source%20Recovery.md) to select applicable test cases. Documentation recovery is not human playtesting, balance certification, or resolution of deferred module work. Retain F36 and all existing test requirements.
+
 ## Foundation application — U01–U15
 
 This existing playtest kit is a Blackbox-derived reference scenario, not a universal mandatory setting. Test shared mechanics using the owning Foundation rules and selected game configuration. Theater of the Mind only. No successful documentation check constitutes human playtesting or numerical balance validation.

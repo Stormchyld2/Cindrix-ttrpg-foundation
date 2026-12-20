@@ -1,5 +1,225 @@
 # Time and Actions
 
+## U07 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 3636–4122; explicit owner approval at line 4155. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+**Binding owner amendment (source lines 8353–8368):** Theater of the Mind is mandatory across the Foundation. No hex grids or square grids, grid-based combat or movement, or required miniatures, tokens or battle maps. Resolve positioning, movement and environmental relationships narratively using existing mechanical measurements. Geographic maps and location illustrations are informational, not tactical gameplay surfaces.
+
+The objective is to establish a universal system for managing time, combat rounds, character actions, downtime and simultaneous activities.
+
+Whether characters are fighting in a medieval fortress, exploring an abandoned city or operating aboard a spacecraft, the underlying time and action mechanics should remain consistent.
+
+### 1. Universal campaign clock
+
+Every Cindrix game uses one authoritative in-world clock. Individual games establish their own calendars, months, seasons and historical dating conventions.
+
+| Time scale | Application |
+| --- | --- |
+| Immediate | Seconds and individual actions |
+| Encounter | Six-second rounds |
+| Scene | Seconds or minutes |
+| Travel | Minutes, hours or days |
+| Downtime | Hours or days |
+| Projects | Days, weeks or months |
+| World simulation | Seasons, years or longer |
+
+Switching between time scales does not reset ongoing activities, training progress, recovery, resource consumption or scheduled events.
+
+### 2. Universal action economy
+
+Retain the existing action budget.
+
+One round — 6 seconds
+
+1
+
+Main action
+
+Attack, cast, perform a task
+
+1
+
+Movement
+
+Move or perform an eligible interaction
+
+1
+
+Reaction
+
+Defend or respond
+
+A main action may be converted into a second movement allowance, but not an additional reaction.
+
+Brief incidental actions remain free when feasible. Unused actions cannot be banked.
+
+Individual modules may introduce explicit exceptions, such as supernatural speed or specialized reactions, but those exceptions must be defined and balanced.
+
+### 3. Initiative
+
+Retain the existing approved D20 initiative system.
+
+**Initiative formulas:** `I = floor((DEX + PER) / 2)`; `IM = floor((I − 50) / 10)`; `Initiative score = D20 + IM`.
+
+Effective attributes are used for the calculation.
+
+Initiative calculator
+
+Effective Dexterity
+
+60
+
+Effective Perception
+
+70
+
+D20 roll
+
+12
+
+Initiative stat
+
+65
+
+Modifier
+
++1
+
+Final initiative
+
+13
+
+Retain the existing initiative procedures: one roll per encounter, highest score acts first, established tie-breaking rules, recalculation when effective attributes change, and the optional deterministic quick-resolution method.
+
+### 4. Universal movement
+
+Retain the existing baseline movement calculation.
+
+**Movement formulas:** `M = floor((STR + DEX + CON) / 3)`; `Walking allowance = max(1, floor(M / 5))`.
+
+The result is measured in metres per round for a mobile character. An immobile character receives no movement allowance.
+
+Additional movement types will be supported through applicable modules.
+
+| Movement type | Governing module |
+| --- | --- |
+| Walking and running | Core movement |
+| Climbing and swimming | Physical skills |
+| Mounted movement | Mounts and companions |
+| Vehicle movement | Vehicles |
+| Natural flight | Species and physiology |
+| Magical flight | Magic |
+| Teleportation | Supernatural abilities |
+| Zero-gravity movement | Advanced technology |
+
+Species-specific movement capabilities can supplement or override the baseline when explicitly defined.
+
+### 5. Standard action library
+
+Retain the existing standard actions and expand the library as additional modules are developed.
+
+| Action | Default cost | Status |
+| --- | --- | --- |
+| Attack | Main | Existing |
+| Grapple or escape | Main | Existing |
+| Move | Movement | Existing |
+| Dash | Main | Existing |
+| Stand up | Movement | Existing |
+| Defend | Reaction | Existing |
+| Observe or search | Main | Existing |
+| Stabilize | Main | Existing |
+| Aim | Main | Proposed |
+| Help | Main | Proposed |
+| Hide | Main | Proposed |
+| Take cover | Movement or main | Proposed |
+| Use item | Variable | Proposed |
+| Interact | Variable | Proposed |
+| Ready | Main and reaction | Provisional |
+| Delay | Initiative adjustment | Provisional |
+| Cast spell | Spell-dependent | Future module |
+| Channel ability | Ability-dependent | Future module |
+| Command companion | Module-dependent | Future module |
+| Activate technology | Equipment-dependent | Future module |
+
+The universal action economy remains the authority. Individual modules define the action costs of their specific activities.
+
+### 6. Application to Avendria's Legacy
+
+This is another area where Avendria can inherit the Foundation without redesigning the underlying mechanics.
+
+| Guardian | Wizard | Rogue |
+| --- | --- | --- |
+| Sword attack | Cast spell | Dagger attack |
+| Move into position | Move into position | Reposition |
+| Shield defense | Magical reaction | Evasion |
+
+All three characters operate within the same action economy.
+
+A powerful ritual might require several rounds, minutes or hours. A defensive spell might use a reaction. A particular class ability might require sustained concentration.
+
+The spellcasting and class modules will define those requirements, rather than introducing an entirely separate time system.
+
+### 7. Concurrent activities and downtime
+
+Retain the existing rules for simultaneous activities.
+
+**Example — Four hours of downtime.** The source's illustration is not present in the extracted text; the following original explanatory rules are retained.
+
+Characters can perform independent activities simultaneously. No individual character can double-count exclusive activity hours.
+
+This directly supports advancement, crafting, research, magical development, construction, recovery and world simulation.
+
+### 8. Complexity configurations
+
+| Configuration | Time management |
+| --- | --- |
+| Quick Start | Simplified scene and encounter tracking |
+| Casual | Broad time blocks |
+| Standard | Campaign calendar and meaningful deadlines |
+| Advanced | Individual schedules and resource reservations |
+| Simulation | Detailed time, activity and event ledgers |
+| Custom | Selected compatible procedures |
+
+The Quick Start and Casual descriptions are proposed extensions. Existing Standard, Advanced and Simulation procedures remain intact.
+
+Increased bookkeeping detail must not automatically generate additional actions, training credit or rewards.
+
+### 9. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U07-01 | Retain one authoritative campaign clock. |
+| U07-02 | Support setting-specific calendars. |
+| U07-03 | Retain six-second encounter rounds. |
+| U07-04 | Retain the main action, movement and reaction budget. |
+| U07-05 | Retain existing initiative mechanics. |
+| U07-06 | Retain baseline movement calculations. |
+| U07-07 | Support species-specific movement capabilities. |
+| U07-08 | Retain and expand the standard action library. |
+| U07-09 | Integrate magical and supernatural actions. |
+| U07-10 | Integrate mounted, vehicle and technological actions. |
+| U07-11 | Retain concurrent activity and interruption mechanics. |
+| U07-12 | Retain downtime and training time accounting. |
+| U07-13 | Support all six complexity configurations. |
+| U07-14 | Retain printable time and encounter records. |
+| U07-15 | Preserve existing numerical defaults and approval classifications. |
+| U07-16 | Require explicit authorization and balancing of action economy exceptions. |
+
+My recommendation is to approve all sixteen decisions.
+
+Source reviewed: Time and Actions.md.
+
+Surprise, delay, ready, encounter joining and several standard actions remain provisional or proposed. The initiative modifier calibration also requires playtesting. Approval of this universalization package would not automatically change those statuses.
+
+### Related authority and source qualifications
+
+The four-hour downtime illustration is not recoverable as a graphic from the supplied text. The textual rule about simultaneous independent activities and no double-counting remains fully present.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U07 — Rebuilt universal procedures
 
 ### Universal time and action procedure

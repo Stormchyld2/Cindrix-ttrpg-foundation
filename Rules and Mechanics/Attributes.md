@@ -1,5 +1,152 @@
 # Attributes
 
+## U02 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 1194–1470; explicit owner approval at line 1480. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+The seven attributes will remain universal across the entire Cindrix game line.
+
+| Attribute | Abbreviation | Governs |
+| --- | --- | --- |
+| Strength | STR | Physical strength and force |
+| Constitution | CON | Physical endurance and health |
+| Dexterity | DEX | Coordination, agility and precision |
+| Intelligence | INT | Reasoning, knowledge and learning |
+| Perception | PER | Awareness and sensory interpretation |
+| Willpower | WIL | Mental endurance and determination |
+| Presence | PRE | Personal influence and social presence |
+
+### 1. Existing attribute mechanics
+
+I recommend retaining the following established mechanics without numerical changes.
+
+| Mechanic | Existing value |
+| --- | --- |
+| Number of attributes | 7 |
+| Initial point allocation per attribute | 30 |
+| Initial combined total | 210 |
+| Additional discretionary points | 135 |
+| Primary background award | 5 |
+| Final starting total | 350 |
+| Standard creation minimum | 15, plus protected primary award where applicable |
+| Standard creation maximum | 80 |
+| Natural advancement ceiling | 100 |
+| Maximum reclamation | 15 per initial attribute |
+| Standard array | 65, 60, 55, 50, 45, 40, 30 |
+| Random generation | Three 2D20 + 30 complementary pairs, plus 45 |
+| Base skill calculation | Governing Base attribute ÷ 2, rounded down |
+
+All three existing generation methods remain available.
+
+### 2. Derived statistics
+
+These formulas are already established and are suitable as standard Foundation defaults.
+
+| Derived statistic | Formula |
+| --- | --- |
+| Health | (STR + CON) ÷ 10, minimum 1 |
+| Stamina | (CON + WIL) ÷ 2 |
+| Resilience | (WIL + CON) ÷ 2 |
+| Initiative | (DEX + PER) ÷ 2 |
+| Movement index | (STR + DEX + CON) ÷ 3 |
+| Recovery index | (2 × CON + WIL) ÷ 3 |
+| Carry reference | STR × 0.5 kg |
+
+Existing rounding rules remain unchanged.
+
+### 3. Universalization changes
+
+This is where we remove the assumptions inherited from Blackbox.
+
+| Blackbox-specific dependency | Proposed universal replacement |
+| --- | --- |
+| Core, Signal Lost and Dead Zone | Applicable game configuration |
+| Mandatory primary occupation | Primary character background or equivalent creation pathway |
+| Occupation-specific attribute awards | Configurable character creation awards |
+| Human age bands | Species-specific life stages |
+| Human physical limitations | Species-specific physiological profiles |
+| Era-specific creation budgets | Game-specific creation budgets |
+| Era transitions | Setting or campaign transitions |
+
+### 4. Species and supernatural considerations
+
+We should prepare the attribute system to accommodate future mechanical modules without designing those modules yet.
+
+Individual games may establish:
+
+Species-specific attribute modifiers.
+
+Exceptional attribute ceilings.
+
+Size-based carrying capacity adjustments.
+
+Alternative movement capabilities, including flight and swimming.
+
+Species-specific aging and maturation.
+
+Magical and supernatural attribute adjustments.
+
+Cybernetic and technological augmentation.
+
+Temporary transformation effects.
+
+The Foundation retains the standard formulas. Individual games explicitly define any exceptions and their interaction with those formulas.
+
+### 5. Attribute recording
+
+Retain our existing Base and Modifier system.
+
+Illustrative character sheet attribute box
+
+STRENGTH
+
+65
+
++3
+
+Base attribute
+
+65
+
+Temporary modifier
+
++3
+
+Calculated effective attribute
+
+68
+
+Permanent advancement changes Base. Temporary effects change Modifier. Situational check penalties remain separate.
+
+Luck remains a probability procedure, not an eighth attribute.
+
+### 6. Decisions requiring approval
+
+I recommend the following:
+
+| ID | Proposed decision |
+| --- | --- |
+| U02-01 | Retain all seven attributes universally. |
+| U02-02 | Retain all three attribute generation methods. |
+| U02-03 | Retain existing numerical values as Foundation defaults. |
+| U02-04 | Generalize the five-point occupation award into a primary character creation award. |
+| U02-05 | Retain all existing derived-statistic formulas as defaults. |
+| U02-06 | Allow explicitly defined game-specific physiological and supernatural exceptions. |
+| U02-07 | Replace universal human age bands with configurable species life stages, preserving existing human values as a reference profile. |
+| U02-08 | Retain Base and Modifier recording. |
+| U02-09 | Retain the natural attribute ceiling of 100 as the standard default. |
+| U02-10 | Keep Luck separate from attributes. |
+
+### Related authority and source qualifications
+
+The important distinction is that the Foundation supplies established defaults, while individual games can deliberately extend them without changing the master template.
+
+This proposal is based on the previously inspected Attributes, Resolution, Time and Actions, and Game Foundations files. The proposed generalizations are not yet implemented, and their dependent rules will require reconciliation.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U02 — Recovered detailed provisions
 
 ### Reference formulas and generation

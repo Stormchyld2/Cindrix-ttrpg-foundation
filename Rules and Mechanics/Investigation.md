@@ -1,5 +1,123 @@
 # Investigation
 
+## U11 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 5763–5950; explicit owner approval at line 6388. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+**Related owning provisions:** [Social Interaction](Social%20Interaction.md). The whole package is distributed across these files; consult the linked sections rather than creating another mechanical authority.
+
+The Foundation should support investigative, diplomatic, political, criminal and social gameplay as comprehensively as combat.
+
+A detective in Blackbox Protocol, a Lorekeeper investigating an ancient ruin in Avendria's Legacy and a diplomat negotiating an interstellar treaty should all operate under the same fundamental resolution mechanics.
+
+### 1. Universal investigation framework
+
+Retain the existing investigation and evidence mechanics.
+
+Every investigation distinguishes between objective truth, available evidence, character knowledge and player interpretation.
+
+Objective truth
+
+What actually happened — GM knowledge
+
+Physical evidence
+
+Witness accounts
+
+Documented records
+
+Character knowledge
+
+Discovery, examination and verification
+
+Player interpretation
+
+Conclusions, decisions and subsequent actions
+
+Retain the existing requirements:
+
+At least two independent discovery routes for essential conclusions, preferably three.
+
+Obvious accessible evidence requires no roll.
+
+Failed checks may affect time, detail or reliability but do not erase obvious evidence.
+
+Successful checks do not automatically establish objective truth.
+
+Character expertise can provide information without requiring equivalent player expertise.
+
+GM-only information remains separate from player-facing evidence.
+
+### 2. Investigation across genres
+
+The underlying investigation procedure remains unchanged. Individual games establish the applicable skills, competencies and methods.
+
+| Blackbox Protocol | Avendria's Legacy | Science fiction |
+| --- | --- | --- |
+| Forensic examination | Examination of ancient remains | Xenobiological analysis |
+| Surveillance | Reconnaissance | Sensor monitoring |
+| Database research | Historical manuscripts | Information archives |
+| Witness interviews | Witness interviews | Witness interviews |
+| Electronic evidence | Magical traces | Digital evidence |
+| Criminal investigation | Royal or religious inquiry | Interplanetary investigation |
+| Technical analysis | Artifact examination | Advanced scientific analysis |
+
+Magical investigation abilities, such as divination, would have defined information limits rather than automatically revealing every answer.
+
+### 3. Security and barriers
+
+Retain the existing abstract security grades.
+
+| Grade | Classification | Difficulty | Extended progress |
+| --- | --- | --- | --- |
+| 0 | Basic | Routine or +10 | — |
+| 1 | Standard | 0 | 3 |
+| 2 | Challenging | −10 | 6 |
+| 3 | Difficult | −20 | 6 |
+| 4 | Severe | −30 | 10 |
+
+The existing physical and technological task intervals remain preserved in their respective modules.
+
+The framework can be extended to accommodate fictional obstacles across different settings.
+
+| Barrier category | Application |
+| --- | --- |
+| Physical | Doors, gates and protected locations |
+| Technological | Electronic and computer systems |
+| Magical | Wards, seals and enchantments |
+| Institutional | Restricted archives and permissions |
+| Supernatural | Protected realms and sacred boundaries |
+
+All security procedures remain abstract tabletop mechanics rather than real-world operational instructions.
+
+### 4. Alert and detection
+
+Retain the existing three-state alert system.
+
+Quiet
+
+No alert modifier.
+
+Noticed
+
+−10 to the next applicable operation check.
+
+Locked down
+
+Planned access is unavailable until circumstances change.
+
+Alert changes require an established fictional cause. Failed checks do not automatically alert every nearby adversary.
+
+This can apply equally to a medieval fortress, a protected magical sanctuary or a futuristic research station.
+
+### Related authority and source qualifications
+
+See [Social Interaction](Social%20Interaction.md) for U11 sections 5–12 and the complete U11-01–22 decisions. The original GM-only classifications and later rulings are unchanged.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U11 — Rebuilt universal procedures
 
 ### Evidence and access procedure

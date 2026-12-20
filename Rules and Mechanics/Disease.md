@@ -1,5 +1,67 @@
 # Disease
 
+## U09 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 4954–5074; explicit owner approval at line 5262. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+**Related owning provisions:** [Injuries and Recovery](Injuries%20and%20Recovery.md). The whole package is distributed across these files; consult the linked sections rather than creating another mechanical authority.
+
+### 7. Poison, disease and exposure
+
+Retain the existing D100 Constitution resistance system and D20 environmental harm engine.
+
+| Resistance outcome | Effect |
+| --- | --- |
+| Critical, exceptional or strong success | No harm |
+| Standard success | Half harm, rounded down |
+| Failure | Full harm |
+| Critical failure | Full harm and possible complication |
+
+The Foundation retains the twelve existing fictional disease profiles as reusable content.
+
+Individual games can introduce additional disease, poison and affliction records.
+
+| Blackbox Protocol | Avendria's Legacy | Science fiction |
+| --- | --- | --- |
+| Contaminated water illness | Marsh fever | Alien pathogen |
+| Toxic exposure | Alchemical poison | Chemical contamination |
+| Wound infection | Battlefield infection | Biological infection |
+| Environmental illness | Supernatural blight | Radiation sickness |
+
+These are illustrative concepts rather than approved disease entries.
+
+### 8. Universal disease and affliction records
+
+Every applicable disease or affliction should have a standardized record.
+
+| Field | Purpose |
+| --- | --- |
+| Identifier and name | Catalogue reference |
+| Classification | Biological, toxic, supernatural or technological |
+| Susceptibility | Affected species or entities |
+| Exposure route | How the affliction is acquired |
+| Resistance | Governing attribute and difficulty |
+| Incubation | Delay before effects begin |
+| Potency | Applicable harm profile |
+| Intervals | Frequency and duration of effects |
+| Symptoms and conditions | Mechanical and narrative effects |
+| Treatment | Available interventions |
+| Prevention | Applicable protection |
+| Recovery | Conditions for resolution |
+| Complications | Explicit additional consequences |
+
+Retain the existing distinction between exposure, infection, resistance, treatment and recovery.
+
+Supernatural afflictions may use this framework where appropriate, but not every curse or magical condition should be treated as a biological disease.
+
+### Related authority and source qualifications
+
+See [Injuries and Recovery](Injuries%20and%20Recovery.md) for U09-01–19, health, mortality and treatment outcomes. Individual profiles and epidemic content remain [GM-only](../Game%20Master/Disease%20Profiles.md).
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U09 — Rebuilt universal procedures
 
 ### Affliction integration

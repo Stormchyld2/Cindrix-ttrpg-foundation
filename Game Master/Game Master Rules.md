@@ -1,5 +1,9 @@
 # Game Master Rules
 
+## U01–U15 — recovered rules references
+
+The recovered U01–U15 universal provisions are installed in their owning rules. Use [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md) for the mandatory Theater of the Mind standard; [Combat](../Rules%20and%20Mechanics/Combat.md), [Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Psychology](../Rules%20and%20Mechanics/Psychology.md), [Investigation](../Rules%20and%20Mechanics/Investigation.md), [Social Interaction](../Rules%20and%20Mechanics/Social%20Interaction.md), [Disease](../Rules%20and%20Mechanics/Disease.md) and [Survival](../Rules%20and%20Mechanics/Survival.md) for their full approved scope. Use existing GM-only profiles and adjudication procedures without duplicating or promoting their status. Future extensions require separate owner approval; U20 remains pending.
+
 ## Foundation application — U01–U15
 
 Apply the universal Foundation provisions in the owning Rules and Mechanics files; Blackbox-specific examples and presets are reference configurations only. Theater of the Mind mandatory. GM references do not create a second numerical authority. Mortality follows Injuries and Recovery, pressure Psychology, deprivation Survival and exposure Travel and Environment; preserve existing GM-only content and provisional status.

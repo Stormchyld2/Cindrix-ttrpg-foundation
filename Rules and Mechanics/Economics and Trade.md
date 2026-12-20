@@ -1,5 +1,322 @@
 # Economics and Trade
 
+## U13 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 7062–7622; explicit owner approval at line 7694. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+The objective is to establish a universal economic framework that supports anything from medieval barter economies to modern commercial markets and interstellar trade.
+
+The Foundation should govern how economic transactions, scarcity, production, ownership and trade function. Individual games establish their currencies, prices, economic institutions and regional conditions.
+
+Avendria's Legacy should not inherit Blackbox's dollar-based economy or post-collapse pricing assumptions. It should inherit the mechanics that make those economies function.
+
+### 1. Universal economic framework
+
+Retain the existing distinction between value, price, availability, ownership and purchasing power.
+
+| Economic property | Definition |
+| --- | --- |
+| Reference value | Baseline valuation of a good or service |
+| Market price | Actual price within a particular market |
+| Availability | Whether the item can be obtained |
+| Stock | Physical quantity available |
+| Purchasing power | Accepted resources available for exchange |
+| Ownership | Legal or recognized possession rights |
+| Access | Permission and practical ability to acquire something |
+
+An item appearing in a catalogue does not establish that it exists in a particular marketplace or that a character can afford or acquire it.
+
+### 2. Universal currency system
+
+Individual games establish their own monetary systems without changing the underlying transaction mechanics.
+
+| Economic system | Supported payment methods |
+| --- | --- |
+| Barter | Goods, resources and services |
+| Commodity currency | Salt, grain, precious metals |
+| Coinage | Copper, silver, gold and other denominations |
+| Paper currency | National or regional currency |
+| Electronic currency | Bank balances and digital payments |
+| Institutional credit | Faction credits and allocations |
+| Local currency | Settlement tokens and trade scrip |
+| Supernatural exchange | Setting-specific resources or obligations |
+
+The Foundation will not establish a universal exchange rate between these systems.
+
+For Avendria, we could establish different currencies across kingdoms and continents, with local acceptance and exchange rates determined by the world's economic history.
+
+### 3. Universal transaction procedure
+
+| Step | Procedure | Action |
+| --- | --- | --- |
+| 1 | Establish availability | Confirm that the goods or services exist. |
+| 2 | Establish access | Confirm authorization and practical access. |
+| 3 | Establish consideration | Determine the price or agreed exchange. |
+| 4 | Validate transaction | Confirm ownership, stock, funds and consent. |
+| 5 | Complete exchange | Transfer funds, goods or obligations once. |
+| 6 | Update records | Record balances, inventory and outstanding commitments. |
+
+Routine purchases at established prices require no roll. Negotiation uses the existing social interaction mechanics when the outcome is uncertain.
+
+Failed or cancelled transactions do not consume money or create inventory.
+
+### 4. Market conditions and scarcity
+
+Retain the existing Blackbox scarcity model as a reusable economic configuration, preserving its proposed and approved distinctions.
+
+| Market condition | Reference price multiplier |
+| --- | --- |
+| Surplus | ×0.75 |
+| Normal | ×1.00 |
+| Limited | ×1.25 |
+| Shortage | ×1.50 |
+| Critical | ×2.00 |
+| Unavailable | No ordinary purchase |
+
+The existing exceptional crisis multipliers of ×3 and ×10 remain available within their original economic configuration.
+
+Illustrative market price calculator
+
+Reference unit price
+
+100
+
+Market condition
+
+2
+
+Quantity
+
+7
+
+Transaction price
+
+1,400 currency units
+
+Before applicable currency rounding, access restrictions, stock checks and purchase limits. This is an illustration of the retained scarcity model, not a mandatory economy for every game.
+
+Scarcity changes through actual world events, not automatically because the campaign advances to another date.
+
+### 5. Starting wealth
+
+Starting wealth becomes a game-specific configuration.
+
+| Existing Blackbox configuration | Starting funds |
+| --- | --- |
+| Contemporary baseline | $2,500 |
+| Signal Lost | $1,500 |
+| Dead Zone | 100 BVU |
+
+These values are preserved as source-specific reference data, not universal starting allowances.
+
+Avendria could establish starting wealth according to its own economy, campaign resource tier and character creation rules.
+
+The universal restrictions remain:
+
+Starting wealth is granted once.
+
+Changing class or occupation does not automatically grant additional wealth.
+
+Starting equipment and starting funds follow their respective allocation rules.
+
+Campaign transitions preserve existing possessions and financial obligations.
+
+No duplicated assets or purchasing power.
+
+### 6. Income and employment
+
+Retain the existing employment and compensation framework.
+
+Characters may receive income through employment, contracts, trade, property, services, crafting, agricultural production or other established sources.
+
+Compensation can consist of currency, goods, services, accommodation or agreed combinations.
+
+Income requires an actual source. A character does not automatically earn money simply because they possess an occupation or class.
+
+### 7. Lifestyle and living expenses
+
+Retain the five existing lifestyle classifications.
+
+| Lifestyle | General standard |
+| --- | --- |
+| Poverty | Minimal resources and accommodation |
+| Modest | Basic necessities |
+| Comfortable | Stable living conditions |
+| Affluent | Considerable resources and comfort |
+| Wealthy | Extensive resources and privileges |
+
+Individual games establish appropriate costs and descriptions.
+
+The existing simplified accounting formula remains:
+
+**Discretionary income:** `D = I − L − O`.
+
+Where:
+
+D
+
+D = discretionary income.
+
+I
+
+I = established income.
+
+L
+
+L = lifestyle expense.
+
+O
+
+O = significant scheduled financial obligations.
+
+Routine expenses covered by lifestyle are not charged again.
+
+A monthly accounting cycle remains the existing default, while individual games may define other appropriate accounting intervals.
+
+### 8. Labor valuation
+
+Retain the competency-based labor valuation framework.
+
+The existing Dead Zone configuration provides the following reference values.
+
+Existing labor valuation baseline
+
+| Competency level | Reference BVU per eight hours |
+| --- | --- |
+| I — Fundamentals | 2 BVU |
+| II — Basic practical | 3 BVU |
+| III — Independent | 5 BVU |
+| IV — Advanced | 8 BVU |
+| V — Mastery | 12 BVU |
+
+Existing Dead Zone reference compensation per eight active labor hours.
+
+The work is valued according to the competency level it actually requires, not the worker's highest qualification.
+
+A master blacksmith performing ordinary apprentice-level work does not automatically receive master-level compensation.
+
+Avendria can establish its own labor rates for artisans, scholars, mercenaries, healers and magical practitioners using the same framework.
+
+Materials, equipment, transportation and facility costs remain separate from labor.
+
+### 9. Banking, credit and financial institutions
+
+Generalize the existing financial procedures without making modern banking mandatory.
+
+| Financial institution | Potential application |
+| --- | --- |
+| Banks | Deposits, withdrawals and transfers |
+| Money changers | Currency exchange |
+| Merchant guilds | Trade credit and commercial agreements |
+| Lending institutions | Loans and financing |
+| Royal treasuries | Government resources |
+| Religious institutions | Donations and institutional assets |
+| Faction treasuries | Shared organizational funds |
+| Escrow services | Conditional exchange |
+| Trade houses | Commercial finance and distribution |
+
+The universal accounting rules remain intact: no duplicate balances, unauthorized transfers, automatic overdrafts or unagreed interest.
+
+The existing Cindrix Financial rules and proposed financing defaults remain preserved as a modern financial configuration.
+
+### 10. Trade and commercial activity
+
+The Foundation should support economic activity beyond characters purchasing equipment.
+
+| Economic activity | Connected mechanics |
+| --- | --- |
+| Retail and resale | Inventory and transactions |
+| Merchant businesses | Property and economics |
+| Agricultural production | Agriculture and survival |
+| Manufacturing | Crafting and facilities |
+| Transportation | Travel and logistics |
+| Imports and exports | Trade networks |
+| Commercial contracts | Social interaction and obligations |
+| Employment | Time and competency development |
+| Taxation and tariffs | Law and regional economics |
+| Settlement commerce | Settlement management |
+
+This would allow an Avendria character to operate a tavern, establish a blacksmithing business, organize a merchant caravan or own agricultural land.
+
+The economic framework should support these activities without requiring every adventurer to become an accountant.
+
+### 11. Regional and settlement economies
+
+Retain the principle that settlements have independent economic characteristics.
+
+Illustrative regional economy. Production, infrastructure, trade routes and local demand influence available goods. *The original illustration is not present in the text extraction.*
+
+Existing settlement pricing and production procedures should be reusable configurations, not mandatory rules imposed on every game.
+
+The economic system must distinguish actual stock from theoretical production capability.
+
+### 12. Optional abstract wealth system
+
+Retain the existing Means rating of 0–6 as an alternative to detailed financial accounting.
+
+This is particularly useful for campaigns where tracking individual currency transactions would distract from the intended gameplay.
+
+Means and detailed currency accounting cannot operate as two independent sources of purchasing power for the same character.
+
+### 13. Economic complexity configurations
+
+| Configuration | Economic tracking |
+| --- | --- |
+| Quick Start | Essential purchases and rewards |
+| Casual | Simplified wealth or currency |
+| Standard | Currency, major purchases and lifestyle |
+| Advanced | Regional prices, contracts, debt and trade |
+| Simulation | Production, logistics, labor and market trends |
+| Custom | Selected compatible procedures |
+
+The Quick Start and Casual configurations are proposed extensions.
+
+### 14. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U13-01 | Retain universal economic transaction mechanics. |
+| U13-02 | Support setting-specific currencies and denominations. |
+| U13-03 | Retain barter, goods and service exchanges. |
+| U13-04 | Distinguish value, price, availability and stock. |
+| U13-05 | Preserve existing scarcity configurations. |
+| U13-06 | Support game-specific market calibration. |
+| U13-07 | Make starting wealth game-specific. |
+| U13-08 | Prevent duplicated wealth and starting grants. |
+| U13-09 | Retain employment and compensation mechanics. |
+| U13-10 | Retain the five lifestyle classifications. |
+| U13-11 | Retain simplified income and expense accounting. |
+| U13-12 | Support setting-specific financial accounting intervals. |
+| U13-13 | Retain competency-based labor valuation. |
+| U13-14 | Separate labor, materials and facility costs. |
+| U13-15 | Generalize banking and financial institutions. |
+| U13-16 | Retain credit, debt and financing frameworks. |
+| U13-17 | Retain resale and commercial exchange procedures. |
+| U13-18 | Support businesses and commercial enterprises. |
+| U13-19 | Support regional economies and trade networks. |
+| U13-20 | Integrate economics with production and settlement systems. |
+| U13-21 | Retain the optional Means 0–6 system. |
+| U13-22 | Support all six complexity configurations. |
+| U13-23 | Preserve existing economic values and source-specific configurations. |
+| U13-24 | Preserve GM-only classifications and approval statuses. |
+| U13-25 | Require explicit calibration of new game-specific economies. |
+
+My recommendation is to approve all twenty-five decisions.
+
+Source reviewed: Economics and Trade.md.
+
+The source retrieval was incomplete. Detailed financing tables, settlement pricing profiles, merchant limits and later economic calibration sections require further verification before implementation. Existing provisional values and unresolved pricing records must retain their classifications.
+
+Avendria's currency denominations, prices, labor rates, taxation and regional economies remain separate worldbuilding and mechanical development work. No new numerical economic values are being established through this package.
+
+### Related authority and source qualifications
+
+The regional economy illustration is not present in the text export. Its caption and governing principles are preserved.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U13 — Rebuilt universal procedures
 
 ### Economic reference procedures

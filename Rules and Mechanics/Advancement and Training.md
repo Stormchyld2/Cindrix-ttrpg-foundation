@@ -1,5 +1,238 @@
 # Advancement and Training
 
+## U06 — Full recovered owner-approved design provisions
+
+**Source:** Jay-supplied discussion text, 20 December 2026, lines 3150–3601; explicit owner approval at line 3631. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
+
+This is where we establish the common progression engine that will support Blackbox Protocol, Avendria's Legacy and future Cindrix games.
+
+The fundamental principle remains that characters advance through learning, experience, practice and demonstrated proficiency rather than overall character levels.
+
+### 1. General skill advancement
+
+Retain the existing advancement mark system.
+
+| Mechanic | Existing rule |
+| --- | --- |
+| Scenario advancement | One mark per skill per meaningful scenario |
+| Practice advancement | One mark per 40 qualifying active hours |
+| Advancement check | D100 above current underlying skill rating |
+| Successful improvement | 1–4 skill points, determined by D20 |
+| Failed advancement | Mark consumed |
+| Maximum skill rating | 99 |
+| Unfinished practice | Hours carry forward |
+
+The existing system naturally makes advancement more difficult as characters become more proficient.
+
+Skill advancement probability
+
+Probability of improvement per eligible advancement mark
+
+| Underlying skill | Improvement probability |
+| --- | --- |
+| Skill 15 | 85% |
+| Skill 30 | 70% |
+| Skill 50 | 50% |
+| Skill 75 | 25% |
+| Skill 85 | 15% |
+| Skill 95 | 5% |
+| Skill 98 | 2% |
+| Skill 99 | 0% |
+
+Characters at the maximum rating of 99 no longer make advancement checks.
+
+This works equally well for a modern investigator, medieval swordsman or futuristic pilot.
+
+### 2. Attribute advancement
+
+Retain the existing attribute development mechanics.
+
+| Requirement | Existing rule |
+| --- | --- |
+| Development period | At least 30 in-world days |
+| Active development evidence | Minimum 20 qualifying hours |
+| Eligible attributes | One per monthly checkpoint |
+| Advancement check | D100 above current Base attribute |
+| Successful improvement | +1 |
+| Maximum attribute | 100 |
+| Approval | Documented development and GM approval |
+
+Attribute advancement is not an automatic monthly reward.
+
+### 3. Competency advancement
+
+Retain the existing five proficiency levels and seven complexity ratings, including their approved training-hour requirements.
+
+| Complexity | Level I | Level II | Level III | Level IV | Level V | Total hours |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 4 | 8 | 16 | 32 | 64 | 124 |
+| 2 | 8 | 16 | 32 | 64 | 128 | 248 |
+| 3 | 16 | 32 | 64 | 128 | 256 | 496 |
+| 4 | 40 | 80 | 160 | 320 | 640 | 1,240 |
+| 5 | 80 | 160 | 320 | 640 | 1,280 | 2,480 |
+| 6 | 50 | 100 | 200 | 400 | 1,600 | 2,350 |
+| 7 | 90 | 180 | 360 | 720 | 2,880 | 4,230 |
+
+These are incremental effective training hours for each level.
+
+The unusual progression between complexity 5 and 6 is present in the existing approved source. I am preserving it rather than silently recalibrating it.
+
+### 4. Training methods
+
+The current system already supports five training methods.
+
+| Training method | Credit multiplier |
+| --- | --- |
+| Independent or structured study | ×1.00 |
+| Supervised practical training | ×1.25 |
+| Relevant field application | ×1.50 |
+| Qualified mentored practical training | ×1.75 |
+| Intensive supervised training | ×2.00 |
+
+These methods translate naturally across genres.
+
+| Training method | Blackbox example | Avendria example |
+| --- | --- | --- |
+| Independent study | Technical manual | Arcane manuscript |
+| Supervised practice | Medical instruction | Swordsmanship instructor |
+| Field application | Equipment repair | Wilderness tracking |
+| Mentored practice | Engineering apprenticeship | Master blacksmith |
+| Intensive training | Specialist academy | Sacred warrior monastery |
+
+The mechanical requirements remain identical unless an individual game explicitly establishes an approved exception.
+
+### 5. Universal training calculator
+
+Competency development calculator
+
+Complexity rating
+
+4
+
+Target proficiency
+
+3
+
+Training method
+
+1.5
+
+Actual training hours per active day
+
+4 hours
+
+Next level effective hours
+
+160
+
+Actual hours required
+
+106.7
+
+Active days for this level
+
+27
+
+Active days from untrained
+
+47
+
+Assumes consistent qualifying training, available resources and no interruptions. Assessments, prerequisites and supervision requirements still apply. Active days are not necessarily consecutive calendar days.
+
+### 6. Class abilities and supernatural development
+
+This is the additional provision needed for Avendria and future games.
+
+The advancement engine should support:
+
+Class abilities and specializations.
+
+Spellcasting and individual spells.
+
+Rituals and enchantments.
+
+Divine and supernatural abilities.
+
+Psychic abilities.
+
+Summoning and transformation.
+
+Technological and cybernetic capabilities.
+
+Each module defines its own eligibility, prerequisites and acquisition requirements while using the common development engine wherever applicable.
+
+Not every spell or ability necessarily needs to be a five-level competency. Some may instead be unlocked by reaching a specified competency level, completing specialized instruction or satisfying other defined requirements.
+
+This distinction prevents us from creating hundreds of unnecessary independent advancement tracks.
+
+### 7. CDR and learning capacity
+
+Retain Competency Development Rating as a universal record of accumulated competency development.
+
+CDR will continue to support concurrent learning capacity, but it will not become:
+
+Character experience points.
+
+Spendable currency.
+
+An overall character level.
+
+A global eligibility requirement for competency advancement.
+
+A task resolution bonus.
+
+Individual games can define appropriate training capacity configurations without tying them to Blackbox's eras.
+
+### 8. Career and class evolution
+
+Characters should be capable of changing their development direction during play.
+
+A soldier might become a physician. A rogue might pursue arcane studies. An Unbound character might eventually qualify for a class pathway if the game's rules permit it.
+
+Previously earned skills and competencies remain intact. Changing occupation or class does not grant another complete starting package.
+
+Class-specific transitions, multiclass development and associated obligations will be addressed in E02.
+
+### 9. Adaptation and downtime
+
+Retain the existing adaptation system, generalized beyond Blackbox's era transitions.
+
+It could apply to unfamiliar technology, environments, cultural practices, equipment or working conditions.
+
+Retain the existing shared development ledger, downtime procedures, training interruptions, resource requirements, assessment records and protection against duplicate training credit.
+
+The existing proposed and provisional procedures must retain their current approval classifications.
+
+### 10. Decisions requiring approval
+
+| ID | Proposed decision |
+| --- | --- |
+| U06-01 | Retain the existing general skill advancement system. |
+| U06-02 | Retain existing attribute advancement mechanics. |
+| U06-03 | Retain competency progression and training-hour tables. |
+| U06-04 | Retain all five training-credit multipliers. |
+| U06-05 | Retain prerequisites, assessments and qualification equivalencies. |
+| U06-06 | Retain CDR and concurrent learning capacity. |
+| U06-07 | Exclude mandatory character XP and overall character levels. |
+| U06-08 | Support class-specific ability acquisition through the development framework. |
+| U06-09 | Support supernatural and technological development modules. |
+| U06-10 | Support competency-based ability unlocks without requiring every ability to be a separate competency. |
+| U06-11 | Generalize career and class evolution. |
+| U06-12 | Generalize adaptation mechanics. |
+| U06-13 | Retain shared development ledgers and downtime procedures. |
+| U06-14 | Prevent duplicate training credit and advancement rewards. |
+| U06-15 | Preserve existing numerical defaults, historical records and approval statuses. |
+
+My recommendation is to approve all fifteen decisions.
+
+Source: Advancement and Training.md.
+
+The supernatural and class-specific extensions are new design provisions. Their detailed acquisition requirements and balance remain to be developed in Phase 2. Existing training progression also remains subject to human playtesting.
+
+
+> **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
+
+
 ## U06 — Recovered detailed provisions
 
 ### Training reference defaults

@@ -1,5 +1,9 @@
 # Campaign Management
 
+## U01–U15 — recovered rules references
+
+Configure game modules using [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md); [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md), [Time and Actions](../Rules%20and%20Mechanics/Time%20and%20Actions.md), [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md), [Travel and Environment](../Rules%20and%20Mechanics/Travel%20and%20Environment.md), [Survival](../Rules%20and%20Mechanics/Survival.md) and [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md) now contain the recovered full package text. Preserve source events, campaign-specific rules and authority classifications. Theater of the Mind only; maps informational. No additional module activation or U20 approval is implied.
+
 ## Foundation application — U01–U15
 
 Campaigns select a versioned Foundation configuration and active modules, including class/occupation/classless pathways as applicable. Setting history and geography independent; no mandatory Blackbox eras or metaplot. Theater of the Mind only; geographic maps and illustrations informational. Preserve existing adventure procedures as reusable reference.
