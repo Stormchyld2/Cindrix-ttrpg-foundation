@@ -1,5 +1,34 @@
 # Character Creation
 
+## U04 — Rebuilt universal procedures
+
+### Universal creation workflow
+| Stage | Required output |
+|---|---|
+| 1 Campaign configuration | Rules version, active modules, limits |
+| 2 Concept | Character identity and intended role |
+| 3 Species | Optional approved physiological profile |
+| 4 Culture/origin | Optional background context |
+| 5 Pathway | Class, occupation, classless or hybrid |
+| 6 Attributes | Recorded generation method and primary award |
+| 7 Life stage | Optional age trades and original rolls |
+| 8 Derived statistics | Calculated from effective attributes |
+| 9 Background skills | Authorized grants |
+| 10 Personal skills | Allocated points |
+| 11 Competencies | Eligible starting training |
+| 12 Specialization | Optional subclass or specialization |
+| 13 Abilities | Optional traits, talents and abilities |
+| 14 Qualifications | Optional languages and credentials |
+| 15 Dossier | History, motivations, relationships and advantage |
+| 16 Resources | Funds, equipment and assets |
+| 17 Validation | Errors, warnings, dependencies |
+| 18 Finalization | Approved character record |
+
+Reference allocation: background100, personal100; background combined cap30 per skill, personal20, creation ceiling85. Background splits100,80+20,60+20+20. Competency budgets10/15/20 are configurable, not intrinsically tied to eras. One primary advantage and one primary attribute award; no duplicate full packages. Dossier includes identity, origins, personality, goals, relationships, affiliations, property, treasured possessions, history and reputation; narrative entries do not automatically confer bonuses. Distinguish ownership from custody, loans, shared or institutional assets and restricted access. Validation errors block finalization; warnings require review; informational findings do not block. Record authorized exceptions and rules version; revalidate dependencies after changes, never silently remove selections. Species/class grant interactions require later module design.
+
+Reconstructed from retained owner decisions and existing source rules; preserve original classifications and detailed source procedures. Original transcript parity not certified.
+
+
 ## Owner-approved universal application — U04
 
 Sequence: campaign, concept, optional species/culture, class/occupation/classless/hybrid pathway, attributes, optional age, derived stats, background grants, personal skills, competencies, optional specialization, abilities, languages/qualifications, history/advantages, resources, validation, finalization. Defaults 345+5 attributes, background100 personal100, background cap30 personal20 creation85, splits100/80+20/60+20+20, competency10/15/20 configurable. One primary advantage; no duplicate grants. Dossier identity origins motivations relationships affiliations assets history reputation. Setting-specific resources, distinguish owned borrowed shared restricted. Errors block, warnings review, record version and exceptions. Detailed class/species grants pending.
