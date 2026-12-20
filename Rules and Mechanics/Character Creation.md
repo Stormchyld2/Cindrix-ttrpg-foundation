@@ -1,5 +1,12 @@
 # Character Creation
 
+## Owner-approved universal application — U04
+
+Sequence: campaign, concept, optional species/culture, class/occupation/classless/hybrid pathway, attributes, optional age, derived stats, background grants, personal skills, competencies, optional specialization, abilities, languages/qualifications, history/advantages, resources, validation, finalization. Defaults 345+5 attributes, background100 personal100, background cap30 personal20 creation85, splits100/80+20/60+20+20, competency10/15/20 configurable. One primary advantage; no duplicate grants. Dossier identity origins motivations relationships affiliations assets history reputation. Setting-specific resources, distinguish owned borrowed shared restricted. Errors block, warnings review, record version and exceptions. Detailed class/species grants pending.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Source statuses retained.
 
 Source: [Rules/Characters/F07.1-Character-Creation-Sequence.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Characters/F07.1-Character-Creation-Sequence.md) · blob `b031223881d2c4802ebe98b45549faaa6eb3318f`.
