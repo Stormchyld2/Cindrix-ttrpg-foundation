@@ -1,6 +1,6 @@
 # Phase 1 — Owner Approval Register
 
-Recorded 2026-12-20 from Jay's explicit approvals in the Foundation design conversation. Scope: Cindrix TTRPG Foundation only. All U01–U14 packages are owner-approved design direction; implementation and substantive verification remain pending. This register is a consolidated decision record, not a verbatim transcript or replacement rules authority. Existing approved rules, source data, historical records, provisional classifications and playtest requirements must be preserved. New module provisions authorize development, not unreviewed numerical rules.
+Recorded 2026-12-20 from Jay's explicit approvals in the Foundation design conversation. Scope: Cindrix TTRPG Foundation only. All U01–U15 packages are owner-approved design direction; implementation and substantive verification remain pending. This register is a consolidated decision record, not a verbatim transcript or replacement rules authority. Existing approved rules, source data, historical records, provisional classifications and playtest requirements must be preserved. New module provisions authorize development, not unreviewed numerical rules.
 
 ## Binding cross-package correction
 
@@ -333,6 +333,39 @@ Owner approved; implementation pending.
 - U14-24: preserve values statuses.
 - U14-25: calibrate transport.
 
+## U15 — Survival and Environmental Hazards
+
+Owner approved; implementation pending.
+
+- U15-01: Retain universal resource accounting.
+- U15-02: Retain existing resource classifications.
+- U15-03: Support supernatural resource classifications.
+- U15-04: Retain abstract food and water rations.
+- U15-05: Preserve existing ration conversion values.
+- U15-06: Retain days-of-supply tracking.
+- U15-07: Maintain one authoritative inventory ledger.
+- U15-08: Retain existing deprivation thresholds.
+- U15-09: Retain shortage stamina and recovery mechanics.
+- U15-10: Preserve fractional and whole-day accounting procedures.
+- U15-11: Retain existing environmental hazard mechanics.
+- U15-12: Establish expandable hazard classifications.
+- U15-13: Establish standardized hazard records.
+- U15-14: Retain contextual shelter and protection.
+- U15-15: Retain skill-based resource acquisition.
+- U15-16: Retain sanitation and contamination mechanics.
+- U15-17: Integrate disease injury and exposure systems.
+- U15-18: Retain sustainable resource production accounting.
+- U15-19: Support species-specific survival requirements.
+- U15-20: Support supernatural environmental hazards.
+- U15-21: Support magical and technological resource production.
+- U15-22: Support all six complexity configurations.
+- U15-23: Make survival tracking requirements setting-specific.
+- U15-24: Preserve existing values source records and approval classifications.
+- U15-25: Require explicit calibration of new survival mechanics.
+- U15-26: Require Theater of the Mind for environmental adjudication.
+
+Retain human reference one food and one water ration daily; 2,000 kcal food conversion and provisional one US quart water planning convention; water thresholds 2/3/5, food 4/7/21; five stamina per unmet category daily; Standard half ration counts supplied; four fully supplied days remove one counted day; fractional accounting in Advanced/Simulation. No automatic HP loss or mortality clock. Preserve source-specific subsistence decisions and deferred proposals. Full source and GM deprivation verification pending.
+
 ## Remaining work
 
-U15–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
+U16–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
