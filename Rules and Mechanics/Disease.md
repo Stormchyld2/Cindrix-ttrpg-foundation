@@ -1,5 +1,12 @@
 # Disease
 
+## Owner-approved universal application — U09
+
+Preserve twelve fictional disease profiles, GM-only classification, provisional defaults and playtest requirements. Separate exposure, infection, incubation, resistance, treatment and recovery; preserve intervals, profile overrides, no repeated infection while ill from same exposure. Affliction records specify susceptibility, trigger, interval, resistance, consequences, treatment, recovery and status. Poison, supernatural and technological afflictions require explicit calibration.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules.
 
 Source: [Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md) · blob `71b28ab65e88374c81bc7a7bdc3b0e0d2bf732df`.
