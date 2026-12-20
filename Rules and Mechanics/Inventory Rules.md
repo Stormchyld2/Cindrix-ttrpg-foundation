@@ -1,5 +1,25 @@
 # Inventory Rules
 
+## U12 — Recovered detailed provisions
+
+### Encumbrance and stock detail
+
+Capacity C = effective STR × 0.5 kg (STR × 1.10231 lb); apply underlying Athletics multiplier then round down to ounce. No competency or temporary skill penalty in multiplier; no automatic application to vehicles, mounts or shared loads.
+
+| Load/capacity | Consequence |
+|---|---|
+| ≤50% | Unencumbered |
+| >50–75% | Stealth −10 |
+| >75–100% | Stealth/Athletics −10, walk −1 m minimum1 |
+| >100% | Stealth/Athletics −20, Close Combat/Firearms −10, walk half floor minimum1, no sprint/run |
+| >150–200% | One movement, no main except dropping load |
+| >200% | Immobile unaided |
+
+Travel >100–150% ×.75; >150% ×.5, once. Reservation reduces available stock, not physical quantity; consumption once, no negative or duplicate stock. Item definition and instance/lot distinct. Record owner, custodian, location, access, condition, quantity, unit, mass, bulk, compatibility, requirements, availability, cost and rule refs. Food ration 2000 kcal not mass; package gross mass once until empty; water 2.1 lb/US quart if not included in gross. Standard item counts, Advanced mass/maintenance, Simulation lots/logistics; Quick/Casual proposed. No universal wear rate. F17B date applicability and F17C 173 local candidates remain proposed, no invented prices or stock. Imperial default, metric equivalent proposal retained.
+
+Recovered from retained approval context; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U12
 
 Separate definitions from actual stock, ownership, custody, access and location. One ledger; transfers conserve goods. Expandable categories and records: ID, category, mass/bulk, units, condition, requirements, compatibility, properties, consumption, maintenance, value, availability, historical eligibility, source. Carry effective STR×0.5kg; Athletics bonuses0/5/10/15/20% at0–39/40–54/55–69/70–84/85–99. Encumbrance bands ≤50/75/100/>100%; preserve existing penalties, rounding and movement thresholds. Species exceptions explicit. Usable/degraded/unusable; quality distinct from rarity, magic and condition. U12 quality summary conflicts with source crafting terminology; preserve authoritative existing rule pending U16. Availability C/R/Ra/U; stock and access separate. Historical, regional, technological eligibility configurable. Six configurations; food energy distinct from mass. Magic/advanced equipment requires approved profiles.
