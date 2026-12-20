@@ -1,5 +1,13 @@
 # Injuries and Recovery
 
+## U09 — Rebuilt universal procedures
+
+### Recovery and mortality integration
+Hmax=max(1,floor((effective STR+CON)/10)); current clamps downward without refill. Severity from penetrating harm before HP clamp; zero none,1 minor,2–3 moderate−10,4–6 severe−20,7+ critical−30 or infeasible; highest relevant once. Zero HP incapacitated; unstable if severe/critical or ongoing life threat. Deterioration boxes forgiving4/standard3/unforgiving2; tick subsequent unresolved unstable rounds, not initial; retain until definitive care. Gentle/No Death optional, no duplicate mortality procedure. Stabilization main action D100 Medicine with supplies; success halts deterioration, not HP restoration or consciousness; trauma kit one per attempt, failure consumes, critical failure adds box. R=floor((2CON+WIL)/3); eligible24h recovery1 HP if R<60 else2, strong+ care +1 max3; no unstable recovery. Injury penalty ends only full HP and eligible rest minor1/moderate3/severe7/critical14 days; persistent reassessment. Stamina floor((CON+WIL)/2), eligible quiet hour max1 floor(Smax/4), eight-hour sleep restores remaining instead; zero blocks strenuous action, no automatic HP loss. Exposure D100 CON strong+ none, standard half D20 environmental harm, failure full, critical failure complication not extra interval. Lingering injury OD31 optional off all presets unless agreed Custom: target3 progress, 28 eligible days/check, care Medicine standard or CON−10; strong+2, standard1, critical failure target+1, partial relief; permanent only consent. Preserve GM classifications. New physiology, prosthetics, regeneration, construct repair and resurrection require approved profiles.
+
+Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U09
 
 Retain HP, stamina, severity, incapacitation, deterioration, mortality. Penetrating harm1 minor,2–3 moderate−10,4–6 severe−20,7+ critical−30 or infeasible; highest relevant once. Zero HP incapacitated; unstable if severe/critical or ongoing life threat. Deterioration4/3/2 boxes, subsequent unresolved rounds; stabilization stops deterioration not HP loss or unconsciousness. Eligible rest HP1/day if R<60 else2, strong care +1 max3; no unstable recovery. Injury removal full HP and rest1/3/7/14 days. Quiet hour stamina max1 floor(Smax/4), eight-hour sleep restores remaining instead. Distinct treatment outcomes; species, prosthetics, regeneration and resurrection need approved profiles. Lingering injury optional off presets, consent.
