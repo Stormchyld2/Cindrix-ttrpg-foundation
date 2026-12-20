@@ -1,5 +1,12 @@
 # Resolution
 
+## Owner-approved universal application — U03
+
+D100 roll-under target 1–99; natural 01/100 critical success/failure; exceptional floor(T/5), strong floor(T/2), standard remaining successes. Difficulty +30 to −40 by 10. Routine/impossible no roll. Opposed outcome then margin; helpers +5 max10; retries changed circumstances or cost; optional push declared risk. Extended targets 3/6/10, progress 4/3/2/1/0; combined lead or lowest inseparable. D20 chance, harm, initiative and tables; no Condition Rating. Distinct modifiers once.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Migration status: R01–R06 retained, subject to their existing approval and playtest status. The later N-011 ruling below controls the retired terminology.
 
 Source: [Rules/Foundation/R01-R06-CORE-RESOLUTION.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Foundation/R01-R06-CORE-RESOLUTION.md) · blob `ee75eb0fbe4e5367dedda1bc071e9f278ae171a4`.
