@@ -1,5 +1,12 @@
 # Inventory Rules
 
+## Owner-approved universal application — U12
+
+Separate definitions from actual stock, ownership, custody, access and location. One ledger; transfers conserve goods. Expandable categories and records: ID, category, mass/bulk, units, condition, requirements, compatibility, properties, consumption, maintenance, value, availability, historical eligibility, source. Carry effective STR×0.5kg; Athletics bonuses0/5/10/15/20% at0–39/40–54/55–69/70–84/85–99. Encumbrance bands ≤50/75/100/>100%; preserve existing penalties, rounding and movement thresholds. Species exceptions explicit. Usable/degraded/unusable; quality distinct from rarity, magic and condition. U12 quality summary conflicts with source crafting terminology; preserve authoritative existing rule pending U16. Availability C/R/Ra/U; stock and access separate. Historical, regional, technological eligibility configurable. Six configurations; food energy distinct from mass. Magic/advanced equipment requires approved profiles.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Source approval and playtest status retained. Item records belong in the three era inventory files, not here. Item-specific restricted-equipment examples were not transferred and are not part of these rules. The inventory files and rules in this vault are authoritative; earlier catalogues are provenance only.
 
 Source: [Rules/World-Systems/F17-Equipment-and-Inventory.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17-Equipment-and-Inventory.md) · blob `5d6a2f62d1e4197e9d1c53dcd7e872a06c223471`.
