@@ -1,5 +1,26 @@
 # Resolution
 
+## U03 — Rebuilt universal procedures
+
+### Resolution procedure
+1. Establish intent, feasibility, governing attribute or skill and consequences. Routine feasible tasks succeed without rolling; impossible tasks cannot succeed by rolling.
+2. Calculate target from effective attribute or underlying skill plus applicable competency and distinct modifiers; clamp 1–99.
+3. Roll D100 and classify in precedence order.
+
+| Result | Outcome |
+|---|---|
+| Natural 01 | Critical success |
+| Otherwise ≤ floor(T/5) | Exceptional |
+| Otherwise ≤ floor(T/2) | Strong |
+| Otherwise ≤ T | Standard |
+| Above T through 99 | Failure |
+| Natural 100 | Critical failure |
+
+Difficulty ladder +30,+20,+10,0,−10,−20,−30,−40. Opposed checks compare degree then signed margin; retain existing tie procedure. Eligible helpers +5 each maximum10. Retry requires changed circumstances or meaningful cost; optional push declares risk first. Extended checks use targets3/6/10 and progress4/3/2/1/0 for critical/exceptional/strong/standard/failure, critical failure declared setback. Combined checks use lead skill or lowest where inseparable. D20 chance uses declared probability; optional circumstance rolls remain separate. No Condition Rating. Apply distinct modifiers once; preserve F12B penalty ordering. All modules share this engine unless explicitly authorized otherwise.
+
+Reconstructed from retained owner decisions and existing source rules; preserve original classifications and detailed source procedures. Original transcript parity not certified.
+
+
 ## Owner-approved universal application — U03
 
 D100 roll-under target 1–99; natural 01/100 critical success/failure; exceptional floor(T/5), strong floor(T/2), standard remaining successes. Difficulty +30 to −40 by 10. Routine/impossible no roll. Opposed outcome then margin; helpers +5 max10; retries changed circumstances or cost; optional push declared risk. Extended targets 3/6/10, progress 4/3/2/1/0; combined lead or lowest inseparable. D20 chance, harm, initiative and tables; no Condition Rating. Distinct modifiers once.
