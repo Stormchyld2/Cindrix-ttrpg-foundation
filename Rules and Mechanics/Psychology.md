@@ -1,5 +1,13 @@
 # Psychology
 
+## U10 — Rebuilt universal procedures
+
+### Persistent pressure and optional dependence
+Stress and resilience remain independent of HP/stamina. Strained max1 ceil(P/2), pressured max1 P, overwhelmed max1 min100(P+25); penalties −5/−10/−20 highest relevant only. D100 WIL against distinct meaningful pressure5/10/20; strong+0, standard floor(I/2), fail I, critical fail I+5; no extra pressure die or repeat unchanged event. Quiet eligible hour−5; adequate eight-hour sleep−20 instead; consensual successful support−5 once/day; no acute-threat recovery. Persistent conditions agreed by player/GM, define trigger, effect, review and support; no forced behavior or diagnosis. F14B OD30 dependence optional off every preset including Simulation unless Session Zero agreement. D0–3/R0–3, consent, one distinct meaningful day review, WIL failure increases D1, critical failure agreed complication; trigger pressure5/10/20, no separate penalty. Eligible agreed recovery review default week; Medicine/support success +1R; R3 D−1 reset R0; exposure actually increasing D resets R0; no automatic relapse. Genre pressures and recovery context configurable; supernatural fear, corruption, possession and psychic affliction require explicit profiles; no mandatory sanity pool. Quick Start/Casual details proposed; preserve GM examples and statuses.
+
+Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U10
 
 Independent HP/stamina/stress; stress0–100, resilience P=floor((WIL+CON)/2). Thresholds strained ceil(P/2), pressured P, overwhelmed min100 P+25, minimum1; penalties −5/−10/−20 highest relevant. Intensity5/10/20, D100 WIL strong+0, standard floor(I/2), fail I, crit fail I+5. Distinct events only. Quiet hour−5, eight-hour sleep−20 instead, consensual support−5 once/day; no acute threat recovery. Persistent conditions consent, no forced behavior. Dependence optional off presets, existing tracks. Genre fear, corruption and psychic afflictions need profiles; no mandatory sanity pool or duplicate penalties.
