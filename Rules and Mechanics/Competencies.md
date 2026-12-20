@@ -1,5 +1,12 @@
 # Competencies
 
+## Owner-approved universal application — U05
+
+Retain all 550 records and statuses; classify universal, technology, profession, environment, setting or supernatural applicability. Levels I–V, complexity1–7, bonuses0/5/10/15/20 highest only; retain costs, prerequisites, assessments and equivalency. Records include ID, skill, scope, complexity, levels, resources, assessment and status. Class abilities may unlock through competencies or explicit separate requirements.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 All 550 named game records, governing skill, complexity and supporting prerequisites are listed. Level tables are shared by complexity (below). Resource summaries for all 550 entries are in [Advancement and Training](Advancement%20and%20Training.md), and individual assessment records for all 550 are in [Competency Assessment Approval](Competency%20Assessment%20Approval.md#individual-assessment-records). Those records are recovered working drafts (G-100 accepted under D2) and need playtest.
 
 Source: [Mechanics/Characters/SKILL-NOTES.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Characters/SKILL-NOTES.md) · blob `ae0330117c089369f6b0dc60b603da24bf483277`.
