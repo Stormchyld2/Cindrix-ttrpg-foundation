@@ -1,5 +1,21 @@
 # Social Interaction
 
+## U11 — Rebuilt universal procedures
+
+### Standing, authority and legal consequences
+| Standing | Attitude |
+|---|---|
+| −10 to −6 | Hostile |
+| −5 to −2 | Wary |
+| −1 to +1 | Neutral |
+| +2 to +5 | Receptive |
+| +6 to +10 | Supportive |
+
+Start0; evidenced changes ±1/2/3; scope audience/place/topic, no global morality score or default modifier; optional extreme ±10 once. Authority issuer/scope/validity/restrictions, expertise separate; rank GM assigned, optional GM18 table remains source-controlled. Legal stages notice/contact/penalty/detention/charge or judgment/sanction; minor/serious/grave typical maximum3/5/6, adjudication clocks4/6/8 if opened. Evidence, jurisdiction, institutional interest and functioning determine consequences, not era labels; no automatic escalation; defense/settlement possible; adviser helper+5 cap10; standing event once. F16B OD30 material offers/corruption abstract. Recognition N0 unknown,1 mentioned,2 recognized,3 widely recognized; evidenced dissemination +1/2/3 cap3, no automatic guilt, standing or legal clock; decrease only evidenced changed circulation, no automatic decay. D100 social resolution respects agency and consent; no mind control. Magical influence requires approved profile.
+
+Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U11
 
 Routine feasible no roll, uncertain D100, impossible no roll; no mind control. Standing −10..+10 scoped audience/place/topic, start0, evidenced ±1/2/3, no default modifier, optional extreme ±10 once. Separate trust, reputation, relationships, rank and authority issuer/scope/validity/restrictions. Six legal stages notice/contact/penalty/detention/charge or judgment/sanction, severity typical max3/5/6, clocks4/6/8 when opened; no auto escalation. Setting laws/institutions. Recognition N0–3 scoped, evidenced dissemination, no automatic guilt or standing. Negotiation, corruption, questioning and supernatural influence abstract, consent and source status preserved.
