@@ -1,5 +1,12 @@
 # Game Foundations
 
+## Owner-approved universal application — U01
+
+Standalone genre-independent tabletop foundation; each game inherits a version, selects modules, defines its own world and publishes independently. D100/D20, seven attributes, skill-based advancement, class/occupation/classless pathways, six complexity presets, agency, GM authority, persistent worlds, accessibility, homebrew, single authority and version stability. Theater of the Mind mandatory; no hex/square grids or tactical map resolution. Software never required. Owner approval requires register AND substantive rules documentation, committed and verified before proceeding.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 **Reading F20A references.** Two original subjects share the identifier. Food production, household labor, yields and livestock use [F20A (Agriculture)](Agriculture.md). Illness profiles D-01–D-12 and epidemic clocks use [F20A (Disease)](Disease.md). The subject in parentheses identifies the reference, without changing its original number.
 
 Migration status: approved design principles retain their status; historical notes are not current mechanics. The historical foundation summary is included below for provenance and orientation, not as a separate numerical rules authority.
