@@ -1,5 +1,13 @@
 # Competencies
 
+## U05 — Rebuilt universal provisions
+
+### Competency catalogue and class interface
+Preserve 550 records (355 general,195 professional), all progression rows, prerequisites, training and assessment evidence. Applicability categories universal, technology-dependent, profession-dependent, environment-dependent, setting-dependent, supernatural; classification of individual records is not yet certified. Records include ID, associated skill, scope/exclusions, complexity1–7, levels I–V, prerequisites, training hours, resources, assessment, equivalency, approval status and provenance. Highest applicable bonus only (0/5/10/15/20); no duplicate credit or stacking. CDR is capacity, not currency. Classes may define ability eligibility and unlocks through competency attainment or separately approved training. General skills remain open; class-specific abilities may be restricted. Illustrative Guardian sacred abilities and fantasy skill names are not approved Avendria mechanics. Classless characters do not need a substitute class.
+
+Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U05
 
 Retain all 550 records and statuses; classify universal, technology, profession, environment, setting or supernatural applicability. Levels I–V, complexity1–7, bonuses0/5/10/15/20 highest only; retain costs, prerequisites, assessments and equivalency. Records include ID, skill, scope, complexity, levels, resources, assessment and status. Class abilities may unlock through competencies or explicit separate requirements.
