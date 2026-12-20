@@ -1,5 +1,13 @@
 # Combat
 
+## U08 — Rebuilt universal procedures
+
+### Combat integration
+Retain existing F12A/B calibrated profiles and playtest requirements. D100 attack and eligible defense reaction declared before roll; attack succeeds only when successful and strictly wins opposed comparison. D20 base harm quarter bands 1–4, profile Low/Moderate/High/Extreme +0/1/2/3, success standard/strong/exceptional/critical +0/1/2/3. Applicable armor stacked cap3, subtract once, no minimum harm. Range engaged/near/far/out of reach; cover −10/−20. Area effects Contained/Wide/Massive, one harm roll, reaction evasion strong+ none, standard half, failure full, critical failure complication; distance reduces profile and armor once. Conditions retain prone, dim/dark, blinded/deafened, dazed, burning, held/restrained, suppressed, exhausted, helpless and unconscious. F12B raw penalty sum below −40 infeasible before cap; Quick Start/Casual/Standard combined injury/stress/condition cap−30, difficulty separate; Advanced/Simulation uncapped, Custom selected. Preserve existing grappling, restraint, chase, suppression and nonlethal procedures. F12C GM-only group conflict remains source-controlled. Equipment profile ID/name/category/skill/competency/harm profile/type/range/actions/resource/properties/prerequisites. Species attacks and protection, shields, magic, technology, mounted/vehicle/mass combat require explicit eligibility, balance and stacking; no new numerical values. Theater of the Mind only.
+
+Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U08
 
 Theater of the Mind only; narrative range and distance, no tactical grid. D100 opposed attack/defense, eligible reaction declared before roll, attacker succeeds and strictly wins. D20 harm quarter bands1–4, profiles Low/Moderate/High/Extreme +0/1/2/3, degree +0/1/2/3, armor stacked cap3 once, no minimum harm. Preserve conditions, area effects, grappling, restraint, chase, nonlethal and penalty order. Equipment profiles specify skill, competency, harm, range, action, resources, requirements. Natural, magical, technological, mounted, vehicle and mass combat require approved profiles and stacking.
