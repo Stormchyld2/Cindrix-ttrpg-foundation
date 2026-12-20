@@ -1,5 +1,12 @@
 # Psychology
 
+## Owner-approved universal application — U10
+
+Independent HP/stamina/stress; stress0–100, resilience P=floor((WIL+CON)/2). Thresholds strained ceil(P/2), pressured P, overwhelmed min100 P+25, minimum1; penalties −5/−10/−20 highest relevant. Intensity5/10/20, D100 WIL strong+0, standard floor(I/2), fail I, crit fail I+5. Distinct events only. Quiet hour−5, eight-hour sleep−20 instead, consensual support−5 once/day; no acute threat recovery. Persistent conditions consent, no forced behavior. Dependence optional off presets, existing tracks. Genre fear, corruption and psychic afflictions need profiles; no mandatory sanity pool or duplicate penalties.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Original approval and playtest status retained. Fictional game mechanics, not clinical guidance.
 
 Source: [Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md) · blob `0982ada8fa1825a50d507b9c10383e754cca96b5`.
