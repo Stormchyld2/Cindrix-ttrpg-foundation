@@ -1,5 +1,22 @@
 # Game Foundations
 
+## U01 — Rebuilt universal provisions
+
+### Foundation identity and boundaries
+The Foundation is an internal reusable development template, not a mandatory published game. A new game duplicates a known Foundation release, selects compatible modules, develops independent history, cosmology, cultures, species, geography and character pathways, and derives its own final rules. It remains independently playable and publishable. Universal improvements may be proposed upstream; no automatic inheritance or retroactive changes. The seven attributes, D100/D20 resolution, skill/competency/training engine and common terminology form the shared base. Class, subclass, specialization, occupation and classless pathways are optional configurations. No mandatory character levels or XP. Genre, tone and realism are independent; Quick Start, Casual, Standard, Advanced, Simulation and Custom select compatible depth. Disabled modules have no effect. Player agency, GM adjudication, meaningful consequences, persistent world state, accessible manual procedures and native homebrew remain fundamental. Theater of the Mind is mandatory; geographic maps and location illustrations informational only. No software, tactical grids or miniatures required or used for resolution.
+
+| Foundation authority | Game authority |
+|---|---|
+| Common resolution, attributes, skill and training procedures | Active skill catalogue, species and character pathways |
+| Generic module interfaces and calibrated reference defaults | Setting-specific rules, exceptions and numerical profiles |
+| Versioned templates and validation requirements | History, lore, cultures, geography and adventures |
+| Reusable content library and preserved source provenance | Selected equipment, currencies, occupations and publication content |
+
+Preserve Blackbox source history, numerical defaults and classifications as reference, not universal canon. No unauthorized deletions, promotion of proposed material or replacement of source history. Each rule has one authority; cross-references must resolve. Game overrides identify scope, reason, version and dependencies. Validate substantive completeness, module compatibility, numerical integrity and tabletop usability before release. Owner approval required for new mechanics and changes; complete documentation in owning files and register before proceeding.
+
+Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Binding owner documentation and approval governance — 2026-12-20
 
 Complete documentation is mandatory by default. Never summarize, condense, abridge or omit approved material unless Jay explicitly requests it. Preserve every approved procedure, formula, table, definition, example, exception, restriction, prerequisite and design principle, with its original approval classification. Upon approval update both the owner approval register and appropriate authoritative repository documents; commit and verify both before advancing. Preserve existing source material and supersession history; no unauthorized deletion, replacement or interpretation. Identify contradictions and unresolved decisions for owner review. Compare the complete approved discussion against the committed documents before declaring completeness. No approved information may exist exclusively in conversations. A register entry, abbreviated application section, successful commit or passing test alone does not establish substantive completeness. No Codex or model switching without explicit instruction. Theater of the Mind remains mandatory. U16 is blocked until U01–U15 documentation remediation is complete.
