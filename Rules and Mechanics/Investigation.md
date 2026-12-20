@@ -1,5 +1,12 @@
 # Investigation
 
+## Owner-approved universal application — U11
+
+Essential conclusions at least two independent clue routes preferably three; obvious accessible clues no roll. Failure changes time/detail/reliability not automatic erasure. Separate GM truth, evidence, interpretation and provenance. Preserve abstract security grades0–4, modifiers routine/+10,0,−10,−20,−30; targets3/6/6/10 grades1–4. Quiet/Noticed/Locked down; Noticed−10 next applicable check; lockdown closes planned access until change. Plausible causes only. Optional abstract operations, questioning and fictional records preserve consent and GM status. Magical barriers/divination need approved profiles. Theater of the Mind.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Tabletop investigation, entry and intrusion rules for this vault. Operational examples and technical detail are permanently outside the tabletop scope (author decision, 2026-12-13). Approved abstract grade, alert and optional operation procedures supersede earlier simplified working drafts; technical details remain excluded. Playtest required.
 
 Source: [owner-approved tabletop OD-29](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/2098e1e8971a0068089db2eefc2a8a04bd32610d), adopted in Cindrix Foundations by owner direction 2026-12-18; playtest required.
