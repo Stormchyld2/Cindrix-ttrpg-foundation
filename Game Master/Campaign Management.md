@@ -1,5 +1,10 @@
 # Campaign Management
 
+## U16 — Campaign crafting reference
+
+Use [Crafting](../Rules%20and%20Mechanics/Crafting.md) for the complete owner-approved U16 project requirements when configuring downtime, workshops, manufacturing, commissioned work, repairs or salvage. Preserve exclusive labor, declared minimum elapsed times, facility capacity, one authoritative inventory ledger, supply availability and contractual consent. Existing campaign rules remain in authority; the U16 provision for future magical and advanced technological crafting is not an activated capability. U17 and later packages remain pending.
+
+
 ## U01–U15 — recovered rules references
 
 Configure game modules using [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md); [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md), [Time and Actions](../Rules%20and%20Mechanics/Time%20and%20Actions.md), [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md), [Travel and Environment](../Rules%20and%20Mechanics/Travel%20and%20Environment.md), [Survival](../Rules%20and%20Mechanics/Survival.md) and [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md) now contain the recovered full package text. Preserve source events, campaign-specific rules and authority classifications. Theater of the Mind only; maps informational. No additional module activation or U20 approval is implied.

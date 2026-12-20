@@ -1,5 +1,324 @@
 # Crafting
 
+## U16 — Crafting and Manufacturing: full owner-approved provisions
+
+**Status:** Owner approved 2026-12-20 (Jay: “i approve document it in whole not summaries”). **Source:** Jay-supplied discussion `Pasted text(20261220-175251).txt`, lines 9124–9755, presented as a proposal in that discussion and subsequently approved in full. All 26 decisions and complete textual design provisions follow. Original proposal wording, figures, examples, restrictions and status qualifications are retained. Tables and the split formula from the extraction have been reformatted without changing values. The target-60 calculator has been restored as a table using the existing approved reference example, not a new calibration. Separate module proposals, proposed recipe/material data and future numerical calibrations remain non-operational until specifically approved; nothing in this approval automatically activates them. All mechanics are fictional tabletop abstractions, not real-world fabrication guidance.
+
+The Foundation should support crafting, manufacturing, maintenance, repair and material processing across all genres.
+
+A blacksmith in Avendria's Legacy, a mechanic in Blackbox Protocol and an engineer in a science-fiction setting should use the same underlying production framework, with different recipes, materials, tools and competencies.
+
+### 1. Universal crafting disciplines
+
+Retain all seventeen existing crafting disciplines as a reusable content library.
+
+| ID | Discipline |
+| --- | --- |
+| CRD-01 | Carpentry and woodworking |
+| CRD-02 | Blacksmithing |
+| CRD-03 | Metalworking and fabrication |
+| CRD-04 | Leatherworking |
+| CRD-05 | Sewing and textiles |
+| CRD-06 | Electronics |
+| CRD-07 | Mechanical repair |
+| CRD-08 | Automotive repair |
+| CRD-09 | Cooking and food production |
+| CRD-10 | Brewing and fermentation |
+| CRD-11 | Agriculture and horticulture |
+| CRD-12 | Animal husbandry |
+| CRD-13 | Pottery and ceramics |
+| CRD-14 | Soap and candle making |
+| CRD-15 | Construction and masonry |
+| CRD-16 | Basketry and cordage |
+| CRD-17 | General handicrafts |
+
+Individual games select applicable disciplines and introduce additional ones as necessary.
+
+For Avendria, potential additions include:
+
+Alchemy and potion making.
+
+Enchantment.
+
+Rune inscription.
+
+Scroll and tome creation.
+
+Jewelry and gem cutting.
+
+Magical artifact creation.
+
+Magical construct creation.
+
+Specialized weapon and armor crafting.
+
+These are candidate disciplines, not yet approved Avendrian content. Existing competency coverage should be checked before introducing new skills.
+
+### 2. Universal crafting procedure
+
+| Step | Procedure | Action |
+| --- | --- | --- |
+| 1 | Select project | Establish the intended item, repair or output. |
+| 2 | Validate requirements | Check competencies, materials, tools and facilities. |
+| 3 | Allocate resources | Commit materials, labor and available capacity. |
+| 4 | Perform work | Advance the campaign clock and project progress. |
+| 5 | Resolve outcome | Routine success or one meaningful D100 check. |
+| 6 | Complete project | Record workmanship, consume inputs and update inventory. |
+
+Retain the three existing approaches:
+
+| Project type | Resolution |
+| --- | --- |
+| Routine | No roll when qualified and feasible |
+| Important | One D100 check |
+| Major | Staged project resolution |
+
+No unnecessary crafting rolls per hour or per individual component.
+
+### 3. Workmanship and quality
+
+The current Foundation source establishes four workmanship classifications, rather than the three summarized during U12.
+
+| Workmanship | Minimum competency level |
+| --- | --- |
+| Basic | I |
+| Standard | I |
+| Superior | II |
+| Exceptional | III |
+
+The existing approved D100 roll-under workmanship system remains authoritative.
+
+For a successful check, let `T` represent the adjusted target and `r` the natural roll.
+
+**Success margin:** `M = T − r`.
+
+| Quality | Requirement |
+| --- | --- |
+| Exceptional | Roll within the competency's exceptional threshold |
+| Superior | Margin ≥ 35% of target, rounded up |
+| Standard | Margin ≥ 15% of target, rounded up |
+| Basic | Successful check below Standard threshold |
+
+Apply quality classifications from highest to lowest, respecting competency eligibility.
+
+### 4. Exceptional workmanship
+
+Retain the existing exceptional-quality thresholds.
+
+| Competency | Exceptional roll |
+| --- | --- |
+| I | Ineligible |
+| II | Ineligible |
+| III | 01–06 |
+| IV | 01–11 |
+| V | 01–16 |
+
+A natural 01 does not bypass competency eligibility.
+
+**Crafting workmanship probabilities — adjusted D100 target 60**
+
+The original extracted calculator lists competency levels I–V and the Basic, Standard, Superior, Exceptional and Failure outcomes. The extracted chart values for the illustrated profile are Basic 9%, Standard 12%, Superior 33%, Exceptional 6% and Failure 40%. The full approved target-60 reference example in the existing canonical F21 rule below provides all five rows (each row totals 100%; no new thresholds):
+
+| Competency level | Basic | Standard | Superior | Exceptional | Failure |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| I | 9% | 51% | 0% | 0% | 40% |
+| II | 9% | 12% | 39% | 0% | 40% |
+| III | 9% | 12% | 33% | 6% | 40% |
+| IV | 9% | 12% | 28% | 11% | 40% |
+| V | 9% | 12% | 23% | 16% | 40% |
+
+These are values at the same final adjusted target, not typical targets by competency level. The original interactive calculator/graphic is not present in the text extraction; its readable values and the existing approved reference example are preserved here.
+
+Existing approved November 30 roll-under calibration. Human playtesting remains required.
+
+Qualified routine work may instead produce guaranteed Standard workmanship without a roll.
+
+U12 reconciliation required: the earlier three-tier equipment quality summary must not overwrite this approved four-tier crafting system. I recommend preserving the source-authoritative terminology and documenting the correction.
+
+**Owner-approved U16-09 implementation:** The authoritative craftsmanship terminology is Basic, Standard, Superior and Exceptional; the earlier U12 three-tier equipment-quality wording is superseded. [Inventory Rules](Inventory%20Rules.md#7-equipment-quality) documents the correction and retains the original U12 wording for provenance. Quality remains distinct from current equipment condition, rarity and magical power. Do not establish a second workmanship scale or modify any approved thresholds.
+
+### 5. Standardized recipe records
+
+Every recipe should support the following information.
+
+| Field | Purpose |
+| --- | --- |
+| Recipe ID and version | Stable reference |
+| Discipline | Applicable crafting field |
+| Output | Item, material or service produced |
+| Quantity | Completed output |
+| Governing skill | Resolution |
+| Required competencies | Eligibility |
+| Materials | Required inputs |
+| Substitutions | Permitted alternatives |
+| Tools | Necessary equipment |
+| Facility | Workspace requirements |
+| Labor hours | Active work required |
+| Minimum elapsed time | Processes requiring time |
+| Difficulty | Applicable D100 modifier |
+| Quality criteria | Workmanship effects |
+| Failure consequences | Rework, waste or setback |
+| Availability | Historical and regional feasibility |
+| Source and status | Mechanical authority |
+
+Magical recipes may include additional requirements such as magical knowledge, reagents, energy or specialized facilities.
+
+### 6. Labor and project duration
+
+Retain the distinction between labor hours and elapsed time.
+
+For example, a project requiring twelve labor hours and a minimum of six elapsed hours could be completed by two qualified workers contributing six hours each.
+
+Adding more workers cannot reduce the project below its minimum elapsed duration or exceed workshop capacity.
+
+Example: 12 labor hours, 6-hour minimum
+
+| Workers | Elapsed time |
+| --- | --- |
+| One worker | 12 hrs |
+| Two workers | 6 hrs |
+| Three workers | 6 hrs |
+| Four workers | 6 hrs |
+
+Assumes parallel work is permitted and sufficient facility capacity exists.
+
+### 7. Repair, maintenance and salvage
+
+Retain the existing equipment condition system.
+
+**Condition progression:** Unusable → Degraded → Usable.
+
+An ordinary successful repair restores one condition step under the existing procedure.
+
+Repair retains the original item's identity. Manufacturing creates a new item. Salvage consumes or retires its source and records recovered materials once.
+
+Maintenance does not automatically improve original workmanship.
+
+The proposed durability and repairability ratings of 1–5 remain proposed until separately calibrated and approved.
+
+### 8. Material processing and manufacturing
+
+Support interconnected production chains using the existing project framework.
+
+| Production stage | Examples |
+| --- | --- |
+| Raw resources | Ore, timber, fibers, harvested ingredients |
+| Processed materials | Metal, lumber, textiles, prepared ingredients |
+| Components | Fittings, handles, assemblies |
+| Finished products | Tools, clothing, equipment |
+| Maintenance and recycling | Repair, refurbishment, salvage |
+
+Each production stage requires its own applicable inputs, time, competency and capacity.
+
+Routine crafting does not require players to track the entire production chain. Detailed manufacturing remains available when the campaign warrants it.
+
+### 9. Magical crafting and alchemy
+
+Future magical crafting modules should extend the same framework.
+
+| Discipline | Potential output |
+| --- | --- |
+| Alchemy | Potions, elixirs, remedies |
+| Enchantment | Equipment with magical properties |
+| Rune inscription | Objects bearing magical effects |
+| Scroll creation | Stored spell effects |
+| Artifact creation | Specialized supernatural items |
+| Construct creation | Magical entities or animated objects |
+| Ritual crafting | Objects requiring ritual preparation |
+
+Workmanship and magical effectiveness remain separate.
+
+An exceptionally crafted sword is not automatically enchanted, and a powerful enchanted sword does not necessarily possess exceptional physical workmanship.
+
+Magical crafting costs, prerequisites, failure effects and power limitations will be established during Phase 2.
+
+### 10. Commercial crafting
+
+Retain existing supplier contracts and commercial production procedures.
+
+Crafting should support personal use, commissioned work, workshop businesses, merchant production, settlement industries and institutional contracts.
+
+The existing economic restrictions remain:
+
+No guaranteed buyer.
+
+No automatic sale at catalogue retail price.
+
+No duplicated materials or output.
+
+No guaranteed profit.
+
+Payment and delivery recorded once.
+
+Characters can develop careers as professional artisans without needing to belong to a particular adventuring class.
+
+### 11. Crafting complexity configurations
+
+| Configuration | Crafting management |
+| --- | --- |
+| Quick Start | Essential repairs and simple projects |
+| Casual | Materials, time and one check when necessary |
+| Standard | Recipe cards and workmanship |
+| Advanced | Components, substitutions and repair requirements |
+| Simulation | Production chains, facilities and scheduling |
+| Custom | Selected compatible procedures |
+
+All configurations remain playable entirely through Theater of the Mind, paper records and the existing dice system.
+
+### 12. Owner-approved decisions
+
+| ID | Approved decision (original wording) |
+| --- | --- |
+| U16-01 | Retain the universal crafting project framework. |
+| U16-02 | Preserve all seventeen existing crafting disciplines. |
+| U16-03 | Support expandable game-specific disciplines. |
+| U16-04 | Retain routine, important and major project resolution. |
+| U16-05 | Retain canonical D100 roll-under crafting. |
+| U16-06 | Retain the four approved workmanship classifications. |
+| U16-07 | Retain existing workmanship thresholds. |
+| U16-08 | Retain competency-based quality eligibility. |
+| U16-09 | Reconcile U12 terminology with authoritative crafting rules. |
+| U16-10 | Establish standardized recipe records. |
+| U16-11 | Retain labor and elapsed-time distinctions. |
+| U16-12 | Retain facility capacity and concurrent labor restrictions. |
+| U16-13 | Retain equipment maintenance and repair procedures. |
+| U16-14 | Retain salvage and material recovery procedures. |
+| U16-15 | Preserve durability and repairability proposal classifications. |
+| U16-16 | Retain material processing and production chains. |
+| U16-17 | Maintain one authoritative inventory ledger. |
+| U16-18 | Support alchemical crafting. |
+| U16-19 | Support enchantment and magical artifact creation. |
+| U16-20 | Support advanced technological manufacturing. |
+| U16-21 | Retain commercial crafting and supplier contracts. |
+| U16-22 | Support all six complexity configurations. |
+| U16-23 | Preserve existing material, tool and recipe records. |
+| U16-24 | Preserve source values and approval classifications. |
+| U16-25 | Require explicit calibration of new crafting mechanics. |
+| U16-26 | Maintain Theater of the Mind and tabletop independence. |
+
+> Original recommendation: My recommendation is to approve all twenty-six decisions.
+>
+> **Owner decision:** Jay explicitly approved all twenty-six U16 decisions on 2026-12-20 and directed that they be documented in whole, not summaries.
+
+Source reviewed: Crafting.md.
+
+The source explicitly identifies outstanding structured-data reconciliation involving seventeen disciplines, eighty-five materials, fifty proposed recipes and equipment cross-references. These records must be preserved, but their completeness cannot yet be certified. The source retrieval was also partially truncated.
+
+No new numerical crafting mechanics are being established in this package.
+
+### Source authority and cross-system application
+
+The original F21 rule and its later owner-approved amendments below remain the detailed procedure authority. The November 30 roll-under workmanship threshold calibration and its playtesting caveat are unchanged. Apply canonical R01–R03 resolution and CCDD-20, one lead and authorized helpers, predeclared recipe consequences, and existing prerequisites. Natural 01/100 follow canonical success/failure handling; neither creates a workmanship tier beyond the competency gate. In routine qualified work, the player can accept guaranteed Standard workmanship or opt into one quality-risk roll with the recipe-declared downside, as already approved in F21. The full retained F21 discipline map, material records, tool/package crosswalks, recipe records and status labels remain below; U16 does not certify the outstanding structured-data reconciliation or promote proposed content.
+
+- Time, exclusive labor, and elapsed minimums: [Time and Actions](Time%20and%20Actions.md).
+- Eligibility and training: [Skills](Skills.md), [Competencies](Competencies.md), and [Advancement and Training](Advancement%20and%20Training.md).
+- Stock, repair identity, and custody: [Inventory Rules](Inventory%20Rules.md); resources/production: [Survival](Survival.md), [Agriculture](Agriculture.md), and [Construction](Construction.md), with applicable facility rules in [Property and Facilities](Property%20and%20Facilities.md). No new stock ledger.
+- Purchases, supplier agreements, quotes and accepted payments: [Economics and Trade](Economics%20and%20Trade.md). Workmanship, pricing, actual demand, and consent are distinct.
+- Complexity configuration: [Optional Rules](Optional%20Rules.md); GM adjudication: [Game Master Rules](../Game%20Master/Game%20Master%20Rules.md). U17 onward and E01–E18 remain pending; this package establishes no new numerical crafting mechanics.
+
+> **Retained F21 source and approved procedures:** The complete existing file follows unchanged. Its original detailed mechanics, calibration, data tables, setting-reference material, and proposed-status classifications are preserved. U16 universalizes the framework without reclassifying or deleting any original records.
+
+
 Original approval and playtest statuses retained. All values are fictional tabletop references. Later approved rulings govern earlier working defaults. Historical analysis does not establish gameplay completeness. The 17 discipline definitions, 85 material records, 50 proposed recipes and purchase/package crosswalks remain pending structured-data reconciliation; this file is not a complete crafting reference.
 
 Source: [Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md) · blob `878a88301acb092b7d95ad1e2a8634604f9027ba`.

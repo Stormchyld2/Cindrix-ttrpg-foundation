@@ -183,6 +183,24 @@ Maintenance and repair require appropriate time, skills, materials and facilitie
 
 ### 7. Equipment quality
 
+**Current rule (owner-approved U16-09, 2026-12-20).** Crafting/workmanship quality uses the four established classifications in [Crafting](Crafting.md). The approved D100 roll-under procedure, its competency gates, and the November 30 thresholds remain in that owning document. Use that procedure whenever workmanship is determined by a crafting check. 
+
+| Workmanship | Minimum competency level |
+| --- | --- |
+| Basic | I |
+| Standard | I |
+| Superior | II |
+| Exceptional | III |
+
+Workmanship is distinct from condition (Usable, Degraded, Unusable), rarity, availability and supernatural properties. An Exceptional-workmanship item may be degraded or unusable; an ordinary item may be enchanted, and a rare object need not have high workmanship. No quality, repair, rarity or magical effect automatically grants additional combat bonuses without an explicitly approved rule. Any existing proposed numerical item-quality descriptors remain proposed; they are not a second operational workmanship scale.
+
+Repair updates the existing item's identity and ordinary successful repair restores one condition step under F21; manufacture creates a new output item or lot. Salvage consumes or retires its source and credits recovered materials once. Maintenance does not automatically upgrade workmanship. Inventory quantities, stock transfers and item condition are recorded once in the authoritative inventory ledger. Proposed durability and repairability values of 1–5 remain proposed.
+
+The following original U12 text is retained verbatim for history. Its three-tier workmanship terminology, including “Excellent”, is **superseded** by the owner-approved four-tier terminology above; the compatible principles about condition, rarity, enchantment and the absence of automatic combat bonuses remain operative.
+
+#### Historical U12 wording — superseded terminology only
+
+
 Retain the existing crafting quality classifications and extend their applicability where appropriate.
 
 | Quality | Classification |
@@ -314,6 +332,8 @@ I recommend retaining the existing imperial recording convention as the referenc
 
 ### Source conflict — workmanship (source lines 6741–6764 and 9277–9406)
 
+**Resolved by owner approval of U16-09 on 2026-12-20.** This is the historical recovery note as it stood before U16 approval, not a current pending decision. See the active correction in section 7 above and [Crafting](Crafting.md).
+
 U12's three-tier summary (Standard, Superior, Excellent) is preserved above as the approved discussion text, but it was identified as inconsistent in the subsequent **unapproved U16 proposal**. [Crafting](Crafting.md) already contains the approved November 30 four-tier D100 roll-under workmanship procedure: Basic, Standard, Superior, Exceptional. That existing procedure remains the numerical authority; do not introduce a second quality system or rename its tiers through U12. The proposed U16-09 reconciliation remains pending owner approval. This note preserves both sources without choosing any new mechanic.
 
 
@@ -341,6 +361,8 @@ Recovered from retained approval context; original transcript parity not certifi
 
 
 ## Owner-approved universal application — U12
+
+**2026-12-20 U16-09 amendment:** The previous pending-quality wording in this historical application record has been resolved. Use the current four-tier workmanship rule in section 7 and the canonical [Crafting](Crafting.md) thresholds; the historical record below is preserved.
 
 Separate definitions from actual stock, ownership, custody, access and location. One ledger; transfers conserve goods. Expandable categories and records: ID, category, mass/bulk, units, condition, requirements, compatibility, properties, consumption, maintenance, value, availability, historical eligibility, source. Carry effective STR×0.5kg; Athletics bonuses0/5/10/15/20% at0–39/40–54/55–69/70–84/85–99. Encumbrance bands ≤50/75/100/>100%; preserve existing penalties, rounding and movement thresholds. Species exceptions explicit. Usable/degraded/unusable; quality distinct from rarity, magic and condition. U12 quality summary conflicts with source crafting terminology; preserve authoritative existing rule pending U16. Availability C/R/Ra/U; stock and access separate. Historical, regional, technological eligibility configurable. Six configurations; food energy distinct from mass. Magic/advanced equipment requires approved profiles.
 

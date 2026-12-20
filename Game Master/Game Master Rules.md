@@ -1,5 +1,10 @@
 # Game Master Rules
 
+## U16 — Recovered complete crafting authority
+
+Use [Crafting](../Rules%20and%20Mechanics/Crafting.md) for the full owner-approved U16 project framework, all seventeen discipline identifiers, workmanship and fixed threshold reference, recipe record requirements, labor/elapsed distinctions, repair, maintenance, salvage, production chains, commercial activity and complexity configurations. The [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md#7-equipment-quality) U16-09 correction governs workmanship terminology. Existing GM project desk procedures, source classifications, declared consequences, eligibility, and playtest requirements remain unchanged; no new numerical mechanics or guaranteed demand, profit, output, or magical/technological capability is introduced. Theater of the Mind and paper tabletop independence remain mandatory.
+
+
 ## U01–U15 — recovered rules references
 
 The recovered U01–U15 universal provisions are installed in their owning rules. Use [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md) for the mandatory Theater of the Mind standard; [Combat](../Rules%20and%20Mechanics/Combat.md), [Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Psychology](../Rules%20and%20Mechanics/Psychology.md), [Investigation](../Rules%20and%20Mechanics/Investigation.md), [Social Interaction](../Rules%20and%20Mechanics/Social%20Interaction.md), [Disease](../Rules%20and%20Mechanics/Disease.md) and [Survival](../Rules%20and%20Mechanics/Survival.md) for their full approved scope. Use existing GM-only profiles and adjudication procedures without duplicating or promoting their status. Future extensions require separate owner approval; U20 remains pending.

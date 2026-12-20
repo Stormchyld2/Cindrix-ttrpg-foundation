@@ -1,5 +1,43 @@
 # Phase 1 — Owner Approval Register
 
+## U16 approval and complete owning-document implementation — 2026-12-20
+
+Jay approved all 26 decisions in **U16 — Crafting and Manufacturing** in the follow-up conversation: “i approve document it in whole not summaries”. The complete original proposal (source text lines 9124–9755), including all twelve substantive sections, examples, formula, tables and approval-status restrictions, is now preserved in [Crafting.md](../Rules%20and%20Mechanics/Crafting.md). U16-09 is also implemented in the [Inventory Rules equipment-quality section](../Rules%20and%20Mechanics/Inventory%20Rules.md#7-equipment-quality), preserving the superseded U12 wording with a clear status marker. Earlier recovery status entries below are historical; U16 is no longer pending. U01–U16 are owner-approved; U17–U21 remain unapproved.
+
+| ID | Owner-approved decision (original wording) |
+| --- | --- |
+| U16-01 | Retain the universal crafting project framework. |
+| U16-02 | Preserve all seventeen existing crafting disciplines. |
+| U16-03 | Support expandable game-specific disciplines. |
+| U16-04 | Retain routine, important and major project resolution. |
+| U16-05 | Retain canonical D100 roll-under crafting. |
+| U16-06 | Retain the four approved workmanship classifications. |
+| U16-07 | Retain existing workmanship thresholds. |
+| U16-08 | Retain competency-based quality eligibility. |
+| U16-09 | Reconcile U12 terminology with authoritative crafting rules. |
+| U16-10 | Establish standardized recipe records. |
+| U16-11 | Retain labor and elapsed-time distinctions. |
+| U16-12 | Retain facility capacity and concurrent labor restrictions. |
+| U16-13 | Retain equipment maintenance and repair procedures. |
+| U16-14 | Retain salvage and material recovery procedures. |
+| U16-15 | Preserve durability and repairability proposal classifications. |
+| U16-16 | Retain material processing and production chains. |
+| U16-17 | Maintain one authoritative inventory ledger. |
+| U16-18 | Support alchemical crafting. |
+| U16-19 | Support enchantment and magical artifact creation. |
+| U16-20 | Support advanced technological manufacturing. |
+| U16-21 | Retain commercial crafting and supplier contracts. |
+| U16-22 | Support all six complexity configurations. |
+| U16-23 | Preserve existing material, tool and recipe records. |
+| U16-24 | Preserve source values and approval classifications. |
+| U16-25 | Require explicit calibration of new crafting mechanics. |
+| U16-26 | Maintain Theater of the Mind and tabletop independence. |
+
+All 26 decisions are approved. Existing November 30 workmanship calibration is preserved, including human playtesting requirements. The 17 discipline definitions, 85 materials, 50 proposed recipes, and equipment/tool crosswalks retain their original status and require separate structured-data reconciliation; no proposed data or future genre module is promoted into operational canon. See [Phase 1 Source Recovery](Phase%201%20Source%20Recovery.md) for source coverage and scope.
+
+The following earlier U01–U15 recovery and approval records remain intact for provenance.
+
+
 ## Recovery from supplied original discussion — 20 December 2026
 
 The full textual design provisions for the fifteen owner-approved packages have been restored directly in the owning rules. See [Phase 1 Source Recovery](Phase%201%20Source%20Recovery.md) for exact source spans, approvals, owning-document paths and unresolved source limitations. Previous status entries below are retained as historical progress records; do not interpret earlier “pending documentation” as absence of the newly restored material. This recovery is not a certification of final mechanical integration, graphical source completeness, or playtesting. U16 remains unapproved and on hold.
@@ -388,6 +426,8 @@ Owner approved; universal application documented in owning rules; full integrati
 Retain human reference one food and one water ration daily; 2,000 kcal food conversion and provisional one US quart water planning convention; water thresholds 2/3/5, food 4/7/21; five stamina per unmet category daily; Standard half ration counts supplied; four fully supplied days remove one counted day; fractional accounting in Advanced/Simulation. No automatic HP loss or mortality clock. Preserve source-specific subsistence decisions and deferred proposals. Full source and GM deprivation verification pending.
 
 ## Remaining work
+
+**Current update:** U16 is approved and documented; U17–U21 remain pending. The original pre-U16 remaining-work entry is retained below as a historical status record.
 
 U16–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
 

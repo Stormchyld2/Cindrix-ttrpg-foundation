@@ -1,5 +1,25 @@
 # Phase 1 — Source recovery and reconciliation (20 December 2026)
 
+## Follow-up: U16 complete source recovery and approval — 2026-12-20
+
+The initial recovery below was intentionally limited to U01–U15 because U16 was then unapproved. Jay subsequently explicitly approved the entire U16 proposal and required that it be documented in whole. Its full text is now in [Crafting](../Rules%20and%20Mechanics/Crafting.md), including all 26 decisions, all twelve substantive sections, every recoverable table, example, source caveat and proposed-status qualification from lines 9124–9755 of `Pasted text(20261220-175251).txt`.
+
+| Recovery item | Coverage |
+| --- | --- |
+| U16 approved proposal source span | 9124–9755 inclusive |
+| Nonblank source lines accounted for | 339/339 |
+| Decisions recovered and recorded | 26/26 |
+| Original extracted tables converted to Markdown | 12 |
+| Workmanship calculator | Target-60 values in source restored alongside all five rows from existing approved F21 reference table; original interactive artifact unavailable |
+| Mathematical formula | Split extraction rejoined as M = T − r, preserving value and meaning |
+| Owning authority | [Crafting](../Rules%20and%20Mechanics/Crafting.md) |
+| U16-09 reconciliation | [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md#7-equipment-quality): active four-tier workmanship terminology; original U12 wording retained and explicitly marked superseded |
+| Approved numerical change | None; existing F21 threshold authority retained |
+| Remaining status | U01–U16 approved; U17–U21 unapproved. Human playtesting and structured-data reconciliation remain outstanding. |
+
+The original U01–U15 recovery below retains its historical status references; references to U16 being unapproved or blocked describe the earlier state and are superseded by this owner approval. The previously flagged U12 workmanship terminology conflict is now resolved by U16-09. Source-document parity outside the supplied conversation, full original graphical artifacts, structured-data completeness and balance are not certified.
+
+
 **Source:** `Pasted text(20261220-175251).txt`, supplied by Jay. This plain-text export contains the U01–U15 approvals and proposals. It is the authority for recovery scope, not proof of complete capture of the original conversation or all source-rule attachments.
 
 ## Source coverage and owning documents

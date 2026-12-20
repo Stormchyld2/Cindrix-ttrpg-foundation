@@ -1,5 +1,10 @@
 # Human playtest package
 
+## U16 — Workmanship and project playtest reference
+
+The full owner-approved [U16 Crafting provisions](../Rules%20and%20Mechanics/Crafting.md) and [Inventory Rules workmanship correction](../Rules%20and%20Mechanics/Inventory%20Rules.md#7-equipment-quality) are documented. Continue to test the existing approved November 30 D100 roll-under thresholds, level gates, same-roll workmanship, ordinary/important/major projects, repair identity, salvage conservation, exclusive labor, facility capacity, and supplier acceptance/payment using the retained F36 obligations. Documentation and restored reference examples are not human playtest or calibration evidence.
+
+
 ## U01–U15 — recovered rules references
 
 The recovered U01–U15 design provisions are now documented under their owning rules; use the [reconciliation index](../Development/Phase%201%20Source%20Recovery.md) to select applicable test cases. Documentation recovery is not human playtesting, balance certification, or resolution of deferred module work. Retain F36 and all existing test requirements.

@@ -1,5 +1,10 @@
 # Optional Rules
 
+## U16 — Owner-approved crafting configuration reference
+
+[Crafting](Crafting.md) owns the complete approved U16 rules, including the six compatible crafting configurations: Quick Start (essential repairs and simple projects), Casual (materials, time and one check when necessary), Standard (recipe cards and workmanship), Advanced (components, substitutions and repair requirements), Simulation (production chains, facilities and scheduling), and Custom (selected compatible procedures). These are detail configurations, not new numerical crafting rules. The existing D100 resolution and workmanship thresholds, eligibility, declared consequences, resources and minimum elapsed duration remain unchanged. All configurations remain playable entirely through Theater of the Mind, paper records and the existing dice system. Existing optional ratings and new recipe/module content retain their prior approval status.
+
+
 All approval and proposal statuses retained. The large F28 matrix is a working reference, not additional approval. No confidential anomaly dossiers included.
 
 Source: [Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md) · blob `7dbdbf24561cd8d25e7eec322ec1f073917cea46`.
