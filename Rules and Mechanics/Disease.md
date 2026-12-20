@@ -1,5 +1,13 @@
 # Disease
 
+## U09 — Rebuilt universal procedures
+
+### Affliction integration
+Retain all twelve GM-only fictional profiles and OD31 provisional defaults. Disease stages exposure, infection, incubation, resistance, treatment, recovery; no repeat infection during same exposure/illness. Recovery target half full interval count rounded up, successful check earns1; +10 rest/supplies or −10 adverse, no stacking. Treatment default removes one remaining interval once per illness, profile overrides. Epidemic procedure optional GM-only. Standard affliction profile ID, susceptibility, exposure trigger, interval, resistance, incubation, consequences, treatment, recovery, immunity or recurrence rules, escalation and status. Poison, technological and supernatural afflictions use approved profiles only. Existing profile-by-profile verification remains outstanding.
+
+Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U09
 
 Preserve twelve fictional disease profiles, GM-only classification, provisional defaults and playtest requirements. Separate exposure, infection, incubation, resistance, treatment and recovery; preserve intervals, profile overrides, no repeated infection while ill from same exposure. Affliction records specify susceptibility, trigger, interval, resistance, consequences, treatment, recovery and status. Poison, supernatural and technological afflictions require explicit calibration.
