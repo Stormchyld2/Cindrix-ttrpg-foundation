@@ -1,5 +1,10 @@
 # Campaign Management
 
+## Foundation application — U01–U15
+
+Campaigns select a versioned Foundation configuration and active modules, including class/occupation/classless pathways as applicable. Setting history and geography independent; no mandatory Blackbox eras or metaplot. Theater of the Mind only; geographic maps and illustrations informational. Preserve existing adventure procedures as reusable reference.
+
+
 # F26 Adventures and Campaign Design
 
 This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F26, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
