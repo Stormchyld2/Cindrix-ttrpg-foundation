@@ -1,5 +1,24 @@
 # Attributes
 
+## U02 — Recovered detailed provisions
+
+### Reference formulas and generation
+
+| Statistic | Formula |
+|---|---|
+| Health | max(1, floor((STR+CON)/10)) |
+| Stamina | floor((CON+WIL)/2) |
+| Resilience | floor((WIL+CON)/2) |
+| Initiative | floor((DEX+PER)/2) |
+| Movement | floor((STR+DEX+CON)/3) |
+| Recovery | floor((2CON+WIL)/3) |
+| Carry | STR × 0.5 kg |
+
+Use effective attributes for derived statistics, Base for learned skill base floor(Base/2). Permanent changes affect Base, temporary changes Modifier, situational penalties separate. Point allocation starts seven scores at 30 (210 total), 135 discretionary plus protected primary award 5 = 350; reclaim up to 15 per initial attribute. Standard array 65/60/55/50/45/40/30 totals345. Random three complementary pairs: roll 2D20+30 and complement to100; seventh45. All methods final350 after one award. Retain creation limits15–80 and protected award rules. Natural advancement ceiling100. Luck D20 chance, not eighth attribute. Human life stages retained as reference; species exceptions require defined profiles.
+
+Recovered from retained approval context; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U02 (2026-12-20)
 
 Retain STR CON DEX INT PER WIL PRE; Base is permanent, Modifier temporary, Effective their sum. Skill base uses floor(Base/2); direct checks and derived statistics use Effective. Reference creation: 345 before one protected primary creation award of 5, final 350; allocation starts 30 each plus 135, reclaim up to 15 per initial score; array 65/60/55/50/45/40/30; random three complementary pairs (2D20+30 and 100 minus result), plus 45. Creation limits 15 plus protected award to 80; natural advancement ceiling 100. Primary award may come from a game-defined pathway rather than occupation; never duplicate it. Health max(1,floor((STR+CON)/10)); stamina floor((CON+WIL)/2); resilience floor((WIL+CON)/2); initiative floor((DEX+PER)/2); movement floor((STR+DEX+CON)/3); recovery floor((2CON+WIL)/3); carry STR×0.5 kg. Species life stages and physiological exceptions require explicit game profiles. Luck is a chance roll, not an attribute.
