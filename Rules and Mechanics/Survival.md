@@ -6,7 +6,7 @@
 Finite (minerals, fuel reserves); renewable (forests, freshwater); recoverable (salvaged materials, reusable equipment); manufacturable (medicine, tools, processed food); environmental (sunlight, wind, ambient energy); supernatural (magical energy and supernatural resources). Availability, replenishment, extraction and consumption follow established world conditions. Renewable is not unlimited. Supernatural production and replenishment require separately approved mechanics.
 
 ### Food, water and supply
-The fictional human reference is one food ration and one water ration per day. Preserve 2,000 kcal per food ration and one US quart per water ration planning convention, not real-world physiological guidance. Species profiles define exceptions. Days of supply = available ration units divided by aggregate daily demand; the first exhausted resource limits supply duration. This is derived from authoritative inventory, not a second inventory.
+The fictional human reference is one food ration and one water ration per day. Preserve 2,000 kcal per food ration and the provisionally approved one US quart per water ration planning convention, not real-world physiological guidance. Species profiles define exceptions. Days of supply = available ration units divided by aggregate daily demand; the first exhausted resource limits supply duration. This is derived from authoritative inventory, not a second inventory.
 
 | Resource | First deprivation threshold | Second | Third |
 |---|---:|---:|---:|
@@ -61,7 +61,7 @@ Closing stock = opening stock + received resources + completed production − co
 ### Species-specific survival
 Species profiles specify nutrition (type/quantity), hydration (water or alternative), respiration (breathable environments), temperature tolerance, rest/sleep/recovery, disease susceptibility/resistance, habitat compatibility and supernatural sustenance. No species bonuses, immunities or requirements are established here.
 
-### Complexity
+### Complexity (Quick Start and Casual descriptions remain proposed)
 | Configuration | Management |
 |---|---|
 | Quick Start | Essential hazards and supplies |
