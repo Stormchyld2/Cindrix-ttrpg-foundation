@@ -1,5 +1,80 @@
 # Survival
 
+## U15 — Complete approved design provisions (20 December 2026)
+
+### Resource classifications
+Finite (minerals, fuel reserves); renewable (forests, freshwater); recoverable (salvaged materials, reusable equipment); manufacturable (medicine, tools, processed food); environmental (sunlight, wind, ambient energy); supernatural (magical energy and supernatural resources). Availability, replenishment, extraction and consumption follow established world conditions. Renewable is not unlimited. Supernatural production and replenishment require separately approved mechanics.
+
+### Food, water and supply
+The fictional human reference is one food ration and one water ration per day. Preserve 2,000 kcal per food ration and one US quart per water ration planning convention, not real-world physiological guidance. Species profiles define exceptions. Days of supply = available ration units divided by aggregate daily demand; the first exhausted resource limits supply duration. This is derived from authoritative inventory, not a second inventory.
+
+| Resource | First deprivation threshold | Second | Third |
+|---|---:|---:|---:|
+| Water | 2 days | 3 days | 5 days |
+| Food | 4 days | 7 days | 21 days |
+
+Five stamina lost per unmet category per day. Standard counts half a ration or more as supplied. Four consecutive fully supplied days remove one counted deprivation day. Advanced and Simulation retain fractional accounting. Continuing deprivation may restrict recovery. No automatic HP loss or universal mortality countdown; injury and deterioration follow U09. Existing fictional calibration and playtest requirements remain.
+
+### Environmental hazard library
+Temperature (heat, cold, freezing); atmospheric (smoke, toxic air, insufficient oxygen); weather (storms, blizzards, severe winds); geological (earthquakes, unstable terrain, volcanic activity); aquatic (flooding, submersion, currents); biological (disease, parasites, contamination); chemical (toxic substances, corrosive environments); radiation; supernatural (cursed terrain, magical storms, spiritual contamination); extraterrestrial (vacuum, unusual gravity, alien environments). Existing calibrated hazards retain mechanics; additional categories require approved profiles.
+
+| Hazard record field | Purpose |
+|---|---|
+| Hazard ID | Stable reference |
+| Classification | Environmental or supernatural category |
+| Intensity | Severity |
+| Exposure trigger | When hazard applies |
+| Susceptibility | Affected species/entities |
+| Exposure interval | Assessment frequency |
+| Resistance | Governing attribute/skill |
+| Difficulty | Check modifier |
+| Consequences | Harm, stress, fatigue or conditions |
+| Protection | Equipment or abilities |
+| Mitigation | Reduce exposure |
+| Recovery | Remove effects |
+| Escalation | Defined worsening conditions |
+
+### Shelter and protection
+Shelter may protect against weather, temperature, contamination, hostile creatures and supernatural conditions. Effectiveness depends on construction, condition, location, capacity and protective properties. Examples across settings: emergency tent/wilderness campsite/portable habitat; insulated building/stone cottage/climate-controlled shelter; reinforced bunker/fortified keep/protected research station; filtered shelter/enchanted sanctuary/sealed environmental chamber. These examples do not establish new mechanics. Shelter does not automatically restore health or remove every condition.
+
+### Resource acquisition
+| Activity | Governing mechanics |
+|---|---|
+| Hunting | Survival and applicable weapon skills |
+| Fishing | Survival and applicable competencies |
+| Foraging | Survival and botanical knowledge |
+| Scavenging | Search and Scavenging |
+| Water acquisition | Survival and environmental knowledge |
+| Agriculture | Agriculture |
+| Animal production | Animal Husbandry |
+| Extraction | Relevant technical competencies |
+| Magical acquisition | Future supernatural modules |
+
+Resources must exist in the environment; success cannot create nonexistent resources. Magical creation requires defined costs, limitations and consequences.
+
+### Sanitation and contamination
+Retain usable, degraded and contaminated resource distinctions. Sanitation failures and contamination may introduce disease exposure, environmental conditions or usability restrictions. Treatment, purification and preservation require appropriate skills, equipment, time and resources. Magical and advanced technological treatment extends rather than duplicates disease mechanics.
+
+### Sustainable production
+Closing stock = opening stock + received resources + completed production − consumption − losses − outgoing transfers. Production requires actual inputs, labor, time, facilities and environmental conditions. Detailed agriculture, livestock and construction belong to U17.
+
+### Species-specific survival
+Species profiles specify nutrition (type/quantity), hydration (water or alternative), respiration (breathable environments), temperature tolerance, rest/sleep/recovery, disease susceptibility/resistance, habitat compatibility and supernatural sustenance. No species bonuses, immunities or requirements are established here.
+
+### Complexity
+| Configuration | Management |
+|---|---|
+| Quick Start | Essential hazards and supplies |
+| Casual | Abstract supplies and significant shortages |
+| Standard | Days of supply and deprivation |
+| Advanced | Quantities, condition, expiry and exposure |
+| Simulation | Detailed production, consumption and replenishment |
+| Custom | Selected compatible procedures |
+
+Ordinary food, water and shelter may be covered by lifestyle expenses when access is reliable. Game/campaign determines detailed tracking requirements; preserve Blackbox era-specific configurations as setting references. Theater of the Mind mandatory. No new numerical mechanics. Preserve packaged-food records, GM deprivation procedures, Dead Zone subsistence decisions, deferred compensation proposals and unresolved economic findings; complete source verification remains pending. All 26 decisions are recorded in the approval register.
+
+
+
 ## Owner-approved universal application — U15
 
 Resource types finite, renewable, recoverable, manufacturable, environmental; supernatural requires approved profiles. One ledger, days of supply derived from demand. Human fictional reference one food and water ration daily; food2,000kcal conversion, provisional water one US quart planning convention, existing mass convention. Standard half ration supplied; water thresholds2/3/5, food4/7/21, five stamina per unmet category daily, four fully supplied days remove one counted day; Advanced/Simulation fractional. No automatic HP loss or mortality clock; protected recovery and harm rules govern. Hazard records ID/intensity/trigger/susceptibility/interval/resistance/difficulty/consequences/protection/mitigation/recovery/escalation. Shelter contextual; acquisition requires existing resources and skills; sanitation, contamination, disease and exposure integrated. Stock closing=opening+received+produced−consumed−lost−transferred; no duplicate travel consumption or infinite renewal. Species needs require profiles. Six configurations; setting determines tracking when lifestyle access reliable. Theater of the Mind. Preserve subsistence decisions, deferred proposals and GM deprivation references.
