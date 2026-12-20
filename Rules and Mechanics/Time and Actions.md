@@ -1,5 +1,12 @@
 # Time and Actions
 
+## Owner-approved universal application — U07
+
+One campaign clock, setting calendars, six-second rounds, main/movement/reaction; main converts to movement only, no banking. Initiative floor((DEX+PER)/2), D20+floor((I−50)/10), existing ties. Walking max1 floor(M/5) metres if mobile. Theater of the Mind only, narrative distances, no grids. Species, mounted, vehicle, flight and supernatural actions need explicit profiles. Preserve action library and provisional surprise/ready/delay status. Concurrent elapsed time union, exclusive work cannot overlap, interruptions preserve progress. Six configurations and printable records.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Original approval and playtest status retained. These are fictional tabletop action costs and dice rules; no real-world procedures are established.
 
 Source: [Rules/Combat-and-Health/F11-Time-and-Action-Economy.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F11-Time-and-Action-Economy.md) · blob `b12eb3150e9e80031eb6ca217b39954eb3b595f3`.
