@@ -1,5 +1,13 @@
 # Skills
 
+## U05 — Rebuilt universal provisions
+
+### Catalogue selection and adaptation
+The common engine does not mandate identical skill names or count across games. Retain all 30 source skills, their governing attributes and scope; a game may retain, rename, adapt, exclude or introduce entries. Renaming alone does not change mechanics; changed scope or prerequisites must be explicit. Organizational groupings (not new mechanical restrictions): physical Athletics/Endurance; combat Close Combat/Firearms/Archery; movement Stealth/Vehicle Operation; investigation Search/Surveillance/Forensics/Research/Streetwise; technical Electronics/Mechanics/Computing/Science/Communications; medical Medicine; production Crafting/Construction/Agriculture/Animal Husbandry; exploration Survival/Navigation/Scavenging; administration Resource Management; social Persuasion/Intimidation/Leadership/Deception. These are reusable classifications, not a mandatory active list. Examples only: Medicine may become Healing; Computing may be excluded from fantasy; Arcane Magic may be added after approval. Preserve alternative attribute adjustment, underlying skill cap99, creation85 and open learning. Skill record: stable ID, name, governing attribute, scope, exclusions, applicability, source and status.
+
+Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U05
 
 Retain 30 skills as selectable library; games select, rename, adapt, exclude or extend. Preserve IDs, attributes and scope. Base floor(Base/2), creation85 advancement99; temporary modifiers do not rewrite learned points. General skills open to learning; classes structure abilities, not general skill locks; classless needs no substitute class.
