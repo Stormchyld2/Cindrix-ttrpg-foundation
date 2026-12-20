@@ -1,5 +1,12 @@
 # Injuries and Recovery
 
+## Owner-approved universal application — U09
+
+Retain HP, stamina, severity, incapacitation, deterioration, mortality. Penetrating harm1 minor,2–3 moderate−10,4–6 severe−20,7+ critical−30 or infeasible; highest relevant once. Zero HP incapacitated; unstable if severe/critical or ongoing life threat. Deterioration4/3/2 boxes, subsequent unresolved rounds; stabilization stops deterioration not HP loss or unconsciousness. Eligible rest HP1/day if R<60 else2, strong care +1 max3; no unstable recovery. Injury removal full HP and rest1/3/7/14 days. Quiet hour stamina max1 floor(Smax/4), eight-hour sleep restores remaining instead. Distinct treatment outcomes; species, prosthetics, regeneration and resurrection need approved profiles. Lingering injury optional off presets, consent.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Source approval and playtest statuses retained. All values are fictional game abstractions, not medical or real-world harm guidance.
 
 Source: [Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md) · blob `bc8f7469b9c1989a9c5407c5eabfa77c3252359d`.
