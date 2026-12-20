@@ -1,5 +1,10 @@
 # Game Master Rules
 
+## Foundation application — U01–U15
+
+Apply the universal Foundation provisions in the owning Rules and Mechanics files; Blackbox-specific examples and presets are reference configurations only. Theater of the Mind mandatory. GM references do not create a second numerical authority. Mortality follows Injuries and Recovery, pressure Psychology, deprivation Survival and exposure Travel and Environment; preserve existing GM-only content and provisional status.
+
+
 # GM-17 — Optional circumstances and everyday activities
 
 For an unresolved yes/no circumstance with no ability check or applicable procedure, use the [GM chance roll](../Rules%20and%20Mechanics/Resolution.md#gm-chance-roll). Set the probability first and roll at or under the target. R04 below concerns consequences alongside a D100 check. Never roll both for the same uncertainty.
