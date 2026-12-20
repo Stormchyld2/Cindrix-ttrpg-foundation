@@ -1,5 +1,13 @@
 # Investigation
 
+## U11 — Rebuilt universal procedures
+
+### Evidence and access procedure
+Separate objective truth, GM knowledge, observed evidence, inference, rumor and verified conclusions. Record provenance and custody; uncertain custody does not automatically make evidence false. Search observation, Research records, Forensics interpretation, PER immediate cues. Essential conclusion minimum two independent routes, preferably three; obvious accessible clues no roll; failure changes time, detail or reliability. Security grade0 routine/+10; grade1 modifier0 target3; grade2 −10 target6; grade3 −20 target6; grade4 −30 target10. Preserve source physical/system intervals and abstract procedures. Alert Quiet no modifier; Noticed −10 next applicable check; Locked down planned access closed until changed circumstances; plausible cause only, no automatic detection. F15C optional abstract operation and F15D questioning/coercion/fictional disguise/records retain existing classifications and consent; no automatic truth, forced PC action or real-world operational technique. Magical wards and divination require approved profiles. Theater of the Mind.
+
+Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U11
 
 Essential conclusions at least two independent clue routes preferably three; obvious accessible clues no roll. Failure changes time/detail/reliability not automatic erasure. Separate GM truth, evidence, interpretation and provenance. Preserve abstract security grades0–4, modifiers routine/+10,0,−10,−20,−30; targets3/6/6/10 grades1–4. Quiet/Noticed/Locked down; Noticed−10 next applicable check; lockdown closes planned access until change. Plausible causes only. Optional abstract operations, questioning and fictional records preserve consent and GM status. Magical barriers/divination need approved profiles. Theater of the Mind.
