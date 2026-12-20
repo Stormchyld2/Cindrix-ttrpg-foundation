@@ -1,5 +1,12 @@
 # Advancement and Training
 
+## Owner-approved universal application — U06
+
+Skill marks per meaningful scenario or 40 active hours; D100 above underlying, D20 quarter-band +1–4, cap99; failed attempt consumes mark. Attribute monthly checkpoint 30 days and 20 active hours evidence, GM approval, D100 above Base +1 cap100. Preserve competency hours and credit modes 1/1.25/1.5/1.75/2; C6/C5 inversion flagged. CDR concurrent capacity, not XP or currency. No duplicate credit; retain prerequisites, assessment, ledgers, downtime, adaptation and language rules. Classes and supernatural/technology abilities use shared training with explicit unlocks; no mandatory global levels or fresh creation grants.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Original approval and proposal statuses are retained. Later approved decisions take precedence over earlier working references.
 
 Source: [Rules/Characters/F10-Advancement-and-Career-Evolution.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Characters/F10-Advancement-and-Career-Evolution.md) · blob `0bfa678c9699749e324423d05df35201b1f4e2d5`.
