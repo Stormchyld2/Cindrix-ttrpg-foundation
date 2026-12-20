@@ -1,5 +1,12 @@
 # Occupations
 
+## Owner-approved universal application — U05
+
+Retain 352 profiles and 14 families as reusable reference library. Games select and expand; preserve allocations, alternatives, custom/status-only procedures, qualifications and advantages. Classes and occupations distinct and may coexist; no two full starting packages without approved balancing. No automatic authority or new creation grants on career change.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 ## Primary attribute allocation
 
 Each profile here includes the row with its O-ID in the [primary allocation chart](Occupational%20Attribute%20Development.md). Establish backgrounds first. At native creation apply all five Base points from the primary once inside 350. Secondary backgrounds add zero attribute points. Keep all independently approved background benefits. Skill choices and alternatives do not alter the row. For a custom primary record the GM’s closest documented reference O-ID for attributes alone. Leave unmatched cases pending approval. No later occupation, retraining or transition changes the award.
