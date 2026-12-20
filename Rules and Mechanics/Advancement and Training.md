@@ -1,5 +1,24 @@
 # Advancement and Training
 
+## U06 — Recovered detailed provisions
+
+### Training reference defaults
+
+| Complexity | I | II | III | IV | V | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 4 | 8 | 16 | 32 | 64 | 124 |
+| 2 | 8 | 16 | 32 | 64 | 128 | 248 |
+| 3 | 16 | 32 | 64 | 128 | 256 | 496 |
+| 4 | 40 | 80 | 160 | 320 | 640 | 1240 |
+| 5 | 80 | 160 | 320 | 640 | 1280 | 2480 |
+| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 |
+| 7 | 90 | 180 | 360 | 720 | 2880 | 4230 |
+
+Preserve the C6/C5 inversion for owner review. Skill advancement checks exclude task modifiers; failed checks consume marks; no roll farming. Attribute checks follow skill advancement. Training states planned, locked, ready, active, paused, assessment pending, completed; only active and assessment pending consume concurrent slots. Pausing preserves credit; failed assessment retains hours and requires corrective practice. Context adaptation deficits 0/5/10/15/20/25, largest only; distinct milestone reduces by at least five, normally eight active hours and demonstration or equivalent field evidence. No era stacking. Language modalities are separate projects without automatic CDR, PCP or credit multipliers. F10A everyday life and F10B failed-check evidence reuse and detailed ledger fields remain proposed; credential D3 provisional. Class ability acquisition may require a competency level or separate instruction and assessment; not every ability is a five-level competency. Detailed multiclass balance deferred.
+
+Recovered from retained approval context; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U06
 
 Skill marks per meaningful scenario or 40 active hours; D100 above underlying, D20 quarter-band +1–4, cap99; failed attempt consumes mark. Attribute monthly checkpoint 30 days and 20 active hours evidence, GM approval, D100 above Base +1 cap100. Preserve competency hours and credit modes 1/1.25/1.5/1.75/2; C6/C5 inversion flagged. CDR concurrent capacity, not XP or currency. No duplicate credit; retain prerequisites, assessment, ledgers, downtime, adaptation and language rules. Classes and supernatural/technology abilities use shared training with explicit unlocks; no mandatory global levels or fresh creation grants.
