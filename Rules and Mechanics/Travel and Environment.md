@@ -1,5 +1,12 @@
 # Travel and Environment
 
+## Owner-approved universal application — U14
+
+Theater of the Mind only; geographic maps informational, no hex/square grids or tactical resolution. Route segments distance, transport, terrain, weather, load, supplies, hazards; time=distance/speed plus stops. Encounter movement separate. Foot4km/h, eight-hour day; terrain road/trail/rough/difficult/blocked ×1/.75/.5/.25/0; weather/darkness terrain reduction. Paces easy/steady/hard/forced ×.75/1/1.25/1.5, stamina1/2/5/10 per hour; hard four hours without rest, forced two hours/day. Burden speed ×1/.75/.5, exertion ×1/2/3 where active; fractional accounting. Existing horse/vehicle profiles; horses-only setting-specific. New mounts, naval/aerial/space/magical/dimensional transport require profiles. Exploration activities use existing skills/time/extended checks; locations record connections/access/hazards/inhabitants/discoveries. Actual geography distinct from character knowledge. Six configurations; remaining F19D verification pending.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Source approval and playtest statuses retained. All figures are fictional tabletop abstractions. Later approved rulings take precedence over older working defaults.
 
 Source: [Rules/World-Systems/F19-Travel-and-Environment.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F19-Travel-and-Environment.md) · blob `1301f2377c922418c3774ee882886cc61b0bf6a1`.
