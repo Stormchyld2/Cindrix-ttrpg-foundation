@@ -1,5 +1,13 @@
 # Occupations
 
+## U05 — Rebuilt universal provisions
+
+### Occupation and class coexistence
+Retain 352 occupations and 14 families as reusable or historical source library; games select and extend. Preserve fixed grants, permitted alternatives, custom/status-only occupations, qualifications and contextual advantages. Record ID, family, scope, skill allocations, alternatives, competencies, prerequisites, credentials, advantages, applicability and approval status. A class describes a structured development pathway; occupation describes background or livelihood. A Guardian may be a blacksmith or a Wizard a scholar without automatic second full starting package. Grant allocation and multiclass balancing require E02 design. No general skill locks, automatic rank or institutional access. Preserve original occupation and earned skills when roles change.
+
+Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
+
+
 ## Owner-approved universal application — U05
 
 Retain 352 profiles and 14 families as reusable reference library. Games select and expand; preserve allocations, alternatives, custom/status-only procedures, qualifications and advantages. Classes and occupations distinct and may coexist; no two full starting packages without approved balancing. No automatic authority or new creation grants on career change.
