@@ -1,5 +1,12 @@
 # Survival
 
+## Owner-approved universal application — U15
+
+Resource types finite, renewable, recoverable, manufacturable, environmental; supernatural requires approved profiles. One ledger, days of supply derived from demand. Human fictional reference one food and water ration daily; food2,000kcal conversion, provisional water one US quart planning convention, existing mass convention. Standard half ration supplied; water thresholds2/3/5, food4/7/21, five stamina per unmet category daily, four fully supplied days remove one counted day; Advanced/Simulation fractional. No automatic HP loss or mortality clock; protected recovery and harm rules govern. Hazard records ID/intensity/trigger/susceptibility/interval/resistance/difficulty/consequences/protection/mitigation/recovery/escalation. Shelter contextual; acquisition requires existing resources and skills; sanitation, contamination, disease and exposure integrated. Stock closing=opening+received+produced−consumed−lost−transferred; no duplicate travel consumption or infinite renewal. Species needs require profiles. Six configurations; setting determines tracking when lifestyle access reliable. Theater of the Mind. Preserve subsistence decisions, deferred proposals and GM deprivation references.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 **F20A lookup.** For food, household work and livestock use [Agriculture](Agriculture.md). For the D-01–D-12 illness profiles use [Disease](Disease.md).
 
 Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules.
