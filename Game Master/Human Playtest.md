@@ -1,5 +1,9 @@
 # Human playtest package
 
+## U17 — Approved mechanics and playtest boundary
+
+The complete U17 owner-approved rules are documented in [Construction](../Rules%20and%20Mechanics/Construction.md), [Agriculture](../Rules%20and%20Mechanics/Agriculture.md), [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md) and [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md#u17--construction-agriculture-property-and-facilities-configuration). Existing playtest cases remain as recorded. Before claiming calibration, test adjusted-hours scale transitions, supervision lapse/resumption, independent subproject dependencies and actual consumed resources, seasonal labor credit and ration-share area, tenancy stock transfer, annual upkeep/backlog and repair separation, utility-dependent capacity, and actual business demand/transaction limits. This is a verification agenda, not evidence of a human playtest or approval of provisional values. Do not mark unrun tests as passed.
+
 ## U16 — Workmanship and project playtest reference
 
 The full owner-approved [U16 Crafting provisions](../Rules%20and%20Mechanics/Crafting.md) and [Inventory Rules workmanship correction](../Rules%20and%20Mechanics/Inventory%20Rules.md#7-equipment-quality) are documented. Continue to test the existing approved November 30 D100 roll-under thresholds, level gates, same-roll workmanship, ordinary/important/major projects, repair identity, salvage conservation, exclusive labor, facility capacity, and supplier acceptance/payment using the retained F36 obligations. Documentation and restored reference examples are not human playtest or calibration evidence.

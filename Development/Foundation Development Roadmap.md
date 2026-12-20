@@ -1,6 +1,6 @@
 # Foundation Development Roadmap — recovered planning material
 
-**Current package status (2026-12-20):** U01–U16 are owner-approved and documented. U16 was approved after the initial U01–U15 source recovery; see [Crafting](../Rules%20and%20Mechanics/Crafting.md) and the [Owner Approval Register](Phase%201%20Owner%20Approval%20Register.md). U17–U21 and E01–E18 remain pending. The following earlier roadmap snapshot is retained for historical context.
+**Current package status (2026-12-20):** U01–U17 are owner-approved and documented. U16 and U17 were approved after initial U01–U15 source recovery. See [Crafting](../Rules%20and%20Mechanics/Crafting.md), [Construction](../Rules%20and%20Mechanics/Construction.md), [Agriculture](../Rules%20and%20Mechanics/Agriculture.md), [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md), [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md) and the [Owner Approval Register](Phase%201%20Owner%20Approval%20Register.md). U18–U21 and E01–E18 remain pending. The earlier roadmap snapshot below is historical.
 
 
 Source: Jay-supplied discussion text, 20 December 2026, lines 1–857. This planning record is not an approval of new rules or a completed audit. The later owner-confirmed internal template workflow supersedes the initial idea of a separately published universal game. U01–U15 are approved; U16–U21 and E01–E18 remain pending. The Foundation is standalone in completeness, not a mandatory separate player-facing rulebook.

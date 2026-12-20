@@ -1,5 +1,96 @@
 # Agriculture
 
+## U17 — Agriculture: full owner-approved provisions
+
+**Authority:** Jay approved U17-01 through U17-33 on 2026-12-20 ("i approve and implement completely no summaries"). Agriculture is a selectable setting-independent Foundation module. The following implements the complete agriculture component, using F20A and F20D below as the detailed source procedures, tables, worksheets, scenarios and decision history. Values are fictional tabletop production references, not real-world dietary or farming guidance. Preserve the original approval classifications: F20A's adjustable reference parameters, conversion method, shortage handling and livestock framework are approved within their scope; independently unapproved food values, biological figures, and the overall detailed F20D Dead Zone household cycle retain their documented provisional/playtest status. The specific approved subrules of F20D remain approved. No requirement to use Blackbox era names, BVU, or the entire detailed household procedure in every game.
+
+### U17-10 — Agricultural production framework
+
+Agriculture requires actual land availability and access; crop selection; growing conditions; labor; seasonal requirements; tools, equipment and working animals; harvest; storage; consumption and trade. Production is supported by actual resources and timely labor, not declared acreage alone, assumed workers or a free harvest. Record the plot and its holder, occupancy, acreage, crop profile, source of land access, required and completed work, method and resources, condition, resulting harvest, storage lots, applicable obligations and disposition. F20/F17 track ration units and physical stock; F11 records actual exclusive time; F18 owns transactions; F21/F22 own projects and facilities; F22E owns landholding rights. A game selects the agricultural profile appropriate to its setting and species, keeping the ledger and prerequisites intact. Zero actual land or credited required work means zero supported production.
+
+### U17-11 — Reference crop production
+
+Default human-powered normal-year reference, net after seed retention and normal storage/handling losses:
+
+| Crop | Net rations per cultivated acre | Field worker-days per cultivated acre | Reference ration contribution |
+|---|---:|---:|---:|
+| Grain (wheat-type staple) | 547 | 7.0 | 60% |
+| Potatoes (roots) | 756 | 23.8 | 20% |
+| Beans (legumes) | 482 | 14.8 | 20% |
+
+A ration is a fictional person-day supply unit (one ration/person/day under the default profile). Exact fractional quantities and the approved sale-unit conversions remain in F20A §§5a–5c-ii and Survival; where the model uses energy, its reference conversion is 2,000 kcal per production ration, not a player dietary requirement or a calorie-counting mechanic. Game-specific crop and species profiles may set other established needs and units.
+
+The mix denotes shares of required **ration output**, not shares of acreage. For each crop, required acreage = required rations × crop contribution ÷ applicable net rations per acre. Compute labor for each resulting acreage using the crop's field worker-days/acre and applicable method. Total cultivated acreage is the sum; the reference holding is 1.5 times cultivated acreage, including fallow and rotation. Example: a hypothetical four-person household's annual game need is 1,460 rations. Under normal reference conditions grain contributes 876/547 ≈ 1.601 acres; potatoes 292/756 ≈ 0.386 acres; beans 292/482 ≈ 0.606 acres. Total ≈ 2.59 cultivated acres, holding ≈ 3.89 acres. This is the existing ration-share sizing basis; it does not promise sufficient plots or labor. Net yields already account for seed retention (10/15/8%) and storage/handling loss (10/15/5%); record them once, never deduct them again. F20A retains the source fictional dietary-mix abstraction, planning scenarios, losses, food conversions and their scoped approval status. New crop parameters, fictional food conversions or species-specific needs require appropriate setting calibration; no invented default.
+
+### U17-12 — Growing conditions
+
+| Growing conditions | Yield multiplier |
+|---|---:|
+| Favorable | ×1.25 |
+| Normal | ×1.00 |
+| Unfavorable | ×0.60 |
+| Failed growing conditions | ×0.20 |
+
+The setting's world state, recorded campaign events or applicable environmental mechanics establish conditions; there is no automatic crop condition roll. A condition may apply to a single crop. Apply the appropriate multiplier to net yield for the area actually supported by labor. Do not reduce both that acreage and per-acre yield for the same labor shortfall. Competency does not grant an automatic output bonus (RF-90); use skill checks only for applicable consequential tasks and existing resolution, not repeated rolls for every hour. No uncited productivity modifier is introduced.
+
+### U17-13 — Agricultural methods
+
+| Method | Field labor multiplier |
+|---|---:|
+| Manual (human-powered) | ×1.00 |
+| Animal-assisted | ×0.65 |
+| Mechanically assisted | ×0.33 |
+
+Methods require available suitable tools and equipment. Animal assistance requires actual draft animals, land/forage, feed, water, care time and equipment; mechanization requires suitable machinery, fuel or power, operation and maintenance. The source draft-animal assumptions (one animal per eight cultivated acres and 0.25 care worker-day/day) remain adjustable reference assumptions, not universal species constants. Method multipliers change required field labor, not output yield, and do not create additional workers or stock. Record support labor and operating inputs separately from field labor; share the same time and inventory accounts.
+
+### U17-14 — Agricultural land and labor
+
+The reference calendar has 365 eating days and 266 usable worker-days/year for each eligible working member. A worker-day is eight active hours, not a calendar day. The detailed household model reserves 40% (106.4 days) of a working member's 266 days for household responsibilities, leaving 159.6 productive days. The household's additional 60 maintenance worker-days (building, tool and fence repair and trade trips in F20A/F20D) are assigned **once per household**, not per worker, from the productive budget when that detailed household procedure is selected. Non-working members contribute no worker-days and still have their established in-game ration requirements; household care is already within the 40% allocation, never charged twice. A working member can belong to only one household ledger. Use actual character availability and conditions.
+
+The reference holding is cultivated area × 1.5. This is a planning basis, not a grant of land. Reserve actual plots, and record actual assigned days for farming, employment, construction, crafting, livestock, household maintenance and other work. The same worker-day cannot serve two activities and over-budget assignments are rejected. No 20% planning margin is mandatory: F20D RF-85 default extra margin is zero; any voluntary reserve target is a plan, not inventory. The source earlier 20% planning example is illustrative only.
+
+### U17-15 — Seasonal agriculture
+
+| Season / reference quarter | Activity window |
+|---|---|
+| Winter / Q1 | No field cultivation |
+| Spring / Q2 | Planting and tending |
+| Summer / Q3 | Tending and grain harvest |
+| Autumn / Q4 | Potato and bean harvest and storage |
+
+When the detailed seasonal/household procedure is used, retain the D-94A/D11 ledger. Before each quarter, declare each worker's paid, field and other productive days, with field activity, plot and work remaining. Each quarter ceiling is 39.78 productive days per working member; winter field days are zero. Four quarters total 159.12 days; record the separate annual 0.48-day residual for paid or other non-field work only, so the yearly productive maximum stays 159.6. No unused quarter days carry forward. No arbitrary 39.9 convention, no fixed spring/summer tending split and no invented sub-quarter deadlines. Record actual days completed in the applicable window: planting Q2; tending Q2–Q3 together; grain harvest Q3; roots and beans harvest Q4. Use the existing plant/tend/harvest shares and declared activity requirements in F20A and the F20D worksheet; do not create a new season split.
+
+Under D-94A/RF-87, supported fraction = minimum of 1, timely credited/required labor across all established nonzero requirement windows, and peak-quarter supported fraction. Credit each row only to its actual activity in a valid window, up to the requirement; excess or late days do not count twice or satisfy a missed window. Supported area = planned area × supported fraction; output uses the F20A yield on supported acres only, with crop condition applied once. Example: half of each window completed on time supports half the planned acreage; planting performed only in Q4 supports zero under the existing Q2 planting requirement even if the annual total appears adequate. The annual-only fraction is the earlier planning approximation, not authoritative for timed play. Games may define setting-specific climates, calendars and growing windows instead of forcing the temperate reference quarters; no numerical recalibration of the existing profile.
+
+### U17-16 — Household production and storage
+
+The detailed household production framework is selectable, not universally mandatory; the existing Dead Zone ten-step cycle remains below with approved subrules and overall provisional implementation status. When adopted, record members and individual in-game needs, land actually held, tenancy, opening stock and currency, actual available positions and time budgets, actual timely field labor, supported area and net harvest, tenant obligation, wages, purchases, allocated consumption, actual shortages and carry-forward. Respect the cycle in order:
+
+1. Establish total in-game household need from member requirements over the interval.
+2. Record actual held plots, opening stocks and established jobs; unknown availability contributes nothing.
+3. Assign non-overlapping labor within the same time budgets.
+4. Determine production from supported acreage and net yield with growing conditions and seasonal requirements.
+5. Transfer any recorded harvest-based tenant share from the actual tenant-acre lot.
+6. Credit only compensation for actual paid work within the recorded position's duration and terms.
+7. Purchase only actual seller stock at a confirmed applicable price and with accepted payment; if stock or price is missing, no purchase occurs.
+8. Allocate available food by declared household distribution; absent a valid declaration, share equally up to each member's requirement and redistribute any capped remainder. A declaration over available stock is invalid.
+9. Record unmet in-game needs as shortages; use actual consumption/time and established Survival deprivation/recovery procedures, not a new automatic counter or harm from the annual shortage ledger alone.
+10. Carry forward unallocated surplus after the existing 10% annual stored-surplus loss for this model, and any remaining confirmed money. No duplicate carry of previous cycle production or wages. Unmet need is a shortage, never negative stock or carried debt.
+
+Record harvest and storage lots in the single inventory ledger. The annual carry loss is distinct from normal crop handling/storage loss already in net yields; apply only to surplus actually stored into the next year. Production primarily supports subsistence or actual intended use; no automatic income, seller, customer, wage, retail ration price, or conversion of yield into currency. Use existing F18 trade rules for actual sales; the source 1 BVU reference ration value is not automatically a sale price or universal currency. B1 in-kind employment compensation remains deferred, separate from harvest-based tenancy.
+
+### U17-17 — Agricultural tenancy
+
+Retain the provisional adjustable F20D reference: tenant pays 25% of **actual net harvest from tenant-operated acreage only, in kind, at harvest**. No harvest means no harvest-share payment, fallow is not charged again, and net-loss deductions are not repeated. Transfer the recorded quantity from the tenant's lot into the landlord's lot; no stock is duplicated. A different agreed lease condition may be recorded using the game economy; the reference share is not mandatory outside the selected profile. Tenancy confers no ownership. The declared allocation authority determines access to each actual plot through the recorded fiction; one occupant per acre, record holder and conditions, no assumed available plots, priority, job or seller inventory (RF-81, RF-92, RF-76 and D10). Record competing claims with the appropriate owner/authority, requested acreage, ruling and date; undecided acres remain unallocated.
+
+### U17-18 — Livestock
+
+The universal livestock framework includes acquisition and holding rights; housing and land; feed and water; daily care and actual labor; condition and health; breeding; animal products; trade; losses. Track actual animal or herd identity/count, availability and holding, required shelter/land, feed and water stock, caretaker/time, condition, events and actual products or transfers. Integrate F20 survival/stock and F18 transactions. No automatic products, reproduction, survival or income without the corresponding established setting profile and resources. F20A §6 retains the complete source livestock reference tables, care and output examples and the limits of biological values remaining Proposed, except for explicitly separately approved scope (including applicable water references). Species-specific biological, mortality, reproduction and production values require separate approval; no new values are invented.
+
+### Cross-system application
+
+U17-31–32 configuration and integration are in [Optional Rules](Optional%20Rules.md#u17--construction-agriculture-property-and-facilities-configuration). Land ownership and facility operations are in [Property and Facilities](Property%20and%20Facilities.md); construction projects in [Construction](Construction.md); actual work, stock, survival, advancement/skills and exchange retain their owning mechanics. No automatic settlement governance, demographic or faction consequence is created. Preserve every detailed source section below, including the original food conversions, crop and household cases, wage and affordability checks, season worksheet and open findings; prior approved subrules and source-specific limits are not erased by universalization.
+
 Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules.
 
 Source: [Rules/World-Systems/F20A-Agricultural-Production-Procedure.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20A-Agricultural-Production-Procedure.md) · blob `19074376d9702107058725535cad8eaf343232d1`.

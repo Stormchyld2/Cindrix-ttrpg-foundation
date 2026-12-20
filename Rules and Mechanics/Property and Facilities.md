@@ -1,5 +1,131 @@
 # Property and Facilities
 
+## U17 — Property and facilities: full owner-approved provisions
+
+**Authority:** Jay approved U17-01 through U17-33 on 2026-12-20 ("i approve and implement completely no summaries"). Property, ownership and facility operations are setting-independent selectable Foundation mechanics. The following is the complete property and facility component of the approval; F22A–G below preserve all detailed source procedures, tables, property cards, worked cases, historical rulings, rates and open findings. The individual approval/provisional statuses are retained. No independent final certification of proposed valuation, numerical capacity, density, staffing or balance is implied.
+
+### U17-19 — Property holding categories
+
+Record each property with a stable identity, location, type, holder/owner/custodian, recognized basis of holding, access, use, terms, obligations, condition, and actual installed functions; the owning F22A property record and project/inventory systems remain in force.
+
+| Category | Meaning |
+|---|---|
+| Title | Recognized legal ownership |
+| Lease | Contractual right of use |
+| Custody | Responsibility for property belonging to another party |
+| Possession | Physical control without necessarily establishing ownership |
+| Recognized claim | Ownership or use recognized by an applicable community or authority |
+
+Keep title (who owns), access (who may enter) and use (who may operate) separate. A change to one never automatically changes the others. Agreements, consent, recorded terms and relevant lawful or recognized authority determine the rights actually conveyed. A lease or custody can grant access without transferring title. No possession, printed catalogue definition or completed construction grants unrelated land rights.
+
+### U17-20 — Property acquisition
+
+Property may be acquired through purchase, construction with legitimate land access, lease, custody or agreement, recognized transfer (including applicable documented gift or inheritance), or establishment of a legitimate claim. Record the actual basis, parties, terms, permissions, payment where applicable, and any obligations. Purchase or transfer requires the holder's applicable consent and a recorded transaction under the established game law/economy; construction requires land/access and successful F21/F22 completion. Physical possession does not automatically establish ownership, and no rule grants a successful claim merely because a character requests it. Starting acquisition uses existing character-creation authorization and access rules; no new per-asset GM approval gate is introduced. Era/setting changes and displacement do not automatically confiscate or transfer property.
+
+Real-property financing and mortgages are not introduced in Foundation. Preserve F22B §6/A-3: no new real-property financing procedure in the inherited reference profiles. Housing described as financed in background/lifestyle records is not authorization to originate a new mortgage; individual games may propose and approve a financing module separately.
+
+### U17-21 — Starting accommodation
+
+Each game's character creation and economy define appropriate starting accommodation from its campaign location, background, lifestyle or shelter arrangements. The original Blackbox profiles retain source Core lifestyle accommodation and free assigned basic shelter in Signal Lost/Dead Zone within their documented scope; these are examples, not universally mandated era categories. Assigned accommodation supplies use/access, not automatically transferable title, wealth, resale proceeds or a required purchase. Do not charge rent, routine utilities or another expense twice when already covered by lifestyle or an established starting arrangement. Exceptional property acquisition or obligations use actual documented terms and the game economy.
+
+### U17-22 — Abandonment and disputed ownership
+
+One full maintenance year without contact, occupation/use or maintenance gives grounds for an abandonment dispute; it never automatically terminates title. Document known absence, displacement, evacuation, medical circumstances or other legitimate reasons; weigh evidence of such reasons before any claim succeeds. Apply actual legal or recognized authority only within established jurisdiction. In a setting where no such authority exists, a witnessed agreement or recorded possession may support a legitimate claim. F22E's existing ownership, access, transfer and abandonment rules remain authoritative; the specific proposed claim ladder (agreement, settlement ruling, GM adjudication) and evidence ordering retain their provisional status and are not imposed universally. No additional title-search, property-law simulation, tax, insurance or automatic confiscation mechanic is introduced.
+
+### U17-23 — Property condition
+
+| Condition | Event classification criteria | Functional consequence |
+|---|---|---|
+| Usable | No damage, or damage only to finishing | Normal capacity; cosmetic work is ordinary upkeep |
+| Degraded | Enclosure or services damaged/lost; foundation and structure sound | Half capacity |
+| Unusable | Foundation or structure damaged but still stands | No operational capacity |
+| Destroyed | Foundation or structure lost; restoration requires rebuilding | Reconstruction required; repair impossible |
+
+Use the F22C existing condition rules, not structural hit points, automatic damage dice or a fixed damage-type table. For each meaningful damage event record source, affected F22D layers (site/foundation, structure, enclosure, services, finish), resulting condition, and supporting evidence or GM ruling. No real-world engineering qualification or mandatory inspection roll is required. Inconsistent layer/classification records are rejected; an unclassified event does not change condition until the GM establishes its result. Open damage accumulates across events; already lost layers remain lost until repaired. Event classification cannot improve condition; overall condition is the worse of unrepaired event damage and deterioration. An unusable property supplies no dependent services and cannot make new commitments depending on those services; existing contractual or ownership obligations remain as recorded (F22C §4c). A destroyed property supplies no automatic salvage; only actual recovered items under existing salvage procedures enter stock.
+
+### U17-24 — Maintenance
+
+**Standard play:** Do not require routine property bookkeeping, maintenance-hour ledgers, household budgets, depreciation or reserve calculations. Property retains its recorded condition while used and tended. Change condition through a meaningful classified damage event, an actual repair/renovation project, or a GM-declared full year without use or tending (one deterioration step). Neglect-related condition is distinct from rights/abandonment and does not extinguish title.
+
+**Optional detail:** For a business, compound, settlement or other recorded property where detailed maintenance is selected, annual routine requirement R = 10% of applicable adjusted construction labor hours, labor only. Schedule the once-per-maintenance-year requirement as desired; seasonal portions must sum to R and do not multiply it. Use actual labor from the time ledger; upkeep is not an automatic fixed money charge.
+
+| Annual completion | Assessment |
+|---|---|
+| 100% or more | Requirement satisfied; no new shortfall deterioration |
+| 50% to below 100% | Add R minus credited current-year hours to backlog |
+| Below 50% | One deterioration step; current-year shortfall settled by that step, not additionally queued |
+
+Track one outstanding backlog in labor hours per property. Credit work first toward R; only extra hours beyond R reduce backlog. When backlog reaches R, one deterioration step settles R backlog hours and the remainder carries; preserve the existing provisional at-most-one-assessment-step-per-year cap and its reassessment procedure. A pre-existing backlog can still require a step even if the current year's R is satisfied. No labor hour counts simultaneously toward damage repair, renovation and routine upkeep. Transfer, lease, claim, reconstruction or re-recording does not erase backlog. A major renovation restarts the maintenance year with backlog intact; repairs/restoration do not restart it. The 50% threshold and detailed values retain their playtest status. Example: R = 100 hours with steady annual credit 60 gives backlog 40, 80, 20, 60, 0 over five years with steps at years 3 and 5; steady 50 gives a step every second year, steady 45 each year. F22C §§2–4b retain all detailed examples and edge procedures.
+
+**Qualifying household exemption:** Preserve F22C §5's scoped optional reference exemption for an ordinary occupied single-household residence no larger than the family-house mapping. The source household maintenance allowance is counted once, with a shortfall against R where required. A qualifying day is one on which the home is occupied by the eligible household and is not unusable. For missing occupancy/usable days, calculate the owner's or controlling organization's pro-rata annual requirement R × days not covered ÷ actual maintenance-year days, counting each day once (no double-charge for overlapping vacancy and unusability). No grace period or whole-hour rounding is introduced; backlog follows the facility when occupancy returns. Shared/multi-unit residences use ordinary detail; an exceptional lease records responsibility, without automatically adding rent or a second upkeep charge. The source residence/vacancy/lease detail remains provisional within its stated scope, and Standard still has no routine ledger.
+
+### U17-25 — Property repair and restoration
+
+| Restoration | Reference labor |
+|---|---:|
+| Degraded to usable | 25% of the applicable adjusted construction labor |
+| Unusable to usable | 50% of the applicable adjusted construction labor |
+| Destroyed | Full construction procedure |
+
+The percentages are alternatives, never additive. Treat a repair as its own project: use its own labor hours to read the scale, eligible crew limit, competency and elapsed time; add curing only if materials used require it. Determine actual necessary replacement parts separately, with recorded quantities and approved unit values (a missing value is flagged, not treated as zero). Parts are not automatically 25% or 50% of the original building's materials. One project at the higher applicable share for the current worse condition may clear both event damage and deterioration; do not add percentages. An event-only repair clears open damage and returns the property to its pre-existing deterioration condition. Restore deterioration through F22C restoration projects. Damage repair and restoration do not count toward R or erase backlog. Renovation/enlargement and depreciation-funded replacement remain independent optional economic/project costs; no double-credit, double charge or automatic replacement. Construction creates new or restored facility status only after completion; deliver services through actual operation.
+
+### U17-26 — Property economics
+
+Use a setting's actual economic system for property value, rent, operating costs, labor, parts, consumables, agreements, and transactions. The original valuation/rental reference procedures, wage mappings, land quotations and depreciation/return/upkeep distinctions in F22G are retained as optional detail with their documented approved/provisional status, not universal money or rent rules. Use recorded actual quote, accessible market and terms; absent a required price, flag the value instead of assuming zero, an automatic currency conversion or a sale. Assigned basic living supersedes an automatic standardized residential rent/affordability calculation in its actual setting. Routine upkeep (labor and any separately agreed actual wage cost) and optional depreciation/renovation funds remain distinct; never charge a cost covered by another allowance or term twice. No universal currency or rental equation, automatic property appreciation, passive rental or business profit, automatic transfer of ownership during transitions, or conversion of fictional BVU from dollars. Do not introduce real-property financing contrary to U17-20.
+
+### U17-27 — Facility functions
+
+Constructing or improving a facility establishes potential installed capacity, not automatically operation or service. Record property identity, installed functions and units, condition, eligible staff and actual time available, supplies/stock, equipment, utility dependencies and actual operating interval. A function must be staffed, supplied and working, with its necessary equipment/utility access; construction alone cannot give care, food, usable workshops or other services. Use simple meaningful status in Standard (e.g., whether a clinic can operate) and the optional detailed calculations below only when selected and applicable. No double-booking workers, equipment or stock between projects, facilities or other activities.
+
+### U17-28 — Utilities
+
+| Utility status | Effect on dependent function |
+|---|---|
+| Available | Normal operation |
+| Limited | Half dependent capacity |
+| Unavailable | Dependent function stops |
+
+The inherited F22F closed utility list is water, sanitation and power. A utility is a continuing supply from installed infrastructure; stock used up (including fuel, stored/transported water, food, medical supplies and materials) is a consumable, not a second utility. Communications remain equipment or services under their owning rules. Set utility states from actual conditions and change them only through established events; an unavailable dependency only stops functions which actually need it. Do not stack arbitrary extra Limited modifiers or invent additional calculation penalties. A clinic and food function require water and sanitation; power is required when their facility profile declares a dependence. Other functions declare applicable needs in their record; unavailable utilities with no declared need do not prevent operation. For residential use Standard requires no routine utility bookkeeping, with actual shortage consequences under Survival. The source setting examples remain available; additional or supernatural infrastructure equivalents and utility categories require separately approved game modules.
+
+### U17-29 — Detailed facility capacity
+
+The optional F22F function-specific capacity framework, density/staffing values and demand calculations retain their documented provisional and adjustable status, except for the existing separately approved service units, capacity relationship, demand scope and utility rules. When detail is selected, record all terms in consistent units per interval:
+
+Operational capacity = min(installed capacity × condition factor × operating-time fraction, staffing-supported capacity, input-supported capacity).
+
+Condition uses usable 1, degraded 0.5, unusable/destroyed 0 (not valuation factors). Operating time is the actual fraction of the interval open or powered (1 by default in the reference profile). Staff-supported units come only from available qualified staff at the applicable approved/selected ratio; input support comes from actual usable stock. A required unavailable utility sets that function to zero. Use Standard Limited half-capacity rule for dependent service as applicable; never invent repeated penalties. Actual delivered = min(recorded demand, operational capacity); recorded shortfall = max(0, demand − delivered). A clinic with installed capacity 10, eligible staffing support 6, and input support 4 delivers at most 4 if all required utilities are available, zero if necessary water is unavailable. Do not infer automatic profit, casualties, hostility, political control or population change from a shortfall.
+
+Six rated service categories retain their source units and approved demand definitions:
+
+| Rated service | Demand unit |
+|---|---|
+| Water | One day's water for ten people |
+| Sanitation | One day's sanitation for ten people; where units not recorded simply declare served/not served |
+| Food | One day's food for ten people |
+| Healthcare | One patient under care |
+| Workshops | One worker-station in use |
+| Education | Five students enrolled |
+
+Keep existing optional service rating from delivered/demand: 6 at 100%, 5 at 90% or more, 4 at 75% or more, 3 at 50% or more, 2 at 25% or more, 1 above zero, 0 at none; no invented ratio for zero demand. No separate demand/rating/shortage for storage, power, livestock, residential or transport functions: these are capacity-only. Simple storage holds what actually fits and does not need a staffing calculation. The entire F22F detailed unit, density, installed facility, staffing and dependency tables below remain intact as provisional values where flagged (D10). D4 warehouse correction remains 32 storage units after reserving the bay, not 38; preserve the minimum-one-unit hut exception. No new number or extrapolation is introduced, and settlement morale/population/governance expansion is outside U17.
+
+### U17-30 — Economic demand
+
+Optional D20 fluctuation, independently selected and not automatically activated by complexity. Use known customers/contracts/orders first; where ordinary customer demand is genuinely uncertain and the market exists, establish normal expected demand in consistent units before a roll. Roll once per meaningful operating period (normally monthly) for uncertain demand only.
+
+| D20 | Conditions | Demand multiplier |
+|---|---|---:|
+| 1–2 | Very poor | ×0.50 |
+| 3–5 | Slow | ×0.75 |
+| 6–15 | Normal | ×1.00 |
+| 16–18 | Busy | ×1.25 |
+| 19–20 | Exceptional | ×1.50 |
+
+Exclude committed orders; no reroll for the same period and no roll for an unavailable market. Agree treatment of indivisible units before rolling. Actual labor, installed and operational capacity, supplies, actual customer agreement and accepted payment constrain delivered jobs and receipts. Demand is not an automatic sale or profit; actual business proceeds do not become owner income before agreed distribution. Example from F22A: normal demand 20, capacity 25, actual completed paid jobs by row 10/15/20/25/25. The existing source full example retains its price, expenses and arithmetic within its own monetary reference. Apply actual game economy, never currency conversion or guaranteed revenue.
+
+### Cross-system application
+
+U17-31–33 configuration, integration and reconciliation are in [Optional Rules](Optional%20Rules.md#u17--construction-agriculture-property-and-facilities-configuration). Use [Construction](Construction.md) for property projects, [Agriculture](Agriculture.md) for land tenure and production, [Economics and Trade](Economics%20and%20Trade.md) for actual obligations and transactions, [Survival](Survival.md) for actual shortage consequences, F11 for labor and time, F17/F20 for stock, and existing legal/consequence systems. No new settlement governance or faction mechanic is approved. Preserve the original detailed ownership and operating records, rent/valuation reference procedures, source examples, and open/calibration findings below in full.
+
 Original approval and playtest statuses retained. All values are fictional tabletop references. Later approved rulings govern earlier working defaults. Historical analysis does not establish gameplay completeness. Facility, wage, rental and maintenance figures retain their source approval or proposal status; outstanding findings remain open.
 
 Source: [Rules/World-Systems/F22A-Property-and-Headquarters.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F22A-Property-and-Headquarters.md) · blob `278edf846921d068e27be29efeb3ec2b8e4e69c9`.

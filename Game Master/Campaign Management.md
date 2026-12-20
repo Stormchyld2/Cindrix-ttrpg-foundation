@@ -1,5 +1,9 @@
 # Campaign Management
 
+## U17 — Campaign configuration and applicable reference profiles
+
+Where the campaign uses construction, agricultural production or property/facilities, apply the complete approved [Construction](../Rules%20and%20Mechanics/Construction.md), [Agriculture](../Rules%20and%20Mechanics/Agriculture.md), [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md) and [U17 configuration](../Rules%20and%20Mechanics/Optional%20Rules.md#u17--construction-agriculture-property-and-facilities-configuration). Select actual setting-specific methods, resources, access, technology, crop/calendar profiles and authorized optional detail. Preserve actual work, stock, owner/tenant rights, facility condition and utility states across transitions; do not create jobs, harvest, title, proceeds or mode-dependent resource resets. Standard does not require a routine property ledger. Detailed provisional tables remain within their stated playtest scope; settlement governance and population expansion are not part of this approval.
+
 ## U16 — Campaign crafting reference
 
 Use [Crafting](../Rules%20and%20Mechanics/Crafting.md) for the complete owner-approved U16 project requirements when configuring downtime, workshops, manufacturing, commissioned work, repairs or salvage. Preserve exclusive labor, declared minimum elapsed times, facility capacity, one authoritative inventory ledger, supply availability and contractual consent. Existing campaign rules remain in authority; the U16 provision for future magical and advanced technological crafting is not an activated capability. U17 and later packages remain pending.

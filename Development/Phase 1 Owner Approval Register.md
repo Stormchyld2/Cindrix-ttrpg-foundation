@@ -1,8 +1,52 @@
 # Phase 1 — Owner Approval Register
 
+## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
+
+Jay approved the entire 33-decision U17 proposal in the current conversation with the explicit instruction: **“i approve and implement completely no summaries”**. The decision is to adopt the universal, modular Foundation system, preserve approved mechanics, reference figures, detailed source records and explicitly provisional/optional classifications, make method and setting profiles configurable, and correct conflicting references. This is a new owner-approved package after the supplied transcript's U16 boundary, not a claim that U17 was recovered from that older transcript. The complete binding rules (not summaries) are inserted directly in the owning documents. This index identifies all 33 full entries, with their formulas, tables, procedures, examples, constraints and prior decisions retained in those files. It is not a replacement for the owning rules.
+
+| Decision | Full approved provision (owning rule) | Status |
+|---|---|---|
+| U17-01 | [Construction scale and competency requirements](../Rules%20and%20Mechanics/Construction.md#u17-01--construction-scale-and-competency-requirements) | Owner approved; individual source classifications retained |
+| U17-02 | [Construction labor and facility templates](../Rules%20and%20Mechanics/Construction.md#u17-02--construction-labor-and-facility-templates) | Owner approved; individual source classifications retained |
+| U17-03 | [Construction methods and site conditions](../Rules%20and%20Mechanics/Construction.md#u17-03--construction-methods-and-site-conditions) | Owner approved; individual source classifications retained |
+| U17-04 | [Construction duration](../Rules%20and%20Mechanics/Construction.md#u17-04--construction-duration) | Owner approved; individual source classifications retained |
+| U17-05 | [Construction checks and failure](../Rules%20and%20Mechanics/Construction.md#u17-05--construction-checks-and-failure) | Owner approved; individual source classifications retained |
+| U17-06 | [Large construction projects](../Rules%20and%20Mechanics/Construction.md#u17-06--large-construction-projects) | Owner approved; individual source classifications retained |
+| U17-07 | [Construction materials and procurement](../Rules%20and%20Mechanics/Construction.md#u17-07--construction-materials-and-procurement) | Owner approved; individual source classifications retained |
+| U17-08 | [Infrastructure construction](../Rules%20and%20Mechanics/Construction.md#u17-08--infrastructure-construction) | Owner approved; individual source classifications retained |
+| U17-09 | [Mixed construction crews](../Rules%20and%20Mechanics/Construction.md#u17-09--mixed-construction-crews) | Owner approved; individual source classifications retained |
+| U17-10 | [Agricultural production framework](../Rules%20and%20Mechanics/Agriculture.md#u17-10--agricultural-production-framework) | Owner approved; individual source classifications retained |
+| U17-11 | [Reference crop production](../Rules%20and%20Mechanics/Agriculture.md#u17-11--reference-crop-production) | Owner approved; individual source classifications retained |
+| U17-12 | [Growing conditions](../Rules%20and%20Mechanics/Agriculture.md#u17-12--growing-conditions) | Owner approved; individual source classifications retained |
+| U17-13 | [Agricultural methods](../Rules%20and%20Mechanics/Agriculture.md#u17-13--agricultural-methods) | Owner approved; individual source classifications retained |
+| U17-14 | [Agricultural land and labor](../Rules%20and%20Mechanics/Agriculture.md#u17-14--agricultural-land-and-labor) | Owner approved; individual source classifications retained |
+| U17-15 | [Seasonal agriculture](../Rules%20and%20Mechanics/Agriculture.md#u17-15--seasonal-agriculture) | Owner approved; individual source classifications retained |
+| U17-16 | [Household production and storage](../Rules%20and%20Mechanics/Agriculture.md#u17-16--household-production-and-storage) | Owner approved; individual source classifications retained |
+| U17-17 | [Agricultural tenancy](../Rules%20and%20Mechanics/Agriculture.md#u17-17--agricultural-tenancy) | Owner approved; individual source classifications retained |
+| U17-18 | [Livestock](../Rules%20and%20Mechanics/Agriculture.md#u17-18--livestock) | Owner approved; individual source classifications retained |
+| U17-19 | [Property holding categories](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-19--property-holding-categories) | Owner approved; individual source classifications retained |
+| U17-20 | [Property acquisition](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-20--property-acquisition) | Owner approved; individual source classifications retained |
+| U17-21 | [Starting accommodation](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-21--starting-accommodation) | Owner approved; individual source classifications retained |
+| U17-22 | [Abandonment and disputed ownership](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-22--abandonment-and-disputed-ownership) | Owner approved; individual source classifications retained |
+| U17-23 | [Property condition](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-23--property-condition) | Owner approved; individual source classifications retained |
+| U17-24 | [Maintenance](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-24--maintenance) | Owner approved; individual source classifications retained |
+| U17-25 | [Property repair and restoration](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-25--property-repair-and-restoration) | Owner approved; individual source classifications retained |
+| U17-26 | [Property economics](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-26--property-economics) | Owner approved; individual source classifications retained |
+| U17-27 | [Facility functions](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-27--facility-functions) | Owner approved; individual source classifications retained |
+| U17-28 | [Utilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-28--utilities) | Owner approved; individual source classifications retained |
+| U17-29 | [Detailed facility capacity](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-29--detailed-facility-capacity) | Owner approved; individual source classifications retained |
+| U17-30 | [Economic demand](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17-30--economic-demand) | Owner approved; individual source classifications retained |
+| U17-31 | [Complexity levels](../Rules%20and%20Mechanics/Optional%20Rules.md#u17-31--complexity-levels) | Owner approved; individual source classifications retained |
+| U17-32 | [Cross-system integration](../Rules%20and%20Mechanics/Optional%20Rules.md#u17-32--cross-system-integration) | Owner approved; individual source classifications retained |
+| U17-33 | [Documentation corrections](../Rules%20and%20Mechanics/Optional%20Rules.md#u17-33--documentation-corrections) | Owner approved; individual source classifications retained |
+
+**Scope of implementation:** All full U17-01–33 provisions, including the ten-scale and fourteen-facility tables, methods/site/waiting, constructed stage outcome, material/crew/infrastructure procedures, crop and seasonal reference profiles and labor shares, complete household procedure and tenancy, livestock framework, title/access/use and starting arrangements, abandonment, four conditions, optional annual upkeep with backlog and exemptions, building repair, utility states, detailed service units and demand, complexity and cross-system integration. Existing source sections, material forms, conversion tables, operational and valuation records, detailed examples and unresolved findings remain preserved. Historical F28.6 crew/staging, default rework and monthly upkeep text is explicitly retained but superseded. GM reference uses mandatory stages based on adjusted scale.
+
+**Limits:** Approving U17 does not ratify individually Proposed rates, biological figures, quantitative service capacities/densities/staffing, detailed F20D overall model, claim ladder or other explicitly provisional processes as final, or establish new setting-specific magic/technology, wages, mortgages, currency, crop/species or facility data. Human playtest/calibration, historical archive and structured-data parity are not certified. U01–U17 are approved; U18–U21 and E01–E18 remain pending.
+
 ## U16 approval and complete owning-document implementation — 2026-12-20
 
-Jay approved all 26 decisions in **U16 — Crafting and Manufacturing** in the follow-up conversation: “i approve document it in whole not summaries”. The complete original proposal (source text lines 9124–9755), including all twelve substantive sections, examples, formula, tables and approval-status restrictions, is now preserved in [Crafting.md](../Rules%20and%20Mechanics/Crafting.md). U16-09 is also implemented in the [Inventory Rules equipment-quality section](../Rules%20and%20Mechanics/Inventory%20Rules.md#7-equipment-quality), preserving the superseded U12 wording with a clear status marker. Earlier recovery status entries below are historical; U16 is no longer pending. U01–U16 are owner-approved; U17–U21 remain unapproved.
+Jay approved all 26 decisions in **U16 — Crafting and Manufacturing** in the follow-up conversation: “i approve document it in whole not summaries”. The complete original proposal (source text lines 9124–9755), including all twelve substantive sections, examples, formula, tables and approval-status restrictions, is now preserved in [Crafting.md](../Rules%20and%20Mechanics/Crafting.md). U16-09 is also implemented in the [Inventory Rules equipment-quality section](../Rules%20and%20Mechanics/Inventory%20Rules.md#7-equipment-quality), preserving the superseded U12 wording with a clear status marker. Earlier recovery status entries below are historical; U16 is no longer pending. At U16 approval, U01–U16 were owner-approved and U17–U21 remained unapproved; see the subsequent U17 approval above.
 
 | ID | Owner-approved decision (original wording) |
 | --- | --- |
@@ -427,7 +471,7 @@ Retain human reference one food and one water ration daily; 2,000 kcal food conv
 
 ## Remaining work
 
-**Current update:** U16 is approved and documented; U17–U21 remain pending. The original pre-U16 remaining-work entry is retained below as a historical status record.
+**Current update (2026-12-20):** U01–U17 are approved and documented; U18–U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
 
 U16–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
 

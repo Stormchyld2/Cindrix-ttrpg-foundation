@@ -1,5 +1,18 @@
 # Phase 1 — Source recovery and reconciliation (20 December 2026)
 
+## Follow-up: U17 full approval and implementation — 2026-12-20
+
+After the recovered U16 proposal was fully approved and documented, Jay reviewed the new 33-decision U17 proposal and explicitly approved the entire package, requiring complete documentation rather than summaries. Source: the current owner-approval conversation, not an attributed span of the previous pasted text. The approved decision and the complete owning texts are linked in the [Owner Approval Register](Phase%201%20Owner%20Approval%20Register.md).
+
+| Coverage | Complete rule location |
+|---|---|
+| U17-01–09 Construction | [Construction](../Rules%20and%20Mechanics/Construction.md#u17--construction-full-owner-approved-provisions) |
+| U17-10–18 Agriculture | [Agriculture](../Rules%20and%20Mechanics/Agriculture.md#u17--agriculture-full-owner-approved-provisions) |
+| U17-19–30 Property and facilities | [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md#u17--property-and-facilities-full-owner-approved-provisions) |
+| U17-31–33 Configuration, integration and reconciliation | [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md#u17--construction-agriculture-property-and-facilities-configuration) |
+
+Full prior owning source sections remain present: F22/F22D/F22H, F20A/F20D and F22A–G, including original tables, worksheets, reference profiles, examples, approvals and open findings. The incorrect F28.6 crew limits (6/12/30), generic staging, generalized construction rework language and monthly upkeep are corrected in the operative reference; prior text is explicitly preserved as historical, not operative. The GM reference now applies adjusted-scale staging. Cross-system references in Crafting, Survival, Economics and Trade, Game Master Rules, Campaign Management and Human Playtest align with the owning procedures. Approval does not ratify Proposed values as final or establish whole-system source parity, numerical recalibration or a completed human playtest. **Current:** U01–U17 approved; U18–U21 and E01–E18 pending. Older U16 and U01–U15 status records below describe their original point in time.
+
 ## Follow-up: U16 complete source recovery and approval — 2026-12-20
 
 The initial recovery below was intentionally limited to U01–U15 because U16 was then unapproved. Jay subsequently explicitly approved the entire U16 proposal and required that it be documented in whole. Its full text is now in [Crafting](../Rules%20and%20Mechanics/Crafting.md), including all 26 decisions, all twelve substantive sections, every recoverable table, example, source caveat and proposed-status qualification from lines 9124–9755 of `Pasted text(20261220-175251).txt`.

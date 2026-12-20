@@ -1,5 +1,9 @@
 # Crafting
 
+## U17 connection — construction projects and building repair
+
+The full approved [U17 Construction](Construction.md#u17--construction-full-owner-approved-provisions) and [Property and Facilities](Property%20and%20Facilities.md#u17--property-and-facilities-full-owner-approved-provisions) procedures use the F21 contract, actual materials and actual time, but F22D owns the ten-scale construction ladder, required stages at scale 8+, failure/rework and handover. The routine-workmanship choice does not replace the specific construction check, and the F21 item-repair procedure does not duplicate F22C building restoration. Apply the U17 owner procedures when the relevant module is selected. U16 remains authoritative for manufacturing/workmanship.
+
 ## U16 — Crafting and Manufacturing: full owner-approved provisions
 
 **Status:** Owner approved 2026-12-20 (Jay: “i approve document it in whole not summaries”). **Source:** Jay-supplied discussion `Pasted text(20261220-175251).txt`, lines 9124–9755, presented as a proposal in that discussion and subsequently approved in full. All 26 decisions and complete textual design provisions follow. Original proposal wording, figures, examples, restrictions and status qualifications are retained. Tables and the split formula from the extraction have been reformatted without changing values. The target-60 calculator has been restored as a table using the existing approved reference example, not a new calibration. Separate module proposals, proposed recipe/material data and future numerical calibrations remain non-operational until specifically approved; nothing in this approval automatically activates them. All mechanics are fictional tabletop abstractions, not real-world fabrication guidance.
@@ -314,7 +318,7 @@ The original F21 rule and its later owner-approved amendments below remain the d
 - Eligibility and training: [Skills](Skills.md), [Competencies](Competencies.md), and [Advancement and Training](Advancement%20and%20Training.md).
 - Stock, repair identity, and custody: [Inventory Rules](Inventory%20Rules.md); resources/production: [Survival](Survival.md), [Agriculture](Agriculture.md), and [Construction](Construction.md), with applicable facility rules in [Property and Facilities](Property%20and%20Facilities.md). No new stock ledger.
 - Purchases, supplier agreements, quotes and accepted payments: [Economics and Trade](Economics%20and%20Trade.md). Workmanship, pricing, actual demand, and consent are distinct.
-- Complexity configuration: [Optional Rules](Optional%20Rules.md); GM adjudication: [Game Master Rules](../Game%20Master/Game%20Master%20Rules.md). U17 onward and E01–E18 remain pending; this package establishes no new numerical crafting mechanics.
+- Complexity configuration: [Optional Rules](Optional%20Rules.md); GM adjudication: [Game Master Rules](../Game%20Master/Game%20Master%20Rules.md). At U16 approval, U17 onward and E01–E18 remained pending. U17 was subsequently approved; this package establishes no new numerical crafting mechanics.
 
 > **Retained F21 source and approved procedures:** The complete existing file follows unchanged. Its original detailed mechanics, calibration, data tables, setting-reference material, and proposed-status classifications are preserved. U16 universalizes the framework without reclassifying or deleting any original records.
 

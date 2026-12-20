@@ -1,5 +1,9 @@
 # Economics and Trade
 
+## U17 connection — agricultural and property transactions
+
+Use [Agriculture](Agriculture.md#u17--agriculture-full-owner-approved-provisions) for actual crop/animal output and recorded tenancy, and [Property and Facilities](Property%20and%20Facilities.md#u17--property-and-facilities-full-owner-approved-provisions) for ownership, actual obligations, optional upkeep, valuation and business demand. A harvest or expected demand does not create income or a buyer; transfer actual recorded stock at actual agreed terms. No universal wage, currency, rent or new real-property financing follows from U17; source Blackbox profiles remain setting-specific. No double-charging accommodation already covered in a recorded lifestyle agreement.
+
 ## U13 — Full recovered owner-approved design provisions
 
 **Source:** Jay-supplied discussion text, 20 December 2026, lines 7062–7622; explicit owner approval at line 7694. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.

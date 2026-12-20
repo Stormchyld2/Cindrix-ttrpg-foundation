@@ -1,5 +1,128 @@
 # Construction
 
+## U17 — Construction: full owner-approved provisions
+
+**Authority:** Jay approved U17-01 through U17-33 on 2026-12-20 ("i approve and implement completely no summaries"). The following is the complete construction component of that approval. F22, F22D and F22H below retain the full source tables, examples, traceable decisions, materials, competencies, project worksheets, and individual approval/provisional classifications. Later approved rulings govern earlier working defaults. Construction is a selectable setting-independent Foundation module, not a compulsory system in every game. Reference figures are fictional tabletop abstractions and require playtesting, not real-world engineering estimates.
+
+### U17-01 — Construction scale and competency requirements
+
+Use the first scale whose ceiling covers the final adjusted labor requirement; the ceiling is not a minimum. The maximum crew and competency required are those of that **final** scale, not the unadjusted facility's scale.
+
+| Scale | Maximum labor hours | Maximum crew | Required competency |
+|---:|---:|---:|---|
+| 1 | 2 | 1 | None |
+| 2 | 6 | 1 | I |
+| 3 | 16 | 2 | II |
+| 4 | 40 | 2 | III |
+| 5 | 120 | 3 | III |
+| 6 | 400 | 4 | IV |
+| 7 | 1,200 | 6 | V |
+| 8 | 3,000 | 8 | V |
+| 9 | 8,000 | 12 | V + supervising lead |
+| 10 | 20,000 | 20 | V + supervising lead |
+
+A worker one competency level below the requirement may perform qualified work only under appropriate qualified supervision with a −10 check modifier, subject to the established resolution and stacking rules. At scales 9–10 the supervising lead is mandatory and holds level V in the lead discipline; the source-specific DZ-P-001 alternative remains Proposed. General laborers do not need the same competency as qualified tradespeople; ownership of tools or payment of wages does not confer eligibility. Projects requiring supervision cannot begin without it. If supervision lapses, pause affected work, retain completed progress, and resume when valid supervision is restored. Independent work still needs its own prerequisites.
+
+### U17-02 — Construction labor and facility templates
+
+Use named facility templates before specific infrastructure mappings and generic size classes. All hours below are low-mechanization reference values. The general area-based formula is baseline labor hours = floor area in square feet × 2.0 × complexity factor. Complexity 0.75 applies to simple shells; 1.00 ordinary enclosed buildings; 1.25 buildings with equipment or services; 1.50 service-loaded buildings, with the following named defaults.
+
+| Structure | Reference area (ft²) | Complexity | Baseline labor hours |
+|---|---:|---:|---:|
+| Shelter hut | 150 | 0.75 | 225 |
+| Storage building or granary | 600 | 0.75 | 900 |
+| Small dwelling | 400 | 1.00 | 800 |
+| Family dwelling | 1,000 | 1.00 | 2,000 |
+| Barn | 2,000 | 0.75 | 3,000 |
+| Workshop | 800 | 1.25 | 2,000 |
+| Office | 800 | 1.00 | 1,600 |
+| Restaurant or kitchen | 1,200 | 1.50 | 3,600 |
+| Clinic | 1,500 | 1.50 | 4,500 |
+| School | 1,500 | 1.25 | 3,750 |
+| Warehouse | 3,000 | 0.75 | 4,500 |
+| Community hall or headquarters | 2,500 | 1.00 | 5,000 |
+| Multi-unit residence (8 units) | 4,800 | 1.00 | 9,600 |
+| Industrial hall | 6,000 | 1.50 | 18,000 |
+
+Unmapped structures use the source generic classes: Small 40, Medium 400, Large 2,000, Major 8,000+ baseline hours. For open-ended Major work declare a specific baseline of at least 8,000 hours once, before work, with the required stage plan. A named mapping supersedes any generic example. Do not average competing estimates or attach the superseded generic crew limits to these classes. The full comparison, specialized competency mappings and planning findings remain below in F22D §§1–6.5c.
+
+### U17-03 — Construction methods and site conditions
+
+Replace mandatory Blackbox-era associations with configurable construction method profiles based on actual methods and resources. The original Core/Signal Lost/Dead Zone profiles remain available as setting-specific examples, not universal defaults.
+
+| Construction method | Labor multiplier |
+|---|---:|
+| Highly mechanized | ×0.41 |
+| Partially mechanized | ×0.70 |
+| Low mechanization | ×1.00 |
+
+| Site conditions | Labor multiplier |
+|---|---:|
+| Easy | ×0.90 |
+| Ordinary | ×1.00 |
+| Difficult | ×1.25 |
+| Severe | ×1.50 |
+
+Final labor hours = baseline hours × method multiplier × site multiplier, rounded once to a whole hour. Baseline complexity is already included; do not apply it twice. Use the actual adjusted hours to read the scale, crew ceiling and competency. Method and site factors are adjustable defaults (DR-07); the original RF-33–37 evidence and calibration findings remain unresolved. There is no newly imposed stacking cap or automatic benefit for magic or technology. Individual games may support magic, machinery and specialized construction methods through separately approved modules and actual access to their prerequisites.
+
+### U17-04 — Construction duration
+
+An active worker-day is eight hours. With a constant eligible crew, workdays = final labor hours ÷ (8 × actual eligible crew). Actual time and labor are recorded in the F11 time system; workdays are not automatically consecutive calendar days. Changes in crew availability are reflected by actual credited hours rather than assumed maximum staffing.
+
+| Material or method | Reference calendar waiting period |
+|---|---:|
+| Timber | 0 days |
+| Masonry and mortar | 7 days |
+| Earthen construction | 14 days |
+| Concrete | 28 days |
+
+Add applicable waiting or curing once to elapsed time; never include it in labor hours, pay it as labor, or reduce it because the crew is larger. Use waiting only when the chosen construction or repair method requires it. For example, a 2,000-hour family house at eight eligible workers requires 31.25 workdays before any waiting. At ×0.41 it requires 820 hours, scale 7, at most six workers, or 17.083 workdays with six. A 2,000-hour masonry workshop at eight workers requires 31.25 workdays plus seven calendar waiting days. These are planning references; use actual schedules.
+
+### U17-05 — Construction checks and failure
+
+Use the F21 project contract and standard F22D §7 procedure: declare property permission/access, output and scope, dependencies, applicable scale, competency, supervisor, labor, workers, required material quantities, tools, workspace, waiting, difficulty, check stages, failure consequences, inspection and handover before starting. Missing eligibility or mandatory stock blocks affected work. Use D100 canonical resolution once per meaningful declared completion uncertainty or stage, not per hour or worker. A small repair (scales 1–3) normally has one check; ordinary construction (scales 4–7) normally has one check. Appropriate smaller projects may declare stages where F21 permits them; scale 8 and above must use stages:
+
+1. Site preparation and foundation.
+2. Structural construction.
+3. Enclosure.
+4. Installation of services.
+5. Finishing.
+
+Do not impose fixed labor percentages across these stages. The qualified routine crafting guarantee does not displace the specific ordinary construction check procedure. Default failed stage, absent a more specific established or previously announced consequence: spent time and consumed material stay spent; record Failed / Pending Rework; independent later stages may proceed only when dependencies and prerequisites allow. Retry the failed stage as a new attempt with its applicable labor and additional required material; retain usable completed work where appropriate. Every required stage must succeed before the structure receives its intended function. A failed check is not automatic destruction; use the applicable declared consequences or canonical critical-failure rule (natural 100). Stage status is not building condition: classify property condition only under F22C event/deterioration criteria. Inspection and handover establish the facility record, not automatic delivered service.
+
+### U17-06 — Large construction projects
+
+Final adjusted projects exceeding 20,000 hours must be divided into independently executable subprojects, each at most 20,000 hours, with separate IDs/declared hours, stage plans, crews (at most 20 each), competency, materials/reservations, checks, dependencies and completion records. Work may proceed sequentially or concurrently with genuinely separate eligible resources, never double-booked crews or stock. The whole project is finished only after all required subprojects complete. Source example: a 30,000-hour wall can have two 15,000-hour subprojects, each scale 10 and at most 20 workers, 93.75 workdays each at full crew before waiting. No scale 11 or crew above 20 exists.
+
+### U17-07 — Construction materials and procurement
+
+Use one authoritative stock ledger (F17/F20), F18 actual trade, and F21 project tracking. Determine each stage's material requirements once before work (GM establishes missing required quantities, for that project only, under D9); record the unit, condition, custody, source, quantity, stage and whether supplied, short or unknown. Check usable existing and recovered stock; count each lot only once. Reserve eligible delivered materials, not quotes or unfulfilled orders. Obtain shortfalls via actual allowed transactions; use catalogue packages and retain leftovers. Consume as work progresses; record lost or spent material even on failure; release unused reservations when the project ends. Do not recompute the bill of materials on a detail change or duplicate purchases or allocations; an unverified requirement or mandatory shortage blocks the affected stage. Source F22H retains all 17 material forms MAT-086–102, four existing conversions MAT-001/003/047/048, approved form/trade-unit/package definitions (DR-14), scoped RF-05/RF-07 price approvals, and six equipment records. No new physical quantities, stock, equipment approval, eligibility, mass or value is implied by a definition; all unapproved specifications and inventory/price reconciliation retain their original status. Preserve the project worksheet and material planning exercise below as detailed source procedures without activating provisional quantities.
+
+### U17-08 — Infrastructure construction
+
+The following provisional adjustable gameplay rates remain available for game-specific adoption; F22D §6.4a and §6.4b retain all reference examples, competency mappings, findings and the individual scope of their prior approvals. Use the applicable reference basis once before method/site adjustment and scale determination.
+
+| Infrastructure | Reference labor |
+|---|---:|
+| Lined well | 10 hours/ft |
+| Water line | 0.60 hours/ft |
+| Latrine or sanitary shelter | 24 hours each |
+| Sanitation system | 80 hours each |
+| Small power installation | 40 hours/kW |
+| Electrical wiring | 0.10 hours/ft |
+| Gravel road (10 ft wide) | 0.60 hours/ft |
+| Fence | 0.30 hours/ft |
+
+These are game abstractions; missing quantities, designs, equipment and unspecified infrastructure rates are not supplied automatically.
+
+### U17-09 — Mixed construction crews
+
+Retain optional DR-06 reference composition for valuing a mixed crew: 15% qualified lead labor, 35% skilled labor, 50% general labor. Under the original source profile the skilled band is one competency level below the lead, with level I floor, and the general band uses its source level-II valuation; the detailed source example, qualifications and availability limitations are below in §6.2. A wage share is not a competency exemption or a guarantee of crew availability. For valuation only, multiply weighted worker-day wages by actual labor hours ÷ 8; curing is not labor and required supplies or hirer provisions are separate stock/obligations. Preserve existing Blackbox wage references 2/3/5/8/12 BVU and RF-32 playtest finding, rather than establishing universal wages or currencies. Each game determines wage schedules and transactions under its economy. With a level-V mixed crew at 6.10 BVU/day, the reference 2,000-hour house has 1,525 BVU in labor, not an automatically offered price.
+
+### Cross-system application
+
+U17-31 and U17-32 are documented in [Optional Rules](Optional%20Rules.md#u17--construction-agriculture-property-and-facilities-configuration): project time, competencies, inventory, crafting, survival, economy and hirelings retain their owning rules; facility operation and condition are in [Property and Facilities](Property%20and%20Facilities.md). Settlement governance, population and factions are outside this approval. See U17-33 in Optional Rules for reconciliation of historical conflicting references. Preserve all original source texts and status qualifications below; this approval is not a numerical recalibration, mandatory era profile, or certificate of final human playtest/balance.
+
 Original approval and playtest statuses retained. All values are fictional tabletop references. Later approved rulings govern earlier working defaults. Historical analysis does not establish gameplay completeness. The 17 material forms, four existing conversions, six equipment records and their pricing dependencies remain pending structured-data reconciliation with the three era inventories.
 
 Source: [Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md) · blob `37ac516f202282d4e9e65955cac39a3eb9680fc1`.
