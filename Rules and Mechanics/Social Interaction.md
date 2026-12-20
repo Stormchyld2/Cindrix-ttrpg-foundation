@@ -1,5 +1,12 @@
 # Social Interaction
 
+## Owner-approved universal application — U11
+
+Routine feasible no roll, uncertain D100, impossible no roll; no mind control. Standing −10..+10 scoped audience/place/topic, start0, evidenced ±1/2/3, no default modifier, optional extreme ±10 once. Separate trust, reputation, relationships, rank and authority issuer/scope/validity/restrictions. Six legal stages notice/contact/penalty/detention/charge or judgment/sanction, severity typical max3/5/6, clocks4/6/8 when opened; no auto escalation. Setting laws/institutions. Recognition N0–3 scoped, evidenced dissemination, no automatic guilt or standing. Negotiation, corruption, questioning and supernatural influence abstract, consent and source status preserved.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Source approval and playtest status retained. Fictional game procedures only.
 
 Source: [Rules/World-Systems/F16-Social-Interaction-and-Reputation.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F16-Social-Interaction-and-Reputation.md) · blob `457fbb0f561cc7b1d5283361cc56644e0433ce46`.
