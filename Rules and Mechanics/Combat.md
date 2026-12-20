@@ -1,5 +1,12 @@
 # Combat
 
+## Owner-approved universal application — U08
+
+Theater of the Mind only; narrative range and distance, no tactical grid. D100 opposed attack/defense, eligible reaction declared before roll, attacker succeeds and strictly wins. D20 harm quarter bands1–4, profiles Low/Moderate/High/Extreme +0/1/2/3, degree +0/1/2/3, armor stacked cap3 once, no minimum harm. Preserve conditions, area effects, grappling, restraint, chase, nonlethal and penalty order. Equipment profiles specify skill, competency, harm, range, action, resources, requirements. Natural, magical, technological, mounted, vehicle and mass combat require approved profiles and stacking.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Tabletop combat rules for this vault. Operational examples and real-world weapon detail are permanently outside the tabletop scope (author decision, 2026-12-13). The approved abstract F12A and F12B values, including the fictional firearm entries, are recorded here; any remaining stand-in is clearly marked **Proposed**.
 
 Source: [Rules/Combat-and-Health/F12-Combat.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F12-Combat.md) · blob `d083350a4e316d9e64b6fbeda8d585f18229e8a1`.
