@@ -1,5 +1,12 @@
 # Economics and Trade
 
+## Owner-approved universal application — U13
+
+Separate value, price, availability, stock, purchasing power, ownership, access. Games define currencies, barter, services and exchange rates. Validate availability/access/consideration/stock/funds/consent; transfer and record once. Routine purchase no roll; negotiation social rules. Preserve scarcity and crisis multipliers as setting configurations. Starting wealth game-specific once, no duplicate grants. Income actual employment/contracts/production. Five lifestyles poverty/modest/comfortable/affluent/wealthy; discretionary income=income−lifestyle−obligations, no duplicate routine expenses. Accounting interval configurable. Labor valued by required competency; separate materials/facilities. Banking, credit, debt, resale, businesses, regional trade and production use existing accounting; no guaranteed profit or overdraft. Optional Means0–6 alternative, no duplicate purchasing power. Six configurations, preserve GM status and unresolved pricing.
+
+Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
+
+
 Original approval and playtest statuses retained. Core, Signal Lost and Dead Zone retain their distinct economic procedures. The later dated rulings control conflicting earlier working defaults. All values are fictional game references. Historical validation notes are provenance, not a claim of completeness.
 
 ### Catalogue lookup across eras
