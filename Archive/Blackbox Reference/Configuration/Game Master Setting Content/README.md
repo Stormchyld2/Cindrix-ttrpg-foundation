@@ -8,6 +8,7 @@ Hold, intact and outside the active Foundation, source-game material relocated f
 
 - [Campaign Management - Setting Content](Campaign%20Management%20-%20Setting%20Content.md): 6 entries, 432 lines.
 - [Human Playtest - Setting Content](Human%20Playtest%20-%20Setting%20Content.md): 6 entries, 339 lines.
+- [NPCs - Setting Content](NPCs%20-%20Setting%20Content.md): 12 entries, 12 lines (profile adaptation entries of the 12 NPC archetypes, CF-043).
 
 ## Subject ownership
 

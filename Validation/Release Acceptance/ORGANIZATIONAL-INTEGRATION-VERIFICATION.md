@@ -291,3 +291,6 @@ Run by the implementing session. Not independent verification (Atlas pending), n
 
 Evidence: [index](IS-006%20Evidence/Round%202/README.md).
 
+## 21. IS-006 round 3: NPC archetype entries and seed tables (CF-043), self-verification only
+
+Not independent verification. The 12 NPC profile adaptation entries are archived intact (hashes 12 of 12; `Game Master/NPCs.md` reconstructs exactly at the base revision, 407 of 407 lines); seed tables S-01 to S-06 were already archived and are present in the archive; universal NPC and campaign-management procedures untouched; links 0 broken outside Archive. [Evidence](IS-006%20Evidence/Round%203/NPCs%20and%20Seed%20Tables.md).
