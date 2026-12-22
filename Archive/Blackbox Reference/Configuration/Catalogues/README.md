@@ -15,6 +15,8 @@ Hold, intact and outside the active Foundation defaults, the era-tagged catalogu
 - [Crafting - Era Competency Records](Crafting%20-%20Era%20Competency%20Records.md): Dead Zone competency records cited by recipes (30 lines in 13 run(s)).
 - [Crafting - Era Output Definitions](Crafting%20-%20Era%20Output%20Definitions.md): Blackbox Protocol era output definitions (33 lines in 1 run(s)).
 - [Economics and Trade - Excluded Local Records](Economics%20and%20Trade%20-%20Excluded%20Local%20Records.md): Dead Zone local excluded-food records (2 lines in 1 run(s)).
+- [Survival - Local Food Entries](Survival%20-%20Local%20Food%20Entries.md): Dead Zone local food reference entries (486 lines in 1 run).
+- [Crafting - Era Recipe Records](Crafting%20-%20Era%20Recipe%20Records.md): Blackbox Protocol era crafting recipe records (3189 lines in 1 run).
 
 ## Subject ownership
 
