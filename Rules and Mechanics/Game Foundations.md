@@ -286,7 +286,7 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 
 ## F02 — Setting structure and timeline continuity
 
-**Status (reconciled 2026-11-27):** Approved setting principles. Some historical rules questions below were subsequently resolved in F07–F14 and Design Notes; for era transitions, the 0–6 regional indicator scale is provisional, the regional eligibility thresholds are approved and the GM controls every transition. Consult the current rules rather than treating every original “pending” note as active.
+**Status (reconciled 2026-11-27):** Approved setting principles. Some historical rules questions below were subsequently resolved in F07–F14 and Design Notes; for profile transitions, the 0–6 regional indicator scale is provisional, the regional eligibility thresholds are approved and the GM controls every transition. Consult the current rules rather than treating every original “pending” note as active.
 
 > **Optional profile transitions (CF-032).** Provisions in this file about moving between the source game's three settings (eras) describe the source game's configuration of campaign-profile transitions. Transitions are optional; a game may operate with a single profile. See [Campaign Profiles](Campaign%20Profiles.md#optional-profile-transitions-cf-032).
 
@@ -381,7 +381,7 @@ Session Zero is a conversation, held before play, where the group agrees how the
 ### Worksheet topics
 | Topic | Questions to settle | Related rules |
 |---|---|---|
-| Setting | Which era to start in, the starting year (default 2026), real or fictional geography, optional collapse scenario | F02, 8.1–8.3 |
+| Setting | Which campaign profile to start in, the starting year (profile-supplied; the Blackbox reference default is 2026), real or fictional geography, optional collapse scenario | F02, 8.1–8.3 |
 | Tone | Grounded, tense, hopeful, dark; how serious or light | F01 |
 | Realism | How strictly to apply injury, shortage and logistics | F28 modes |
 | Complexity | Standard, Advanced or Simulation; which optional modules to enable | F28 |
@@ -389,12 +389,12 @@ Session Zero is a conversation, held before play, where the group agrees how the
 | Character relationships | How the characters know each other and why they work together; no mandatory party roles | F07 |
 | Content boundaries | Topics to avoid or handle off-screen; safety tools the group uses; consent | F03 |
 | Optional horror and anomalies | Whether anomalies are in play and which readings (grounded, ambiguous, supernatural) | F25, [Anomaly catalogue](Optional%20Rules.md#anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25) |
-| Campaign objectives | Short case, long campaign, sandbox; whether the group wants a transition between eras | F26, F02.05 |
-| Character continuity | New characters or persistent ones; how deaths, retirement and successors are handled; carrying records between eras | F10, Section 5 |
+| Campaign objectives | Short case, long campaign, sandbox; whether the group wants a transition between profiles | F26, F02.05 |
+| Character continuity | New characters or persistent ones; how deaths, retirement and successors are handled; carrying records between profiles | F10, Section 5 |
 | Table logistics | Dice, paper materials and schedule | Game Foundations |
 
 ### Output
-A one-page **campaign agreement**: era and date, tone, modes and modules, boundaries, resource tier (constrained, ordinary or well-supported, Section 2.6), objectives, and any house rules. The GM keeps it and updates it when the group changes it (F27 campaign overrides).
+A one-page **campaign agreement**: profile and date, tone, modes and modules, boundaries, resource tier (constrained, ordinary or well-supported, Section 2.6), objectives, and any house rules. The GM keeps it and updates it when the group changes it (F27 campaign overrides).
 
 **GM Handbook production:** GM-16 provides the proposed printable worksheet and full facilitation procedure, preserving the approved questions. GM-14 covers first-session readiness.
 
@@ -450,7 +450,7 @@ Exact procedures, numerical balance, research and publication manuscripts remain
 
 | Area | Current authority and state |
 |---|---|
-| Identity and eras | [F01](#f01--game-identity-and-design-philosophy), [F02](#f02--setting-structure-and-timeline-continuity): approved philosophy, optional forward-only continuity between a campaign's profiles; provisional 0–6 indicator scale, approved regional eligibility thresholds, GM-controlled transitions with no automatic transition or reversal |
+| Identity and profiles | [F01](#f01--game-identity-and-design-philosophy), [F02](#f02--setting-structure-and-timeline-continuity): approved philosophy, optional forward-only continuity between a campaign's profiles; provisional 0–6 indicator scale, approved regional eligibility thresholds, GM-controlled transitions with no automatic transition or reversal |
 | Creation, occupation, skills | [F07–F10](#where-each-rule-code-lives): creation, occupation, competency and advancement rules; fourteen occupation families, 352 profiles, thirty shared skills; no automatic new starting budget on transition |
 | Dice and action | [F11](Time%20and%20Actions.md), [F12](Combat.md#f12--combat): D100 checks and opposed actions; D20 harm; no obsolete smaller harm dice |
 | Injury and psychology | [F13](Injuries%20and%20Recovery.md#f13--damage-injuries-and-recovery), [F14](Psychology.md#f14--psychological-mechanics): injury, recovery, environmental harm, illness and stress; preserve player agency |
@@ -466,7 +466,7 @@ Exact procedures, numerical balance, research and publication manuscripts remain
 
 # Glossary and rules index (historical source: DESIGN-NOTES 9.3 and 9.4)
 
-Status: **Approved sequencing 2026-11-25; approved definitions plus marked Proposed references.** Definitions restate the owning rules and add none. Terminology: "Blackbox" is the game, the contemporary era is "the Blackbox Protocol era" (9.1, 9.2).
+Status: **Approved sequencing 2026-11-25; approved definitions plus marked Proposed references.** Definitions restate the owning rules and add none. Terminology in the Blackbox reference configuration: "Blackbox" is the game and its contemporary profile is "the Blackbox Protocol era" (9.1, 9.2); a campaign names its own.
 
 ## Part 1 — Glossary
 | Term | Definition | Source |
@@ -488,7 +488,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Circumstance die | Optional D20 for an independent uncertainty. | R04 |
 | Competency | A learnable named capability with levels I–V. | CCDD-02 |
 | Critical failure / success | Natural 100 / natural 01. | R01–R06 |
-| Deficit | Contextual penalty (0–25) for unfamiliar application after an era change. | 5.1–5.3 |
+| Deficit | Contextual penalty (0–25) for unfamiliar application after a profile change. | 5.1–5.3 |
 | Deprived / Severely deprived | Conditions from the shortage counter. | 7.3 |
 | Difficulty ladder | +30 to −40 modifiers, the only difficulty scale. | R03 |
 | Effective target | Final D100 target, clamped 1–99. | R01 |
@@ -507,7 +507,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Language modality | Expressive, receptive, reading, writing, each 0–5 (standard mechanic). | F07B |
 | Means | Optional 0–6 simplified wealth rating. | 7.2 |
 | Movement index | floor((STR+DEX+CON)/3). | 3.4 |
-| Native / transitional character | Created in an era vs. moved between eras. | F02.02, 5.4 |
+| Native / transitional character | Created in a profile vs. moved between profiles. | F02.02, 5.4 |
 | Pressure event | A distinct fictional stress event, intensity low 5, moderate 10, high 20. | 4.4 |
 | Push | Once-per-failed-check reroll with declared extra risk. | R02 |
 | Recovery index | floor((2×CON+WIL)/3). | 3.4 |
@@ -562,7 +562,7 @@ Older text cites section numbers from the unmigrated design notes, for example "
 |---|---|---|
 | 1.7, 5.1–5.3 | Adaptation deficits and transitions | [Advancement and Training](Advancement%20and%20Training.md) |
 | 2.2, 2.5 | Occupation roster, qualifications, advantages | [Occupations](Occupations.md) |
-| 2.3, 5.4, 6.1 | Skill points, identity, origin era, occupation and career IDs | [Character Creation](Character%20Creation.md) |
+| 2.3, 5.4, 6.1 | Skill points, identity, origin profile, occupation and career IDs | [Character Creation](Character%20Creation.md) |
 | 2.6 | Starting packages and resource tier | [Character Creation](Character%20Creation.md) |
 | 3.2 | Skills | [Skills](Skills.md) |
 | 3.3 | Languages | [Character Creation](Character%20Creation.md) |
@@ -714,23 +714,23 @@ F20A (Disease) Sleepless remains Proposed, requiring owner review; F14 remains a
 **Judgment-call register:** (P) Glossary wording and ownership subdivisions only, no numerical changes. Not playtested; F36 must test lookup usability.
 
 ## Handbook rule references (2026-12-03)
-Inventory, lots, custody, unique SKU and shared stock: F17. Carry capacity and encumbrance: F17A. Availability codes and era access: F17D (numbered F17A before 2026-12-09). Retail, resale, negotiation, barter, job compensation, banking: F18; lifestyle F18A; financing and repossession F18B; checkout working defaults: [Fictional marketplace operations](Economics%20and%20Trade.md#fictional-marketplace-operations). Missions and employment: F26 and F18; time/split party F11/GM-18. Communications and fictional service restrictions: F33/F35. Condition Rating is a **retired term** (creator decision 2026-12-06, N-011): there is no standalone Condition Rating mechanic; injury, stress, exposure, deprivation, deterioration, stabilization, recovery, incapacitation and era effects are owned by the rules listed under [N-011](Resolution.md#n-011--condition-rating-retirement-approved-2026-12-06). Do not create a separate Condition Rating track.
+Inventory, lots, custody, unique SKU and shared stock: F17. Carry capacity and encumbrance: F17A. Availability codes and profile access: F17D (numbered F17A before 2026-12-09). Retail, resale, negotiation, barter, job compensation, banking: F18; lifestyle F18A; financing and repossession F18B; checkout working defaults: [Fictional marketplace operations](Economics%20and%20Trade.md#fictional-marketplace-operations). Missions and employment: F26 and F18; time/split party F11/GM-18. Communications and fictional service restrictions: F33/F35. Condition Rating is a **retired term** (creator decision 2026-12-06, N-011): there is no standalone Condition Rating mechanic; injury, stress, exposure, deprivation, deterioration, stabilization, recovery, incapacitation and era effects are owned by the rules listed under [N-011](Resolution.md#n-011--condition-rating-retirement-approved-2026-12-06). Do not create a separate Condition Rating track.
 
 ## Proposed rule references (2026-12-07; none approved unless stated)
-Identifiers are unique. **F18B** is purchase financing ([Economics and Trade](Economics%20and%20Trade.md)). The Signal Lost market procedure was renumbered **F18C** on 2026-12-07 to remove a duplicate F18B.
+Identifiers are unique. **F18B** is purchase financing ([Economics and Trade](Economics%20and%20Trade.md)). The disrupted-market profile market procedure was renumbered **F18C** on 2026-12-07 to remove a duplicate F18B.
 
 | Id | Subject | Status | Tabletop file |
 |---|---|---|---|
-| F17B | Dead Zone campaign-date applicability | Proposed | [Inventory Rules](Inventory%20Rules.md) |
-| F17C | Dead Zone local candidates: assessment and activation | Proposed | [Inventory Rules](Inventory%20Rules.md) |
-| F18C | Signal Lost market procedure (dollars only) | Proposed | [Economics and Trade](Economics%20and%20Trade.md) |
+| F17B | No-market profile campaign-date applicability | Proposed | [Inventory Rules](Inventory%20Rules.md) |
+| F17C | No-market profile local candidates: assessment and activation | Proposed | [Inventory Rules](Inventory%20Rules.md) |
+| F18C | Disrupted-market profile market procedure (dollars only) | Proposed | [Economics and Trade](Economics%20and%20Trade.md) |
 | F20A (Agriculture) | [Agricultural production](Agriculture.md) | Reference parameters, conversion method, shortage handling and livestock structure approved. Food values in §§5a/5c and biological figures in §6 remain proposed except where separately approved. | Rules/World-Systems/F20A-Agricultural-Production-Procedure.md |
 | F20A (Disease) | [Disease catalogue](Disease.md) | Retention of D-01–D-12 approved. Granular procedures and epidemic clocks proposed. F13 and F14 govern existing effects and recovery. | [Disease](Disease.md) |
 | F22 | Construction and settlements | Approved | [Construction](Construction.md) |
 | F22A | Property and headquarters | Approved scope | [Property and Facilities](Property%20and%20Facilities.md) |
 | F22B | Property acquisition and operating costs (lease formula withdrawn) | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
 | F22C | Maintenance and deterioration (annual interval approved) | Proposed backlog procedure | [Property and Facilities](Property%20and%20Facilities.md) |
-| F22D | Construction scale extension, crew, era, infrastructure (scales approved) | Proposed section 6 | [Construction](Construction.md) |
+| F22D | Construction scale extension, crew, profile, infrastructure (scales approved) | Proposed section 6 | [Construction](Construction.md) |
 | F22E | Ownership and claims (bases approved) | Proposed ladder details | [Property and Facilities](Property%20and%20Facilities.md) |
 | F22F | Facility service capacity | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
 | F22G | Property valuation and rental reference | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
