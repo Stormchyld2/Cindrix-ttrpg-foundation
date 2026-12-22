@@ -108,3 +108,20 @@ Disposition: high-value research for reliability versus sustainability, player a
 ### Cross-system continuation after five reviews
 
 Owner agreed 2026-12-22 to retain the previous four reviews and recurring principles for future comparison. Add reliability versus sustainability, causal consequences, bounded cross-module interactions, and progressive onboarding. Distinguish resource limits from temporary readiness and permanent competence. These are non-authoritative research observations; compare against completed Foundation before proposing changes. No active development assignment or authoritative modification authorized.
+
+## Owner-approved future implementation candidate — Resource dice and hierarchical condition tables (2026-12-22)
+
+Owner approves this direction for future implementation, not immediate changes to authoritative mechanics or interruption of concurrent remediation. D100 remains primary resolution and D20 established secondary resolution; D4, D6, D8, D10 and D12 may support justified secondary procedures. Physical dice remain sufficient; optional free Dice Tray distribution is an idea, not a software assignment.
+
+Two distinct complementary mechanisms:
+1. Stepped resource dice: represent diminishing or replenishing personal/group supplies independently of permanent competence. Candidate progression D12–D10–D8–D6–D4–depleted. Qualifying consumption checks may step down; replenishment may restore stages. Exact quantities and fixed pools remain available where appropriate. Example threshold 1–2 yields expected 20 checks from D12 to exhaustion under independent one-step checks without replenishment; threshold, intervals and replenishment remain unapproved.
+2. Hierarchical condition generation: use D20 to select a severity column in a configurable table, then the indicated polyhedral die to select a specific condition. Illustrative bands 1–4 critical/D4, 5–8 severe/D6, 9–12 significant/D8, 13–16 moderate/D10, 17–20 minor or stable/D12; these are examples only, not approved probabilities. Regional supply availability is not mechanically identical to personal consumption.
+
+Owner explicitly agrees to three distinct procedures:
+- Initial generation: establish baseline conditions for a newly introduced region/resource with D20 and selected secondary die, or GM assignment where established circumstances dictate.
+- Condition variation: use the existing category's die to determine session-specific circumstances without resetting persistent severity.
+- Condition transition: change persistent severity only when developments justify deterioration, stabilization or recovery; specific transition mechanics remain open.
+
+Design requirements: realistic disruptions without additional arithmetic or excessive bookkeeping; retain current condition category and ongoing consequences; respect continuity and established circumstances; allow player intervention and causal recovery; use one genre-neutral procedure with interchangeable tables. Example severe fuel shortage (D6) may produce rationing, priority access or limited deliveries across sessions; restoration of a transport route may justify improvement to significant disruption (D8), with intermittent distribution thereafter. Examples are not canon. Signal Lost emphasizes failing supply chains, Dead Zone restoration and sustainability, Avendria analogous trade and provisioning disruptions. Other candidate applications: infrastructure, settlements, trade, weather, disease, exploration and magical phenomena. Distinguish regional, settlement, group and individual scales; avoid simulating every transaction or forcing a regional change for each personal purchase.
+
+Future implementation gate: compare against existing Foundation resource, supply, settlement and world-simulation tables after remediation; resolve overlap and obtain approval for detailed thresholds, table contents, transition triggers, intervals, replenishment and module interactions. No authoritative rules or active development files changed by this record.
