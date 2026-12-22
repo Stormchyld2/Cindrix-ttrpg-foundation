@@ -2,6 +2,8 @@
 
 > **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
 
+> **Profile roles (CF-036, IS-006).** This file names campaign profiles by economic role: **market profile** (priced in the profile currency, markets work), **disrupted-market profile** (priced, but markets and utilities can fail) and **no-market profile** (labor, custody, barter and profile value units). Any number of profiles may fill these roles, one profile may fill several, and a campaign may define its own. The Blackbox reference configuration fills them with Core, Signal Lost and Dead Zone ([Campaign Profiles](Campaign%20Profiles.md)). Dollar and VU amounts, wages and day counts are the Blackbox reference values in the profile currency; a campaign supplies its own through its profile and catalogue. No formula, threshold, procedure or value is changed by this wording.
+
 ## U12 — Full recovered owner-approved design provisions
 
 **Source:** Jay-supplied discussion text, 20 December 2026, lines 6393–7009; explicit owner approval at line 7057. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
@@ -354,7 +356,7 @@ Separate definitions from actual stock, ownership, custody, access and location.
 Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
 
 
-Source approval and playtest status retained. Item records belong in the three era inventory files, not here. Item-specific restricted-equipment examples were not transferred and are not part of these rules. The inventory files and rules in this vault are authoritative; earlier catalogues are provenance only.
+Source approval and playtest status retained. Item records belong in the profile inventory files, not here. Item-specific restricted-equipment examples were not transferred and are not part of these rules. The inventory files and rules in this vault are authoritative; earlier catalogues are provenance only.
 
 Source: [Rules/World-Systems/F17-Equipment-and-Inventory.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17-Equipment-and-Inventory.md) · blob `5d6a2f62d1e4197e9d1c53dcd7e872a06c223471`.
 
@@ -379,7 +381,7 @@ Combat numbers are in F12A within [Combat](Combat.md); vehicle Hull values are i
 
 ## Campaign inventory and supply — tabletop scope
 
-The approved source separates campaign inventory from catalogue reference data. Core uses commercial retailers, Signal Lost uses the same modern item definitions with disrupted access and supply, and Dead Zone uses its own local goods and supplier records. Seller stock and availability are separate from item identity; no purchase or transfer duplicates goods. The GM controls campaign-specific supply and prices. Paper supply tracking follows the GM's campaign decisions.
+The approved source separates campaign inventory from catalogue reference data. Market profile uses commercial retailers, disrupted-market profile uses the same modern item definitions with disrupted access and supply, and no-market profile uses its own local goods and supplier records. Seller stock and availability are separate from item identity; no purchase or transfer duplicates goods. The GM controls campaign-specific supply and prices. Paper supply tracking follows the GM's campaign decisions.
 
 ## Block 4: what to track on paper (author direction 2026-12-09)
 Track the things that drive decisions: weapons and armor with their condition step, ammunition by count of rounds or magazines, power sources and fuel, medical supplies, valuable materials and resources, and anything unique or hard to replace. Ordinary kit gear and routine consumables covered by a lifestyle are not itemized; the occupation kit stands as one entry. Compare carried load to the reference once when the load changes meaningfully (the carry-capacity rules), not item by item every scene. Nothing is tracked twice: an item is in one place, with one owner. Printed sheets, notes and dice are enough; no other tools are required. 
@@ -420,7 +422,7 @@ Notes:
 4. Weight does not change the armor value, harm or any F12 number.
 5. A mounted rider's, vehicle's or pack animal's capacity follows F19A and F12B, not this table.
 
-**Carried item with no listed mass (Proposed, playtest required).** In Advanced and Simulation, when a carried item has no catalogue mass, including Dead Zone local goods sold by count or volume, the GM records its actual mass when the character takes it, as for EQ-118. The recorded value then stays with that item. Water uses its simplified mass (section 7).
+**Carried item with no listed mass (Proposed, playtest required).** In Advanced and Simulation, when a carried item has no catalogue mass, including no-market profile local goods sold by count or volume, the GM records its actual mass when the character takes it, as for EQ-118. The recorded value then stays with that item. Water uses its simplified mass (section 7).
 
 ## 3. Weight class (P): replaced by a derived field
 The mockup's absolute classes (Light up to 60 lb, Standard 61 to 100, Heavy 101 to 150, Overload over 150) conflict with a capacity that scales with STR: a STR 50 character's capacity is 55 lb, so a 60 lb "Light" load is already Overloaded. Jason's ruling: drop the absolute classes. The sheet's weight-class spot is filled by a **derived Load class**: current load as a percentage of total capacity, and the band that percentage falls in (section 2). It is computed, never chosen.
@@ -464,18 +466,18 @@ A character with STR 50 and Athletics 25 (C' = 55 lb 1 oz). Protective vest 8 lb
 ## 7. Rulings (2026-12-01)
 1. Four percentage bands and penalties approved; Advanced and Simulation only; absolute weight-class row dropped in favour of the derived load class.
 2. Athletics capacity bonus approved: +5/10/15/20% at Athletics 40/55/70/85, cap +20%.
-3. **Carried food and water count toward Advanced and Simulation load (approved in principle 2026-12-09, PR 159).** Food and water a character carries contribute to carried load at the mass of the catalogue record that holds them (a pack, case, bottle or jug record with its listed mass), using only existing approved mass values. Standard is unchanged: it counts items, not pounds. **No food ration-unit mass is defined (water has its own simplified mass in (d)), and by author decision 2026-12-10 none will be (RF-103): food mass and food energy are separate.** A ration unit is 2,000 kcal of food energy, not a mass; different foods with the same energy weigh very different amounts, so no universal mass per ration unit exists and none is derived or assumed **Standard** keeps abstract ration accounting, days of supply and its existing inventory rules, and never needs mass. **Advanced** takes carried food mass from the inventory record of the food (the catalogue record, or the lot's recorded sale-unit mass) and takes ration quantities independently from the approved nutritional conversion (F20 item 8, F20A, the packaged-food and food-energy tables); neither is computed from the other. **Simulation** applies the same separation and keeps the storage, preservation, spoilage and consumption mechanics that apply to each lot. **Abstract or unidentified provisions** (food that enters inventory with no catalogue record) need an explicitly established physical mass wherever the complexity level counts mass, set through the existing GM-defined item and inventory procedures; where no record supplies a mass the GM does not invent one from rations. Consumption keeps the two synchronized lot by lot: eating removes rations from the lot, a loose lot's own units fall and its mass follows its own units, and a packaged lot keeps its gross catalogue mass until it is empty (rule (c)). **Editorial rules (author direction 2026-12-09):** (a) a carried package counts **once at its existing gross catalogue mass** (container and contents together); a second container mass is never added. (b) Days of supply (F20) is **never used as a mass-conversion formula**: no mass per ration, per day or per person is derived from it. (c) A **partly consumed package keeps its catalogue mass for encumbrance until it is empty**, then leaves the load; this is the simplified accounting, and load is recomputed only when a meaningful change could shift the band, never meal by meal. (d) **Water mass (author-approved 2026-12-10).** Carried water counts in Advanced and Simulation load at **2.1 lb per US quart** (33.6 oz), a simplified gameplay mass, not a redefinition of the quart. One quart is one F20 water ration unit, so N carried water units are N quarts. A reusable container counts at its listed empty mass plus the quarts it actually holds times 2.1 lb, never more than its stated capacity; a five-gallon jug (20 quarts) holds at most 20. Count the water once: a record sold already filled counts at its gross catalogue mass under (a) and gets no water mass added, and water mass is never also derived from days of supply under (b). A container whose record states no capacity is not given an invented one. Recompute only when a meaningful change could shift the band, never per drink (c). Standard is unchanged (items, not pounds), and water consumption rates are unchanged. **Dead Zone water vessels (author-approved 2026-12-10).** Their reference capacities and empty masses are in [Dead Zone water vessels](#dead-zone-water-vessels): water barrel 30 US gal (120 quarts), 78 lb empty; water container 1 US gal (4 quarts), 8 oz empty (a derived, creator-approved gameplay reference assumption, not an independently sourced physical specification); water storage vessel 5 US gal (20 quarts), 40 oz empty (full: 330 lb, 8.9 lb, 44.5 lb). A container is acquired empty unless its record or the declared fiction says otherwise; acquiring a container, acquiring water and holding a filled container are separate events; a transfer conserves quarts and cannot exceed the destination's free capacity; emptying a vessel removes the water mass and keeps the vessel's empty mass. (e) Food and water consumed by animals (F19A section 6) are supply costs, not load; water that is carried counts under (d) whoever will drink it. Standard play is unaffected.
+3. **Carried food and water count toward Advanced and Simulation load (approved in principle 2026-12-09, PR 159).** Food and water a character carries contribute to carried load at the mass of the catalogue record that holds them (a pack, case, bottle or jug record with its listed mass), using only existing approved mass values. Standard is unchanged: it counts items, not pounds. **No food ration-unit mass is defined (water has its own simplified mass in (d)), and by author decision 2026-12-10 none will be (RF-103): food mass and food energy are separate.** A ration unit is 2,000 kcal of food energy, not a mass; different foods with the same energy weigh very different amounts, so no universal mass per ration unit exists and none is derived or assumed **Standard** keeps abstract ration accounting, days of supply and its existing inventory rules, and never needs mass. **Advanced** takes carried food mass from the inventory record of the food (the catalogue record, or the lot's recorded sale-unit mass) and takes ration quantities independently from the approved nutritional conversion (F20 item 8, F20A, the packaged-food and food-energy tables); neither is computed from the other. **Simulation** applies the same separation and keeps the storage, preservation, spoilage and consumption mechanics that apply to each lot. **Abstract or unidentified provisions** (food that enters inventory with no catalogue record) need an explicitly established physical mass wherever the complexity level counts mass, set through the existing GM-defined item and inventory procedures; where no record supplies a mass the GM does not invent one from rations. Consumption keeps the two synchronized lot by lot: eating removes rations from the lot, a loose lot's own units fall and its mass follows its own units, and a packaged lot keeps its gross catalogue mass until it is empty (rule (c)). **Editorial rules (author direction 2026-12-09):** (a) a carried package counts **once at its existing gross catalogue mass** (container and contents together); a second container mass is never added. (b) Days of supply (F20) is **never used as a mass-conversion formula**: no mass per ration, per day or per person is derived from it. (c) A **partly consumed package keeps its catalogue mass for encumbrance until it is empty**, then leaves the load; this is the simplified accounting, and load is recomputed only when a meaningful change could shift the band, never meal by meal. (d) **Water mass (author-approved 2026-12-10).** Carried water counts in Advanced and Simulation load at **2.1 lb per US quart** (33.6 oz), a simplified gameplay mass, not a redefinition of the quart. One quart is one F20 water ration unit, so N carried water units are N quarts. A reusable container counts at its listed empty mass plus the quarts it actually holds times 2.1 lb, never more than its stated capacity; a five-gallon jug (20 quarts) holds at most 20. Count the water once: a record sold already filled counts at its gross catalogue mass under (a) and gets no water mass added, and water mass is never also derived from days of supply under (b). A container whose record states no capacity is not given an invented one. Recompute only when a meaningful change could shift the band, never per drink (c). Standard is unchanged (items, not pounds), and water consumption rates are unchanged. **No-market profile water vessels (author-approved 2026-12-10).** Their reference capacities and empty masses are in [Blackbox reference: Dead Zone water vessels](#dead-zone-water-vessels): water barrel 30 US gal (120 quarts), 78 lb empty; water container 1 US gal (4 quarts), 8 oz empty (a derived, creator-approved gameplay reference assumption, not an independently sourced physical specification); water storage vessel 5 US gal (20 quarts), 40 oz empty (full: 330 lb, 8.9 lb, 44.5 lb). A container is acquired empty unless its record or the declared fiction says otherwise; acquiring a container, acquiring water and holding a filled container are separate events; a transfer conserves quarts and cannot exceed the destination's free capacity; emptying a vessel removes the water mass and keeps the vessel's empty mass. (e) Food and water consumed by animals (F19A section 6) are supply costs, not load; water that is carried counts under (d) whoever will drink it. Standard play is unaffected.
 
 
 ---
 
 Source: [Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md) · blob `8ae40f38e62286d11a8fa3a43c79217c1118d5ed`.
 
-# F17B Dead Zone campaign-date applicability
+# F17B no-market profile campaign-date applicability
 
-**Status:** Proposed (P), 2026-12-07, under the creator's decision to keep one authoritative Dead Zone catalogue ([Dead Zone Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md), reference baseline 2051) with campaign-date applicability. Gaps: `Development/Audits/DZ-CHRONOLOGY-GAPS-2026-12-07.md`.
+**Status:** Proposed (P), 2026-12-07, under the creator's decision to keep one authoritative no-market profile catalogue ([Blackbox reference: Dead Zone Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md), reference baseline 2051) with campaign-date applicability. Gaps: `Development/Audits/DZ-CHRONOLOGY-GAPS-2026-12-07.md`.
 
-**Rule.** The Dead Zone begins in 2046. A campaign set in 2046 to 2050 uses the same catalogue as a campaign in 2051, **filtered by the campaign year**. The 2051 reference never makes every product, manufacturer, supplier or settlement retroactively available. Availability codes (F17D) and every other rule are unchanged; this rule only decides what exists yet.
+**Rule.** A profile with a campaign-date window supplies its own start date; in the Blackbox reference configuration the no-market profile begins in 2046. A campaign set in the first years of the window (2046 to 2050 in the reference configuration) uses the same catalogue as a campaign at the reference baseline (2051), **filtered by the campaign year**. The 2051 reference never makes every product, manufacturer, supplier or settlement retroactively available. Availability codes (F17D) and every other rule are unchanged; this rule only decides what exists yet.
 
 ## 1. What is filtered, and by what
 
@@ -491,7 +493,7 @@ Source: [Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md](http
 
 The settlement founding years are the approved dates in `History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md`. A settlement exists **from its founding year**; within a year this rule does not order events. Dates the canon does not establish are not guessed: they are registered as gaps and treated as unknown, which means a branch or item with an unestablished date is eligible only on the lower bound that is known (its settlement exists), and the GM does not supply the missing date.
 
-## 2. Owned equipment and era transitions
+## 2. Owned equipment and profile transitions
 
 A character keeps what they own. Historical restrictions govern **acquisition and provenance**, never confiscation, and a character who arrives from an earlier campaign year keeps their equipment even where it could not yet be bought. The rule also never lets a campaign year earlier than a settlement's founding use that settlement's supplier as a source.
 
@@ -499,21 +501,21 @@ A character keeps what they own. Historical restrictions govern **acquisition an
 
 Check the reference figures at 2046, 2047, 2048, 2049, 2050 and 2051, and at each founding year's exact boundary (absent the year before, present in it).
 
-## 4. Archetypes whose Dead Zone eligibility is unresolved
+## 4. Archetypes whose no-market profile eligibility is unresolved
 
-The catalogue section `referenceArchetypes` holds the nine archetypes the product set omitted. Each record keeps five things apart: catalogue identity, reference valuation (an anchor only), historical eligibility, local stock and acquisition authorization. Where canon shows the archetype existed before the collapse (the 2026 Core catalogue lists it), that provenance is recorded and surviving or restored units are distinguished from new manufacture; where Dead Zone availability or manufacture cannot be established the status stays **unresolved**, and unresolved eligibility **never permits ordinary marketplace acquisition**. A settlement's founding year is only a lower bound for that settlement's operations, not proof that a product was available from that date. Nothing is assigned to a supplier and no stock is generated. A character keeps any unit they own, and a scenario may establish provenance (F17D, section 2 above). The outstanding dependencies are registered as gaps for Global History.
+The catalogue section `referenceArchetypes` holds the nine archetypes the product set omitted. Each record keeps five things apart: catalogue identity, reference valuation (an anchor only), historical eligibility, local stock and acquisition authorization. Where canon shows the archetype existed before the collapse (the 2026 market profile catalogue lists it), that provenance is recorded and surviving or restored units are distinguished from new manufacture; where no-market profile availability or manufacture cannot be established the status stays **unresolved**, and unresolved eligibility **never permits ordinary marketplace acquisition**. A settlement's founding year is only a lower bound for that settlement's operations, not proof that a product was available from that date. Nothing is assigned to a supplier and no stock is generated. A character keeps any unit they own, and a scenario may establish provenance (F17D, section 2 above). The outstanding dependencies are registered as gaps for Global History.
 
 
 ---
 
 Source: [Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md) · blob `0fc5a057be3f63f1183590b38e7409bda6e92cc1`.
 
-# F17C — Dead Zone local candidates: assessment and activation (PROPOSED)
+# F17C — no-market profile local candidates: assessment and activation (PROPOSED)
 
-Status: **Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 on the 173 Dead Zone local catalogue candidates. Data: Dz Local Candidate Assessment.Proposed (historical source file, not included in this edition). It replaces the unrestricted wording "production and actual availability remain GM-established" in the catalogue and the commerce channel file with a reference to this procedure. It sets **no price, no stock and no date**. F17D codes and F17B date filtering are unchanged.
+Status: **Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 on the 173 no-market profile local catalogue candidates. Data: Dz Local Candidate Assessment.Proposed (historical source file, not included in this edition). It replaces the unrestricted wording "production and actual availability remain GM-established" in the catalogue and the commerce channel file with a reference to this procedure. It sets **no price, no stock and no date**. F17D codes and F17B date filtering are unchanged.
 
 ## 1. A distinct class, no R11 defaults
-The 173 items stay a **local-candidate** class. The Core and Signal Lost R11 availability defaults are **not** applied to them: those defaults describe goods in a market, while these are goods a settlement may or may not produce. Classification and availability are separate:
+The 173 items stay a **local-candidate** class. The market and disrupted-market profiles R11 availability defaults are **not** applied to them: those defaults describe goods in a market, while these are goods a settlement may or may not produce. Classification and availability are separate:
 
 - **Classification** says what kind of candidate an item is and what it needs. It is a property of the item and does not change by settlement or year.
 - **Availability** says whether a particular settlement has it in a particular campaign year. It is assessed, never assumed, and never becomes stock by itself: actual stock is an F17/F20 lot.
@@ -592,18 +594,18 @@ The author approved the approach **in principle**: the 173 candidates remain a d
 
 Source: [Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md) · blob `a3d277edd793d960302219df7aaf16d45321ac33`.
 
-# F17D Availability codes and era access
+# F17D Availability codes and profile access
 
-**Status:** authoritative rule reference. Created 2026-12-06 under the owner ruling of the same date. The text below is copied verbatim from `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` (where it was written 2026-11-25); no rule has changed. It is the rule owner for the availability codes (C, R, Ra, U), their order (Blackbox Protocol / Signal Lost / Dead Zone) and the per-era access procedure.
+**Status:** authoritative rule reference. Created 2026-12-06 under the owner ruling of the same date. The text below is copied verbatim from `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` (where it was written 2026-11-25); no rule has changed. It is the rule owner for the availability codes (C, R, Ra, U), their order (Blackbox Protocol / disrupted-market profile / no-market profile) and the per-profile access procedure.
 
-**Where the records are.** The equipment archetypes and EQ identifiers are in [Equipment archetype reference](#equipment-archetype-reference--partial) in this file; that reference holds no product pricing or stock. The authoritative inventory catalogues are [Core Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Core%20Inventory.md), [Signal Lost Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Signal%20Lost%20Inventory.md) and [Dead Zone Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md); their per-item availability codes are read with this section. Dead Zone campaign-date applicability (F17B, Proposed) never changes a code. Signal Lost market states and purchase limits are in [Economics and Trade](Economics%20and%20Trade.md) (F18C, Proposed).
+**Where the records are.** The equipment archetypes and EQ identifiers are in [Equipment archetype reference](#equipment-archetype-reference--partial) in this file; that reference holds no product pricing or stock. The authoritative inventory catalogues are [Blackbox reference: Core Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Core%20Inventory.md), [Blackbox reference: Signal Lost Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Signal%20Lost%20Inventory.md) and [Blackbox reference: Dead Zone Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md); their per-item availability codes are read with this section. No-market profile campaign-date applicability (F17B, Proposed) never changes a code. Disrupted-market profile market states and purchase limits are in [Economics and Trade](Economics%20and%20Trade.md) (F18C, Proposed).
 
 ## Availability codes
-C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare, U Unavailable. Order is Blackbox Protocol era / Signal Lost / Dead Zone. Defaults are per category; overrides are per item. All provisional until playtested.
+C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare, U Unavailable. Order is market profile / disrupted-market profile / no-market profile. Defaults are per category; overrides are per item. All provisional until playtested.
 
 ### Restricted-equipment access across campaign profiles — marketplace rules (2026-11-25)
 
-**Status: integrated catalogue access policy, editorially completed for Core/Signal Lost/Dead Zone; specific numeric acquisition difficulties and legal codes remain setting/jurisdiction-dependent.** This section implements F17 ownership/accessibility/availability and F18 local market/trade principles without introducing a new universal scarcity multiplier, automatic credential or criminality mechanic. Access applies to firearms, linked support weapons, magazines, specialty ammunition, protective gear, communications and other controlled equipment—not merely weapons. **Availability is not ownership and ownership is not permission or usability.**
+**Status: integrated catalogue access policy, editorially completed for market profile/disrupted-market profile/no-market profile; specific numeric acquisition difficulties and legal codes remain setting/jurisdiction-dependent.** This section implements F17 ownership/accessibility/availability and F18 local market/trade principles without introducing a new universal scarcity multiplier, automatic credential or criminality mechanic. Access applies to firearms, linked support weapons, magazines, specialty ammunition, protective gear, communications and other controlled equipment—not merely weapons. **Availability is not ownership and ownership is not permission or usability.**
 
 **Access classes and storefront behavior:**
 
@@ -614,22 +616,22 @@ C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare
 | Ra | Rare | Show as scarce/special-order/known-source only; availability requires a specific seller, faction, salvage source or event; rare does **not** mean illegal |
 | U | Unavailable | No ordinary marketplace purchase; keep the item visible for catalogue/reference and existing-owned inventories; GM may introduce through scenario provenance |
 
-**Three-era interpretation:**
+**Interpretation by profile role:**
 
-| Era | Market authority and supply | Restricted stock | Currency and acquisition |
+| Profile role | Market authority and supply | Restricted stock | Currency and acquisition |
 |---|---|---|---|
 | *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Inventory%20Rules.md).* | | | |
 
 **Tabletop restricted goods:** Apply the item's fictional access code, the GM's campaign authorization, and actual local stock. Ownership, access, and availability are distinct; a refused transaction does not transfer funds or goods. Item-specific restricted-equipment transaction examples were not transferred and are not part of this tabletop reference.
 
-**Era-transition continuity:** At BP→SL→DZ transitions preserve the character's **owned** equipment, ammunition counts, physical condition, location, and acquisition history. Recompute only current **local access, available sellers, repairability and supply** under the new era and location. No magical confiscation, automatic restock, retroactive license, or conversion of a 2026 USD price to barter. Settlement/party shared stores retain a single authoritative stock count; withdrawals and transfers cannot duplicate inventory.
+**Profile-transition continuity (where a campaign uses transitions):** At profile transitions preserve the character's **owned** equipment, ammunition counts, physical condition, location, and acquisition history. Recompute only current **local access, available sellers, repairability and supply** under the new era and location. No magical confiscation, automatic restock, retroactive license, or conversion of a 2026 USD price to barter. Settlement/party shared stores retain a single authoritative stock count; withdrawals and transfers cannot duplicate inventory.
 
 
 ---
 
-## Dead Zone water vessels
+## No-market profile water vessels
 
-- **Decision** — C4 (author, 2026-12-10): standardized gameplay reference specifications for the three Dead Zone water vessels; not assertions that real containers share one size or weight. Filled mass = empty mass + quarts held x 2.1 lb (C3).
+- **Decision** — C4 (author, 2026-12-10): standardized gameplay reference specifications for the three no-market profile water vessels; not assertions that real containers share one size or weight. Filled mass = empty mass + quarts held x 2.1 lb (C3).
 - **Water Mass Oz Per Quart** — 33.6
 - **Rules** — A container acquired is empty unless the record or the GM's declared fiction says otherwise; acquiring a container, acquiring water and a filled container are separate inventory events. · Quarts held never exceed capacity; a transfer conserves quantity (what leaves one vessel enters the other, up to the destination's free capacity). · Emptying a vessel removes the water mass and keeps the vessel's empty mass. · Standard counts the vessel as one item; the mass columns apply in Advanced and Simulation only. · One quart is one F20 water ration unit; partial fills count quarts actually held.
 
@@ -738,7 +740,7 @@ C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare
 
 | ID | Name | Candidate Class | Resource Basis | Capability Needed | Needs Making | Seasonal | Channel | Category | Historical Eligibility | Default Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone local reference records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Inventory%20Rules%20-%20Local%20Reference%20Records.md).* | | | | | | | | | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (no-market profile local reference records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Inventory%20Rules%20-%20Local%20Reference%20Records.md).* | | | | | | | | | | |
 
 
 ---
@@ -903,7 +905,7 @@ Start with the F07 personal list after shared-access corrections. Add only the e
 | EQ-094 | PS-123 |
 | EQ-135 | PS-124 |
 
-Read the exact ID in [Core](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Core%20Inventory.md), the [Signal Lost overlay](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Signal%20Lost%20Inventory.md) or the separate [Dead Zone inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md) as applicable. F17D access, GM review, date and local restrictions still govern. A shared ID does not carry current availability or price across eras.
+Read the exact ID in [Blackbox reference: Core](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Core%20Inventory.md), the [Blackbox reference: Signal Lost overlay](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Signal%20Lost%20Inventory.md) or the separate [Blackbox reference: Dead Zone inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md) as applicable. F17D access, GM review, date and local restrictions still govern. A shared ID does not carry current availability or price across eras.
 
 Record the item once with its location and supported mass. A planning total cannot establish a particular model, grant contents or prove a project prerequisite. On a partial lookup identify the missing field beside the item. Leave any dependent exact load, use or valuation unresolved unless supported independently. Preserve documented kit entitlement and shared access. Never charge starting funds for the same grant.
 
@@ -925,9 +927,9 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 - **Labor Hours Status** — provisional assumption (sum of the documented component assumptions); not a measurement
 - **Dollar Price** — $40–$120 (catalogue reference 8000 cents)
 - **Dollar Price Status** — game-reference estimate, set under author decision D-P2-01 (2026-12-13)
-- **Dollar Price Rationale** — the earlier proposal's recorded range ($60–$180 for 96 oz) scaled to the bundle's 60 oz gives $37.50–$112.50, rounded to $40–$120. It sits between the first aid kit ($25–$75) and the trauma kit ($60–$180), with the same one-to-three spread. The reference price is the midpoint. Applies to Core and Signal Lost; Signal Lost market states apply as for other goods. Dead Zone stays 5.62 VU
+- **Dollar Price Rationale** — the earlier proposal's recorded range ($60–$180 for 96 oz) scaled to the bundle's 60 oz gives $37.50–$112.50, rounded to $40–$120. It sits between the first aid kit ($25–$75) and the trauma kit ($60–$180), with the same one-to-three spread. The reference price is the midpoint. Applies to market and disrupted-market profiles; disrupted-market profile market states apply as for other goods. No-market profile stays 5.62 VU
 - **Availability** — C/C/C
-- **Availability Basis** — approved R11 category rule for ordinary durable goods (C/C for Core and Signal Lost) and the same third code C that the durable animal-husbandry goods EQ-120 to EQ-125 carry; Dead Zone date eligibility is not established (F17B)
+- **Availability Basis** — approved R11 category rule for ordinary durable goods (C/C for market and disrupted-market profiles) and the same third code C that the durable animal-husbandry goods EQ-120 to EQ-125 carry; no-market profile date eligibility is not established (F17B)
 - **DZ VU** — 5.62
 - **DZ VU Method** — labor content: 9 hours at level 3 (5 VU per 8-hour day) = 5.625, shown to the cent; no dollar conversion
 - **Competencies** — G-019 Livestock care · DZ-G-015 Herd health observation
@@ -971,14 +973,14 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 - **Weight Oz** — 96
 - **Price Cents Range** — 6000 · 18000
 - **Availability** — C/C/Ra
-- **Availability Basis** — Core common (farm supply); Signal Lost common; Dead Zone rare, special-order or salvage, never routine retail; proposed
+- **Availability Basis** — market profile common (farm supply); disrupted-market profile common; no-market profile rare, special-order or salvage, never routine retail; proposed
 - **Competencies** — G-019 Livestock care · DZ-G-015 Herd health observation
 - **Lead Skills** — Animal Husbandry · Medicine
 - **Access** — no licence for the equipment; contains no prescription medication; prescribing and independent veterinary practice follow the occupation's qualification and local law, never the kit
 - **Maintenance** — clean and disinfect after each animal; the two consumable items are used up in 10 uses and restocked from EQ-064 style supplies; the tools do not wear in normal use
 - **DZ VU** — 8.12
 - **DZ VU Method** — labor content: 13 hours at level 3 (5 VU per 8-hour day); no dollar conversion
-- **Eras Note** — Dead Zone date eligibility: hand tools and handling gear exist in every campaign year; the consumables are the rare part (F17B)
+- **Profiles Note** — no-market profile date eligibility: hand tools and handling gear exist in every campaign year; the consumables are the rare part (F17B)
 
 ##### Contents
 
@@ -1025,7 +1027,7 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 
 Status: **Initial catalogue approved 2026-11-25; all 145 game-reference entries populated using approved representative estimates and retained verified data.** Publication and cross-system validation remain pending.
 
-This section covers a subset of the initial list. Archetype ranges are reference estimates. Product pricing and stock use the era inventories. See F17D for access and availability, and the separate EQ-146 records for the bundled kit.
+This section covers a subset of the initial list. Archetype ranges are reference estimates. Product pricing and stock use the profile inventories. See F17D for access and availability, and the separate EQ-146 records for the bundled kit.
 
 ## Estimation policy (approved 2026-11-25)
 Representative fictional equipment weights, contemporary USD price bands and descriptive specifications may be estimated rather than individually sourced. Estimates are explicitly labelled and are not verified retail observations. This supersedes the earlier mandatory sourcing rule for game-reference values; verified research may be retained separately. Gameplay statistics and availability remain unchanged.
@@ -1235,21 +1237,21 @@ Required skill (typical): Resource Management. Default availability C/C/C.
 
 ## Equipment Compendium — reference boundaries
 
-**Status:** Approved publication concept; **working 145-item game-reference catalogue and Core equipment draft exist**, but the Equipment Compendium is not a finished, playtest-certified manuscript.
+**Status:** Approved publication concept; **working 145-item game-reference catalogue and market profile equipment draft exist**, but the Equipment Compendium is not a finished, playtest-certified manuscript.
 
-The draft count is historical. EQ-146 was added to the price table and Core and Signal Lost inventories on 2026-12-13 (D-P2-01); see its classification above.
+The draft count is historical. EQ-146 was added to the price table and market and disrupted-market profiles inventories on 2026-12-13 (D-P2-01); see its classification above.
 
 
-Record each item by stable EQ ID, unit and quantity, mass in pounds/ounces, relevant compatibility, availability by era, condition and maintenance needs. The F17 carrying-load *reference* is derived in kilograms and converted to pounds when comparing against item masses; it is not a second item-unit system. The three-era availability codes are gameplay abstractions, not predictions of real-world stock or future prices.
+Record each item by stable EQ ID, unit and quantity, mass in pounds/ounces, relevant compatibility, availability by profile, condition and maintenance needs. The F17 carrying-load *reference* is derived in kilograms and converted to pounds when comparing against item masses; it is not a second item-unit system. The three-era availability codes are gameplay abstractions, not predictions of real-world stock or future prices.
 
 Distinguish ownership, custody, location and authorized access. Employer-issued or shared stock is not automatically personal property; transfers, reservations and consumption must reconcile to one authoritative ledger.
 
-### Core equipment manual — playtest draft, 2026-11-25
+### Market profile equipment manual — playtest draft, 2026-11-25
 
 
-Equipment is recorded by stable catalogue ID, name, unit, quantity, compatibility, owner/custodian, location, access, condition and maintenance state as required by F17 and Design Notes §7.1. The authoritative item-record mass uses **US customary pounds and ounces per unit**. Use pounds for load calculations, converting ounces to fractional pounds as needed (16 oz = 1 lb). Dimensions use inches and feet, and distances use feet or miles as appropriate. No metric conversion is required. Optional bulk 0–3 is used only in Advanced or Simulation, not automatically in Standard. The contemporary Blackbox Protocol era is the reference for the listed **fictional game-estimate USD price bands**; these are not verified retail quotations. The Signal Lost and Dead Zone eras use the catalogue's availability codes and established campaign economy rather than invented future prices. An item's description is not permission to bypass a skill check or create an unlisted bonus.
+Equipment is recorded by stable catalogue ID, name, unit, quantity, compatibility, owner/custodian, location, access, condition and maintenance state as required by F17 and Design Notes §7.1. The authoritative item-record mass uses **US customary pounds and ounces per unit**. Use pounds for load calculations, converting ounces to fractional pounds as needed (16 oz = 1 lb). Dimensions use inches and feet, and distances use feet or miles as appropriate. No metric conversion is required. Optional bulk 0–3 is used only in Advanced or Simulation, not automatically in Standard. The contemporary market profile is the reference for the listed **fictional game-estimate USD price bands**; these are not verified retail quotations. The disrupted-market and no-market profiles eras use the catalogue's availability codes and established campaign economy rather than invented future prices. An item's description is not permission to bypass a skill check or create an unlisted bonus.
 
-**Availability:** C = Common; R = Restricted (requires appropriate game-world access); Ra = Rare; U = Unavailable. A listing is not a guarantee that a merchant has stock. The GM establishes access and actual stock according to the era and scenario.
+**Availability:** C = Common; R = Restricted (requires appropriate game-world access); Ra = Rare; U = Unavailable. A listing is not a guarantee that a merchant has stock. The GM establishes access and actual stock according to the profile and scenario.
 
 ## Restored archetype rows (identifier resolution, IS-002)
 
