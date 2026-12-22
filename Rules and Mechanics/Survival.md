@@ -460,10 +460,10 @@ Units: 1 BVU = one ration (anchor); grain 1.3333 BVU a ration at catalogue price
 
 | Result | Value | Basis |
 |---|---:|---|
-| One level 1 worker, grain for one person | 486.67 of 319.20 BVU = **152.5%** (residual -167.47; 91.5% and +45.33 on the superseded 266-day basis) | individual |
-| Household of four, grain for four, one level 1 earner | 1946.67 BVU = **6.10 times** the level 1 earnings (609.9%; 3.66 times at 266 days, superseded) | household |
-| Household of four, one earner at level 1, 2, 3, 4, 5: earnings as a share of grain cost | 16.4%, 24.6%, 41.0%, 65.6%, 98.4% (27.3% to 164.0% at 266 days, superseded) | household |
-| Wage needed a working day to feed four | 12.20 BVU (grain at catalogue price), 9.15 BVU (grain at the anchor) | household, 159.6 paid days against 365 eating days (7.32 and 5.49 at 266 days, superseded) |
+| One level 1 worker, grain for one person | 486.67 of 319.20 BVU = **152.5%** (residual -167.47) | individual |
+| Household of four, grain for four, one level 1 earner | 1946.67 BVU = **6.10 times** the level 1 earnings (609.9%) | household |
+| Household of four, one earner at level 1, 2, 3, 4, 5: earnings as a share of grain cost | 16.4%, 24.6%, 41.0%, 65.6%, 98.4% | household |
+| Wage needed a working day to feed four | 12.20 BVU (grain at catalogue price), 9.15 BVU (grain at the anchor) | household, 159.6 paid days against 365 eating days |
 | Farm net output per worker-year against the level 1 annual wage | **14.5 times** (10.9 times after the 25% share) | DR-13 basis, recorded as made: it compares a farm worker's 159.6 field-days with 266 paid days; with equal days the ratio is 24.2 to 24.9 times (RF-70, F20D 12); not changed by RF-86 |
 | Effect of the landlord share | none on the gap: total net output stays 24.2 times the wage per field-day at every share | DR-13 sensitivity |
 
@@ -497,7 +497,7 @@ Source: [Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.m
 Status: **Proposed (P), not canonical; not approved for play (DR-26 follow-up, 2026-12-09).** Both proposals are for the author's decision. They introduce no executable rule, no rate, no wage change and no ration entitlement. Every figure below comes from existing canonical data ; every assumption that would be needed is labeled **ASSUMPTION** and needs approval. Dead Zone only.
 
 ## 1. The problem both address
-Wage employment alone does not support a household at the reference values (F20B): one level 1 earner, paid for at most 159.6 days (RF-86, 2026-12-09), covers 16.4% of the grain of a household of four (27.3% at the superseded 266 paid days). B1 adds food to hired work; B2 counts a household's own production. They are alternatives and can be combined.
+Wage employment alone does not support a household at the reference values (F20B): one level 1 earner, paid for at most 159.6 days (RF-86, 2026-12-09), covers 16.4% of the grain of a household of four . B1 adds food to hired work; B2 counts a household's own production. They are alternatives and can be combined.
 
 ## 2. Proposal B1: in-kind compensation
 **Reusable mechanics.** F23A already says a hirer supplies one food and one water ration unit a day to a hireling, and that Dead Zone pay is usually goods or supply lots. F18 obligations record the hire. The F20 ration and the 1 BVU anchor give the valuation.
@@ -1186,13 +1186,13 @@ Carrying reference uses F17A effective capacity C′, including its Athletics ad
 
 ## Hazard and animal catalogue outline (Proposed)
 - Exposure and environmental dangers: introduce the F19C Core procedure by reference. Catalogue H-01–H-06 and H-13–H-18 for weather, terrain, fire, water and movement; H-07–H-12 and H-19–H-22 for contamination, infrastructure, machinery, disease and visibility. Each entry records signs, feasible avoidance, existing harm profile, interval declaration and mitigation. Include suffocation and radiation as F19C references, not new numbered catalogue entries or real-world exposure tables.
-- Animals and livestock: reproduce AN-01–AN-12 as provisional fictional profiles, indexed by behavior and use. Horses alone support riding; F19A owns mounted, draft and pack travel. Other animals retain existing roles. No new wildlife.
+- Animals and livestock: reproduce AN-01–AN-12 as provisional fictional profiles, indexed by behavior and use. Which animals support riding is a campaign configuration with no universal restriction to horses (CF-024); F19A owns mounted, draft and pack travel. Other animals retain existing roles. No new wildlife.
 - Cross-reference F13 exposure, F12B conditions, F20 consumption, F19B exertion and F14 pressure; do not repeat their arithmetic as competing rules. Keep research data separate from fictional game statistics.
 - F36: test whether players can identify hazards and make meaningful choices, and whether catalogue lookup remains quick.
 
 ## Block 4 catalogue completion (Proposed)
 ### Horse travel, draft and pack transport
-F19A owns gait, animal stamina, load, handling, feed and rest; F19B owns foot speed and exertion. Horses are the only supported mounts (owner-approved); cattle remain draft animals and dogs/goats/sheep retain non-mounted roles. Organize entries by riding, pack, draft and herd travel, with a route record and cross-reference to F17 load and F20 supplies. F19A existing values are approved working calibration under OD-29; no new species or travel calibration.
+F19A owns gait, animal stamina, load, handling, feed and rest; F19B owns foot speed and exertion. The existing numerical mount profile is the horse's; the universal Foundation does not restrict mounts to horses (CF-024), and no other mount profile is approved (E11, E12). Cattle, dogs and goats/sheep keep their existing draft, pack and herd profiles. Organize entries by riding, pack, draft and herd travel, with a route record and cross-reference to F17 load and F20 supplies. F19A existing values are approved working calibration under OD-29; no new species or travel calibration.
 
 ### Disease and illness
 Use the existing D-01–D-12 entries in [F20A (Disease)](Disease.md). Catalogue fields: fictional exposure route, potency, contagion difficulty, incubation, interval/count, effect, treatment, prevention and ends/reassessment. Refer to F13 for resistance/harm and recovery, F20 for resources, F24 for settlement events and F14 for stress. No medical guidance or new real-world statistics. The twelve disease profiles are owner-approved; unreviewed granular parameters remain proposed. Under the approved recovery reconciliation, normal F14 stress recovery applies whenever rest qualifies. Sleepless may prevent eligible rest; its proposed halved eight-hour stamina recovery is physical only, not a stress-recovery exception. F36 tests interval pacing, recovery and supply choices. No new diseases, thresholds or effects.

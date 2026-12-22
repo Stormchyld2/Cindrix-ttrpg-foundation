@@ -196,24 +196,7 @@ Workmanship is distinct from condition (Usable, Degraded, Unusable), rarity, ava
 
 Repair updates the existing item's identity and ordinary successful repair restores one condition step under F21; manufacture creates a new output item or lot. Salvage consumes or retires its source and credits recovered materials once. Maintenance does not automatically upgrade workmanship. Inventory quantities, stock transfers and item condition are recorded once in the authoritative inventory ledger. Proposed durability and repairability values of 1–5 remain proposed.
 
-The following original U12 text is retained verbatim for history. Its three-tier workmanship terminology, including “Excellent”, is **superseded** by the owner-approved four-tier terminology above; the compatible principles about condition, rarity, enchantment and the absence of automatic combat bonuses remain operative.
-
-#### Historical U12 wording — superseded terminology only
-
-
-Retain the existing crafting quality classifications and extend their applicability where appropriate.
-
-| Quality | Classification |
-| --- | --- |
-| Standard | Ordinary manufactured or crafted quality |
-| Superior | Improved workmanship |
-| Excellent | Exceptional workmanship |
-
-Quality, condition, rarity and magical power should remain separate properties.
-
-An excellent-quality sword can be damaged. A rare artifact can be poorly constructed. An ordinary sword can be enchanted.
-
-We should not automatically convert higher quality into additional combat bonuses without approved mechanical calibration.
+The original U12 wording, whose three-tier workmanship terminology (including “Excellent”) is **superseded** by the owner-approved four-tier terminology above, is preserved verbatim in [Archive/Superseded Material](../Archive/Superseded%20Material/Blackbox%20Superseded%20Passages.md) (CF-026). The compatible principles it stated remain operative as restated above: quality, condition, rarity and magical power are separate properties, and higher quality does not automatically convert into combat bonuses.
 
 ### 8. Equipment availability
 

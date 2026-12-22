@@ -660,7 +660,7 @@ Source definitions, not new mechanics. (P) denotes Proposed source rules; approv
 | Legal severity / Legal ladder (P) | Fictional enforcement consequences | F16A |
 | Load band (P) | Normal, burdened or heavily burdened | F17 |
 | Lifestyle / Net income band | Approved fictional monthly economy references | F18A |
-| Gait / Animal stamina (P) | Animal travel pace and exertion; only horses support riding | F19A |
+| Gait / Animal stamina (P) | Animal travel pace and exertion; the existing riding profile is the horse's; riding animals are not restricted to horses (CF-024) | F19A |
 | Terrain / Pace / Travel day | Approved strategic travel references | F19B |
 | Exposure interval (P) | Declared consequential hazard interval | F19C, F13 |
 | Potency / Incubation / Contagion (P) | Fictional illness exposure and progression | F20A (Disease) |

@@ -7,7 +7,7 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 ## Intended contents
 
 - Intact superseded text, each item with the authority that superseded it, the replacement reference and its original location.
-- Currently empty: no superseded text has been relocated by the organizational integration. Superseded wording that remains inside active rule files stays where it is until the separately authorized mechanical remediation work decides its treatment.
+- [Blackbox Superseded Passages](Blackbox%20Superseded%20Passages.md): the superseded blocks and parentheticals relocated intact from the active rules under owner decision CF-026 (2026-12-22), each with its original file and lines, SHA-256 and the active replacement. Superseded statements that are themselves operative qualifications remain in the active files.
 
 ## Subject ownership
 

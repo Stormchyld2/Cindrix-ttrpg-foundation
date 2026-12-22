@@ -8,6 +8,7 @@ Preserve, complete and separate from the active Foundation, the game-specific so
 
 - [Source Recovery](Source%20Recovery/README.md): source files recovered unaltered from the pinned Blackbox sources (hazards and animals, product catalogues, character worksheet and sheets, migration and reconciliation records, the Zero Day adventure, the equipment reference, printable assets).
 - [Decision Records](Decision%20Records/README.md): the source records in which the cited OD, RF, DR and D-P identifiers are defined; located by the [Source Decision Index](../../Development/SOURCE-DECISION-INDEX.md).
+- [Configuration](Configuration/README.md): the source game's configuration values and restrictions removed from the universal Foundation (horses-only mount restriction; era profile configuration).
 - [Occupation Catalogue](Occupation%20Catalogue/README.md): the 352-occupation catalogue, per-occupation kits, practice rows, attribute allocations and their indexes, moved intact out of the active rule files.
 - [Pregenerated Characters](Pregenerated%20Characters/README.md): the 17 source-game pregenerated characters and their index, moved intact.
 
