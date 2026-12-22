@@ -202,3 +202,19 @@ Nine research entries retained. Owner-approved future implementation remains lim
 Distinct tracking tools: exact quantities for known counts; fixed pools for explicit capacity; single depletion dice for uncertain remaining uses; stepped dice for gradual depletion; progress clocks for accumulated change; hierarchical tables for persistent severity and session variation. Select by purpose; avoid duplicated tracking.
 
 Priority for baseline comparison after remediation: progress clocks; ability specification completeness; player/GM/module complexity guidance; bounded module interactions; hazard warning and mitigation; encounter complications; proportionate NPC/threat records; faction agendas; tactical engagement/interception; voluntary overexertion; recovery-frequency balance; exploration events and point-of-use paper references. Secondary: narrative identity prompts, flaw incentives, optional retrospective preparation. Existing equivalent provisions should be retained rather than duplicated. No verified gaps or mechanical equivalence claims from this research alone. No U18 or new implementation assignment authorized by this record.
+
+## 010 — Fate 2.0 (Fudge version)
+
+Preliminary targeted research, 2026-12-22. Owner-supplied 90-page PDF, version 2.0, released August 18, 2003; not modern Fate Core. Printed pages 9–13, especially Customizing Challenges (pp. 10–11).
+
+Extended challenges distinguish five independent parameters: individual check difficulty, amount and distribution of required work, vulnerability of accumulated progress to failure, elapsed time between meaningful checks, and deterioration of progress over time. A task can be easy but lengthy; failure may cause lost progress, a separate complication, or neither depending on the task. Information already discovered should not simply disappear because a later check fails, although its relevance may decay. Intermediate milestones can produce usable results before final completion. Repeated routine actions should be consolidated into meaningful work intervals rather than generating excessive rolls. Distinguish opposed challenges from work against fixed difficulties.
+
+Candidate application: construction, repair, research, investigation, ritual work and other extended tasks. Compare with existing Foundation project, training and progress rules; use the established D100 resolution and competency requirements. Do not adopt Fate's ladder, skill pyramid, dice or point economy. This is a targeted review, not a complete book audit or licensing assessment.
+
+## Supplemental research scope — owner direction, 2026-12-22
+
+Owner selected D&D SRD 5.2 only for the D&D comparison; do not expand into 3.5 or 5.1. Source acquisition pending: https://www.dndbeyond.com/srd. Review spellcasting, rituals, summoning, transformation, conditions, resistance/immunity, creature/NPC construction, actions/reactions, hazards, diseases/poisons, equipment, crafting, magic items, exploration, travel, downtime, GM procedures, terminology and paper reference organization. No findings claimed before source review.
+
+OpenD6 skills reference supplied: https://opend6.net/srd/skills. Review pending. GURPS Lite and Savage Worlds were discussed but are not to be treated as available SRDs; Mythras has historical percentile-system lineage but should not be assumed identical to BRP or subject to the same license. No additional source acquisition or review claimed here.
+
+Owner authorizes routine research documentation and commits without repeated approval. This does not authorize changes to authoritative mechanics or interference with active remediation. Preserve all prior research and distinguish proposals, approved design directions and verified implementation.
