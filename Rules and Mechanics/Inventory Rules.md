@@ -618,9 +618,7 @@ C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare
 
 | Era | Market authority and supply | Restricted stock | Currency and acquisition |
 |---|---|---|---|
-| **Blackbox Protocol (2026)** | Functioning commercial stores, institutional suppliers and location-specific legal controls | R requires a relevant in-world credential, approval, institutional issue or other lawful route as established by campaign location; Ra is special-order or exceptional | Use listed 2026 USD game price ranges, local stock and ordinary payment; no automatic bypass from having funds |
-| **Signal Lost** | Uneven commerce, disrupted transport, surviving authorities and faction-controlled distribution | Existing authorizations may remain meaningful where institutions function; elsewhere access follows actual controlling organization and stock | Currency may still circulate; shortages, barter and allocation vary by location, with no blanket scarcity multiplier |
-| **Dead Zone** | Settlement/faction stores, salvage, trade networks and limited production | No universal 2026 credential requirement; permission is controlled by settlement rules, faction relationships and custody; R and Ra remain meaningful as controlled/rare supply | Barter, obligations, local scrip or currency according to settlement; listed USD is reference value, **not** an automatic barter exchange rate |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Inventory%20Rules.md).* | | | |
 
 **Tabletop restricted goods:** Apply the item's fictional access code, the GM's campaign authorization, and actual local stock. Ownership, access, and availability are distinct; a refused transaction does not transfer funds or goods. Item-specific restricted-equipment transaction examples were not transferred and are not part of this tabletop reference.
 

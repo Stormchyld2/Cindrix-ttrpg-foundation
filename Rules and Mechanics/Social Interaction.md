@@ -341,9 +341,7 @@ A **lawyer, advocate or legal adviser** is an ally or hireling (F23A). They add 
 
 | Setting | How law behaves |
 |---|---|
-| **Core (Blackbox Protocol, 2026)** | Formal institutions work: police, courts, fines, licensing. The ladder runs as written. Enforcement is slow but reliable. |
-| **Signal Lost** | Institutions are strained or inconsistent. Steps may be skipped or delayed; local authorities and communities improvise. The clock for charge and judgment runs slower or never. |
-| **Dead Zone** | There is usually no state. Law is the rules of a settlement or faction (F23) and the ladder is its internal process; consequences are community responses (restitution, work, exile). |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Social%20Interaction.md).* | |
 
 ## 7. Table safety
 

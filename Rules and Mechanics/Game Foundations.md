@@ -480,7 +480,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Base | Permanent attribute including primary points and earned advancement. | F07 |
 | Modifier (attribute) | Net authorized temporary adjustment after stacking limits. Situational check penalties stay separate unless explicitly authorized. | F07 |
 | Effective attribute | Base + Modifier, calculated for direct checks and attribute inputs to derived statistics below. | F07, R01 |
-| Blackbox Protocol era | The contemporary era (default year 2026). | 9.1 |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Game%20Foundations.md).* | | |
 | Carry reference | STR × 1.10231 lb (original definition STR × 0.5 kg); not a hard maximum. | 3.4 |
 | CCDD | Career and Competency Development system. | CCDD-01 |
 | CDR | Accumulated non-spendable development rating awarded on approved competency completion; determines additional concurrent learning slots, never individual competency eligibility. | CCDD-12 |
@@ -492,7 +492,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Deprived / Severely deprived | Conditions from the shortage counter. | 7.3 |
 | Difficulty ladder | +30 to −40 modifiers, the only difficulty scale. | R03 |
 | Effective target | Final D100 target, clamped 1–99. | R01 |
-| Era | Blackbox Protocol era, Signal Lost or Dead Zone. | F02.01 |
+| Era | The period or setting of a campaign profile, where a campaign defines one; optional (CF-027, CF-032). The source game's three eras are in the Blackbox reference configuration. | F02.01 |
 | Extended task | Progress-based task with target 3, 6 or 10. | R02 |
 | Faction | An organization with goals, resources and territory, recorded per F23. | F23 |
 | Faction standing | Integer −10 to +10 for one faction toward one named audience; bands Hostile −10 to −6, Wary −5 to −2, Neutral −1 to +1, Receptive +2 to +5, Supportive +6 to +10; moves ±1/±2/±3 on evidenced events. | F16, F23, 8.4 |
@@ -514,11 +514,11 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Resilience | floor((WIL+CON)/2), a pressure reference. | 3.4 |
 | Round | Six seconds. | 4.1 |
 | Shortage counter | Per-category count of unmet daily needs. | 7.3 |
-| Signal Lost | Crisis and infrastructure deterioration era. | F02.01 |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Game%20Foundations.md).* | | |
 | Skill | One of 30 general skills; base = floor(governing attribute’s Base/2). | 1.3 |
 | Stamina | floor((CON+WIL)/2), spendable physical reserve. | 3.4 |
 | Stress | 0–100 pressure record, separate from HP and stamina. | 4.4 |
-| Dead Zone | Sustained collapse and reconstruction era. | F02.01 |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Game%20Foundations.md).* | | |
 | Unstable | Zero-HP state with three deterioration boxes. | 4.3 |
 | Zero Day | The contemporary starter adventure. | F26 |
 

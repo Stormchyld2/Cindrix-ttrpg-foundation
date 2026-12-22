@@ -78,9 +78,7 @@ Canonical named competency roster. [Advancement and Training](Advancement%20and%
 
 | Publication | General | Occupational | Total |
 |---|---:|---:|---:|
-| Core | 200 | 150 | 350 |
-| Signal Lost additions | 35 | 15 | 50 |
-| Dead Zone additions | 120 | 30 | 150 |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Competencies.md).* | | | |
 | Total | 355 | 195 | 550 |
 
 ## Approved training progression and active days (2026-11-26)

@@ -585,16 +585,7 @@ Approve or change the service lives, the owner return, the 25% ceiling, the 25% 
 
 | Facility | Era | Cost rent | Productive value | 25% cap | Reference rent | Cap binds | Margin (cap minus cost rent) |
 |---|---|---:|---:|---:|---:|---|---|
-| family house | Core | 991 | not defined | not defined | 991 | not evaluated | not applicable |
-| family house | Dead Zone | 69 | not defined | not defined | 69 | not evaluated | not applicable |
-| kitchen or restaurant | Core | 5,418 | not defined | not defined | 5,418 | not evaluated | not applicable |
-| kitchen or restaurant | Dead Zone | 375 | not defined | not defined | 375 | not evaluated | not applicable |
-| barn | Core | 4,791 | not defined | not defined | 4,791 | not evaluated | not applicable |
-| barn | Dead Zone | 332 | not defined | not defined | 332 | not evaluated | not applicable |
-| industrial hall | Core | 26,264 | 1,103,219 | 275,805 | 26,264 | no | 249,541 (10.5 times) |
-| industrial hall | Dead Zone | 1,818 | 31,920 | 7,980 | 1,818 | no | 6,162 (4.4 times) |
-| workshop | Core | 3,010 | 137,902 | 34,476 | 3,010 | no | 31,466 (11.5 times) |
-| workshop | Dead Zone | 208 | 3,990 | 998 | 208 | no | 790 (4.8 times) |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Property%20and%20Facilities.md).* | | | | | | | |
 
 **Why the cap never binds.** Productive value is defined only for facilities with a workshop function (stations × 266 days × the level III wage). That is 3 of the 14 mapped facilities (workshop, office, industrial hall) and 2 of the 5 examples; for the family house, kitchen and barn it is not defined, so no cap is evaluated and the reference rent equals the cost rent. For the three facilities where it is defined the cap is 3.8 to 11.5 times the cost rent (cap to cost rent: workshop / Core 11.5; workshop / Dead Zone 4.8; office / Core 9.0; office / Dead Zone 3.8; industrial hall / Core 10.5; industrial hall / Dead Zone 4.4), and still at least 1.9 times at the highest F18C market state (x2). The cap would bind only if the installed worker-stations were fewer than the reciprocal of that ratio of the current count. The result therefore comes from the definition (a narrow productive value) and from the structure (rent per station is a small fraction of 25% of a full year's level III wage), not from one example input. The cap and its definition are not changed.
 
@@ -612,16 +603,7 @@ No F22H ratio is substituted: F22H is Proposed, its take-off exists only for the
 
 | Facility | Era | Life (years) | Depreciation | Owner return | Upkeep | Depreciation share | Upkeep share | Rent without depreciation |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| family house | Core | 40 | 550.6 | 440.5 | 0 | 55.6% | 0.0% | 440.5 |
-| family house | Dead Zone | 40 | 38.1 | 30.5 | 0 | 55.6% | 0.0% | 30.5 |
-| kitchen or restaurant | Core | 60 | 660.7 | 792.9 | 3964 | 12.2% | 73.2% | 4756.9 |
-| kitchen or restaurant | Dead Zone | 60 | 45.8 | 54.9 | 274 | 12.2% | 73.1% | 328.9 |
-| barn | Core | 40 | 825.9 | 660.7 | 3304 | 17.2% | 69.0% | 3964.7 |
-| barn | Dead Zone | 40 | 57.2 | 45.8 | 229 | 17.2% | 69.0% | 274.8 |
-| industrial hall | Core | 80 | 2477.7 | 3964.4 | 19822 | 9.4% | 75.5% | 23786.4 |
-| industrial hall | Dead Zone | 80 | 171.6 | 274.5 | 1372 | 9.4% | 75.5% | 1646.5 |
-| workshop | Core | 60 | 367.1 | 440.5 | 2202 | 12.2% | 73.2% | 2642.5 |
-| workshop | Dead Zone | 60 | 25.4 | 30.5 | 152 | 12.2% | 73.1% | 182.5 |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Property%20and%20Facilities.md).* | | | | | | | | |
 
 **Affordability (Dead Zone, one level 1 worker, full employment).** Sources: wages 2, 3, 5, 8 and 12 VU a day (approved), at most 159.6 paid days a year (F20A: 266 usable days less the 40% household share; corrected from 266 on 2026-12-09, RF-86), rent of the family house 69 VU a year (section 4), grain 1.33 VU per ration at 365 rations per person per year (486.67 VU). Earnings, rent and grain are all annual figures, so the periods are compatible, and the worker is the same. The household is **not** the same: the rent is for the family house, which houses 5 persons, while the grain is for one person. For one level 1 worker the reported figures reproduce:
 

@@ -60,7 +60,7 @@ This is where we remove the assumptions inherited from Blackbox.
 
 | Blackbox-specific dependency | Proposed universal replacement |
 | --- | --- |
-| Core, Signal Lost and Dead Zone | Applicable game configuration |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Attributes.md).* | |
 | Mandatory primary occupation | Primary character background or equivalent creation pathway |
 | Occupation-specific attribute awards | Configurable character creation awards |
 | Human age bands | Species-specific life stages |

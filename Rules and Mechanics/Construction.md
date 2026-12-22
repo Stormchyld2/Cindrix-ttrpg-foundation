@@ -269,15 +269,7 @@ Same baseline project, 2,000 hours (family house, timber frame, curing 0 days; a
 
 | Era (factor) | Site (factor) | Final labor hours | Crew at scale | Labor days at that crew | Elapsed, family house | Elapsed, workshop |
 |---|---|---:|---|---:|---:|---:|
-| Core (0.41) | easy (0.90) | 738 | 6 (scale 7) | 15.4 | 15.4 | 22.4 |
-| Core (0.41) | ordinary (1.00) | 820 | 6 (scale 7) | 17.1 | 17.1 | 24.1 |
-| Core (0.41) | severe (1.50) | 1,230 | 8 (scale 8) | 19.2 | 19.2 | 26.2 |
-| Signal Lost (0.70) | easy (0.90) | 1,260 | 8 (scale 8) | 19.7 | 19.7 | 26.7 |
-| Signal Lost (0.70) | ordinary (1.00) | 1,400 | 8 (scale 8) | 21.9 | 21.9 | 28.9 |
-| Signal Lost (0.70) | severe (1.50) | 2,100 | 8 (scale 8) | 32.8 | 32.8 | 39.8 |
-| Dead Zone (1.00) | easy (0.90) | 1,800 | 8 (scale 8) | 28.1 | 28.1 | 35.1 |
-| Dead Zone (1.00) | ordinary (1.00) | 2,000 | 8 (scale 8) | 31.2 | 31.2 | 38.2 |
-| Dead Zone (1.00) | severe (1.50) | 3,000 | 8 (scale 8) | 46.9 | 46.9 | 53.9 |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Construction.md).* | | | | | | |
 
 Stacking is shown without any cap: on a 1,000-hour baseline the lowest combination (Core, easy) gives 369 hours and the highest (Dead Zone, severe) gives 1,500, a spread of about 4.07 times. The difficult factor 1.25 is applied the same way. Elapsed-time figures for the Dead Zone ordinary rows equal the section 6.3 table (31.2 and 38.2 days).
 

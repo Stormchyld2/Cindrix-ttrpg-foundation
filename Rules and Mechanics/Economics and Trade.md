@@ -109,9 +109,7 @@ Starting wealth becomes a game-specific configuration.
 
 | Existing Blackbox configuration | Starting funds |
 | --- | --- |
-| Contemporary baseline | $2,500 |
-| Signal Lost | $1,500 |
-| Dead Zone | 100 VU |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Economics%20and%20Trade.md).* | |
 
 These values are preserved as source-specific reference data, not universal starting allowances.
 

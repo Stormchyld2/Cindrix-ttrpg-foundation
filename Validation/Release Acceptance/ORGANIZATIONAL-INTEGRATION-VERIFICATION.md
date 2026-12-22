@@ -231,3 +231,18 @@ Run by the implementing session. This is **not** independent verification and no
 | Active links | 0 broken outside Archive (archived verbatim copies keep their original links by design) |
 | Not achieved | No mandatory era structure remains: **not met**. About 1,870 active lines in 30 files still carry source-game terms (cited catalogue records, prose parameters, setting content, BVU). U01 to U17 completeness recheck, worksheet and sheet consistency recheck and an independent review are pending |
 
+## 17. IS-006 universalization (CF-031 to CF-035), self-verification only
+
+Run by the implementing session. Not independent verification and not human playtesting.
+
+| Check | Result |
+|---|---|
+| Reversal check (every recorded transformation undone in reverse order) | 38 of 40 rules, Game Master and Characters files identical to the pre-change revision; Travel and Environment and Hazards and Animals differ only by the documented CF-034 and CF-029 edits (the CF-027 Era definition edit is also recorded) |
+| Profile slots | 285 of 285 rows restore exactly (section 16 method) |
+| Price cells | 131 of 131 restore exactly |
+| BVU to VU | 168 of 168 lines restore exactly |
+| Catalogue and profile-row runs | all runs verbatim in the archive with SHA-256 |
+| Active links | 0 broken outside Archive |
+| Derived-game operation | Rules read profile slots and catalogue keys; no active rule requires archived content. This is a structural finding from the text, not a play test |
+| Not achieved | about 650 active lines still carry source-game eras or setting (IS-006 Open); U01 to U17 completeness and worksheet consistency were rechecked only by earlier script (headings present); independent review and human playtest pending |
+
