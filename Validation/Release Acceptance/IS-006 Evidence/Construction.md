@@ -21,7 +21,7 @@ Every change is one of: (a) universal mechanic restated without a source-game na
 - Replacement in the active file:
 
 ~~~~
-*The source game's four calibration records (plank, timber piece, glass pane, tarpaulin: value in VU and implied hours at level 2) are relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Rules%20Setting%20Content/Construction%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own calibration records in the same fields (key, value in the profile's value unit, implied hours at level 2).*
+*The source game's four calibration records (plank, timber piece, glass pane, tarpaulin: value in VU and implied hours at level 2) are relocated intact to the [Blackbox reference configuration](../../../Archive/Blackbox%20Reference/Configuration/Rules%20Setting%20Content/Construction%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own calibration records in the same fields (key, value in the profile's value unit, implied hours at level 2).*
 ~~~~
 
 ### Lines 285 to 301 at the base revision: Blackbox profile rows: corrected elapsed days for the 0.41 and 0.70 profile factors
@@ -30,7 +30,7 @@ Every change is one of: (a) universal mechanic restated without a source-game na
 - Replacement in the active file:
 
 ~~~~
-| *Rows for the source game's 0.41 and 0.70 profile factors (profile hours, scale, crew, previous and corrected elapsed days) are relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Rules%20Setting%20Content/Construction%20-%20Setting%20Content.md) (CF-036). The rows at factor 1.00 are unchanged by the correction.* | | | | | | |
+| *Rows for the source game's 0.41 and 0.70 profile factors (profile hours, scale, crew, previous and corrected elapsed days) are relocated intact to the [Blackbox reference configuration](../../../Archive/Blackbox%20Reference/Configuration/Rules%20Setting%20Content/Construction%20-%20Setting%20Content.md) (CF-036). The rows at factor 1.00 are unchanged by the correction.* | | | | | | |
 ~~~~
 
 ## Wording changes (before and after)
