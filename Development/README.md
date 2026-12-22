@@ -7,6 +7,7 @@ Records of owner decisions, development progress, findings, changes and provenan
 - [MASTER-REGISTER](MASTER-REGISTER.md): chronological milestones (CM series); reconstructed entries are labelled as such.
 - [DECISION-REGISTER](DECISION-REGISTER.md): repository and organizational decisions (CF); inherited TF provenance; open owner questions.
 - [PROJECT-DEFINITION](PROJECT-DEFINITION.md): the Foundation project definition (draft, Proposed).
+- [Development Parking Lot](Development%20Parking%20Lot.md): owner-authorized record of worthwhile ideas deferred for later discussion; not approvals, requirements, or implementation assignments.
 - [DEVELOPMENT-REGISTER](DEVELOPMENT-REGISTER.md): current checkpoint and work register.
 - [DEVELOPMENT-LOG](DEVELOPMENT-LOG.md): chronological development activity.
 - [MECHANICAL-INDEX](MECHANICAL-INDEX.md): subsystem applicability and rule references.
