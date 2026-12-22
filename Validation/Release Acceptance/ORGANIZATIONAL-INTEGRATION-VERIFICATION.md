@@ -259,3 +259,19 @@ Run by the implementing session. Not independent verification and not human play
 | Active links | 0 broken outside Archive |
 | Not achieved | About 570 active lines still carry era parameters or the source game's name; no mandatory three-era structure is demonstrated absent; U01 to U17 completeness was checked only by earlier heading script; independent review and human playtest pending |
 
+## 19. IS-006 six-file universalization (CF-041), self-verification only
+
+Run by the implementing session. Not independent verification (Atlas review pending) and not human playtesting. Base revision for 'before': `4da167b`.
+
+| File | Commit | Wording edits / ranges relocated | Undo reconstruction to base | Numeric tokens | Evidence |
+|---|---|---|---|---|---|
+| Construction | bdb58a5 | 87 / 2 ranges (4 calibration records, 17 profile rows) | identical | not applied (rows relocated); 14 of 14 F22D hour rows equal base hours x 0.41 and x 0.70 | [evidence](IS-006%20Evidence/Construction.md) |
+| Property and Facilities | 2f95dbf | 113 / 0 | identical | 2,188 of 2,188 | [evidence](IS-006%20Evidence/Property%20and%20Facilities.md) |
+| Inventory Rules | c192217 | 46 / 0 | identical | 2,711 of 2,711 | [evidence](IS-006%20Evidence/Inventory%20Rules.md) |
+| Economics and Trade | d7ad874 | 89 / 0 | identical | 3,315 of 3,315 | [evidence](IS-006%20Evidence/Economics%20and%20Trade.md) |
+| Character Creation | 2fa8c1b | 25 / 0 | identical | 1,074 of 1,074 | [evidence](IS-006%20Evidence/Character%20Creation.md) |
+| Game Foundations | 652cd7c | 16 / 0 | identical | 1,091 of 1,091 | [evidence](IS-006%20Evidence/Game%20Foundations.md) |
+
+Each evidence file lists every changed line before and after. Archived originals: [Rules Setting Content](../../Archive/Blackbox%20Reference/Configuration/Rules%20Setting%20Content/README.md). A link-repair commit (37c79a6) followed the first file. Active links: 0 broken outside Archive.
+
+Not shown: mechanical equivalence by play or full recomputation; absence of source-game names in Crafting (18 lines), Survival (14 lines) and other files outside this directive; independence of the three-role procedure split from the Blackbox structure. No provision required a new mechanical decision, so no blocker is recorded.
