@@ -18,3 +18,11 @@ Copy the applicable format into the authoritative subject directory and adjust r
 - [PLAYTEST-REPORT](PLAYTEST-REPORT.md)
 - [PHASE-CLOSURE-REPORT](PHASE-CLOSURE-REPORT.md)
 - [PUBLICATION-READINESS-REPORT](PUBLICATION-READINESS-REPORT.md)
+
+Added under decision CF-010 (independent of unfinished mechanics):
+
+- [COSMOLOGY-OR-MYTHOLOGY](COSMOLOGY-OR-MYTHOLOGY.md)
+- [CULTURE](CULTURE.md)
+- [RELIGION-OR-DIVINE-TRADITION](RELIGION-OR-DIVINE-TRADITION.md)
+
+The [Template Inventory](TEMPLATE-INVENTORY.md) records every template, which Foundation Roadmap Phase 4 template types they cover, which remain outstanding and what each outstanding template depends on. **The standardized-template requirement is not fulfilled by the sixteen imported templates;** see the inventory.

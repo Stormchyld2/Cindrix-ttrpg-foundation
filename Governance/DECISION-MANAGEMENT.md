@@ -18,6 +18,8 @@ Each existing namespace is preserved and no identifier is ever reused:
 | OD, DR, RF, D-P | Decision identifiers cited from the Blackbox Protocol source records | Cited in rule files; only those with their own entry are recorded in Phase 1 records |
 | CF-### | Cindrix repository and organizational decisions | Decision Register |
 | IS-### | Issue Register findings | Issue Register |
-| MR-#### | Master Register entries | Master Register |
+| CM-#### | Cindrix Master Register entries (MR-0001 to MR-0010 are the preserved template-maintenance entries and are not reused) | Master Register |
+| OQ-# | Open owner questions awaiting an owner answer; not decisions | Decision Register |
+| CH-####, DL-####, EX-###, CAN-###, TM-### | Change Register, Development Log, Extraction Register, Canon Register and Terminology Register entries | The named register |
 
 Approval classification (Approved, Proposed, Provisional, Superseded) is distinct from implementation status and verification status; the three are recorded separately.
