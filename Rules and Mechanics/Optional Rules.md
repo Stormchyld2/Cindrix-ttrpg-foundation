@@ -321,7 +321,7 @@ This mapping supersedes corresponding broad coverage rows. Guided/compact presen
 | F19C unified hazard procedure and profile guidance | Proposed | Proposed | Proposed | Proposed | Proposed | Explicit playtest only |
 | F19D exploration activities and team assistance applications | Scope approved; applications proposed | Same | Same | Same | Same | Explicit playtest applications |
 | F19D extended research and negotiations applications | Scope approved; applications proposed | Same | Same | Same | Same | Explicit playtest applications |
-| F19D regional map/grid exploration | Proposed optional application | Same | Same | Same | Same | Explicit playtest only |
+| F19D Regional Map Exploration (renamed by owner decision CF-025; formerly "regional map/grid exploration"; no grid-dependent movement, resolution or exploration mechanic is permitted) | Proposed optional application | Same | Same | Same | Same | Explicit playtest only |
 | F19D competitions and gatherings applications | Scope approved; applications proposed | Same | Same | Same | Same | Explicit playtest applications |
 | F20 resource identity, stock and allocation | Guided | Compact | Abstract rations | Quantities and lots | Detailed balances | Mandatory ledger integrity |
 | F20 daily food/water demand and shortage | Guided record of declared conditions or selected F20 accounting | Compact record of declared conditions or selected F20 accounting | Whole-day shortage lookup after [B05](Survival.md#b05) | Fractional accounting | Fractional accounting | Compatible accounting mode |
