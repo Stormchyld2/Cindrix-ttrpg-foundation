@@ -386,14 +386,14 @@ Resource allocation must distinguish between:
 
 Professional experience does not automatically establish possession of professional equipment.
 
-**Starting funds.** In Blackbox Protocol every character begins with **$2,500 total** accessible funds, which the player divides between physical cash and bank deposits (F18). The GM may override the amount for the campaign. Signal Lost characters begin with **$1,500** and Dead Zone characters with **100 VU** (F18, decision D1); occupational kits are not deducted in any era, and a transitional character receives no new grant (F18).
+**Starting funds.** Every character begins with the total accessible funds supplied by the campaign profile, which the player divides between physical cash and bank deposits where the profile has both (F18). The GM may override the amount for the campaign. The source game's reference configuration supplies **$2,500** (Blackbox Protocol), **$1,500** (Signal Lost) and **100 VU** (Dead Zone) (F18, decision D1); occupational kits are not deducted in any profile, and a transitional character receives no new grant (F18).
 
 **Starting assets (author decision RF-01, 2026-12-09).** A starting asset beyond funds and kit (a vehicle, property, a debt) is acquired in exactly one of three ways, with no individual GM approval of each asset: (1) **paid from the available starting funds**, at the catalogue price (vehicles) or the F22B price (property); (2) **financed under F18B** where F18B has an executable category for the asset, with the down payment paid from the starting funds; (3) **an explicit starting-resource configuration entry** in the campaign configuration (7.1.3). No path grants a free asset or a new allowance, and occupation kits are never deducted or converted to cash.
 - **Established income.** An occupation's income counts as established income for financing at creation only when the character has **documented active employment** (employer or role and income recorded). Choosing an occupation alone is not enough. All F18B affordability, eligibility and debt limits apply unchanged; no duration, credit score or multiplier is added.
-- **Signal Lost.** Creation-time financing is **disabled by default**. A configuration entry may enable it, subject to the F18B requirements; it does not guarantee that any lender or credit facility exists in the setting.
+- **Crisis-period profiles (the source game's Signal Lost).** Creation-time financing is **disabled by default**. A configuration entry may enable it, subject to the F18B requirements; it does not guarantee that any lender or credit facility exists in the setting.
 - **Title-owned property.** Excluded by default. A configuration entry may authorize an exception only if it names the acquisition basis (F22B route) and any financial obligation; it must still be paid from starting funds or an executable F18B category, and it never invents a loan product or grants property free. Custody, lease and possession (F22E) are not title and need no exception.
 - **Real property financing** has no approved F18B category and is not executable (F22B section 6).
-- **Dead Zone.** 100 VU, no financing by default, custody or possession by F22E.
+- **Post-collapse profiles (the source game's Dead Zone).** The profile's starting funds (100 VU in the source game), no financing by default, custody or possession by F22E.
 
 All starting resources must comply with applicable campaign restrictions and resource allocation limits.
 

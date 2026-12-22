@@ -196,7 +196,7 @@ Source: [Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md](h
 
 ### Generate seven scores
 
-In Core, Signal Lost and Dead Zone, establish backgrounds first. Choose one method for STR, CON, DEX, INT, PER, WIL and PRE. Record the method and the assigned scores. All three give **345 before occupation**.
+In every campaign profile, establish backgrounds first. Choose one method for STR, CON, DEX, INT, PER, WIL and PRE. Record the method and the assigned scores. All three give **345 before occupation**.
 
 | Method | Procedure |
 |---|---|
@@ -247,6 +247,6 @@ Add the full [primary allocation](Occupational%20Attribute%20Development.md) of 
 
 **Age trade (standard, F07A 2.4).** After allocation and before derived statistics, record the starting age and, if desired, one age trade of up to 5 points: ages 18 to 29 move points from INT/PER/WIL/PRE into STR/CON/DEX; ages 50 and over move them the other way and may take one personal skill to 25; ages 30 to 49 have none. The total stays 350 and every attribute stays between 15 plus its primary award and 80. Validation rejects a trade over 5 points, one in the wrong direction for the band, or one that breaks the total or range.
 
-These generation methods and limits apply in every era. Use the existing era-specific skill and competency budgets. Load the canonical attribute definitions, generation method, starting limits and budget from the applicable ruleset version. Record base values, expenditures and separately authorized adjustments. Reject unknown attributes, invalid values, overspending and unauthorized adjustments. Require any mandatory allocation to be resolved before finalization. An attribute change must revalidate dependent selections and recalculate derived values. Do not infer a refund schedule or substitute a new generation method.
+These generation methods and limits apply in every campaign profile. Use the campaign profile's skill and competency budgets. Load the canonical attribute definitions, generation method, starting limits and budget from the applicable ruleset version. Record base values, expenditures and separately authorized adjustments. Reject unknown attributes, invalid values, overspending and unauthorized adjustments. Require any mandatory allocation to be resolved before finalization. An attribute change must revalidate dependent selections and recalculate derived values. Do not infer a refund schedule or substitute a new generation method.
 
 Acceptance: a legal allocation passes; a missing, altered or repeated primary award, a subtotal other than 345, a total other than 350, a violation of the protected minimum, a value below 15 or above 80, or an expenditure above the canonical budget fails; a changed prerequisite is flagged.

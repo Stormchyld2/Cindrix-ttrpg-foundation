@@ -601,7 +601,7 @@ Source: [Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md](https://
 ## Availability codes
 C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare, U Unavailable. Order is Blackbox Protocol era / Signal Lost / Dead Zone. Defaults are per category; overrides are per item. All provisional until playtested.
 
-### Restricted-equipment access across all three eras — marketplace rules (2026-11-25)
+### Restricted-equipment access across campaign profiles — marketplace rules (2026-11-25)
 
 **Status: integrated catalogue access policy, editorially completed for Core/Signal Lost/Dead Zone; specific numeric acquisition difficulties and legal codes remain setting/jurisdiction-dependent.** This section implements F17 ownership/accessibility/availability and F18 local market/trade principles without introducing a new universal scarcity multiplier, automatic credential or criminality mechanic. Access applies to firearms, linked support weapons, magazines, specialty ammunition, protective gear, communications and other controlled equipment—not merely weapons. **Availability is not ownership and ownership is not permission or usability.**
 

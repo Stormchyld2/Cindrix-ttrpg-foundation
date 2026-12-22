@@ -15,6 +15,7 @@ Hold, intact and outside the active Foundation defaults, the source game's confi
 - [Equipment Price Configuration](Equipment%20Price%20Configuration.md): original equipment price cells (CF-033).
 - [Game Master Setting Content](Game%20Master%20Setting%20Content/README.md): source-game material relocated under CF-036.
 - [Game Foundations Setting Content](Game%20Foundations%20Setting%20Content/README.md): source-game material relocated under CF-036.
+- [Rules Prose Wording](Rules%20Prose%20Wording.md): original wording of 10 rewritten rules sentences (CF-036).
 - [Catalogues](Catalogues/README.md): era-tagged catalogue records relocated by CF-031.
 
 ## Subject ownership

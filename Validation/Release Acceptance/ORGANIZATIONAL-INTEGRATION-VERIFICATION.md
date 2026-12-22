@@ -246,3 +246,16 @@ Run by the implementing session. Not independent verification and not human play
 | Derived-game operation | Rules read profile slots and catalogue keys; no active rule requires archived content. This is a structural finding from the text, not a play test |
 | Not achieved | about 650 active lines still carry source-game eras or setting (IS-006 Open); U01 to U17 completeness and worksheet consistency were rechecked only by earlier script (headings present); independent review and human playtest pending |
 
+## 18. IS-006 remaining work (CF-036 to CF-040), self-verification only
+
+Run by the implementing session. Not independent verification and not human playtesting.
+
+| Check | Result |
+|---|---|
+| Exact text reconstruction | Reversing the recorded range relocations and wording edits reproduces the nine touched files at `f635c60` (one added blank line aside). This is not proof of mechanical equivalence |
+| Mechanical consistency | For the 39 archived food entries with numeric values, the price per ration equivalent, ration equivalents per working day and wage share relations hold within 0.01% (39 of 39). Other formulas were not recomputed |
+| Catalogue usability | Required fields and consuming procedures documented for five record types in Catalogue Interfaces; recipe format policies preserved verbatim as Proposed defaults. A derived game can supply its own catalogue; no active rule requires archived content, but worked examples in Crafting still cite source-game keys |
+| Universal procedures kept | Mission-board participation, resolution notes and posting lifecycle; playtest ground rules, preparation, evidence, finding classes, forms, preset validation |
+| Active links | 0 broken outside Archive |
+| Not achieved | About 570 active lines still carry era parameters or the source game's name; no mandatory three-era structure is demonstrated absent; U01 to U17 completeness was checked only by earlier heading script; independent review and human playtest pending |
+

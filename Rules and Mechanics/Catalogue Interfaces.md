@@ -29,6 +29,55 @@ Additional record types handled the same way: food entries in Survival (DZ-LOCAL
 - **Its own currency:** state prices in its own unit; rules that compute from price relationships use the relationships, not the source game's unit.
 - **Its own equipment catalogue:** supply equipment rows (key, item, notes, availability slot, weight, price slot). The universal equipment archetypes in [Inventory Rules](Inventory%20Rules.md) stay as the Foundation's generic definitions.
 
+## Required fields and executable procedures (CF-036 usability check)
+
+An interface is operational only if the consuming rule can be executed from the fields below and the cited procedure. Each record type lists the fields a catalogue must supply, where the active rules define their use, and the fields that are record metadata only.
+
+### 1. Food and local-supply entries
+
+| Required field | Used by |
+|---|---|
+| Key (catalogue id) | every citing rule |
+| Item and sale unit | [Agriculture](Agriculture.md) (units "kept apart": production rations, abstract ration units, sale units) |
+| Price per sale unit in the profile's value unit (VU) | Agriculture ("Comparing other foods"), [Economics and Trade](Economics%20and%20Trade.md) |
+| Ration units per sale unit (an energy equivalent only) | Agriculture: VU per energy-ration equivalent = price per sale unit divided by ration units per sale unit |
+| Role (reference food, or livestock fodder with no human ration credit) | Agriculture, Economics and Trade (exclusions) |
+
+Derived values (price per ration equivalent, ration equivalents bought by a level 1 working day, wage share for one ration equivalent) follow from those fields and the profile's labor valuation by the stated divisions. Metadata fields carried by the source game's entries and not needed to execute a rule: preparation state, base points, price basis, source, assumptions, approval status, resolution, grams per sale unit, sale-unit definition, variants, verification. **Mechanical consistency check (not text reconstruction):** for the 39 archived entries with numeric values, price divided by ration units equals the stated value per ration equivalent, wage divided by that value equals the stated ration equivalents per working day, and that value divided by wage equals the stated wage share, within 0.01% (39 of 39; three entries state no conversion).
+
+### 2. Competency records
+
+Required fields: key, competency name, governing skill, level or complexity as the owning table states, supporting prerequisites, assessment focus and additional requirement where the owning table has them. The levels, assessment and advancement procedures are defined in [Competencies](Competencies.md), [Competency Assessment Approval](Competency%20Assessment%20Approval.md) and [Advancement and Training](Advancement%20and%20Training.md); the universal (G-nnn and P-nnn) records stay in those files. A rule that names a campaign-catalogue competency alongside a universal one is executable with the universal one alone (interface rule 2).
+
+### 3. Equipment rows
+
+Required fields, as in each Inventory Rules table: id, item, gameplay notes, availability (profile slot), weight, price (profile slot), source. The pricing mechanics read the price from the row; the availability slot supplies the campaign's availability code. See [Campaign Profiles](Campaign%20Profiles.md).
+
+### 4. Crafting recipe and output-definition records
+
+Required fields are the recipe record fields of [Crafting](Crafting.md) section 5 (recipe id and version, discipline, output, quantity, governing skill, required competencies, materials, substitutions, tools, facility, labor hours, minimum elapsed time, difficulty, quality criteria, failure consequences, availability, source and status), consumed by the procedures in Crafting sections 2, 3, 6, 7 and 8. The source game's recipe records state the standard policies below in every record; they are preserved here verbatim as the **record format defaults of the source game (Proposed, not approved by this document)** so that a derived game's records can state them the same way:
+
+- Consumption stage: Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.
+- Resolution: F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll
+- Quality policy: F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus
+- Substitutions: GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence
+- Price status: planning estimates only; actual F18 quotes govern
+- Supplier: potential only; acceptance specification and actual buyer required; no automatic sale
+- Failure, ordinary: pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained
+- Failure, critical: pause incomplete; inspection required; no automatic destruction or injury
+- Waste: no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once
+- Rework policy: Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund.
+
+Output-definition records: id, name, unit, quantity, status, mass in ounces and rule, as in the archived header.
+
+### 5. Era-labelled profile rows
+
+The table header stays in the active file, so a campaign adds its own rows with the fields named there; the formula or procedure that reads the row is in the surrounding text.
+
+### Limits of this check
+
+Restoring the archived text reproduces the earlier files exactly. That is **exact text reconstruction**, not proof of mechanical equivalence. Mechanical equivalence is supported here only by the formula consistency check above and by the unchanged rule text; no full recomputation of the Foundation's tables and no human playtest has been run.
+
 ## Reconciliation of consuming rules
 
 Each consuming file carries a short catalogue-interface note (see the Change Register, CH-0011). No operative formula or procedure was altered. The citations of source-game keys inside consuming text are retained as keys into the Blackbox reference configuration; they are not Foundation values.

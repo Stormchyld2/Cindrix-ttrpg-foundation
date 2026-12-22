@@ -11,7 +11,7 @@ NPCs use the same rules as player characters: seven attributes, the Section 3.4 
 - **Tiers** describe training and experience, not toughness: Novice (new or casual), Competent (established), Expert (recognized specialist). Higher tiers are not harder to hurt.
 - **Harm and armor.** Harm uses Section 4.2 profiles. Armor is only what the gear supplies (0–3). Weapon harm depends on the kit the GM gives, per the equipment rules.
 - **Disposition** is a starting default (nonhostile, variable or hostile). Any NPC can be befriended, bribed, scared or turned, using the social rules. Nothing here forces hostility.
-- **Era adaptation.** Archetypes appear in every era with different roles and gear. A native NPC of the era has no deficit. A Blackbox Protocol-trained NPC placed in a later era uses the existing deficit table (Section 5.3): the deficits are listed per archetype below as SL/DZ points subtracted from that skill for unfamiliar applications. Only the largest relevant penalty applies to one check.
+- **Profile adaptation.** Archetypes appear in every campaign profile with different roles and gear. A native NPC of the profile has no deficit. An NPC trained in an earlier profile and placed in a later one uses the existing deficit table (Section 5.3): the deficits are listed per archetype below as later-profile points (the source game's SL and DZ values) subtracted from that skill for unfamiliar applications. Only the largest relevant penalty applies to one check.
 - **Record ID** NPC-nn-N, -C or -E (Novice, Competent, Expert).
 
 ## NPC-01 Civilian
