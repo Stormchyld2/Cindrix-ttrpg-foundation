@@ -195,7 +195,7 @@ Read-back results: main tree is identical to the pull request head tree; the fiv
 
 ## 15. Mechanical remediation and universalization (CF-020 to CF-022)
 
-Scope: the owner's remediation directive of 2026-12-22, starting from main `2f84827a437663480b21184f4507f7a4b1b94c68`; batch 1 is commit `aa480f5768e28500f926665b0b8f66a6943b6b86`; batch 2 (records and this section) is identified in Development Log entry DL-0017. **Verification type: implementation self-verification by the agent that made the changes. It is not independent verification, and no human playtest, calibration, cross-system verification or release acceptance occurred or is claimed.** The five-question standard is applied below: existence, completeness, consistency, executability, integration.
+Scope: the owner's remediation directive of 2026-12-22, starting from main `2f84827a437663480b21184f4507f7a4b1b94c68`; batch 1 is commit `aa480f5768e28500f926665b0b8f66a6943b6b86`; batch 2 (records and this section) is `a20bb79fdbe2cb5e9b08f704615dcb96b08fae9d`; the read-back of main at that commit is DL-0018. **Verification type: implementation self-verification by the agent that made the changes. It is not independent verification, and no human playtest, calibration, cross-system verification or release acceptance occurred or is claimed.** The five-question standard is applied below: existence, completeness, consistency, executability, integration.
 
 | Check | Result |
 |---|---|
