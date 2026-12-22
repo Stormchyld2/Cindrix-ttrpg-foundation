@@ -288,6 +288,8 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 
 **Status (reconciled 2026-11-27):** Approved setting principles. Some historical rules questions below were subsequently resolved in F07–F14 and Design Notes; for era transitions, the 0–6 regional indicator scale is provisional, the regional eligibility thresholds are approved and the GM controls every transition. Consult the current rules rather than treating every original “pending” note as active.
 
+> **Optional profile transitions (CF-032).** Provisions in this file about moving between the source game's three settings (eras) describe the source game's configuration of campaign-profile transitions. Transitions are optional; a game may operate with a single profile. See [Campaign Profiles](Campaign%20Profiles.md#optional-profile-transitions-cf-032).
+
 ### Preliminary cross-cutting decisions
 - Approved: three settings form a forward-only campaign timeline (Blackbox Protocol → Signal Lost → Dead Zone); new campaigns may start in any setting; collapse remains optional for contemporary campaigns. Reconstruction does not reverse the timeline.
 - Approved: transitioning characters face meaningful deficits in skills and abilities required by unfamiliar circumstances. Prior experience is not automatically equivalent to new competencies. Dead Zone must provide broader opportunities to learn diverse survival, production and reconstruction skills. Distinguish native starting characters from transitioning survivors. Exact deficit, retraining, transfer and advancement mechanics pending.

@@ -119,7 +119,7 @@ These are game abstractions; missing quantities, designs, equipment and unspecif
 
 ### U17-09 — Mixed construction crews
 
-Retain optional DR-06 reference composition for valuing a mixed crew: 15% qualified lead labor, 35% skilled labor, 50% general labor. Under the original source profile the skilled band is one competency level below the lead, with level I floor, and the general band uses its source level-II valuation; the detailed source example, qualifications and availability limitations are below in §6.2. A wage share is not a competency exemption or a guarantee of crew availability. For valuation only, multiply weighted worker-day wages by actual labor hours ÷ 8; curing is not labor and required supplies or hirer provisions are separate stock/obligations. Preserve existing Blackbox wage references 2/3/5/8/12 BVU and RF-32 playtest finding, rather than establishing universal wages or currencies. Each game determines wage schedules and transactions under its economy. With a level-V mixed crew at 6.10 BVU/day, the reference 2,000-hour house has 1,525 BVU in labor, not an automatically offered price.
+Retain optional DR-06 reference composition for valuing a mixed crew: 15% qualified lead labor, 35% skilled labor, 50% general labor. Under the original source profile the skilled band is one competency level below the lead, with level I floor, and the general band uses its source level-II valuation; the detailed source example, qualifications and availability limitations are below in §6.2. A wage share is not a competency exemption or a guarantee of crew availability. For valuation only, multiply weighted worker-day wages by actual labor hours ÷ 8; curing is not labor and required supplies or hirer provisions are separate stock/obligations. Preserve existing Blackbox wage references 2/3/5/8/12 VU and RF-32 playtest finding, rather than establishing universal wages or currencies. Each game determines wage schedules and transactions under its economy. With a level-V mixed crew at 6.10 VU/day, the reference 2,000-hour house has 1,525 VU in labor, not an automatically offered price.
 
 ### Cross-system application
 
@@ -218,7 +218,7 @@ Eleven of the fourteen exceed the original scale 7 ceiling of 1,200 hours. Infra
 - **Equipment already catalogued:** 25 ft tape measure TL-0014, 48-inch box level TL-0015, 12-inch combination square TL-0016, 18-inch hand saw TL-0022, nonstructural masonry hand tool set CT-014 (Proposed), plus hammer, shovel, wheelbarrow, ladder, axe and chisel entries in the market tools file. **Absent:** scaffolding, hoist, formwork, crowbar, mattock, trowel, plane. The 13 specialist crafting tools remain Proposed and are not used here.
 
 ## 4. Consequences for the author
-1. In Dead Zone the labor-only cost of a family house at the required level wage is up to 3,000 BVU (2,000 hours at the competency V wage of 12 BVU per 8-hour day; an upper bound because crews can be mixed), against starting funds of 100 BVU. Ownership by purchase or building from funds is out of reach for starting characters; custody, shared construction and agreements are the realistic routes. This is a consequence, not a price anchor.
+1. In Dead Zone the labor-only cost of a family house at the required level wage is up to 3,000 VU (2,000 hours at the competency V wage of 12 VU per 8-hour day; an upper bound because crews can be mixed), against starting funds of 100 VU. Ownership by purchase or building from funds is out of reach for starting characters; custody, shared construction and agreements are the realistic routes. This is a consequence, not a price anchor.
 2. A 2,000-hour house has a 200-hour annual reference only in optional F22C detail, before the household exemption. Standard uses §6d without an annual ledger.
 3. Use [Property and Facilities](Property%20and%20Facilities.md) F22F §§8–10 for utility needs, operation and function-specific capacities.
 
@@ -231,14 +231,14 @@ The author approved scales 8, 9 and 10, supervising leads at 9 and 10, mandatory
 ### 6.1 Five things kept apart
 **Labor hours** (work content), **elapsed time** (labor hours divided by crew, at 8 hours per worker-day, plus curing and waiting that more workers cannot shorten), **crew availability** (the ladder maximum is a ceiling, not a promise), **equipment and materials** (needed before a stage starts; a missing one blocks the stage, it does not add hours), and **site conditions and complexity** (multiply labor hours: easy 0.90, ordinary 1.00, difficult 1.25, severe 1.50, on top of the facility complexity factor). Curing defaults: timber frame 0 days, masonry or mortar 7, earthen 14, concrete 28.
 
-### 6.2 Mixed-competency crew value (Dead Zone BVU)
-Valuing every hour at the specialist wage overstates cost. Standard crew mix by labor hours: **15% lead at the required level, 35% skilled one level below, 50% general labor at level 2**. With wages 2, 3, 5, 8, 12 BVU per 8-hour day the blended wage per worker-day is level 1: 2.50, level 2: 2.65, level 3: 3.30, level 4: 4.45, level 5: 6.10 BVU. A family house (2,000 hours) is 1525 BVU at this mix against 3000 BVU if every hour were paid at level 5. Starting funds (100 BVU) still cannot buy it, so custody, shared construction and agreements remain the realistic routes. The mix is an **adjustable default** (author decision DR-06, 2026-12-08), not a mandatory distribution. A crew with a different composition uses its own shares with the same approved wage table: wage per worker-day = lead share × wage of the required level + skilled share × wage one level below (never below level 1) + general-labor share × wage of level 2; value = labor hours ÷ 8 × that wage. Shares must be exactly lead, skilled and labor, none negative, totalling 100%.
+### 6.2 Mixed-competency crew value (Dead Zone VU)
+Valuing every hour at the specialist wage overstates cost. Standard crew mix by labor hours: **15% lead at the required level, 35% skilled one level below, 50% general labor at level 2**. With wages 2, 3, 5, 8, 12 VU per 8-hour day the blended wage per worker-day is level 1: 2.50, level 2: 2.65, level 3: 3.30, level 4: 4.45, level 5: 6.10 VU. A family house (2,000 hours) is 1525 VU at this mix against 3000 VU if every hour were paid at level 5. Starting funds (100 VU) still cannot buy it, so custody, shared construction and agreements remain the realistic routes. The mix is an **adjustable default** (author decision DR-06, 2026-12-08), not a mandatory distribution. A crew with a different composition uses its own shares with the same approved wage table: wage per worker-day = lead share × wage of the required level + skilled share × wage one level below (never below level 1) + general-labor share × wage of level 2; value = labor hours ÷ 8 × that wage. Shares must be exactly lead, skilled and labor, none negative, totalling 100%.
 
 Pricing does not establish crew eligibility. Check the competency gate and supervision separately, including the supervising lead at scales 9 and 10. A zero lead share in a valuation supplies no permission to bypass those requirements.
 
-Worked example, family house (2,000 hours, 250 worker-days, required level 5; wages 12, 8 and 3 BVU for lead, skilled and general labor): the default 15/35/50 gives 1.8 + 2.8 + 1.5 = 6.10 BVU a day and **1,525 BVU**. A non-default 30/30/40 gives 3.6 + 2.4 + 1.2 = 7.20 BVU a day and **1,800 BVU**. Boundaries: 100% lead gives 12.00 a day and 3,000 BVU (the all-specialist upper bound); 50% skilled and 50% general labor with no lead gives 5.50 a day and 1,375 BVU. That last figure is a cost comparison only. Under R-03.1 a gated stage cannot proceed without its required qualified lead and supervision.
+Worked example, family house (2,000 hours, 250 worker-days, required level 5; wages 12, 8 and 3 VU for lead, skilled and general labor): the default 15/35/50 gives 1.8 + 2.8 + 1.5 = 6.10 VU a day and **1,525 VU**. A non-default 30/30/40 gives 3.6 + 2.4 + 1.2 = 7.20 VU a day and **1,800 VU**. Boundaries: 100% lead gives 12.00 a day and 3,000 VU (the all-specialist upper bound); 50% skilled and 50% general labor with no lead gives 5.50 a day and 1,375 VU. That last figure is a cost comparison only. Under R-03.1 a gated stage cannot proceed without its required qualified lead and supervision.
 
-**Recorded finding RF-32 (unresolved; not a decision that the table is wrong).** In the approved wage table general labor (level 2, 3 BVU a day) is paid more than the lead and skilled roles at required level 1 (lead 2, skilled 2), and more than the skilled role at required level 2 (lead 3, skilled 2). Blended wages for levels 1 and 2 (2.50 and 2.65) include this effect. No economic explanation is assumed and it is not assumed to be intentional. No wage floor, new wage or balancing change is made. The final comprehensive audit must determine whether the inversion is intentional, economically justified, or caused by inconsistent source tables.
+**Recorded finding RF-32 (unresolved; not a decision that the table is wrong).** In the approved wage table general labor (level 2, 3 VU a day) is paid more than the lead and skilled roles at required level 1 (lead 2, skilled 2), and more than the skilled role at required level 2 (lead 3, skilled 2). Blended wages for levels 1 and 2 (2.50 and 2.65) include this effect. No economic explanation is assumed and it is not assumed to be intentional. No wage floor, new wage or balancing change is made. The final comprehensive audit must determine whether the inversion is intentional, economically justified, or caused by inconsistent source tables.
 
 ### 6.3 Era mechanization
 Hours in section 2 are the low-mechanization (Dead Zone) base. Multiply by the era factor: **Core 0.41** (powered tools, delivered materials, machine excavation (BLS 1969 mechanized house 0.82 h/sq ft)), **Signal Lost 0.70** (some powered tools and salvaged machinery, fuel and parts uncertain (ASSUMPTION)), **Dead Zone 1.00** (hand tools and draft animals; the 2.0 h/sq ft low-mechanization base). The ladder scale is read from the **era-adjusted** hours. **The crew maximum is that scale's own** (N-1, author direction 2026-12-09): an era factor that moves a project to a lower scale gives it that scale's smaller crew maximum, one that moves it to a higher scale the larger, and the same crew maximum is used for every scheduling and elapsed-time figure. Hours, the ladder and curing are unchanged. A Dead Zone community that regains machinery earns the Signal Lost factor for projects that use it, which is a campaign fact the table does not decide.
@@ -263,7 +263,7 @@ Hours in section 2 are the low-mechanization (Dead Zone) base. Multiply by the e
 ### 6.3a Era and site factors: author decision DR-07 and worked comparison
 **Decision (DR-07, 2026-12-08, Option B).** The era multipliers (Core 0.41, Signal Lost 0.70, Dead Zone 1.00), the site factors (easy 0.90, ordinary 1.00, difficult 1.25, severe 1.50), the curing durations (0, 7, 14, 28 days) and the stacking calculation (facility complexity already in the base hours, then era, then site, each multiplying, no cap) are **adjustable defaults**. They are not universally validated construction productivity rates. Approved with five unresolved findings (RF-33 to RF-37); not fully validated or publication-ready. No cap, revised multiplier or new mechanic is added.
 
-**Labor hours and elapsed time stay separate.** Final labor hours = baseline hours × era factor × site factor (rounded once to a whole hour). Curing is calendar waiting. It is added to elapsed time only and is **never** added to labor hours, never paid as labor and never enters the BVU crew value of DR-06. Elapsed time is given below only at the maximum crew of the ladder scale read from the final era-adjusted hours (F22D 6.3, N-1), the one crew size the existing rules state for that scale; crew availability is a ceiling, not a promise, and no other crew size is assumed. Earlier versions of this table used the base scale's crew (8 workers) for every era; the Core rows that changed are listed in 6.3b.
+**Labor hours and elapsed time stay separate.** Final labor hours = baseline hours × era factor × site factor (rounded once to a whole hour). Curing is calendar waiting. It is added to elapsed time only and is **never** added to labor hours, never paid as labor and never enters the VU crew value of DR-06. Elapsed time is given below only at the maximum crew of the ladder scale read from the final era-adjusted hours (F22D 6.3, N-1), the one crew size the existing rules state for that scale; crew availability is a ceiling, not a promise, and no other crew size is assumed. Earlier versions of this table used the base scale's crew (8 workers) for every era; the Core rows that changed are listed in 6.3b.
 
 Same baseline project, 2,000 hours (family house, timber frame, curing 0 days; and workshop, masonry or mortar, curing 7 days):
 
@@ -342,7 +342,7 @@ F22H §§8–9 now identify pipe, building wire and sanitary forms and the appli
 | gravel track or road | foot of length at 10 ft width | 500 | 0.60 | 300 | PS-097 |
 | post-and-rail fence | foot of length | 1000 | 0.30 | 300 | PS-098 |
 
-Values in BVU at the DR-06 default crew mix are in the 6.4 table and are unchanged.
+Values in VU at the DR-06 default crew mix are in the 6.4 table and are unchanged.
 
 **Competency mapping review.** Read the original coverage notes below with §6.4b. The D1 assignments govern. Related IDs are not substitutes.
 
@@ -368,7 +368,7 @@ For detailed procurement, leave undefined quantities open. The provisional labor
 | latrine pit and shelter | timber MAT-001 and nail MAT-016 exist; no lining or fixture requirement stated; MAT-096 is a DR-14 fixture form |
 | septic or sanitation system | no tank record; MAT-093 and MAT-094 pipe and MAT-096 fixture have approved forms; no quantities |
 | small power installation | building wire MAT-095 has a DR-14 form. The power source, battery and control equipment appear only in market catalogues and F22D does not say whether they are part of the installation |
-| power wiring run | building wire MAT-095 has a reference of 1 BVU per foot under RF-05; quantity per foot of run undefined |
+| power wiring run | building wire MAT-095 has a reference of 1 VU per foot under RF-05; quantity per foot of run undefined |
 | gravel track or road | gravel MAT-048 exists (trade unit cubic yard in F22H); depth of surfacing undefined, so volume cannot be computed |
 | post-and-rail fence | timber MAT-001 (board foot is a Proposed trade unit) and nail MAT-016 exist; posts and rails per foot undefined; no fence wire record |
 
@@ -461,7 +461,7 @@ This section is the standard procedure. It changes no value; sections 1 to 6 are
 
 **Three sizes.** A *small repair* (scale 1 to 3) is one check with no stages. *Ordinary construction* (scale 4 to 7) is one check. A *major project* (scale 8 and above, including a fortified compound, a workshop complex or infrastructure) is staged and keeps the full lookup depth above.
 
-**Optional detail, not required for play.** The mixed-crew BVU valuation (6.2), era and site factor arithmetic (6.3a), crew-maximum productivity (6.3b), the generic class table (6.5b) and the infrastructure labor rates (6.4a) remain for a GM who wants to price or plan a project; the standard procedure never needs them.
+**Optional detail, not required for play.** The mixed-crew VU valuation (6.2), era and site factor arithmetic (6.3a), crew-maximum productivity (6.3b), the generic class table (6.5b) and the infrastructure labor rates (6.4a) remain for a GM who wants to price or plan a project; the standard procedure never needs them.
 
 ### 7a. Crew and stage record (R-03.1, 2, 5 and 6)
 
@@ -527,7 +527,7 @@ Profile assignments are illustrative. Shed and cabin areas are proposed. Their h
 | Multi-unit residence (8 units) | 4,800 | 9,600 | 10 | R | 512 | 153.6 / 76.8 / 128 / 51.2 / 51.2 / 25.6 / 25.6 |
 | Industrial hall | 6,000 | 18,000 | 10 | W | 512 | 179.2 / 102.4 / 102.4 / 25.6 / 51.2 / 25.6 / 25.6 |
 
-**Reading the budget.** For each category write the share beside its actual requirements, marking the covered scope and outstanding needs. Use project evidence for quantities. A 32-unit house enclosure is a planning share, never 32 panels or 32 BVU. Use the same categories to compare like projects only. No conversion from a category total to stock, labor or money is approved.
+**Reading the budget.** For each category write the share beside its actual requirements, marking the covered scope and outstanding needs. Use project evidence for quantities. A 32-unit house enclosure is a planning share, never 32 panels or 32 VU. Use the same categories to compare like projects only. No conversion from a category total to stock, labor or money is approved.
 
 - Structural and foundation candidates include MAT-001–003, 006, 046–050, 100–102. Enclosure can use 086–092. Check the precise form and dimensions first.
 - For doors, stalls, partitions, shelving and counters check actual assemblies or their recorded components (such as MAT-001, 003, 012, 016, 018 and 019). A hinge is not a door. No standard complete assembly quantity follows. Use MAT-093–099 for matching services and fittings, 034–035 for finishes and 077 for process water. Assign a fastener or consumable to one line only.
@@ -572,7 +572,7 @@ Each trade unit has a stated dimension basis and its own mass, so **no universal
 
 Existing records get trade-unit conversions by dimension and density:
 
-| Id | Material | Trade unit | Net oz per unit | DZ BVU per unit | Packages |
+| Id | Material | Trade unit | Net oz per unit | DZ VU per unit | Packages |
 |---|---|---|---:|---:|---|
 | MAT-001 | Untreated softwood stock | board foot (144 cubic inches) | 35 | 0.056 | bulk = bundle of 1,000 board feet; small = existing 160 oz reference package (4.5 board feet) |
 | MAT-003 | Plywood stock | sheet (4 ft x 8 ft x 3/4 in) | 1120 | 2.500 | bulk = bundle of 20 sheets |
@@ -581,11 +581,11 @@ Existing records get trade-unit conversions by dimension and density:
 
 The 160 oz reference package of softwood is 4.5 board feet, so a house frame of about 15,000 board feet is 15 bulk bundles, not 3,450 small packages.
 
-## 3. Dead Zone BVU (approved framework only)
-Where the catalogue already values an item, that valuation is used (4 points = 1 BVU). Otherwise the value is a **labor-content value**: hours of production or recovery at the approved wage of the work's level (2, 3, 5, 8, 12 BVU per 8-hour day). No dollar price is converted. The scale matches the approved catalogue: plank 2.5 BVU = 6.7 h; timber piece 3 BVU = 8.0 h; glass pane 3.75 BVU = 10.0 h; tarpaulin 7 BVU = 18.7 h. Glass panes now have an approved six-square-foot reference; the building-wire catalogue mapping remains as established in section 9.
+## 3. Dead Zone VU (approved framework only)
+Where the catalogue already values an item, that valuation is used (4 points = 1 VU). Otherwise the value is a **labor-content value**: hours of production or recovery at the approved wage of the work's level (2, 3, 5, 8, 12 VU per 8-hour day). No dollar price is converted. The scale matches the approved catalogue: plank 2.5 VU = 6.7 h; timber piece 3 VU = 8.0 h; glass pane 3.75 VU = 10.0 h; tarpaulin 7 VU = 18.7 h. Glass panes now have an approved six-square-foot reference; the building-wire catalogue mapping remains as established in section 9.
 
 ## 4. Equipment
-| Id | Item | Description | Weight oz | Lead competency | DZ BVU | Availability | Note |
+| Id | Item | Description | Weight oz | Lead competency | DZ VU | Availability | Note |
 |---|---|---|---:|---|---:|---|---|
 | EQ-C01 | Scaffold section | one 6 ft bay with planks and braces | 1920 | G-041 | 10.00 | C/Ra | needed for work above 8 ft |
 | EQ-C02 | Block and tackle hoist | pulley set with 50 ft rope | 400 | G-041 | 3.75 | C/Ra | DZ-LOCAL-111 pulley wheels supply the sheaves; rope DZ-LOCAL-120 |
@@ -598,16 +598,16 @@ Where the catalogue already values an item, that valuation is used (4 points = 1
 Availability follows the approved R11 category defaults, applied as Proposed: durable general goods C/C (Signal Lost / Dead Zone), specialist and powered goods C/Ra. In Dead Zone the manufactured materials (cement, plastic pipe, fixtures, glass) are salvage or special-order; Dead Zone date eligibility for each remains with F17B. Core and Signal Lost actual transaction prices remain governed by F18 quotes; the approved derived reference valuations and explicit quote requirements are in section 9.
 
 ## 6. Check against the property model
-A one-thousand-square-foot Dead Zone house takes off at about 3050 BVU of materials, or 1550 BVU if the 1,500 feet of building wire (valued at the catalogue's 1 BVU per foot) is left out, against 1525 BVU of mixed-crew labor. Materials are therefore 1.02 times labor without wiring and 2.00 times with it. This is larger than the 50% sensitivity used in F22G, so F22G's labor-only rents are a floor and Dead Zone replacement values are materially higher; the wire valuation is the largest single line and is flagged for review.
+A one-thousand-square-foot Dead Zone house takes off at about 3050 VU of materials, or 1550 VU if the 1,500 feet of building wire (valued at the catalogue's 1 VU per foot) is left out, against 1525 VU of mixed-crew labor. Materials are therefore 1.02 times labor without wiring and 2.00 times with it. This is larger than the 50% sensitivity used in F22G, so F22G's labor-only rents are a floor and Dead Zone replacement values are materially higher; the wire valuation is the largest single line and is flagged for review.
 
 ## 7. Decision history
 The original questions covered forms, masses, packages, hours, valuation, date eligibility and merger. Apply §§8–9 in date order. Unapproved takeoffs, shipping assumptions, availability and eligibility remain separate from price decisions.
 
 ## 8. Decision of 2026-12-09 (DR-14)
-The author approved the 17 material forms (MAT-086 to MAT-102), their trade-unit and measurement definitions, and their bulk and small-package definitions (section 2). **Held, not approved:** every price and valuation, including the Dead Zone BVU per unit, the wire valuation and Core dollar package prices; net and shipping masses and labor hours remain ASSUMPTION; availability remains Proposed under the R11 defaults; the equipment records and Dead Zone date eligibility stay Proposed. The records stay in the separate proposed file (DR-22). No price was invented, and no existing material, price or construction cost changed. Verification: the 17 identifiers are contiguous and unused in the approved materials file; every form states a trade unit, a unit definition and both package sizes; no universal mass conversion is used.
+The author approved the 17 material forms (MAT-086 to MAT-102), their trade-unit and measurement definitions, and their bulk and small-package definitions (section 2). **Held, not approved:** every price and valuation, including the Dead Zone VU per unit, the wire valuation and Core dollar package prices; net and shipping masses and labor hours remain ASSUMPTION; availability remains Proposed under the R11 defaults; the equipment records and Dead Zone date eligibility stay Proposed. The records stay in the separate proposed file (DR-22). No price was invented, and no existing material, price or construction cost changed. Verification: the 17 identifiers are contiguous and unused in the approved materials file; every form states a trade unit, a unit definition and both package sizes; no universal mass conversion is used.
 
 ## 9. Pricing completion (author directive 2026-12-10, RF-05 and RF-07)
-Construction materials are pricing class **materials** (RF-106): a Dead Zone purchase is the exact reference BVU of the trade unit times the settlement's materials factor, applied once, rounded once to a quarter BVU. Whole packages (bulk or small) are paid in full and the remainder is stock; a merchant- or GM-quoted item carries the quote with no factor. **Applied by existing authority:** building wire (MAT-095) is the catalogue copper wire, 4 base points a foot divided by K=4, 1 BVU a foot, and structural steel angle (MAT-102) is scrap steel 5 points a pound divided by 4 times 3.19 lb a foot, 3.9875 BVU a foot; RF-05 is closed because the wire value is that authority and its weight in the take-off comes from the assumed 1,500 ft quantity. **Applied by creator decision (RF-07 pricing slice):** the fourteen labor-content valuations use exact assumed hours divided by eight times the approved wage; these hours are economic assumptions, not crafting or installation durations. Displayed values in section 2 remain rounded reference displays. **Applied by creator decision (RF-07 second pricing slice):** glass has a six-square-foot reference pane, 3.75 BVU per pane and 0.625 BVU per square foot; whole-pane purchases round up before settlement adjustment. Small package: one pane (6 sq ft); bulk package: 17 panes (102 sq ft). These are purchase quantities, not changes to the proposed house's consumed area. Five Core/Signal Lost dollar references are approved derived material valuations, not retail prices; twelve remaining forms require explicit GM quotes. Missing quotes are not zero. The proposed family-house take-off is not approved by this pricing decision. Pricing details are in Rf05 Rf07 Construction Pricing 2026 12 10 (historical source file, not included in this edition) as one decision table, and the forms stay Proposed (RF-07 stays open).
+Construction materials are pricing class **materials** (RF-106): a Dead Zone purchase is the exact reference VU of the trade unit times the settlement's materials factor, applied once, rounded once to a quarter VU. Whole packages (bulk or small) are paid in full and the remainder is stock; a merchant- or GM-quoted item carries the quote with no factor. **Applied by existing authority:** building wire (MAT-095) is the catalogue copper wire, 4 base points a foot divided by K=4, 1 VU a foot, and structural steel angle (MAT-102) is scrap steel 5 points a pound divided by 4 times 3.19 lb a foot, 3.9875 VU a foot; RF-05 is closed because the wire value is that authority and its weight in the take-off comes from the assumed 1,500 ft quantity. **Applied by creator decision (RF-07 pricing slice):** the fourteen labor-content valuations use exact assumed hours divided by eight times the approved wage; these hours are economic assumptions, not crafting or installation durations. Displayed values in section 2 remain rounded reference displays. **Applied by creator decision (RF-07 second pricing slice):** glass has a six-square-foot reference pane, 3.75 VU per pane and 0.625 VU per square foot; whole-pane purchases round up before settlement adjustment. Small package: one pane (6 sq ft); bulk package: 17 panes (102 sq ft). These are purchase quantities, not changes to the proposed house's consumed area. Five Core/Signal Lost dollar references are approved derived material valuations, not retail prices; twelve remaining forms require explicit GM quotes. Missing quotes are not zero. The proposed family-house take-off is not approved by this pricing decision. Pricing details are in Rf05 Rf07 Construction Pricing 2026 12 10 (historical source file, not included in this edition) as one decision table, and the forms stay Proposed (RF-07 stays open).
 
 ### Exact price lookup for §9
 
@@ -633,11 +633,11 @@ Pinned RF05-RF07-CONSTRUCTION-PRICING-2026-12-10, blob 62d3f8e. Read the price d
 | MAT-101 | Hydrated lime | bag | 40 / 1 | PS-064 |
 | MAT-102 | Structural steel angle, 2 x 2 x 1/4 inch | foot | 100 / 6 | PS-065 |
 
-For example, a recorded seven square feet of glazing needs two small panes if purchased from zero stock. Twelve square feet purchased at the reference gives 7.50 BVU before any applicable settlement adjustment. Five square feet remain if usable. The seven consumed square feet have a reference value of 4.375 BVU before adjustment. Do not charge both figures.
+For example, a recorded seven square feet of glazing needs two small panes if purchased from zero stock. Twelve square feet purchased at the reference gives 7.50 VU before any applicable settlement adjustment. Five square feet remain if usable. The seven consumed square feet have a reference value of 4.375 VU before adjustment. Do not charge both figures.
 
 ### Calibration limits
 
-The proposed family-house comparison in §6 is a sensitivity check only. Pinned construction families blob afcd9d7 reports 1,550 BVU without wire and 3,050 with it against 1,525 labor. Its displayed material lines actually sum to 1,551 and 3,051 respectively. Keep the one-BVU discrepancy visible pending unrounded quantities and costs. Do not interpret those line values as physical counts. The assumed 1,500-foot wire line accounts for 1,500 BVU at reference despite an unchanged 128-CMU plan. A workshop has the same planning total but a different mix. Similarly the shed and cabin have an eightfold difference in CMUs against a tenfold labor difference. Neither labor nor area establishes material yield. Compare actual recorded lists at like market conditions before adopting a curve. No universal rate or approved takeoff follows.
+The proposed family-house comparison in §6 is a sensitivity check only. Pinned construction families blob afcd9d7 reports 1,550 VU without wire and 3,050 with it against 1,525 labor. Its displayed material lines actually sum to 1,551 and 3,051 respectively. Keep the one-VU discrepancy visible pending unrounded quantities and costs. Do not interpret those line values as physical counts. The assumed 1,500-foot wire line accounts for 1,500 VU at reference despite an unchanged 128-CMU plan. A workshop has the same planning total but a different mix. Similarly the shed and cabin have an eightfold difference in CMUs against a tenfold labor difference. Neither labor nor area establishes material yield. Compare actual recorded lists at like market conditions before adopting a curve. No universal rate or approved takeoff follows.
 
 
 ---
@@ -648,25 +648,25 @@ The proposed family-house comparison in §6 is a sensitivity check only. Pinned 
 
 ### Reference Details
 
-| ID | Mass Basis | Shipping Factor | Bulk Net Oz | Availability Category | Availability Basis | Note | DZ BVUMethod | Material ID |
+| ID | Mass Basis | Shipping Factor | Bulk Net Oz | Availability Category | Availability Basis | Note | DZ VUMethod | Material ID |
 |---|---|---|---|---|---|---|---|---|
-| MAT-086 | ASSUMPTION typical bundle mass | 1.05 | 41600 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | bulk = one pallet of 40 bundles | labor content: 6 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
-| MAT-087 | ASSUMPTION fired clay tile | — | 16000 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | fragile; shipping includes crating | labor content: 1.2 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
-| MAT-088 | — | 1.05 | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | compressed for shipping | labor content: 5 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
-| MAT-089 | ASSUMPTION typical bag | — | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | natural fills (straw, DZ-LOCAL-149) use the straw record | labor content: 4 hours of production or recovery at level 1 (2 BVU per 8-hour day) | — |
-| MAT-090 | — | 1.05 | 768 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | in Dead Zone a tarpaulin (DZ-LOCAL-151) is the local analogue | labor content: 6 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
-| MAT-091 | — | 1.10 | 173 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | shelf life limited | labor content: 2 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
+| MAT-086 | ASSUMPTION typical bundle mass | 1.05 | 41600 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | bulk = one pallet of 40 bundles | labor content: 6 hours of production or recovery at level 2 (3 VU per 8-hour day) | — |
+| MAT-087 | ASSUMPTION fired clay tile | — | 16000 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | fragile; shipping includes crating | labor content: 1.2 hours of production or recovery at level 3 (5 VU per 8-hour day) | — |
+| MAT-088 | — | 1.05 | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | compressed for shipping | labor content: 5 hours of production or recovery at level 2 (3 VU per 8-hour day) | — |
+| MAT-089 | ASSUMPTION typical bag | — | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | natural fills (straw, DZ-LOCAL-149) use the straw record | labor content: 4 hours of production or recovery at level 1 (2 VU per 8-hour day) | — |
+| MAT-090 | — | 1.05 | 768 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | in Dead Zone a tarpaulin (DZ-LOCAL-151) is the local analogue | labor content: 6 hours of production or recovery at level 2 (3 VU per 8-hour day) | — |
+| MAT-091 | — | 1.10 | 173 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | shelf life limited | labor content: 2 hours of production or recovery at level 2 (3 VU per 8-hour day) | — |
 | MAT-092 | SOURCE computed: glass density about 2.5 g/cm3 x 3.2 mm | 1.30 | 2672 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | approved 6 sq ft pane; bulk 17 panes, small 1 pane | existing catalogue valuation DZ-LOCAL-064 (15 points per pane); approved 6 sq ft per pane | — |
-| MAT-093 | ASSUMPTION typical type L wall | 1.10 | 460 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | salvage normal in Dead Zone; DZ-LOCAL-106 fittings are a separate lot | labor content: 0.4 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
-| MAT-094 | — | 1.10 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | not produced locally in Dead Zone; salvage only | labor content: 0.3 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-093 | ASSUMPTION typical type L wall | 1.10 | 460 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | salvage normal in Dead Zone; DZ-LOCAL-106 fittings are a separate lot | labor content: 0.4 hours of production or recovery at level 3 (5 VU per 8-hour day) | — |
+| MAT-094 | — | 1.10 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | not produced locally in Dead Zone; salvage only | labor content: 0.3 hours of production or recovery at level 3 (5 VU per 8-hour day) | — |
 | MAT-095 | — | 1.05 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | DZ catalogue values copper wire per foot with no stated gauge: gauge and insulation must be declared | existing catalogue valuation DZ-LOCAL-031 (4 points per ft); trade unit mapping needs a declared size | — |
-| MAT-096 | — | 1.15 | 4480 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | needs pipe; counts as one fitting | labor content: 12 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
-| MAT-097 | — | 1.15 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | needs pipe | labor content: 8 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
-| MAT-098 | — | 1.10 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | made from steel sheet MAT-007 | labor content: 3 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
-| MAT-099 | — | 1.10 | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | — | labor content: 2 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
-| MAT-100 | SOURCE standard US bag | 1.03 | 60160 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | kiln product; in Dead Zone only from salvage or a working kiln | labor content: 16 hours of production or recovery at level 4 (8 BVU per 8-hour day) | — |
-| MAT-101 | SOURCE standard US bag | 1.03 | 32000 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | usable as mortar or render binder | labor content: 10 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
-| MAT-102 | SOURCE AISC shape table | — | 5100 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | value follows scrap steel per lb (DZ-LOCAL-134) times 3.19 lb per foot | existing catalogue valuation DZ-LOCAL-134 (5 points per lb, 4 points = 1 BVU) x 3.19 lb | — |
+| MAT-096 | — | 1.15 | 4480 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | needs pipe; counts as one fitting | labor content: 12 hours of production or recovery at level 3 (5 VU per 8-hour day) | — |
+| MAT-097 | — | 1.15 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | needs pipe | labor content: 8 hours of production or recovery at level 3 (5 VU per 8-hour day) | — |
+| MAT-098 | — | 1.10 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | made from steel sheet MAT-007 | labor content: 3 hours of production or recovery at level 3 (5 VU per 8-hour day) | — |
+| MAT-099 | — | 1.10 | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | — | labor content: 2 hours of production or recovery at level 2 (3 VU per 8-hour day) | — |
+| MAT-100 | SOURCE standard US bag | 1.03 | 60160 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | kiln product; in Dead Zone only from salvage or a working kiln | labor content: 16 hours of production or recovery at level 4 (8 VU per 8-hour day) | — |
+| MAT-101 | SOURCE standard US bag | 1.03 | 32000 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | usable as mortar or render binder | labor content: 10 hours of production or recovery at level 3 (5 VU per 8-hour day) | — |
+| MAT-102 | SOURCE AISC shape table | — | 5100 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | value follows scrap steel per lb (DZ-LOCAL-134) times 3.19 lb per foot | existing catalogue valuation DZ-LOCAL-134 (5 points per lb, 4 points = 1 VU) x 3.19 lb | — |
 | — | ASSUMPTION species-dependent: about 26 lb per cubic foot | — | — | — | — | — | labor content: 0.15 hours at level 2 | MAT-001 |
 | — | ASSUMPTION about 2.2 lb per square foot | — | — | — | — | — | labor content: 4 hours at level 3 | MAT-003 |
 | — | ASSUMPTION loose dry sand | — | — | — | — | — | labor content: 4 hours at level 1 | MAT-047 |
@@ -684,25 +684,25 @@ The proposed family-house comparison in §6 is a sensitivity check only. Pinned 
 #### Plank
 
 - **ID** — DZ-LOCAL-108
-- **BVU** — 2.5
+- **VU** — 2.5
 - **Implied Hours At Level2** — 6.7
 
 #### Timber piece
 
 - **ID** — DZ-LOCAL-153
-- **BVU** — 3
+- **VU** — 3
 - **Implied Hours At Level2** — 8.0
 
 #### Glass pane
 
 - **ID** — DZ-LOCAL-064
-- **BVU** — 3.75
+- **VU** — 3.75
 - **Implied Hours At Level2** — 10.0
 
 #### Tarpaulin
 
 - **ID** — DZ-LOCAL-151
-- **BVU** — 7
+- **VU** — 7
 - **Implied Hours At Level2** — 18.7
 
 ## Author rulings D9 (2026-12-13)

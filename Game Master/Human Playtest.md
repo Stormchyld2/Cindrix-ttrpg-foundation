@@ -153,7 +153,7 @@ Stop at the time limit even mid-scene. Write down the state so the next session 
 
 ## 03 · Track B: Signal Lost, Standard
 
-**NONCANONICAL — PLAYTEST ONLY.** Participants: 3 players plus GM. One session of about 3 hours. Preset: Standard. Era: Signal Lost. Signal Lost keeps **its own economy**: prices and market states are in dollars (F18C), payment may be any accepted currency, goods, services or an agreed combination, and there is no universal barter valuation. **Do not use Dead Zone barter, BVU or Dead Zone merchant capacities anywhere in this session.**
+**NONCANONICAL — PLAYTEST ONLY.** Participants: 3 players plus GM. One session of about 3 hours. Preset: Standard. Era: Signal Lost. Signal Lost keeps **its own economy**: prices and market states are in dollars (F18C), payment may be any accepted currency, goods, services or an agreed combination, and there is no universal barter valuation. **Do not use Dead Zone barter, VU or Dead Zone merchant capacities anywhere in this session.**
 
 **Materials:** pregens B-1, B-2, B-3 (file 08, statistics from approved pregens with era occupations), the Signal Lost era start card (file 06), blank sheet pages for the three characters, F18C GM worksheet (F18C Signal Lost Market Procedure §"5. GM worksheet"), trackers (survival and supply), GM-08, GM-09, GM-10, the Core catalogue (Signal Lost uses the Core catalogue prices and the third availability code order Core / Signal Lost / Dead Zone), forms in file 01.
 
@@ -176,7 +176,7 @@ Stop at the time limit even mid-scene. Write down the state so the next session 
 
 ## 04 · Track C: Dead Zone, Standard then Advanced encumbrance drill
 
-**NONCANONICAL — PLAYTEST ONLY.** Participants: 3 or 4 players plus GM; two sessions of about 3 hours. Era: Dead Zone. The Dead Zone economy is the **BVU** (barter value unit) economy: one BVU is one standard adult daily food ration; **no dollar price is ever converted to BVU**; there is no cash/bank split; starting wealth is 100 BVU in quarter-BVU steps (F18; F07.1 §7.1.13). Do not apply Signal Lost market states or dollars anywhere in this track.
+**NONCANONICAL — PLAYTEST ONLY.** Participants: 3 or 4 players plus GM; two sessions of about 3 hours. Era: Dead Zone. The Dead Zone economy is the **VU** (barter value unit) economy: one VU is one standard adult daily food ration; **no dollar price is ever converted to VU**; there is no cash/bank split; starting wealth is 100 VU in quarter-VU steps (F18; F07.1 §7.1.13). Do not apply Signal Lost market states or dollars anywhere in this track.
 
 **Materials:** pregens C-1 Wilderness Guide, C-2 Settlement Nurse, C-3 General Mechanic, C-4 Subsistence Farmer (file 08); Dead Zone era start card and days-of-supply card (file 06); trackers (survival and supply); GM-08, GM-09, GM-10; the Dead Zone catalogue (DEAD ZONE CATALOGUE) and the Core catalogue records it shares; forms in file 01.
 
@@ -188,15 +188,15 @@ Standard counts **items, not pounds** (F17A). Days of supply are one number per 
 
 | # | Scene (minutes) | Setup and decision points | Canonical rules | Expected mechanical procedure | Observation checkpoints |
 |---|---|---|---|---|---|
-| C1.1 | Frame and characters (25) | Players take C-1 to C-4 (three players: drop C-4 and give the party a hired NPC farmer if wanted). Confirm the primary five are already included. Complete two documented secondary backgrounds (+10/+5/+5 each) for 60 + 20 + 20 = 100 occupational points. Update skills and spend up to 20 personal competency points. Record 100 BVU funds, kit, and the starting days-of-supply fields | PREGENERATED CHARACTERS; file 08; F07.2 and F08 allocations; F07.1 Character Creation Sequence §"7.1.13 Starting Resources"; GM 14 FIRST SESSION CHECKLIST §"1. Campaign frame" | Occupation kit is free; funds are 100 BVU; competency points per F07.2 | Time to finish; was the BVU unit understood; is the era card enough |
-| C1.2 | Expedition preparation (40) | The party plans a 4-day round trip to the settlement of Cairnwell Ford (ASSUMED fixture) and buys supplies with BVU. Water bottle (SKU-EQ-072) 0.5 BVU per quart is the Dead Zone water price held by the author; buy food in sale units. Credit only approved matching ration conversions, keeping price and mass separate | F18 Economics and Trade §"Block 4: buying, selling, scavenging and resupply at the table (author direction 2026-12-09)"; same file §"Resale, barter and compensation (owner-approved D3/D9/D10, 2026-12-03)"; F17B Dead Zone Campaign Date Applicability; F20A Agriculture §5c-i (C5) and F20 Survival Block 5 item 8 | Availability outcome per item (obtainable, conditional, not obtainable now); BVU spent in quarter steps; campaign-date filter decides which catalogue entries exist (campaign year set at the start, 2046–2051) | Did the GM know which catalogue entries are valid for the year; was a food quantity needed in mass (RF-103: do not supply one) |
+| C1.1 | Frame and characters (25) | Players take C-1 to C-4 (three players: drop C-4 and give the party a hired NPC farmer if wanted). Confirm the primary five are already included. Complete two documented secondary backgrounds (+10/+5/+5 each) for 60 + 20 + 20 = 100 occupational points. Update skills and spend up to 20 personal competency points. Record 100 VU funds, kit, and the starting days-of-supply fields | PREGENERATED CHARACTERS; file 08; F07.2 and F08 allocations; F07.1 Character Creation Sequence §"7.1.13 Starting Resources"; GM 14 FIRST SESSION CHECKLIST §"1. Campaign frame" | Occupation kit is free; funds are 100 VU; competency points per F07.2 | Time to finish; was the VU unit understood; is the era card enough |
+| C1.2 | Expedition preparation (40) | The party plans a 4-day round trip to the settlement of Cairnwell Ford (ASSUMED fixture) and buys supplies with VU. Water bottle (SKU-EQ-072) 0.5 VU per quart is the Dead Zone water price held by the author; buy food in sale units. Credit only approved matching ration conversions, keeping price and mass separate | F18 Economics and Trade §"Block 4: buying, selling, scavenging and resupply at the table (author direction 2026-12-09)"; same file §"Resale, barter and compensation (owner-approved D3/D9/D10, 2026-12-03)"; F17B Dead Zone Campaign Date Applicability; F20A Agriculture §5c-i (C5) and F20 Survival Block 5 item 8 | Availability outcome per item (obtainable, conditional, not obtainable now); VU spent in quarter steps; campaign-date filter decides which catalogue entries exist (campaign year set at the start, 2046–2051) | Did the GM know which catalogue entries are valid for the year; was a food quantity needed in mass (RF-103: do not supply one) |
 | C1.3 | Travel and days of supply (40) | Resolve the d outbound days for the recorded travelers. Daily step: subtract one day of food and one of water. On travel day 3 (carry to C2.1 if still pending) the water filter (SKU-0281) fails a check; the party must find water | F19 Travel and Environment §"Gameplay procedure — F19B calibration approved 2026-11-30; playtest required"; GM 08 TRAVEL AND EXERTION REFERENCE §"Standard foot travel desk table (F19B)"; F20 Survival and Resources §"Block 5: survival at the table (author direction 2026-12-09)"; GM 09 SURVIVAL AND RESOURCES REFERENCE §"Daily GM resource ledger"; same file §"Deprivation quick reference — approved, playtest required" | One daily step; a category short for the day runs the whole-day lookup once (half a ration or more counts as supplied; 4 consecutive fully supplied days remove 1 counted day; water 2/3/5 days, food 4/7/21; flat 5 stamina per unmet category per day) | Minutes per travel day; did anyone keep a meal list; clarity of the days-of-supply line |
 | C1.4 | Scavenging a local site (30) | The party searches an abandoned farm; the GM draws the finds from the Dead Zone local candidates. A local item is a candidate until activated | F17C Dead Zone Local Candidates §"1. A distinct class, no R11 defaults"; same file §"3. The assessment (seven factors)"; same file §"4. Activation states"; same file §"5. The GM's authority"; F18 Economics and Trade §"Block 4: buying, selling, scavenging and resupply at the table (author direction 2026-12-09)" | GM assesses a candidate by the seven factors; activation state recorded; no R11 default availability for local production; the GM's authority stays within canon | Was the assessment usable in under two minutes; any item whose state the GM could not set |
-| C1.5 | Barter and resource transfers (30) | At Cairnwell Ford a trader offers a repair for 2 BVU in goods; a party member gives a share of the water to a companion who is out | F18 Economics and Trade §"Resale, barter and compensation (owner-approved D3/D9/D10, 2026-12-03)"; GM 10 ECONOMY SCARCITY AND MONTHLY FINANCES §"Local market card" | Both sides agree; BVU in quarter steps; goods keep their catalogue condition; the transfer moves days of supply between holders once | Disputes over value; did the table want a conversion that does not exist |
+| C1.5 | Barter and resource transfers (30) | At Cairnwell Ford a trader offers a repair for 2 VU in goods; a party member gives a share of the water to a companion who is out | F18 Economics and Trade §"Resale, barter and compensation (owner-approved D3/D9/D10, 2026-12-03)"; GM 10 ECONOMY SCARCITY AND MONTHLY FINANCES §"Local market card" | Both sides agree; VU in quarter steps; goods keep their catalogue condition; the transfer moves days of supply between holders once | Disputes over value; did the table want a conversion that does not exist |
 | C1.6 | Shelter and a settlement decision (25) | Storm: build a shelter hut (150 sq ft, scale 6, one check, crew up to 4, 225 labor hours, 7.03125 eight-hour days at full crew or 9.375 with three workers), or take the settlement's offer of space for a share of the supplies | F22D Construction Scale Extension and Facility Mapping §"7. Block 3: ordinary construction at the table (author direction 2026-12-09)"; same file §"2. Hours per facility"; F22F Facility Service Capacity §"9. Block 3: utilities as three states and simple facility operation (author direction 2026-12-09)" | Scales 4–7 are a single check, stages are required only at scale 8 and above; a failed check follows the failed-stage default | Did the table understand why a hut is one check and a house is staged |
-| C1.7 | Close (20) | Forms; update the days-of-supply card and BVU | file 01 | | |
+| C1.7 | Close (20) | Forms; update the days-of-supply card and VU | file 01 | | |
 
-**Success:** outbound days posted and remaining travel days recorded, one purchase round, one scavenge, one barter and one shelter decision resolved with no invented mass, price or capacity. **Failure:** the GM needs a value the text does not give (log it), or dollars are used for a BVU price.
+**Success:** outbound days posted and remaining travel days recorded, one purchase round, one scavenge, one barter and one shelter decision resolved with no invented mass, price or capacity. **Failure:** the GM needs a value the text does not give (log it), or dollars are used for a VU price.
 
 ### Session C2: Standard, then Advanced encumbrance on the same inventory
 
@@ -228,7 +228,7 @@ Each scene has the same shape in every era: same difficulty logic, different eco
 | S-C Travel and resource management | A1.6 (purchase only, no travel) | B1.6 | C1.3 and C2.1 |
 | S-D Consequential action and recovery | A2.3 to A2.5 if prerequisites are available | B1.7 | C1.6 |
 
-Expected consistency: a D100 roll-under check resolves the same way in every era (GM 01 DIFFICULTY AND CHECKS REFERENCE); only the unit of value (dollars, dollars with market state, BVU), the catalogue, availability code order and the era occupation kit differ. A difference in a check procedure between eras is a finding.
+Expected consistency: a D100 roll-under check resolves the same way in every era (GM 01 DIFFICULTY AND CHECKS REFERENCE); only the unit of value (dollars, dollars with market state, VU), the catalogue, availability code order and the era occupation kit differ. A difference in a check procedure between eras is a finding.
 
 ### 2. Comparison matrix (fill in at the table)
 | Scene | Era | Resolution minutes | Rule located without help (y/n) | Bookkeeping items touched | Ambiguities | Outcome consistent with other eras (y/n) |
@@ -299,11 +299,11 @@ The recovery rule is in the manifest (`moduleLifecycle.recoveryPolicy`): explici
 ### 3. Dead Zone era start card (Track C)
 | Field | Entry |
 |---|---|
-| Era | Dead Zone; BVU economy; 1 BVU = one standard adult daily food ration; never derived from dollars |
-| Starting funds | 100 BVU, quarter-BVU steps; no cash/bank split |
+| Era | Dead Zone; VU economy; 1 VU = one standard adult daily food ration; never derived from dollars |
+| Starting funds | 100 VU, quarter-VU steps; no cash/bank split |
 | Campaign year | ____ (2046–2051; the catalogue date filter applies, F17B) |
 | Kit | Occupation kit (free); contents in file 08 |
-| Water price held | 0.5 BVU per US quart |
+| Water price held | 0.5 VU per US quart |
 | Water planning unit | One US quart = one water ration unit; 2.1 lb when carried in mass modes; not a physiological standard |
 | Days of supply | Food ___ days, Water ___ days (derived from stock) |
 | Standard load | Count items, not pounds |
@@ -321,7 +321,7 @@ A day with at least half a ration counts as supplied. Four consecutive fully sup
 | Water on hand (quarts as units) | | | | | |
 | Days of food | | | | | |
 | Days of water | | | | | |
-| Funds (BVU or $) | | | | | |
+| Funds (VU or $) | | | | | |
 | Capacity C′ (Advanced only) | | | | | |
 | Load (Advanced only) | | | | | |
 | Band (Advanced only) | | | | | |

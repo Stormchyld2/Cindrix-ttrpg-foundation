@@ -12,6 +12,14 @@ A **campaign profile** is a named, configurable set of parameter values that a c
 4. The Foundation supplies **no default values** for slots. The values for the source game are held in the archived [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Era%20Profile%20Configuration.md), for historical reference and optional deliberate adoption.
 5. Changing a slot's value is a campaign configuration, not a change to the Foundation. Formulas and procedures in the rules stay as written.
 
+## Currency and economic configuration (CF-032)
+
+Currency names, currency units, economic configuration values and starting-wealth values are configurable game-specific content. In the active rules the base value unit of a profile is written **VU**; the source game's profile names it BVU (Blackbox Value Unit), which is a Blackbox-specific unit and not a Foundation requirement. A campaign defines its own currency or value unit, or several. Quantities stated in VU, in dollars or in other source-game units elsewhere in the rules are the source game's configuration values, preserved as reference data. The originals of every line that changed are in the archived [currency record](../Archive/Blackbox%20Reference/Configuration/Currency%20Unit%20BVU.md). Pricing mechanics and relationships (price from the campaign's catalogue, rounding, exchange, labor valuation as a ratio to the profile's anchor) are unchanged.
+
+## Optional profile transitions (CF-032)
+
+Moving a campaign from one profile to another is **optional**. A game may operate with a single profile and then ignores every transition provision. Where a campaign defines more than one profile, the transition provisions in [Game Foundations](Game%20Foundations.md) and [World Simulation](World%20Simulation.md) (forward-only order in the source game, regional eligibility thresholds, Game Master control of every transition) apply as written; they are the source game's configuration of the transition procedure and may be replaced by a derived game's own provisions. A transition is never required by any rule.
+
 ## Profile-slot tables
 
 Each table below keeps its original structure with the era-specific columns replaced by a single profile-slot column. The line under each heading names the kinds of value each slot supplies, taken from the original column headings with the era names removed.
@@ -123,6 +131,10 @@ Inventory Rules, equipment table beginning at original line 1394. Each slot supp
 ### PT-27
 
 Inventory Rules, equipment table beginning at original line 1430. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### Price configuration
+
+In the Inventory Rules equipment tables the price cell of each row is a profile slot. Each slot supplies a price or price range in the campaign's own currency (CF-033). The Blackbox originals are in the [equipment price configuration](../Archive/Blackbox%20Reference/Configuration/Equipment%20Price%20Configuration.md).
 
 ## Not converted by this document
 

@@ -76,7 +76,7 @@ F18A now supplies approved monthly income and lifestyle guidance, not a universa
 
 Add **Hazard**: dangerous work (an armed guard, a ride through bad territory) costs **+50%** *(P)*. In Signal Lost and Dead Zone settings, pay is usually goods or supply lots (F20) rather than cash, at the scarcity prices in GM-10. Hirelings also need **provisions** (one food and one water ration unit per day, F20), which the hirer supplies.
 
-**No earning to compare (Proposed 2026-12-13, retained under D-P2-07; playtest required).** If the hirer has no recorded earning for equivalent work, use the daily wage of a comparable worker in that place (a recorded wage for that position first; otherwise, in Core and Signal Lost, the daily reference wage for the competency level in [Property and Facilities](Property%20and%20Facilities.md), and in Dead Zone its BVU wage scale by level).
+**No earning to compare (Proposed 2026-12-13, retained under D-P2-07; playtest required).** If the hirer has no recorded earning for equivalent work, use the daily wage of a comparable worker in that place (a recorded wage for that position first; otherwise, in Core and Signal Lost, the daily reference wage for the competency level in [Property and Facilities](Property%20and%20Facilities.md), and in Dead Zone its VU wage scale by level).
 
 A helper is **never** purchased outright. People are not property, and a follower's cost is the care and risk the character takes on, not a price.
 

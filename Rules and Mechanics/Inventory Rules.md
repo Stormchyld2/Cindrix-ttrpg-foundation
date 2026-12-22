@@ -927,11 +927,11 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 - **Labor Hours Status** — provisional assumption (sum of the documented component assumptions); not a measurement
 - **Dollar Price** — $40–$120 (catalogue reference 8000 cents)
 - **Dollar Price Status** — game-reference estimate, set under author decision D-P2-01 (2026-12-13)
-- **Dollar Price Rationale** — the earlier proposal's recorded range ($60–$180 for 96 oz) scaled to the bundle's 60 oz gives $37.50–$112.50, rounded to $40–$120. It sits between the first aid kit ($25–$75) and the trauma kit ($60–$180), with the same one-to-three spread. The reference price is the midpoint. Applies to Core and Signal Lost; Signal Lost market states apply as for other goods. Dead Zone stays 5.62 BVU
+- **Dollar Price Rationale** — the earlier proposal's recorded range ($60–$180 for 96 oz) scaled to the bundle's 60 oz gives $37.50–$112.50, rounded to $40–$120. It sits between the first aid kit ($25–$75) and the trauma kit ($60–$180), with the same one-to-three spread. The reference price is the midpoint. Applies to Core and Signal Lost; Signal Lost market states apply as for other goods. Dead Zone stays 5.62 VU
 - **Availability** — C/C/C
 - **Availability Basis** — approved R11 category rule for ordinary durable goods (C/C for Core and Signal Lost) and the same third code C that the durable animal-husbandry goods EQ-120 to EQ-125 carry; Dead Zone date eligibility is not established (F17B)
-- **DZ BVU** — 5.62
-- **DZ BVU Method** — labor content: 9 hours at level 3 (5 BVU per 8-hour day) = 5.625, shown to the cent; no dollar conversion
+- **DZ VU** — 5.62
+- **DZ VU Method** — labor content: 9 hours at level 3 (5 VU per 8-hour day) = 5.625, shown to the cent; no dollar conversion
 - **Competencies** — G-019 Livestock care · DZ-G-015 Herd health observation
 - **Access** — no licence for the equipment; contains no prescription medication; prescribing and independent veterinary practice follow the occupation's qualification and local law, never the kit
 
@@ -953,8 +953,8 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 #### O-080 kit
 
 - **Occupation** — O-080
-- **Base BVU** — 52
-- **Kit BVU** — 57.62
+- **Base VU** — 52
+- **Kit VU** — 57.62
 - **Ordinary Weight Oz** — 258
 - **Well Supported Weight Oz** — 292
 
@@ -978,8 +978,8 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 - **Lead Skills** — Animal Husbandry · Medicine
 - **Access** — no licence for the equipment; contains no prescription medication; prescribing and independent veterinary practice follow the occupation's qualification and local law, never the kit
 - **Maintenance** — clean and disinfect after each animal; the two consumable items are used up in 10 uses and restocked from EQ-064 style supplies; the tools do not wear in normal use
-- **DZ BVU** — 8.12
-- **DZ BVU Method** — labor content: 13 hours at level 3 (5 BVU per 8-hour day); no dollar conversion
+- **DZ VU** — 8.12
+- **DZ VU Method** — labor content: 13 hours at level 3 (5 VU per 8-hour day); no dollar conversion
 - **Eras Note** — Dead Zone date eligibility: hand tools and handling gear exist in every campaign year; the consumables are the rare part (F17B)
 
 ##### Contents
@@ -1011,11 +1011,11 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 - **Approved Kit Unchanged** — Yes
 - **Not An Option** — adding EQ-124 Livestock feed (bag): a feed bag does not resolve the deficiency (author decision 2026-12-07)
 - **Kits Are Free** — Yes
-- **Kit BVU Funds Rule** — kits are free; BVU is evaluated as total starting advantage, not against the 100 BVU funds
+- **Kit VU Funds Rule** — kits are free; VU is evaluated as total starting advantage, not against the 100 VU funds
 
 ##### Options For Approval
 
-| Option | Change | Weight Oz | Min Cents | Max Cents | BVU | Recommended | Why |
+| Option | Change | Weight Oz | Min Cents | Max Cents | VU | Recommended | Why |
 |---|---|---|---|---|---|---|---|
 | A | add EQ-146 (1 kit) and keep all eight existing items | 294 | 22500 | 67000 | 60.12 | Yes | closes the catalogue gap; the existing medical items and rope remain useful |
 | B | no change to the kit; keep EQ-146 as a catalogue item and shared-access candidate only | 198 | 16500 | 49000 | 52 | No | leaves the occupation without its own animal tools, as the author noted |
@@ -1035,200 +1035,200 @@ Representative fictional equipment weights, contemporary USD price bands and des
 ### Communications
 Required skill (typical): Communications. Default availability C/R/Ra.
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-16)) | Weight (lb/oz) | Price range (USD) | Source / date |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-16)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date |
 |---|---|---|---|---|---|---|
-| EQ-001 | GMRS handheld radio pair | short range voice; licence in BP | PS-155 | 12 oz | $40–$120 | Game-reference estimate, 2026-11-25; Two handheld units with batteries |
-| EQ-002 | Amateur handheld radio | licence in BP; programmable | PS-156 | 10 oz | $40–$150 | Game-reference estimate, 2026-11-25; Handheld with battery |
-| EQ-003 | HF base radio and antenna | long range; needs power and antenna work | PS-157 | 15 lb | $700–$1,800 | Game-reference estimate, 2026-11-25; Base radio, antenna and power supply |
-| EQ-004 | CB radio (vehicle) | short range; no licence | PS-158 | 2 lb | $60–$150 | Game-reference estimate, 2026-11-25; Vehicle radio unit |
-| EQ-005 | Smartphone | needs network; useless without service | PS-159 | 7 oz | $150–$900 | Game-reference estimate, 2026-11-25; General-purpose smartphone |
-| EQ-006 | Satellite messenger | text only; subscription | PS-160 | 3.5 oz | $250–$400 | Game-reference estimate, 2026-11-25; Rechargeable satellite text messenger; service separate |
-| EQ-007 | Hand-crank emergency radio | receive only; self-powered | PS-161 | 1 lb 8 oz | $40–$90 | Game-reference estimate, 2026-11-25; Broadcast receiver with crank and rechargeable battery |
-| EQ-008 | Antenna and cable kit | improves range of a radio | PS-162 | 1 lb | $30–$100 | Game-reference estimate, 2026-11-25; General radio antenna and cable |
-| EQ-009 | Signal mirror | line-of-sight signalling | PS-163 | 2 oz | $8–$20 | Game-reference estimate, 2026-11-25; Pocket signalling mirror |
-| EQ-010 | Whistle | simple alert | PS-164 | 1 oz | $5–$15 | Game-reference estimate, 2026-11-25; Emergency whistle |
-| EQ-011 | Signal flare kit | one-use visible signal | PS-165 | 1 lb | $20–$50 | Game-reference estimate, 2026-11-25; Packaged emergency signalling kit |
-| EQ-012 | Field intercom set | wired site communications | PS-166 | 5 lb | $80–$250 | Game-reference estimate, 2026-11-25; Two-station wired intercom set |
+| EQ-001 | GMRS handheld radio pair | short range voice; licence in BP | PS-155 | 12 oz | PS-286 | Game-reference estimate, 2026-11-25; Two handheld units with batteries |
+| EQ-002 | Amateur handheld radio | licence in BP; programmable | PS-156 | 10 oz | PS-287 | Game-reference estimate, 2026-11-25; Handheld with battery |
+| EQ-003 | HF base radio and antenna | long range; needs power and antenna work | PS-157 | 15 lb | PS-288 | Game-reference estimate, 2026-11-25; Base radio, antenna and power supply |
+| EQ-004 | CB radio (vehicle) | short range; no licence | PS-158 | 2 lb | PS-289 | Game-reference estimate, 2026-11-25; Vehicle radio unit |
+| EQ-005 | Smartphone | needs network; useless without service | PS-159 | 7 oz | PS-290 | Game-reference estimate, 2026-11-25; General-purpose smartphone |
+| EQ-006 | Satellite messenger | text only; subscription | PS-160 | 3.5 oz | PS-291 | Game-reference estimate, 2026-11-25; Rechargeable satellite text messenger; service separate |
+| EQ-007 | Hand-crank emergency radio | receive only; self-powered | PS-161 | 1 lb 8 oz | PS-292 | Game-reference estimate, 2026-11-25; Broadcast receiver with crank and rechargeable battery |
+| EQ-008 | Antenna and cable kit | improves range of a radio | PS-162 | 1 lb | PS-293 | Game-reference estimate, 2026-11-25; General radio antenna and cable |
+| EQ-009 | Signal mirror | line-of-sight signalling | PS-163 | 2 oz | PS-294 | Game-reference estimate, 2026-11-25; Pocket signalling mirror |
+| EQ-010 | Whistle | simple alert | PS-164 | 1 oz | PS-295 | Game-reference estimate, 2026-11-25; Emergency whistle |
+| EQ-011 | Signal flare kit | one-use visible signal | PS-165 | 1 lb | PS-296 | Game-reference estimate, 2026-11-25; Packaged emergency signalling kit |
+| EQ-012 | Field intercom set | wired site communications | PS-166 | 5 lb | PS-297 | Game-reference estimate, 2026-11-25; Two-station wired intercom set |
 
 
 ### Power
 Required skill (typical): Electronics. Default availability C/R/Ra.
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-17)) | Weight (lb/oz) | Price range (USD) | Source / date |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-17)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date |
 |---|---|---|---|---|---|---|
-| EQ-013 | Portable power station | battery pack with inverter | PS-167 | 13 lb | $250–$600 | Game-reference estimate, 2026-11-25; Portable battery station, approximately 500 Wh |
-| EQ-014 | Solar panel 100 W | recharges power station in daylight | PS-168 | 9 lb | $100–$250 | Game-reference estimate, 2026-11-25; Foldable 100 W panel |
-| EQ-015 | Inverter generator | fuel-powered electricity; noisy | PS-169 | 47 lb 6 oz | $500–$1,200 | Game-reference estimate, 2026-11-25; Portable inverter generator, dry weight; price band spans budget/new and used units through higher-tier models, not a verified premium-model price range |
-| EQ-016 | Fuel can 20 L | fuel storage; stock tracked in F20 uses | PS-170 | 8 lb | $35–$80 | Game-reference estimate, 2026-11-25; Empty five-gallon fuel container |
-| EQ-017 | Deep-cycle battery | heavy; needs charger | PS-171 | 55 lb | $120–$250 | Game-reference estimate, 2026-11-25; 12 V deep-cycle battery, approximately 100 Ah |
-| EQ-018 | Rechargeable battery set (AA) | small devices | PS-172 | 4 oz | $10–$25 | Game-reference estimate, 2026-11-25; Four rechargeable AA cells |
-| EQ-019 | Hand-crank charger | slow, self-powered | PS-173 | 8 oz | $15–$40 | Game-reference estimate, 2026-11-25; Manual emergency charger |
-| EQ-020 | Extension cord and power strip | distribution | PS-174 | 5 lb | $30–$70 | Game-reference estimate, 2026-11-25; 50 ft extension cord and power strip |
-| EQ-021 | Battery charger (mains) | needs mains or generator | PS-175 | 1 lb | $15–$40 | Game-reference estimate, 2026-11-25; Four-slot household battery charger |
-| EQ-022 | Wind or micro-hydro kit | small renewable source; needs setup (Construction) | PS-176 | 35 lb | $300–$1,000 | Game-reference estimate, 2026-11-25; Small renewable generation kit; installation materials separate |
+| EQ-013 | Portable power station | battery pack with inverter | PS-167 | 13 lb | PS-298 | Game-reference estimate, 2026-11-25; Portable battery station, approximately 500 Wh |
+| EQ-014 | Solar panel 100 W | recharges power station in daylight | PS-168 | 9 lb | PS-299 | Game-reference estimate, 2026-11-25; Foldable 100 W panel |
+| EQ-015 | Inverter generator | fuel-powered electricity; noisy | PS-169 | 47 lb 6 oz | PS-300 | Game-reference estimate, 2026-11-25; Portable inverter generator, dry weight; price band spans budget/new and used units through higher-tier models, not a verified premium-model price range |
+| EQ-016 | Fuel can 20 L | fuel storage; stock tracked in F20 uses | PS-170 | 8 lb | PS-301 | Game-reference estimate, 2026-11-25; Empty five-gallon fuel container |
+| EQ-017 | Deep-cycle battery | heavy; needs charger | PS-171 | 55 lb | PS-302 | Game-reference estimate, 2026-11-25; 12 V deep-cycle battery, approximately 100 Ah |
+| EQ-018 | Rechargeable battery set (AA) | small devices | PS-172 | 4 oz | PS-303 | Game-reference estimate, 2026-11-25; Four rechargeable AA cells |
+| EQ-019 | Hand-crank charger | slow, self-powered | PS-173 | 8 oz | PS-304 | Game-reference estimate, 2026-11-25; Manual emergency charger |
+| EQ-020 | Extension cord and power strip | distribution | PS-174 | 5 lb | PS-305 | Game-reference estimate, 2026-11-25; 50 ft extension cord and power strip |
+| EQ-021 | Battery charger (mains) | needs mains or generator | PS-175 | 1 lb | PS-306 | Game-reference estimate, 2026-11-25; Four-slot household battery charger |
+| EQ-022 | Wind or micro-hydro kit | small renewable source; needs setup (Construction) | PS-176 | 35 lb | PS-307 | Game-reference estimate, 2026-11-25; Small renewable generation kit; installation materials separate |
 
 
 ### Lighting
 Required skill (typical): none. Default availability C/C/R.
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-18)) | Weight (lb/oz) | Price range (USD) | Source / date |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-18)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date |
 |---|---|---|---|---|---|---|
-| EQ-023 | LED flashlight | needs batteries | PS-177 | 6 oz | $15–$50 | Game-reference estimate, 2026-11-25; Handheld LED light with batteries |
-| EQ-024 | Headlamp | hands-free light | PS-178 | 3.2 oz | $15–$35 | Game-reference estimate, 2026-11-25; Headlamp with batteries |
-| EQ-025 | Battery lantern | area light | PS-179 | 1 lb | $20–$50 | Game-reference estimate, 2026-11-25; Portable battery lantern |
-| EQ-026 | Oil lamp | fuel-burning light | PS-180 | 1 lb 8 oz | $15–$40 | Game-reference estimate, 2026-11-25; Empty household oil lamp |
-| EQ-027 | Candles (pack) | simple light, fire risk | PS-181 | 1 lb | $5–$15 | Game-reference estimate, 2026-11-25; Pack of household candles |
+| EQ-023 | LED flashlight | needs batteries | PS-177 | 6 oz | PS-308 | Game-reference estimate, 2026-11-25; Handheld LED light with batteries |
+| EQ-024 | Headlamp | hands-free light | PS-178 | 3.2 oz | PS-309 | Game-reference estimate, 2026-11-25; Headlamp with batteries |
+| EQ-025 | Battery lantern | area light | PS-179 | 1 lb | PS-310 | Game-reference estimate, 2026-11-25; Portable battery lantern |
+| EQ-026 | Oil lamp | fuel-burning light | PS-180 | 1 lb 8 oz | PS-311 | Game-reference estimate, 2026-11-25; Empty household oil lamp |
+| EQ-027 | Candles (pack) | simple light, fire risk | PS-181 | 1 lb | PS-312 | Game-reference estimate, 2026-11-25; Pack of household candles |
 
 
 ### Tools
 Required skill (typical): Mechanics. Default availability C/C/R.
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-19)) | Weight (lb/oz) | Price range (USD) | Source / date |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-19)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date |
 |---|---|---|---|---|---|---|
-| EQ-030 | Hand saw | — | PS-182 | 1 lb 4 oz | $15–$35 | Game-reference estimate, 2026-11-25; General-purpose hand saw |
-| EQ-033 | Shovel | — | PS-183 | 4 lb | $20–$50 | Game-reference estimate, 2026-11-25; Full-size shovel |
-| EQ-035 | Pliers set | — | PS-184 | 2 lb | $20–$60 | Game-reference estimate, 2026-11-25; Three-piece pliers set |
-| EQ-036 | Wrench and socket set | — | PS-185 | 8 lb | $40–$150 | Game-reference estimate, 2026-11-25; General mechanic socket and wrench set |
-| EQ-037 | Screwdriver set | — | PS-186 | 2 lb | $15–$50 | Game-reference estimate, 2026-11-25; Assorted screwdrivers |
-| EQ-038 | Multimeter | Electronics checks | PS-187 | 12 oz | $20–$100 | Game-reference estimate, 2026-11-25; Digital multimeter |
-| EQ-039 | Soldering iron | needs power | PS-188 | 8 oz | $15–$50 | Game-reference estimate, 2026-11-25; Electric soldering iron |
-| EQ-040 | Cordless drill | needs battery power | PS-189 | 4 lb | $80–$200 | Game-reference estimate, 2026-11-25; Drill with battery and charger |
-| EQ-041 | Hand drill and bits | no power needed | PS-190 | 3 lb | $30–$80 | Game-reference estimate, 2026-11-25; Manual drill and assorted bits |
-| EQ-042 | Chainsaw | harm High profile if misused; needs fuel | PS-191 | 12 lb | $150–$350 | Game-reference estimate, 2026-11-25; General chainsaw, dry |
-| EQ-043 | Bolt cutters | — | PS-192 | 5 lb | $25–$70 | Game-reference estimate, 2026-11-25; General bolt cutters |
-| EQ-044 | Tape measure and level | — | PS-193 | 2 lb | $20–$50 | Game-reference estimate, 2026-11-25; Tape measure and spirit level |
-| EQ-045 | Rope 15 m | — | PS-194 | 2 lb | $15–$40 | Game-reference estimate, 2026-11-25; Approximately 50 ft utility rope |
-| EQ-046 | Duct tape and zip ties | repair supplies | PS-195 | 1 lb | $10–$25 | Game-reference estimate, 2026-11-25; One tape roll and assorted ties |
-| EQ-047 | Tarpaulin | shelter or cover | PS-196 | 3 lb | $15–$40 | Game-reference estimate, 2026-11-25; General utility tarp |
-| EQ-048 | Work gloves | — | PS-197 | 5 oz | $10–$30 | Game-reference estimate, 2026-11-25; Pair of work gloves |
-| EQ-051 | Multitool | — | PS-198 | 8 oz | $25–$100 | Game-reference estimate, 2026-11-25; General multitool |
-| EQ-054 | Welding kit | needs power and fuel; scale 4+ projects | PS-199 | 55 lb | $250–$800 | Game-reference estimate, 2026-11-25; Portable welding equipment; consumables separate |
+| EQ-030 | Hand saw | — | PS-182 | 1 lb 4 oz | PS-313 | Game-reference estimate, 2026-11-25; General-purpose hand saw |
+| EQ-033 | Shovel | — | PS-183 | 4 lb | PS-314 | Game-reference estimate, 2026-11-25; Full-size shovel |
+| EQ-035 | Pliers set | — | PS-184 | 2 lb | PS-315 | Game-reference estimate, 2026-11-25; Three-piece pliers set |
+| EQ-036 | Wrench and socket set | — | PS-185 | 8 lb | PS-316 | Game-reference estimate, 2026-11-25; General mechanic socket and wrench set |
+| EQ-037 | Screwdriver set | — | PS-186 | 2 lb | PS-317 | Game-reference estimate, 2026-11-25; Assorted screwdrivers |
+| EQ-038 | Multimeter | Electronics checks | PS-187 | 12 oz | PS-318 | Game-reference estimate, 2026-11-25; Digital multimeter |
+| EQ-039 | Soldering iron | needs power | PS-188 | 8 oz | PS-319 | Game-reference estimate, 2026-11-25; Electric soldering iron |
+| EQ-040 | Cordless drill | needs battery power | PS-189 | 4 lb | PS-320 | Game-reference estimate, 2026-11-25; Drill with battery and charger |
+| EQ-041 | Hand drill and bits | no power needed | PS-190 | 3 lb | PS-321 | Game-reference estimate, 2026-11-25; Manual drill and assorted bits |
+| EQ-042 | Chainsaw | harm High profile if misused; needs fuel | PS-191 | 12 lb | PS-322 | Game-reference estimate, 2026-11-25; General chainsaw, dry |
+| EQ-043 | Bolt cutters | — | PS-192 | 5 lb | PS-323 | Game-reference estimate, 2026-11-25; General bolt cutters |
+| EQ-044 | Tape measure and level | — | PS-193 | 2 lb | PS-324 | Game-reference estimate, 2026-11-25; Tape measure and spirit level |
+| EQ-045 | Rope 15 m | — | PS-194 | 2 lb | PS-325 | Game-reference estimate, 2026-11-25; Approximately 50 ft utility rope |
+| EQ-046 | Duct tape and zip ties | repair supplies | PS-195 | 1 lb | PS-326 | Game-reference estimate, 2026-11-25; One tape roll and assorted ties |
+| EQ-047 | Tarpaulin | shelter or cover | PS-196 | 3 lb | PS-327 | Game-reference estimate, 2026-11-25; General utility tarp |
+| EQ-048 | Work gloves | — | PS-197 | 5 oz | PS-328 | Game-reference estimate, 2026-11-25; Pair of work gloves |
+| EQ-051 | Multitool | — | PS-198 | 8 oz | PS-329 | Game-reference estimate, 2026-11-25; General multitool |
+| EQ-054 | Welding kit | needs power and fuel; scale 4+ projects | PS-199 | 55 lb | PS-330 | Game-reference estimate, 2026-11-25; Portable welding equipment; consumables separate |
 
 
 ### Medical
 Required skill (typical): Medicine. Default availability C/R/Ra.
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-20)) | Weight (lb/oz) | Price range (USD) | Source / date |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-20)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date |
 |---|---|---|---|---|---|---|
-| EQ-055 | First aid kit | supports routine care; 1 care-use per daily assessment | PS-200 | 1 lb 8 oz | $25–$75 | Game-reference estimate, 2026-11-25; General household or field first aid kit |
-| EQ-056 | Trauma kit | supports stabilization attempts (one use each) | PS-201 | 2 lb | $60–$180 | Game-reference estimate, 2026-11-25; Packaged trauma supplies |
-| EQ-057 | Bandage and dressing set | — | PS-202 | 8 oz | $10–$30 | Game-reference estimate, 2026-11-25; Assorted dressings |
-| EQ-058 | Antiseptic and wound-care set | — | PS-203 | 12 oz | $10–$30 | Game-reference estimate, 2026-11-25; Packaged wound-care supplies |
-| EQ-059 | Splint set | — | PS-204 | 8 oz | $15–$40 | Game-reference estimate, 2026-11-25; Portable splint set |
-| EQ-060 | Stethoscope and thermometer | assessment aids | PS-205 | 8 oz | $25–$100 | Game-reference estimate, 2026-11-25; Basic assessment instruments |
-| EQ-061 | Pulse oximeter | assessment aid; needs battery | PS-206 | 2 oz | $20–$50 | Game-reference estimate, 2026-11-25; Battery-powered fingertip instrument |
-| EQ-062 | Blood pressure cuff | assessment aid | PS-207 | 1 lb | $25–$60 | Game-reference estimate, 2026-11-25; Manual blood pressure instrument |
-| EQ-063 | Field surgical kit | qualified use; restricted | PS-208 | 2 lb | $100–$300 | Game-reference estimate, 2026-11-25; Specialist medical instrument kit |
-| EQ-064 | Common medications (assorted) | supports care; expiry tracked | PS-209 | 8 oz | $15–$50 | Game-reference estimate, 2026-11-25; Assorted nonprescription supplies |
-| EQ-065 | Hygiene and sanitation kit | sanitation supplies | PS-210 | 2 lb | $20–$50 | Game-reference estimate, 2026-11-25; Personal hygiene kit |
-| EQ-066 | Water purification tablets | safer water supplies | PS-211 | 1 oz | $10–$20 | Game-reference estimate, 2026-11-25; Packaged water treatment tablets |
+| EQ-055 | First aid kit | supports routine care; 1 care-use per daily assessment | PS-200 | 1 lb 8 oz | PS-331 | Game-reference estimate, 2026-11-25; General household or field first aid kit |
+| EQ-056 | Trauma kit | supports stabilization attempts (one use each) | PS-201 | 2 lb | PS-332 | Game-reference estimate, 2026-11-25; Packaged trauma supplies |
+| EQ-057 | Bandage and dressing set | — | PS-202 | 8 oz | PS-333 | Game-reference estimate, 2026-11-25; Assorted dressings |
+| EQ-058 | Antiseptic and wound-care set | — | PS-203 | 12 oz | PS-334 | Game-reference estimate, 2026-11-25; Packaged wound-care supplies |
+| EQ-059 | Splint set | — | PS-204 | 8 oz | PS-335 | Game-reference estimate, 2026-11-25; Portable splint set |
+| EQ-060 | Stethoscope and thermometer | assessment aids | PS-205 | 8 oz | PS-336 | Game-reference estimate, 2026-11-25; Basic assessment instruments |
+| EQ-061 | Pulse oximeter | assessment aid; needs battery | PS-206 | 2 oz | PS-337 | Game-reference estimate, 2026-11-25; Battery-powered fingertip instrument |
+| EQ-062 | Blood pressure cuff | assessment aid | PS-207 | 1 lb | PS-338 | Game-reference estimate, 2026-11-25; Manual blood pressure instrument |
+| EQ-063 | Field surgical kit | qualified use; restricted | PS-208 | 2 lb | PS-339 | Game-reference estimate, 2026-11-25; Specialist medical instrument kit |
+| EQ-064 | Common medications (assorted) | supports care; expiry tracked | PS-209 | 8 oz | PS-340 | Game-reference estimate, 2026-11-25; Assorted nonprescription supplies |
+| EQ-065 | Hygiene and sanitation kit | sanitation supplies | PS-210 | 2 lb | PS-341 | Game-reference estimate, 2026-11-25; Personal hygiene kit |
+| EQ-066 | Water purification tablets | safer water supplies | PS-211 | 1 oz | PS-342 | Game-reference estimate, 2026-11-25; Packaged water treatment tablets |
 
 
 ### Survival and shelter
 Required skill (typical): Survival. Default availability C/C/R.
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-21)) | Weight (lb/oz) | Price range (USD) | Source / date |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-21)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date |
 |---|---|---|---|---|---|---|
-| EQ-067 | Backpack 40 L | carries load | PS-212 | 3 lb | $60–$180 | Game-reference estimate, 2026-11-25; Approximately 40 L backpack |
-| EQ-068 | Tent, two person | shelter | PS-213 | 3 lb 4 oz | $100–$550 | Game-reference estimate, 2026-11-25; Two-person three-season tent, packaged |
-| EQ-069 | Sleeping bag | cold weather protection | PS-214 | 3 lb | $50–$180 | Game-reference estimate, 2026-11-25; General three-season sleeping bag |
-| EQ-070 | Sleeping pad | — | PS-215 | 1 lb 4 oz | $25–$100 | Game-reference estimate, 2026-11-25; Single-person sleeping pad |
-| EQ-071 | Water filter (pump or squeeze) | safe water source; replacement elements are a supply | PS-216 | 8.2 oz complete reference kit; 3 oz filter only | $45.95–$45.99 | 2026-11-25: https://www.sawyer.com/product/squeeze-water-filter-system ; https://www.rei.com/product/103050/sawyer-squeeze-water-filter-system ; 0.1 micron hollow fiber, two pouches and cleaning accessories; squeeze reference variant |
-| EQ-072 | Water bottle or bladder | — | PS-217 | 6 oz | $10–$35 | Game-reference estimate, 2026-11-25; Empty one-quart container |
-| EQ-073 | Collapsible water jug | storage | PS-218 | 1 lb | $15–$35 | Game-reference estimate, 2026-11-25; Empty collapsible five-gallon jug |
-| EQ-074 | Camp stove | needs fuel canisters | PS-219 | 12 oz | $25–$80 | Game-reference estimate, 2026-11-25; Portable camp stove without fuel |
-| EQ-075 | Fuel canisters | consumable | PS-220 | 13 oz | $6–$12 | Game-reference estimate, 2026-11-25; Single full camp fuel canister |
-| EQ-076 | Cookset | — | PS-221 | 2 lb | $25–$80 | Game-reference estimate, 2026-11-25; Compact camp cookware |
-| EQ-077 | Emergency food rations (pack) | food units per F20 | PS-222 | 2 lb | $15–$35 | Game-reference estimate, 2026-11-25; Packaged emergency ration assortment |
-| EQ-078 | Canned food (case) | food units; long shelf life | PS-223 | 12 lb | $15–$35 | Game-reference estimate, 2026-11-25; Case of twelve standard cans |
-| EQ-079 | Compass | Navigation | PS-224 | 2 oz | $15–$50 | Game-reference estimate, 2026-11-25; Baseplate compass |
-| EQ-080 | Paper map set (regional) | Navigation | PS-225 | 8 oz | $10–$30 | Game-reference estimate, 2026-11-25; Regional printed map set |
-| EQ-081 | Handheld GPS | needs batteries and signal | PS-226 | 8 oz | $100–$350 | Game-reference estimate, 2026-11-25; Battery-powered handheld navigation device |
-| EQ-083 | Fire starter kit and lighter | — | PS-227 | 4 oz | $10–$25 | Game-reference estimate, 2026-11-25; Packaged fire-starting supplies |
-| EQ-084 | Rain jacket | weather protection | PS-228 | 12 oz | $40–$150 | Game-reference estimate, 2026-11-25; Packable rain shell |
-| EQ-085 | Hiking boots | — | PS-229 | 3 lb | $80–$200 | Game-reference estimate, 2026-11-25; Pair of hiking boots |
-| EQ-086 | Winter coat | cold protection | PS-230 | 3 lb | $80–$250 | Game-reference estimate, 2026-11-25; Insulated winter coat |
-| EQ-087 | Wool blanket | — | PS-231 | 4 lb | $40–$100 | Game-reference estimate, 2026-11-25; Full-size wool blanket |
-| EQ-088 | Fishing kit | food source; needs time and skill | PS-232 | 1 lb | $20–$60 | Game-reference estimate, 2026-11-25; Compact fishing tackle kit |
-| EQ-089 | Seed packet set | Agriculture; seasonal | PS-233 | 4 oz | $10–$30 | Game-reference estimate, 2026-11-25; Assorted vegetable seed packets |
+| EQ-067 | Backpack 40 L | carries load | PS-212 | 3 lb | PS-343 | Game-reference estimate, 2026-11-25; Approximately 40 L backpack |
+| EQ-068 | Tent, two person | shelter | PS-213 | 3 lb 4 oz | PS-344 | Game-reference estimate, 2026-11-25; Two-person three-season tent, packaged |
+| EQ-069 | Sleeping bag | cold weather protection | PS-214 | 3 lb | PS-345 | Game-reference estimate, 2026-11-25; General three-season sleeping bag |
+| EQ-070 | Sleeping pad | — | PS-215 | 1 lb 4 oz | PS-346 | Game-reference estimate, 2026-11-25; Single-person sleeping pad |
+| EQ-071 | Water filter (pump or squeeze) | safe water source; replacement elements are a supply | PS-216 | 8.2 oz complete reference kit; 3 oz filter only | PS-347 | 2026-11-25: https://www.sawyer.com/product/squeeze-water-filter-system ; https://www.rei.com/product/103050/sawyer-squeeze-water-filter-system ; 0.1 micron hollow fiber, two pouches and cleaning accessories; squeeze reference variant |
+| EQ-072 | Water bottle or bladder | — | PS-217 | 6 oz | PS-348 | Game-reference estimate, 2026-11-25; Empty one-quart container |
+| EQ-073 | Collapsible water jug | storage | PS-218 | 1 lb | PS-349 | Game-reference estimate, 2026-11-25; Empty collapsible five-gallon jug |
+| EQ-074 | Camp stove | needs fuel canisters | PS-219 | 12 oz | PS-350 | Game-reference estimate, 2026-11-25; Portable camp stove without fuel |
+| EQ-075 | Fuel canisters | consumable | PS-220 | 13 oz | PS-351 | Game-reference estimate, 2026-11-25; Single full camp fuel canister |
+| EQ-076 | Cookset | — | PS-221 | 2 lb | PS-352 | Game-reference estimate, 2026-11-25; Compact camp cookware |
+| EQ-077 | Emergency food rations (pack) | food units per F20 | PS-222 | 2 lb | PS-353 | Game-reference estimate, 2026-11-25; Packaged emergency ration assortment |
+| EQ-078 | Canned food (case) | food units; long shelf life | PS-223 | 12 lb | PS-354 | Game-reference estimate, 2026-11-25; Case of twelve standard cans |
+| EQ-079 | Compass | Navigation | PS-224 | 2 oz | PS-355 | Game-reference estimate, 2026-11-25; Baseplate compass |
+| EQ-080 | Paper map set (regional) | Navigation | PS-225 | 8 oz | PS-356 | Game-reference estimate, 2026-11-25; Regional printed map set |
+| EQ-081 | Handheld GPS | needs batteries and signal | PS-226 | 8 oz | PS-357 | Game-reference estimate, 2026-11-25; Battery-powered handheld navigation device |
+| EQ-083 | Fire starter kit and lighter | — | PS-227 | 4 oz | PS-358 | Game-reference estimate, 2026-11-25; Packaged fire-starting supplies |
+| EQ-084 | Rain jacket | weather protection | PS-228 | 12 oz | PS-359 | Game-reference estimate, 2026-11-25; Packable rain shell |
+| EQ-085 | Hiking boots | — | PS-229 | 3 lb | PS-360 | Game-reference estimate, 2026-11-25; Pair of hiking boots |
+| EQ-086 | Winter coat | cold protection | PS-230 | 3 lb | PS-361 | Game-reference estimate, 2026-11-25; Insulated winter coat |
+| EQ-087 | Wool blanket | — | PS-231 | 4 lb | PS-362 | Game-reference estimate, 2026-11-25; Full-size wool blanket |
+| EQ-088 | Fishing kit | food source; needs time and skill | PS-232 | 1 lb | PS-363 | Game-reference estimate, 2026-11-25; Compact fishing tackle kit |
+| EQ-089 | Seed packet set | Agriculture; seasonal | PS-233 | 4 oz | PS-364 | Game-reference estimate, 2026-11-25; Assorted vegetable seed packets |
 
 
 ### Protection
 Required skill (typical): none. Default availability C/C/R.
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-22)) | Weight (lb/oz) | Price range (USD) | Source / date |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-22)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date |
 |---|---|---|---|---|---|---|
-| EQ-090 | Heavy work clothing | armor 1 against abrasion and minor impacts | PS-234 | 4 lb | $50–$120 | Game-reference estimate, 2026-11-25; Work shirt and trousers |
-| EQ-091 | Hi-visibility vest | — | PS-235 | 4 oz | $8–$25 | Game-reference estimate, 2026-11-25; High visibility work vest |
-| EQ-092 | Hard hat | armor 1 against falling debris | PS-236 | 14 oz | $15–$50 | Game-reference estimate, 2026-11-25; Industrial hard hat |
-| EQ-093 | Safety glasses | — | PS-237 | 2 oz | $8–$25 | Game-reference estimate, 2026-11-25; Safety eyewear |
-| EQ-095 | Protective vest | armor 2 against the harm types it covers | PS-238 | 8 lb | $200–$600 | Game-reference estimate, 2026-11-25; Fictional protective vest |
-| EQ-096 | Rigid helmet | armor 1 head protection | PS-239 | 3 lb | $80–$250 | Game-reference estimate, 2026-11-25; Fictional rigid protective helmet |
+| EQ-090 | Heavy work clothing | armor 1 against abrasion and minor impacts | PS-234 | 4 lb | PS-365 | Game-reference estimate, 2026-11-25; Work shirt and trousers |
+| EQ-091 | Hi-visibility vest | — | PS-235 | 4 oz | PS-366 | Game-reference estimate, 2026-11-25; High visibility work vest |
+| EQ-092 | Hard hat | armor 1 against falling debris | PS-236 | 14 oz | PS-367 | Game-reference estimate, 2026-11-25; Industrial hard hat |
+| EQ-093 | Safety glasses | — | PS-237 | 2 oz | PS-368 | Game-reference estimate, 2026-11-25; Safety eyewear |
+| EQ-095 | Protective vest | armor 2 against the harm types it covers | PS-238 | 8 lb | PS-369 | Game-reference estimate, 2026-11-25; Fictional protective vest |
+| EQ-096 | Rigid helmet | armor 1 head protection | PS-239 | 3 lb | PS-370 | Game-reference estimate, 2026-11-25; Fictional rigid protective helmet |
 
 
 
 ### Vehicles and transport
 Required skill (typical): Vehicle Operation. Default availability C/R/Ra.
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-23)) | Weight (lb/oz) | Price range (USD) | Source / date |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-23)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date |
 |---|---|---|---|---|---|---|
-| EQ-108 | Bicycle | — | PS-240 | 30 lb | $200–$600 | Game-reference estimate, 2026-11-25; General adult bicycle |
-| EQ-109 | Electric bicycle | needs charging | PS-241 | 55 lb | $700–$2,000 | Game-reference estimate, 2026-11-25; Adult electric bicycle |
-| EQ-110 | Motorcycle | — | PS-242 | 450 lb | $3,000–$8,000 | Game-reference estimate, 2026-11-25; General used road motorcycle |
-| EQ-111 | Passenger car | — | PS-243 | 3,200 lb | $6,000–$20,000 | Game-reference estimate, 2026-11-25; Used passenger car, curb weight |
-| EQ-112 | Pickup truck | cargo and towing | PS-244 | 5,000 lb | $10,000–$30,000 | Game-reference estimate, 2026-11-25; Used pickup, curb weight |
-| EQ-113 | Cargo van | — | PS-245 | 5,500 lb | $10,000–$30,000 | Game-reference estimate, 2026-11-25; Used cargo van, curb weight |
-| EQ-114 | Farm tractor | needs fuel; Agriculture work | PS-246 | 3,500 lb | $8,000–$25,000 | Game-reference estimate, 2026-11-25; Used compact farm tractor |
-| EQ-115 | All-terrain vehicle | — | PS-247 | 650 lb | $3,000–$8,000 | Game-reference estimate, 2026-11-25; General utility ATV |
-| EQ-116 | Rowboat or canoe | — | PS-248 | 75 lb | $400–$1,200 | Game-reference estimate, 2026-11-25; Two-person canoe |
-| EQ-117 | Utility trailer | — | PS-249 | 750 lb | $1,000–$3,000 | Game-reference estimate, 2026-11-25; Empty utility trailer |
-| EQ-119 | Riding horse and tack | animal care required (Animal Husbandry) | PS-250 | 1,100 lb | $1,500–$6,000 | Game-reference estimate, 2026-11-25; Horse and tack combined; animal mass not carried inventory |
+| EQ-108 | Bicycle | — | PS-240 | 30 lb | PS-371 | Game-reference estimate, 2026-11-25; General adult bicycle |
+| EQ-109 | Electric bicycle | needs charging | PS-241 | 55 lb | PS-372 | Game-reference estimate, 2026-11-25; Adult electric bicycle |
+| EQ-110 | Motorcycle | — | PS-242 | 450 lb | PS-373 | Game-reference estimate, 2026-11-25; General used road motorcycle |
+| EQ-111 | Passenger car | — | PS-243 | 3,200 lb | PS-374 | Game-reference estimate, 2026-11-25; Used passenger car, curb weight |
+| EQ-112 | Pickup truck | cargo and towing | PS-244 | 5,000 lb | PS-375 | Game-reference estimate, 2026-11-25; Used pickup, curb weight |
+| EQ-113 | Cargo van | — | PS-245 | 5,500 lb | PS-376 | Game-reference estimate, 2026-11-25; Used cargo van, curb weight |
+| EQ-114 | Farm tractor | needs fuel; Agriculture work | PS-246 | 3,500 lb | PS-377 | Game-reference estimate, 2026-11-25; Used compact farm tractor |
+| EQ-115 | All-terrain vehicle | — | PS-247 | 650 lb | PS-378 | Game-reference estimate, 2026-11-25; General utility ATV |
+| EQ-116 | Rowboat or canoe | — | PS-248 | 75 lb | PS-379 | Game-reference estimate, 2026-11-25; Two-person canoe |
+| EQ-117 | Utility trailer | — | PS-249 | 750 lb | PS-380 | Game-reference estimate, 2026-11-25; Empty utility trailer |
+| EQ-119 | Riding horse and tack | animal care required (Animal Husbandry) | PS-250 | 1,100 lb | PS-381 | Game-reference estimate, 2026-11-25; Horse and tack combined; animal mass not carried inventory |
 
 
 ### Agriculture and livestock
 Required skill (typical): Agriculture. Default availability C/C/C.
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-24)) | Weight (lb/oz) | Price range (USD) | Source / date |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-24)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date |
 |---|---|---|---|---|---|---|
-| EQ-120 | Hand tool set (garden) | — | PS-251 | 8 lb | $40–$100 | Game-reference estimate, 2026-11-25; Assorted manual garden tools |
-| EQ-121 | Irrigation hose and fittings | — | PS-252 | 12 lb | $30–$80 | Game-reference estimate, 2026-11-25; 50 ft hose and fittings |
-| EQ-122 | Fencing kit | — | PS-253 | 60 lb | $100–$250 | Game-reference estimate, 2026-11-25; Small fencing supply bundle |
-| EQ-123 | Poultry coop kit | — | PS-254 | 100 lb | $200–$500 | Game-reference estimate, 2026-11-25; Small poultry shelter kit |
-| EQ-124 | Livestock feed (bag) | food unit for animals | PS-255 | 50 lb | $15–$35 | Game-reference estimate, 2026-11-25; One bag of livestock feed |
-| EQ-125 | Beehive kit | Animal Husbandry; seasonal | PS-256 | 35 lb | $100–$250 | Game-reference estimate, 2026-11-25; Empty starter hive equipment |
-| EQ-126 | Food dehydrator | needs power or sun | PS-257 | 8 lb | $50–$150 | Game-reference estimate, 2026-11-25; Household electric dehydrator |
-| EQ-127 | Canning and preserving kit | Food preservation; supplies consumed | PS-258 | 20 lb | $100–$250 | Game-reference estimate, 2026-11-25; Canner and starter jar set |
-| EQ-128 | Hand grain mill | — | PS-259 | 12 lb | $70–$200 | Game-reference estimate, 2026-11-25; Manual grain mill |
-| EQ-129 | Fertilizer or compost supply | — | PS-260 | 40 lb | $8–$30 | Game-reference estimate, 2026-11-25; Bag of soil amendment |
+| EQ-120 | Hand tool set (garden) | — | PS-251 | 8 lb | PS-382 | Game-reference estimate, 2026-11-25; Assorted manual garden tools |
+| EQ-121 | Irrigation hose and fittings | — | PS-252 | 12 lb | PS-383 | Game-reference estimate, 2026-11-25; 50 ft hose and fittings |
+| EQ-122 | Fencing kit | — | PS-253 | 60 lb | PS-384 | Game-reference estimate, 2026-11-25; Small fencing supply bundle |
+| EQ-123 | Poultry coop kit | — | PS-254 | 100 lb | PS-385 | Game-reference estimate, 2026-11-25; Small poultry shelter kit |
+| EQ-124 | Livestock feed (bag) | food unit for animals | PS-255 | 50 lb | PS-386 | Game-reference estimate, 2026-11-25; One bag of livestock feed |
+| EQ-125 | Beehive kit | Animal Husbandry; seasonal | PS-256 | 35 lb | PS-387 | Game-reference estimate, 2026-11-25; Empty starter hive equipment |
+| EQ-126 | Food dehydrator | needs power or sun | PS-257 | 8 lb | PS-388 | Game-reference estimate, 2026-11-25; Household electric dehydrator |
+| EQ-127 | Canning and preserving kit | Food preservation; supplies consumed | PS-258 | 20 lb | PS-389 | Game-reference estimate, 2026-11-25; Canner and starter jar set |
+| EQ-128 | Hand grain mill | — | PS-259 | 12 lb | PS-390 | Game-reference estimate, 2026-11-25; Manual grain mill |
+| EQ-129 | Fertilizer or compost supply | — | PS-260 | 40 lb | PS-391 | Game-reference estimate, 2026-11-25; Bag of soil amendment |
 
 
 ### Digital and investigation
 Required skill (typical): Computing / Search. Default availability C/R/Ra.
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-25)) | Weight (lb/oz) | Price range (USD) | Source / date |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-25)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date |
 |---|---|---|---|---|---|---|
-| EQ-130 | Laptop | needs power | PS-261 | 4 lb | $300–$1,000 | Game-reference estimate, 2026-11-25; General laptop with charger |
-| EQ-131 | Tablet | needs power | PS-262 | 1 lb 4 oz | $150–$600 | Game-reference estimate, 2026-11-25; General tablet with charger |
-| EQ-132 | External storage drive | — | PS-263 | 8 oz | $50–$120 | Game-reference estimate, 2026-11-25; Portable external storage drive |
-| EQ-133 | Digital camera | evidence capture | PS-264 | 1 lb 8 oz | $200–$700 | Game-reference estimate, 2026-11-25; General digital camera with battery |
-| EQ-134 | Voice recorder | — | PS-265 | 4 oz | $30–$100 | Game-reference estimate, 2026-11-25; Portable digital voice recorder |
-| EQ-137 | Magnifier and UV light | Search | PS-266 | 8 oz | $20–$60 | Game-reference estimate, 2026-11-25; Hand magnifier and UV inspection light |
-| EQ-138 | Notebook and printed forms | — | PS-267 | 1 lb | $5–$20 | Game-reference estimate, 2026-11-25; Notebook and assorted forms |
-| EQ-139 | Drone (small) | Surveillance; battery limited | PS-268 | 2 lb | $200–$700 | Game-reference estimate, 2026-11-25; Generic small camera drone kit |
-| EQ-140 | Printed map and evidence board kit | case management | PS-269 | 5 lb | $25–$80 | Game-reference estimate, 2026-11-25; Portable case organization supplies |
+| EQ-130 | Laptop | needs power | PS-261 | 4 lb | PS-392 | Game-reference estimate, 2026-11-25; General laptop with charger |
+| EQ-131 | Tablet | needs power | PS-262 | 1 lb 4 oz | PS-393 | Game-reference estimate, 2026-11-25; General tablet with charger |
+| EQ-132 | External storage drive | — | PS-263 | 8 oz | PS-394 | Game-reference estimate, 2026-11-25; Portable external storage drive |
+| EQ-133 | Digital camera | evidence capture | PS-264 | 1 lb 8 oz | PS-395 | Game-reference estimate, 2026-11-25; General digital camera with battery |
+| EQ-134 | Voice recorder | — | PS-265 | 4 oz | PS-396 | Game-reference estimate, 2026-11-25; Portable digital voice recorder |
+| EQ-137 | Magnifier and UV light | Search | PS-266 | 8 oz | PS-397 | Game-reference estimate, 2026-11-25; Hand magnifier and UV inspection light |
+| EQ-138 | Notebook and printed forms | — | PS-267 | 1 lb | PS-398 | Game-reference estimate, 2026-11-25; Notebook and assorted forms |
+| EQ-139 | Drone (small) | Surveillance; battery limited | PS-268 | 2 lb | PS-399 | Game-reference estimate, 2026-11-25; Generic small camera drone kit |
+| EQ-140 | Printed map and evidence board kit | case management | PS-269 | 5 lb | PS-400 | Game-reference estimate, 2026-11-25; Portable case organization supplies |
 
 
 ### Trade goods
 Required skill (typical): Resource Management. Default availability C/C/C.
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-26)) | Weight (lb/oz) | Price range (USD) | Source / date |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-26)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date |
 |---|---|---|---|---|---|---|
-| EQ-141 | Salt or spice supply | trade good | PS-270 | 2 lb | $5–$20 | Game-reference estimate, 2026-11-25; Packaged salt and spices |
-| EQ-142 | Tobacco or alcohol (small lot) | trade good | PS-271 | 2 lb | $15–$50 | Game-reference estimate, 2026-11-25; Abstract small trade lot |
-| EQ-143 | Spare parts bundle (generic) | repair supplies | PS-272 | 5 lb | $20–$100 | Game-reference estimate, 2026-11-25; Assorted general repair supplies |
-| EQ-144 | Medicine bundle (assorted) | trade good | PS-273 | 1 lb | $30–$100 | Game-reference estimate, 2026-11-25; Abstract assorted medical trade supplies |
-| EQ-145 | Fuel (small lot) | trade good | PS-274 | 6 lb 8 oz | $3–$6 | Game-reference estimate, 2026-11-25; One gallon of fuel with lightweight container allowance |
-| EQ-146 | Veterinary field kit | animal care only; no medication | PS-275 | 3 lb 12 oz | $40–$120 | Game-reference estimate, 2026-12-13 (D-P2-01); DR-17 bundle, provisional components |
+| EQ-141 | Salt or spice supply | trade good | PS-270 | 2 lb | PS-401 | Game-reference estimate, 2026-11-25; Packaged salt and spices |
+| EQ-142 | Tobacco or alcohol (small lot) | trade good | PS-271 | 2 lb | PS-402 | Game-reference estimate, 2026-11-25; Abstract small trade lot |
+| EQ-143 | Spare parts bundle (generic) | repair supplies | PS-272 | 5 lb | PS-403 | Game-reference estimate, 2026-11-25; Assorted general repair supplies |
+| EQ-144 | Medicine bundle (assorted) | trade good | PS-273 | 1 lb | PS-404 | Game-reference estimate, 2026-11-25; Abstract assorted medical trade supplies |
+| EQ-145 | Fuel (small lot) | trade good | PS-274 | 6 lb 8 oz | PS-405 | Game-reference estimate, 2026-11-25; One gallon of fuel with lightweight container allowance |
+| EQ-146 | Veterinary field kit | animal care only; no medication | PS-275 | 3 lb 12 oz | PS-406 | Game-reference estimate, 2026-12-13 (D-P2-01); DR-17 bundle, provisional components |
 
 
 
@@ -1257,19 +1257,19 @@ Equipment is recorded by stable catalogue ID, name, unit, quantity, compatibilit
 
 The eleven equipment archetype identifiers below are cited by other rule files but had no row in the tables above. Their rows are restored verbatim from the authoritative supporting equipment reference (Blackbox-Protocol `c7802a9`, `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md`, line numbers in the right-hand column; the complete unaltered file is preserved in [Source Recovery](../Archive/Blackbox%20Reference/Source%20Recovery/upstream%20c7802a9/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md)). **Classification: configurable reference archetypes.** Prices, weights and availability codes (BP/SL/DZ) are source-game estimates, not Foundation values; the "harm profile" entries are the source's provisional abstractions and are not new mechanics. Seven other archetypes of the source catalogue that are absent from this file (identified in the equipment identifier resolution record) are not cited by any active file and are not restored here; they remain available in the preserved source and are listed in the [equipment identifier resolution record](../Development/EQUIPMENT-IDENTIFIER-RESOLUTION.md).
 
-| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-27)) | Weight (lb/oz) | Price range (USD) | Source / date | Source line |
+| ID | Item | Gameplay notes | Profile availability (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-27)) | Weight (lb/oz) | Profile price (slot; see [Campaign Profiles](Campaign%20Profiles.md#price-configuration)) | Source / date | Source line |
 |---|---|---|---|---|---|---|---|
-| EQ-032 | Felling axe | harm High profile, two-handed | PS-276 | 5 lb | $35–$100 | Game-reference estimate, 2026-11-25; Full-size axe | | 79 |
-| EQ-034 | Crowbar | harm Moderate profile | PS-277 | 3 lb | $15–$40 | Game-reference estimate, 2026-11-25; General pry bar | | 81 |
+| EQ-032 | Felling axe | harm High profile, two-handed | PS-276 | 5 lb | PS-407 | Game-reference estimate, 2026-11-25; Full-size axe | | 79 |
+| EQ-034 | Crowbar | harm Moderate profile | PS-277 | 3 lb | PS-408 | Game-reference estimate, 2026-11-25; General pry bar | | 81 |
 | EQ-049 | Machete (existing) | **High profile retained** | Engaged; cumbersome in tight spaces, as fiction warrants | Brush clearing | | 568 |
-| EQ-097 | Protective suit (chemical) | specialist hazard protection | PS-278 | 3 lb | $50–$200 | Game-reference estimate, 2026-11-25; Specialist protective garment | | 163 |
-| EQ-098 | Improvised weapon | harm Low–Moderate profile | PS-279 | 2 lb | $0–$20 | Game-reference estimate, 2026-11-25; Abstract improvised item | | 170 |
-| EQ-099 | Baton or club | harm Moderate profile, engaged | PS-280 | 2 lb | $10–$40 | Game-reference estimate, 2026-11-25; Generic fictional club | | 171 |
-| EQ-100 | Heavy hand weapon | harm High profile, engaged | PS-281 | 5 lb | $30–$100 | Game-reference estimate, 2026-11-25; Generic fictional heavy hand weapon | | 172 |
-| EQ-101 | Bow | harm High profile, near and far at −20 | PS-282 | 3 lb | $100–$300 | Game-reference estimate, 2026-11-25; Generic fictional bow | | 173 |
-| EQ-102 | Crossbow | harm High profile, near and far at −20 | PS-283 | 7 lb | $150–$400 | Game-reference estimate, 2026-11-25; Generic fictional crossbow | | 174 |
-| EQ-104 | Long gun (hunting) | harm Extreme profile, near and far | PS-284 | 8 lb | $400–$900 | Game-reference estimate, 2026-11-25; Fictional generic game category | | 176 |
-| EQ-118 | Hand cart or wheelbarrow | — | PS-285 | 35 lb | $60–$150 | Game-reference estimate, 2026-11-25; Empty wheelbarrow | | 196 |
+| EQ-097 | Protective suit (chemical) | specialist hazard protection | PS-278 | 3 lb | PS-409 | Game-reference estimate, 2026-11-25; Specialist protective garment | | 163 |
+| EQ-098 | Improvised weapon | harm Low–Moderate profile | PS-279 | 2 lb | PS-410 | Game-reference estimate, 2026-11-25; Abstract improvised item | | 170 |
+| EQ-099 | Baton or club | harm Moderate profile, engaged | PS-280 | 2 lb | PS-411 | Game-reference estimate, 2026-11-25; Generic fictional club | | 171 |
+| EQ-100 | Heavy hand weapon | harm High profile, engaged | PS-281 | 5 lb | PS-412 | Game-reference estimate, 2026-11-25; Generic fictional heavy hand weapon | | 172 |
+| EQ-101 | Bow | harm High profile, near and far at −20 | PS-282 | 3 lb | PS-413 | Game-reference estimate, 2026-11-25; Generic fictional bow | | 173 |
+| EQ-102 | Crossbow | harm High profile, near and far at −20 | PS-283 | 7 lb | PS-414 | Game-reference estimate, 2026-11-25; Generic fictional crossbow | | 174 |
+| EQ-104 | Long gun (hunting) | harm Extreme profile, near and far | PS-284 | 8 lb | PS-415 | Game-reference estimate, 2026-11-25; Fictional generic game category | | 176 |
+| EQ-118 | Hand cart or wheelbarrow | — | PS-285 | 35 lb | PS-416 | Game-reference estimate, 2026-11-25; Empty wheelbarrow | | 196 |
 
 ## Kit items without a catalogue row
 

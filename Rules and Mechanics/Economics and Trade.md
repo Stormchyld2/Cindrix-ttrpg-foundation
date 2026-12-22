@@ -111,7 +111,7 @@ Starting wealth becomes a game-specific configuration.
 | --- | --- |
 | Contemporary baseline | $2,500 |
 | Signal Lost | $1,500 |
-| Dead Zone | 100 BVU |
+| Dead Zone | 100 VU |
 
 These values are preserved as source-specific reference data, not universal starting allowances.
 
@@ -187,13 +187,13 @@ The existing Dead Zone configuration provides the following reference values.
 
 Existing labor valuation baseline
 
-| Competency level | Reference BVU per eight hours |
+| Competency level | Reference VU per eight hours |
 | --- | --- |
-| I — Fundamentals | 2 BVU |
-| II — Basic practical | 3 BVU |
-| III — Independent | 5 BVU |
-| IV — Advanced | 8 BVU |
-| V — Mastery | 12 BVU |
+| I — Fundamentals | 2 VU |
+| II — Basic practical | 3 VU |
+| III — Independent | 5 VU |
+| IV — Advanced | 8 VU |
+| V — Mastery | 12 VU |
 
 Existing Dead Zone reference compensation per eight active labor hours.
 
@@ -326,7 +326,7 @@ The regional economy illustration is not present in the text export. Its caption
 ## U13 — Rebuilt universal procedures
 
 ### Economic reference procedures
-Market record ID/location/date/tender/stock/demand/quote/validity/access/parties. Integer smallest currency units, round once; no universal exchange rate. Validate consent/funds/stock/access, atomic transfer; reservation/dispatch/transit/delivery/consumption once, no negatives. Blackbox reference starting grants $2500/$1500/100BVU are setting-specific, one grant; BVU quarter steps accounting not currency or extra goods, no dollar conversion or transition grant. Five lifestyles, monthly default income minus one lifestyle minus scheduled debt; routine covered, no duplicate remainder. Dead Zone labor I–V 2/3/5/8/12 BVU per eight active hours based on required level, not worker highest; full precision then quarter rounding; separate materials/equipment/facility/transport, no labor added to finished catalogue price. Banking cash/bank owned vs accessible, no third wallet/overdraft/unagreed interest/automatic conversion; transfers not income. F18B proposed financing next monthly cycle, two outstanding suspends new financing, three on agreement discretionary repossession; retain proposal status. Resale reservation one campaign day default, no duplicate listing, social check once if uncertain. F18C approved scarcity factors Surplus .75/Normal1/Limited1.25/Shortage1.5/Critical2/Unavailable no purchase and adjustable 75% buyback baseline. Crisis ×3/10, category limits and thresholds remain provisional; buyback applies condition multiplier, no automatic calendar. DZ RF106 pricingClass water/food/materials/general separate from functional category; factor/100 once, K4 points/BVU provisional factor data, no stacked scarcity/season/event, explicit merchant quote no factor, held values unresolved, quarter rounding halves up. No seasonal price modifier. Means0–6 alternative never second wallet. Preserve GM classifications, detailed merchant limits and source configurations; no new economy calibration.
+Market record ID/location/date/tender/stock/demand/quote/validity/access/parties. Integer smallest currency units, round once; no universal exchange rate. Validate consent/funds/stock/access, atomic transfer; reservation/dispatch/transit/delivery/consumption once, no negatives. Blackbox reference starting grants $2500/$1500/100BVU are setting-specific, one grant; VU quarter steps accounting not currency or extra goods, no dollar conversion or transition grant. Five lifestyles, monthly default income minus one lifestyle minus scheduled debt; routine covered, no duplicate remainder. Dead Zone labor I–V 2/3/5/8/12 VU per eight active hours based on required level, not worker highest; full precision then quarter rounding; separate materials/equipment/facility/transport, no labor added to finished catalogue price. Banking cash/bank owned vs accessible, no third wallet/overdraft/unagreed interest/automatic conversion; transfers not income. F18B proposed financing next monthly cycle, two outstanding suspends new financing, three on agreement discretionary repossession; retain proposal status. Resale reservation one campaign day default, no duplicate listing, social check once if uncertain. F18C approved scarcity factors Surplus .75/Normal1/Limited1.25/Shortage1.5/Critical2/Unavailable no purchase and adjustable 75% buyback baseline. Crisis ×3/10, category limits and thresholds remain provisional; buyback applies condition multiplier, no automatic calendar. DZ RF106 pricingClass water/food/materials/general separate from functional category; factor/100 once, K4 points/VU provisional factor data, no stacked scarcity/season/event, explicit merchant quote no factor, held values unresolved, quarter rounding halves up. No seasonal price modifier. Means0–6 alternative never second wallet. Preserve GM classifications, detailed merchant limits and source configurations; no new economy calibration.
 
 Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
 
@@ -345,7 +345,7 @@ Original approval and playtest statuses retained. Core, Signal Lost and Dead Zon
 | Lookup | How to read the retained inventory |
 |---|---|
 | Core and Signal Lost | Match the product ID before consulting a listing. The shared retained set has 2,060 products and 2,146 listings (EQ-146 added 2026-12-13, D-P2-01). A second listing or an era-specific market reference does not create a second product. Apply the current era’s access and supply tests separately. |
-| Dead Zone legacy | Match the inherited ID in [Dead Zone Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md) before consulting the supplier link. Apply the campaign date and local availability. The 450 records and 2,417 links do not establish a seller’s stock or a BVU conversion. |
+| Dead Zone legacy | Match the inherited ID in [Dead Zone Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md) before consulting the supplier link. Apply the campaign date and local availability. The 450 records and 2,417 links do not establish a seller’s stock or a VU conversion. |
 | Dead Zone local | Of 176 provisional local identities, 173 have separate price entries. DZ-LOCAL-030, DZ-LOCAL-112 and DZ-LOCAL-147 are aliases. Follow the referenced identity without adding another price or counting stock twice. The 265 local links are separate from legacy links. |
 
 **Source limits.** The consolidated legacy reference cites Core ccd2f04 and its master cites 041afb6. The pinned comparison used blob 63b82a3. The twenty shared product fields agree in the retained comparison (Migration Register, 38cbd49). This does not settle revision authority. Check disclosure separately for each source. A price or a listing cannot release GM-only information. Leave conflicting visibility flags and held barter values unresolved.
@@ -362,7 +362,7 @@ Use the exact catalogue ID, package, era and date first. Retain the last approve
 
 **Signal Lost.** Quote in dollars. Settle in locally accepted tender under Block 4. Use F18C §§1–4 for one market and category, checking access separately. At Shortage, three members each needing one food ration daily have a seven-day ceiling of 21 rations before previous purchases. If one EQ-077 pack counts against that ceiling, 19.2 remain. With no other purchases and adequate stock, four whole EXP-0017 bags fit (16.556121505 rations). Five exceed the remainder (20.69515188125). Check any separate allocation quota. For four bags at 649 cents × 1.50 the single transaction costs 3,894 cents, not four separately rounded prices. A single bag costs 974 cents. Keep a seven-day line for the group and market. Earlier purchases also constrain resale under §4.
 
-**Dead Zone.** Start native characters with the existing 100 BVU representation. Do not add the same goods again as spendable value. Check F17B date, actual local supply, exact lot and condition. Use RF-106 only for eligible pricing records. An explicit negotiated quote receives no extra factor. Preserve the status of profile assumptions and negotiated barter holds. A held item has no reference BVU value: the parties agree an explicit exchange for that lot, or no trade happens. A pricing class does not change a food or material conversion.
+**Dead Zone.** Start native characters with the existing 100 VU representation. Do not add the same goods again as spendable value. Check F17B date, actual local supply, exact lot and condition. Use RF-106 only for eligible pricing records. An explicit negotiated quote receives no extra factor. Preserve the status of profile assumptions and negotiated barter holds. A held item has no reference VU value: the parties agree an explicit exchange for that lot, or no trade happens. A pricing class does not change a food or material conversion.
 
 **GM ONLY — BEGIN**
 
@@ -383,9 +383,9 @@ Quote quantity×unit price in integer smallest currency units; explicit fees and
 ## Starting funds and standard monthly accounting (simplified; owner-approved 2026-11-26)
 The contemporary 2026 US baseline grants **$2,500 total accessible starting funds per character**. The player divides that amount between physical cash and bank deposits; neither portion is an additional grant. Extra savings are not a grant: all starting money is the starting funds. Vehicles, property and debts are starting assets acquired only by the procedure in F07.1 7.1.13 (starting funds, F18B financing where executable, or a campaign configuration entry); occupational equipment is the occupation kit at the campaign's resource tier. Occupation does not increase starting funds.
 
-**Starting funds by era (creator decision D1, 2026-12-06).** Blackbox Protocol: **$2,500** total accessible funds (above). Signal Lost: **$1,500** total accessible funds in the campaign's accepted currency; the player divides it between cash and any usable account the GM's setting allows. Dead Zone: **100 BVU** (one BVU is one standard adult daily food ration; BVU rules are in the Dead Zone economy record, D4/D13). Occupational starting kits are never deducted from starting funds in any era. A character who changes era (transitional character) receives **no** new starting allowance; they keep what they own, converted only by established in-fiction exchange. **Unspent BVU (creator-approved accounting representation, 2026-12-06):** record unspent Dead Zone funds as one number of BVU in quarter-BVU steps on the finances record. It is an accounting representation of the character's tradeable wealth (goods, tokens and accepted local value), not a physical currency: it is never carried as coins, creates no purchasing power beyond the value it represents, has no dollar conversion, and gives no new allowance when a character changes era. There is no cash and bank split. Spending and receiving follow the D4 rounding rule (round once at the final transaction).
+**Starting funds by era (creator decision D1, 2026-12-06).** Blackbox Protocol: **$2,500** total accessible funds (above). Signal Lost: **$1,500** total accessible funds in the campaign's accepted currency; the player divides it between cash and any usable account the GM's setting allows. Dead Zone: **100 VU** (one VU is one standard adult daily food ration; VU rules are in the Dead Zone economy record, D4/D13). Occupational starting kits are never deducted from starting funds in any era. A character who changes era (transitional character) receives **no** new starting allowance; they keep what they own, converted only by established in-fiction exchange. **Unspent VU (creator-approved accounting representation, 2026-12-06):** record unspent Dead Zone funds as one number of VU in quarter-VU steps on the finances record. It is an accounting representation of the character's tradeable wealth (goods, tokens and accepted local value), not a physical currency: it is never carried as coins, creates no purchasing power beyond the value it represents, has no dollar conversion, and gives no new allowance when a character changes era. There is no cash and bank split. Spending and receiving follow the D4 rounding rule (round once at the final transaction).
 
-**Dead Zone labor valuation (creator-approved baselines, 2026-12-06; level mapping, eight-active-hour accounting unit and rounding approved 2026-12-07).** Dead Zone only; Blackbox Protocol and Signal Lost labor stays in dollars. Labor-only baselines in BVU per labor day by the competency level (I–V) the work actually requires, not the worker's highest qualification: 2, 3, 5, 8 and 12. A labor day is eight labor hours of active work and is a valuation unit, not an entitlement to work (F11); hours are valued as one-eighth of a day and part-hours are allowed. Pay for one engagement is summed at full precision and rounded once under the D4 quarter-BVU rule. Materials, consumables, equipment, facility use and transport are always separate charges, and labor is never added to the price of a finished catalogue item. The baselines are not market-multiplier goods: the GM adjusts them per settlement.
+**Dead Zone labor valuation (creator-approved baselines, 2026-12-06; level mapping, eight-active-hour accounting unit and rounding approved 2026-12-07).** Dead Zone only; Blackbox Protocol and Signal Lost labor stays in dollars. Labor-only baselines in VU per labor day by the competency level (I–V) the work actually requires, not the worker's highest qualification: 2, 3, 5, 8 and 12. A labor day is eight labor hours of active work and is a valuation unit, not an entitlement to work (F11); hours are valued as one-eighth of a day and part-hours are allowed. Pay for one engagement is summed at full precision and rounded once under the D4 quarter-VU rule. Materials, consumables, equipment, facility use and transport are always separate charges, and labor is never added to the price of a finished catalogue item. The baselines are not market-multiplier goods: the GM adjusts them per settlement.
 
 For characters maintaining ordinary financial obligations, resolve finances **once per in-game month**: take-home occupational pay or other established income, minus one lifestyle expense and significant debt payments. Use approximate realistic 2026 US net occupational pay, with sensible adjustments for experience or location. Lifestyle choices are **Poverty, Modest, Comfortable, Affluent and Wealthy**; each has one GM-established monthly reference cost. Routine purchases are covered by that expense; track exceptional purchases separately. Income ends or changes when its source does. Keep character-sheet fields compact: physical cash, bank balance, net monthly income, lifestyle expense, debt payments and remainder. Salary and lifestyle reference figures are approved in F18A; playtest remains required.
 
@@ -440,9 +440,9 @@ Standard procedure; no approved value changes.
 - **Availability outcome (summary of the six-step determination in the Availability Codes and Era Access document, which stays authoritative).** Before price, ask once whether this character can obtain this item from this market. There are three outcomes. *Obtainable*: the item's era code allows it, the market has stock, and any access step (R or Ra) is met; go on to price and payment. *Conditional*: the stock exists but the access step is not yet met; record what is needed (the licence, credential, contact or seller) and nothing is bought or spent. *Not obtainable now*: no stock, code U, or access refused; record a non-transaction (no funds deducted, no goods created, no confiscation). No additional roll, procedure, wealth statistic or value is added, and no further roll is made when availability is already established.
 - **Signal Lost Code R.** In Signal Lost the controlling organization or seller sets the Restricted condition and the GM decides it through existing GM authority from campaign facts; no roll or permission statistic is used. Access, once recorded, holds for that **seller and that item category**; it is not access to every seller or every category. It lasts until the controlling organization changes or revokes the authorization, or an existing rule imposes a narrower restriction (for example the category guardrails for automatic and support weapons in the Availability Codes and Era Access document).
 - **Selling.** The seller states a price or an exchange and the buyer agrees; no auction or appraisal roll. Signal Lost markets buy at 75% of the state price times condition (F18C section 4).
-- **Eras stay distinct.** Core: dollars, posted prices, restock normally full. Signal Lost: market prices, limits and the F18C procedure are quoted in dollars, while payment may be any accepted currency, goods, services or an agreed combination where the local market accepts it (no universal barter valuation; compensation and starting funds as above); write one market state word per market and category (Surplus, Normal, Limited, Shortage, Critical, Unavailable) on the GM sheet and use its price factor; the category limits of F18C section 3 apply only when the state is Limited or worse. Dead Zone: local barter or labor, both sides agreed, no universal valuation; BVU is used only where a price is stated.
+- **Eras stay distinct.** Core: dollars, posted prices, restock normally full. Signal Lost: market prices, limits and the F18C procedure are quoted in dollars, while payment may be any accepted currency, goods, services or an agreed combination where the local market accepts it (no universal barter valuation; compensation and starting funds as above); write one market state word per market and category (Surplus, Normal, Limited, Shortage, Critical, Unavailable) on the GM sheet and use its price factor; the category limits of F18C section 3 apply only when the state is Limited or worse. Dead Zone: local barter or labor, both sides agreed, no universal valuation; VU is used only where a price is stated.
 - **Scavenging.** Searching a place for usable supplies is one Scavenging check (PER) per site when scarcity or danger makes the result uncertain; otherwise the character finds what the place plausibly holds with no roll. The GM decides what the site holds once; no roll per item, and found goods go straight into the inventory.
-- **Dead Zone settlement price (author-approved 2026-12-10: Group 4 A1 and RF-106 P1 to P4; the factor values, the percent reading and the points-to-BVU reading stay provisional under DR-04, and the settlement data stays Proposed).** Every priced Dead Zone item has one **pricingClass**: water, food, materials or general. It is the only classification used to choose a settlement factor; the functional `category` field is unchanged and keeps its other uses (nutrition, agricultural reconciliation, retailer inventory, crafting). Test the item as sold, in this order, first match wins: (1) **water**: drinkable water sold by volume; (2) **food**: things people eat or drink, including salt, vinegar and edible oil, plus planting stock, animal feed and hay; (3) **materials**: unworked or bulk wood, metal or fuel stock and bulk mineral filter media, sold by weight, length, board or lot; (4) **general**: everything else, including finished articles, containers, tools, filters, gear, cordage and cloth. A water barrel is a container (general), fishing line is gear (general), seed is food, a small lot of fuel is materials, and a non-edible oil is a separate product. The class is an economic label only: it decides nothing about human consumption, rations, crafting, equipment use or production (seed, feed and hay give no human ration units, and salt has no energy value). **Price.** For an item with a reference price (quote mode conditional reference), the settlement price is the reference BVU price times (the settlement's factor for the item's class divided by 100), applied **once**: 10 BVU at factor 85 is 8.50 BVU and at factor 115 is 11.50 BVU. The reference BVU price is the established BVU price where one exists (food prices and approved anchors are never overwritten); otherwise it is the catalogue base points divided by 4 (K=4). Price each line at full precision, add the lines of a purchase, and **round once at the final transaction** under the D4 quarter-BVU rule (halves up). A merchant-quoted item (exceptional or defined-lot GM quote) carries the merchant's price and takes **no** factor, and an item with no pricing record uses its catalogue price. The factor is a standing local price level: never stack a scarcity, seasonal or event multiplier on it, and Signal Lost market states, crisis multipliers, buyback and merchant limits are not used in the Dead Zone. No profile means the catalogue price stands, and Core and Signal Lost prices are untouched.
+- **Dead Zone settlement price (author-approved 2026-12-10: Group 4 A1 and RF-106 P1 to P4; the factor values, the percent reading and the points-to-VU reading stay provisional under DR-04, and the settlement data stays Proposed).** Every priced Dead Zone item has one **pricingClass**: water, food, materials or general. It is the only classification used to choose a settlement factor; the functional `category` field is unchanged and keeps its other uses (nutrition, agricultural reconciliation, retailer inventory, crafting). Test the item as sold, in this order, first match wins: (1) **water**: drinkable water sold by volume; (2) **food**: things people eat or drink, including salt, vinegar and edible oil, plus planting stock, animal feed and hay; (3) **materials**: unworked or bulk wood, metal or fuel stock and bulk mineral filter media, sold by weight, length, board or lot; (4) **general**: everything else, including finished articles, containers, tools, filters, gear, cordage and cloth. A water barrel is a container (general), fishing line is gear (general), seed is food, a small lot of fuel is materials, and a non-edible oil is a separate product. The class is an economic label only: it decides nothing about human consumption, rations, crafting, equipment use or production (seed, feed and hay give no human ration units, and salt has no energy value). **Price.** For an item with a reference price (quote mode conditional reference), the settlement price is the reference VU price times (the settlement's factor for the item's class divided by 100), applied **once**: 10 VU at factor 85 is 8.50 VU and at factor 115 is 11.50 VU. The reference VU price is the established VU price where one exists (food prices and approved anchors are never overwritten); otherwise it is the catalogue base points divided by 4 (K=4). Price each line at full precision, add the lines of a purchase, and **round once at the final transaction** under the D4 quarter-VU rule (halves up). A merchant-quoted item (exceptional or defined-lot GM quote) carries the merchant's price and takes **no** factor, and an item with no pricing record uses its catalogue price. The factor is a standing local price level: never stack a scarcity, seasonal or event multiplier on it, and Signal Lost market states, crisis multipliers, buyback and merchant limits are not used in the Dead Zone. No profile means the catalogue price stands, and Core and Signal Lost prices are untouched.
 - **Dead Zone seasons and prices (author-approved 2026-12-10, Group 4 B1).** There is no seasonal price modifier. Seasons act on availability through the F20A production and stock quarters, and a GM event may create or end a shortage (next bullet), which affects availability only and automatically adds no price multiplier. No seasonal table or seasonal bookkeeping exists.
 - **Resupply.** A seven-day restock is a GM note, not a calculation: Core restocks, Signal Lost and Dead Zone shortages come from events and persist until an event changes them. Group food and water are counted in days (F20), not as itemized purchases.
 Paper play needs only the cash and bank fields, the GM market sheet and the inventory list.
@@ -678,7 +678,7 @@ An override of a state, factor or limit is written in the Note column so it pers
 
 - **Decision** — DR-04 Option B with affordability safeguards, 2026-12-08
 - **Status** — Proposed; observed comparisons, not target price bands; nothing is approved
-- **Anchor** — 1 BVU = standard adult daily food ration (approved, unchanged); grain is a reference subsistence cost comparison, not a mandatory pricing standard
+- **Anchor** — 1 VU = standard adult daily food ration (approved, unchanged); grain is a reference subsistence cost comparison, not a mandatory pricing standard
 
 ### No Change
 
@@ -700,7 +700,7 @@ An override of a state, factor or limit is written in the Note column so it pers
 - **Grain** — 1.33
 - **Potatoes** — 4.29
 - **Eggs** — 4.76
-- **Level 1Wage BVU Per Working Day** — 2
+- **Level 1Wage VU Per Working Day** — 2
 
 ### Rows
 
@@ -732,7 +732,7 @@ An override of a state, factor or limit is written in the Note column so it pers
 - **Market Multipliers Sensitivity** — 1 · 1.5 · 2
 - **Caveats** — paid work is never assumed continuous · non-food living expenses are undefined for the Dead Zone, so every residual is an upper bound · employment shares, baskets and market multipliers are analysis parameters, not rules · food price factors read as percent of base points is an ASSUMPTION (catalogue does not document the reading)
 
-#### Wage BVU Per Day
+#### Wage VU Per Day
 
 - **1** — 2
 - **2** — 3
@@ -740,7 +740,7 @@ An override of a state, factor or limit is written in the Note column so it pers
 - **4** — 8
 - **5** — 12
 
-#### Basket BVU Per Ration Equivalent
+#### Basket VU Per Ration Equivalent
 
 - **B1 grain only** — 1.333333
 - **B2 grain and dried beans (70/30)** — 1.417204
@@ -986,14 +986,14 @@ An override of a state, factor or limit is written in the Note column so it pers
 - **Production Rations** — 1752
 - **Need Rations** — 1460
 - **Surplus Rations** — 292
-- **Food Purchases BVU** — 0
+- **Food Purchases VU** — 0
 - **Spare Worker Days** — 224
-- **Surplus Value At Grain Price BVU** — 389.33
+- **Surplus Value At Grain Price VU** — 389.33
 - **Note** — food is self-supplied in a normal year; non-food needs are undefined; the surplus and spare days are not assumed to have a buyer or an employer
 
 ### Trade Supplement Poor Year
 
-| Food Price Factor | Wage Level | Employment Share | Poor Year Shortfall Rations | Purchase Cost BVU | Spare Day Earnings BVU | Working Days Needed | Spare Days | Covered | Coverage Share |
+| Food Price Factor | Wage Level | Employment Share | Poor Year Shortfall Rations | Purchase Cost VU | Spare Day Earnings VU | Working Days Needed | Spare Days | Covered | Coverage Share |
 |---|---|---|---|---|---|---|---|---|---|
 | 0.85 | 1 | 1 | 409 | 463.53 | 448.00 | 231.77 | 224 | No | 0.9665 |
 | 0.85 | 1 | 0.5 | 409 | 463.53 | 224.00 | 231.77 | 224 | No | 0.4832 |
@@ -1016,7 +1016,7 @@ An override of a state, factor or limit is written in the Note column so it pers
 
 ### Seasonal Shortage Sensitivity
 
-| Market Multiplier | Grain BVU Per Ration | Level 1Rations Per Working Day | Level 1Working Days Per Person Year Of Grain | Paid Day Ceiling | Level 1Feeds Self With Paid Days | Level 3Working Days Per Person Year Of Grain |
+| Market Multiplier | Grain VU Per Ration | Level 1Rations Per Working Day | Level 1Working Days Per Person Year Of Grain | Paid Day Ceiling | Level 1Feeds Self With Paid Days | Level 3Working Days Per Person Year Of Grain |
 |---|---|---|---|---|---|---|
 | 1 | 1.3333 | 1.5000 | 243.33 | 159.6 | No | 97.33 |
 | 1.5 | 2.0000 | 1.0000 | 365.00 | 159.6 | No | 146.00 |
@@ -1024,7 +1024,7 @@ An override of a state, factor or limit is written in the Note column so it pers
 
 ### Recovery After Poor Year
 
-- **Bridge Cost BVU At Grain** — 545.33
+- **Bridge Cost VU At Grain** — 545.33
 - **Level 1Working Days To Bridge** — 272.67
 - **Spare Days** — 224
 - **Note** — the shortfall is bought in the poor year; two normal years rebuild a store (F20A); the purchase is not a debt, but the earnings that paid for it are not available for anything else
