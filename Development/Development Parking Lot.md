@@ -42,4 +42,48 @@ Use stable identifiers `PL-001`, `PL-002`, and so forth. Record the complete ide
 
 ## Deferred ideas
 
-No entries yet. Add only worthwhile ideas identified through project discussion. Existing roadmap packages and remediation findings remain in their own records.
+### PL-001 — Comprehensive Gamemaster Reference Toolkit
+
+- **Date recorded:** 2026-12-22.
+- **Project and affected subject:** Cindrix TTRPG Foundation; Phase 4 standardized templates, GM tools and publication resources.
+- **Status:** Parked.
+- **Approval status:** Owner approved recording and Phase 4 scheduling on 2026-12-22; implementation is deferred until the applicable assignment is authorized.
+
+#### Complete description
+
+Establish a genre-neutral, modular library of printable GM reference sheets, reusable tracking forms, preparation worksheets, random tables and procedural aids. The GM chooses which sheets to place in a customizable screen and which to keep loose-leaf, in a binder or with campaign notes. The screen is one use of the toolkit, not its scope limit. Foundation templates and content specifications are populated from each derived game's approved rules, enabled modules and branding; no game-specific content is an active Foundation default.
+
+Standard screen-compatible inserts use US Letter portrait (8.5 × 11 inches), fitting the owner's Master's Tome screen (four physical panels, each 10 × 11.5 inches). No cutting required. Provide landscape alternatives where useful for loose-leaf references or compatible screens. Proposed print margin 0.5 inches, subject to print testing. Use readable typography, clear tables, restrained artwork, adequate writing space, color-coded trackers with non-color cues, and full-color and ink-friendly options. Provide printable PDFs, editable masters and fillable worksheets where useful. Multi-page resources are permitted; quick-reference screen inserts should be single-page where practical.
+
+The recommended starter screen is four interchangeable sheets: general play/core resolution; combat; conditions and recovery; writable GM tracking (party and adversary/encounter records). Optional sheets may replace any panel. Game-specific player-facing artwork can be four individual inserts or a continuous panorama. Double-sided reference alternatives may be provided where practical.
+
+#### Resource coverage
+
+- Core mechanics: resolution, difficulty, modifiers, opposed checks, attributes, skills and competencies.
+- Combat: initiative, actions, reactions, attacks, defenses, damage and special procedures.
+- Health and conditions: injuries, disease, healing, recovery, environmental effects and status references.
+- Character management: party tracking, advancement, training and character status.
+- Encounter management: initiative, adversary and boss records, threat assessment, encounter planning and round tracking.
+- Social interaction: reputation, negotiation, relationships, law and authority.
+- Exploration and survival: travel, movement, navigation, hazards, exposure, supplies, consumption and shelter.
+- Equipment: inventory, condition, crafting and repair.
+- Organizations: settlements, factions, followers and hirelings.
+- World simulation: campaign clocks, scheduled events and regional developments.
+- Supernatural modules: magic, spellcasting, rituals, enchantment, psychic abilities, summoning and transformation as applicable.
+- Specialized combat: mounted, vehicle, aerial, naval and mass combat as applicable.
+- Campaign management: session preparation, objectives, NPC records, plot threads, notes and ongoing activities.
+- Random generation: applicable random tables, encounters, environmental events and decision aids.
+- Session Zero: campaign configuration, enabled modules and agreed gameplay boundaries.
+
+#### Ownership and delivery
+
+Reference sheets are derived publication aids, not independent mechanical authority. Identify the owning rules, applicable game and ruleset revision; update affected sheets when approved mechanics change. The Foundation owns generic templates and standards; derived games own populated sheets and setting artwork. Provide a complete printable reference binder, individual downloadable sheets and a recommended screen configuration. Free distribution is a recommendation for later owner review, not an approved commercial decision. No dedicated software or physical screen manufacturing is required.
+
+- **Expected benefits and trade-offs:** Reusable across games, quicker GM consultation, dry-erase-compatible tracking and flexible paper-first play; requires readability, completeness, rules parity and print-fit checks.
+- **Dependencies and prerequisites:** Approved applicable mechanics, module selection, authoritative terminology and reference data; Phase 4 template development.
+- **Reason for deferral:** Mechanical remediation and remaining universal and expansion packages take priority; premature layouts risk rework.
+- **Review trigger or milestone:** Phase 4 — Standardized Templates.
+- **Related authoritative records:** [Foundation Development Roadmap](Foundation%20Development%20Roadmap.md); [Templates](../Templates/README.md).
+- **Owner disposition and date:** Jay approved recording the comprehensive toolkit for Phase 4 on 2026-12-22.
+- **Implementation assignment reference:** None yet. Do not begin implementation during remediation.
+
