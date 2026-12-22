@@ -7,7 +7,7 @@
 | Source | Stormchyld2/ttrpg-foundations, revision `a168fa41e7411dcd16b4198921a06371c3d9d758` (accepted baseline `9956584f3edf44a69e1d4964a5da7f4d3d4674f5`, framework v1.0) |
 | Destination baseline | Stormchyld2/Cindrix-ttrpg-foundation, revision `7fbe1563263f6580c2113eaae271737b1a54692b` (56 files) |
 | Authorization | Owner directive of 2026-12-22 (CF-002 to CF-014) and the owner's pre-merge corrections directive of 2026-12-22 (CF-015 to CF-018), both in the [Decision Register](../../Development/DECISION-REGISTER.md) |
-| Verified revision | The pull request #1 head after the pre-merge corrections commit (the commit that contains this version of this file; its identifier is shown in the pull request). Commits 1 to 4 are `e94df92`, `6f3cb12`, `bcc46f3`, `e6bf508`. The merge has not occurred; the final revision is recorded in the Development Log by the post-merge read-back |
+| Verified revision | Sections 1 to 13 verify the pull request #1 head `f940bbe4dc6f7cc99a562d58fd475858a9fe1449` (commit 5; commits 1 to 4 are `e94df92`, `6f3cb12`, `bcc46f3`, `e6bf508`). Section 14 verifies main after the merge, merge commit `814ea4a0070847d949d068b35a310fdd32dc24a8` |
 | Date | 2026-12-22 |
 
 ## 1. Source coverage (criterion V1)
@@ -150,7 +150,7 @@ Reading [Project Initialization](../../Governance/PROJECT-INITIALIZATION.md) wit
 - Blackbox sources were not read, so extraction records could not be checked against their pinned sources.
 - The count of "word occurrences" in the Canon Register is a reading aid and not a classification.
 - Section-level classification of the Foundation files against the owner's approvals remains outstanding work.
-- The merge has not occurred; the final integration revision and the post-merge read-back are pending and are not claimed. The identifier of the pre-merge corrections commit is shown in the pull request and recorded in the Development Log after the merge.
+- Superseded by section 14: the pull request was merged as `814ea4a0070847d949d068b35a310fdd32dc24a8` and the read-back is recorded there. (Written before the merge; retained as history.)
 
 ## 12. Pre-merge corrections pass (CF-015 to CF-018)
 
@@ -179,3 +179,16 @@ git diff --numstat 7fbe156 HEAD -- "Rules and Mechanics" "Game Master" "Characte
 git diff --name-status -M 7fbe156 HEAD     # expect only A (added) and three M, no D or R
 # links: resolve every relative Markdown link target; expect exactly the 23 baseline failures
 ```
+
+## 14. Merge and post-merge read-back
+
+| Item | Value |
+|---|---|
+| Owner approval | Merge of pull request #1 approved by the owner, 2026-12-22 (CF-019 records the confirmation about relocation protection) |
+| Pre-merge confirmation | Pull request head `f940bbe4dc6f7cc99a562d58fd475858a9fe1449`, base and main `7fbe1563263f6580c2113eaae271737b1a54692b`, mergeable, 5 commits; ttrpg-foundations main `a168fa41e7411dcd16b4198921a06371c3d9d758`; all unchanged |
+| Merge | Merge commit `814ea4a0070847d949d068b35a310fdd32dc24a8` (parents `7fbe156...` and `f940bbe...`); all five commits preserved |
+| Read-back method | Fresh clone of main; the same verification script as sections 1 to 13, run on the clone |
+
+Read-back results: main tree is identical to the pull request head tree; the five commits `e94df92`, `6f3cb12`, `bcc46f3`, `e6bf508`, `f940bbe` are reachable from main; 52 of 52 source snapshot files identical to the source; 17 verbatim files identical; 53 of 56 baseline files byte-identical and 3 changed by additions only (0 deleted lines); no renames or deletions; 159 files added, 3 modified; 21 templates; all 56 approved directories present with README and required sections; 23 broken links, all among the 23 baseline links, 0 new; IS-001 to IS-010 all Open; ttrpg-foundations unchanged.
+
+**Verification status, stated plainly.** (a) The read-back above and sections 1 to 13 are implementation self-verification by the agent that implemented the change; they are not independent. (b) Atlas performed a targeted independent review of the pre-merge corrections and confirmed the pull request head; that review is recorded as the owner reported it and its scope is limited to those corrections. (c) Comprehensive independent mechanical verification, human playtesting, calibration and release acceptance have not occurred and are not claimed. Organizational integration is implemented and merged; this is not mechanical Foundation acceptance, and all ten remediation findings remain open.

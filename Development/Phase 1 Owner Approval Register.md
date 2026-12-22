@@ -1,6 +1,6 @@
 # Phase 1 — Owner Approval Register
 
-## Organizational decisions of 2026-12-22 (CF-001 to CF-018)
+## Organizational decisions of 2026-12-22 (CF-001 to CF-019)
 
 Approved by the owner on 2026-12-22 (organizational integration directive). **These decisions approve no mechanical rule, value, formula, table or package, and none of U01 to U17 is changed by them.** They are recorded here so that the Phase 1 approval chronology is complete; the [Decision Register](DECISION-REGISTER.md) is the authoritative location of the CF decisions, and this section repeats them without condensing.
 
@@ -24,6 +24,7 @@ Approved by the owner on 2026-12-22 (organizational integration directive). **Th
 | CF-016 | Pre-generated characters. The 17 existing Blackbox-derived pre-generated characters are retained at their current locations within `Characters/Pregenerated/`. The permanent directory for derived-game pre-generated characters is `Characters/Pre-generated Characters/`. The existing characters are not relocated, duplicated, rewritten or deleted. Inherited reference characters are distinguished from game-specific characters. Any subsequent reclassification or archival relocation of Blackbox-derived characters belongs to separately authorized remediation. Resolves OQ-1 | Approved | [Characters README](../Characters/README.md); [Pre-generated Characters README](../Characters/Pre-generated%20Characters/README.md) |
 | CF-017 | Additional standardized templates. Two complete, genre-neutral worldbuilding templates are authorized: Species (narrative and worldbuilding information only, with no mechanical attributes, modifiers, abilities, balancing values or other unapproved mechanics) and Kingdoms and Nations (supporting multiple genres, political systems and forms of government rather than assuming a medieval fantasy setting). Both must be substantively usable. All existing templates are preserved. Mechanically dependent templates remain outstanding until their governing mechanical packages are completed and approved. Resolves OQ-2 | Approved | [Species](../Templates/SPECIES.md); [Kingdoms and Nations](../Templates/KINGDOMS-AND-NATIONS.md); [Template Inventory](../Templates/TEMPLATE-INVENTORY.md) |
 | CF-018 | Inherited Foundation Records. `Archive/Inherited Foundation Records/` is the permanent destination for inherited Foundation development records when initializing derived games. Active Cindrix Foundation development records are not relocated into that directory, and the directory is not created in the Foundation itself. Resolves OQ-3 | Approved | [Project Initialization](../Governance/PROJECT-INITIALIZATION.md); [Archive README](../Archive/README.md) |
+| CF-019 | Scope of relocation protection: it applies to all authoritative mechanical documents and their controlling approval records regardless of directory location (owner's merge approval for pull request #1, 2026-12-22). Approves no mechanical rule | Approved | [Repository Standards](../Governance/REPOSITORY-STANDARDS.md) |
 
 ## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
 

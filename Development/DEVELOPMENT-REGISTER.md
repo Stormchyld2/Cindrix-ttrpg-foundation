@@ -6,14 +6,14 @@ Current checkpoint: phase, verified revision, active assignments, next authorize
 
 | Item | Value |
 |---|---|
-| Repository revision | Starting revision 7fbe1563263f6580c2113eaae271737b1a54692b (main). Integration commits 1 to 4: e94df922126540a3606bf42b262847822bc52942, 6f3cb1257a9082744099d24b6518dd6f2778393b, bcc46f34d4df7046caf5a0b97c09960c9f529bad, e6bf508992ea779e2609e57cf9e528d228fe387b; pre-merge corrections commit recorded in the [Development Log](DEVELOPMENT-LOG.md) (DL-0009). No merge has occurred; the final integration revision after the owner's merge is recorded in the Development Log by the post-merge read-back |
-| Active assignment | Organizational template integration (CF-002 to CF-018); implemented, corrected under the owner's pre-merge directive, and presented for owner review. Pull request #1 is open and unmerged. No other assignment is active |
+| Repository revision | Starting revision 7fbe1563263f6580c2113eaae271737b1a54692b (main). Integration commits 1 to 4: e94df922126540a3606bf42b262847822bc52942, 6f3cb1257a9082744099d24b6518dd6f2778393b, bcc46f34d4df7046caf5a0b97c09960c9f529bad, e6bf508992ea779e2609e57cf9e528d228fe387b; commit 5 (pre-merge corrections) f940bbe4dc6f7cc99a562d58fd475858a9fe1449. Pull request #1 merged into main by the owner's approval as merge commit 814ea4a0070847d949d068b35a310fdd32dc24a8 (parents 7fbe1563263f6580c2113eaae271737b1a54692b and f940bbe4dc6f7cc99a562d58fd475858a9fe1449); all five commits preserved; main tree identical to the pull request head. Independent read-back of main: DL-0010. Documentation updates after the merge are recorded in DL-0011 |
+| Active assignment | Organizational template integration (CF-002 to CF-019); implemented, corrected under the owner's pre-merge directive, reviewed by the owner and merged (pull request #1). Organizational integration is implemented and merged; this is not mechanical Foundation acceptance. No other assignment is active |
 | Completed work | Source import and preservation (52 files); governance adaptation; permanent directory structure; development record initialization; templates; architecture and lifecycle documentation; pre-merge corrections (details in the [Change Register](CHANGE-REGISTER.md)) |
-| Outstanding work | Owner review and merge of the integration (pull request #1); independent verification of the integration; post-merge read-back; mechanical remediation (IS-001 to IS-010); U18 to U21; E01 to E18; outstanding templates; Foundation validation, human playtesting and release acceptance |
+| Outstanding work | Comprehensive independent verification of the integration (only a targeted independent review of the corrections by Atlas has occurred); mechanical remediation (IS-001 to IS-010); U18 to U21; E01 to E18; outstanding templates; Foundation validation, human playtesting and release acceptance |
 | Open findings | IS-001 to IS-010, all Open ([Issue Register](ISSUE-REGISTER.md)) |
-| Applicable owner approvals | CF-001 to CF-018 ([Decision Register](DECISION-REGISTER.md)); U01 to U17 ([Phase 1 Owner Approval Register](Phase%201%20Owner%20Approval%20Register.md)) |
+| Applicable owner approvals | CF-001 to CF-019 ([Decision Register](DECISION-REGISTER.md)); U01 to U17 ([Phase 1 Owner Approval Register](Phase%201%20Owner%20Approval%20Register.md)) |
 | Blockers | Remediation is blocked on owner decisions R1 to R12 of the remediation proposal, including baseline authorization evidence (OQ-5) and read access to Blackbox sources. U18 is not authorized to resume |
-| Next authorized action | Owner review of the integration pull request. Nothing further is authorized until the owner decides |
+| Next authorized action | None. Nothing further is authorized until the owner decides. Not authorized: mechanical remediation, U18, E-series, template activation, archival of ttrpg-foundations |
 
 ## Foundation versions
 
@@ -62,7 +62,7 @@ Inherited organizational framework: v1.0. Cindrix mechanical Foundation: in deve
 | W-E16 | 2 | E16: Equipment creation and balancing | Owner | Phase 1 completion | Proposed | **Outstanding.** Pending in the Roadmap; no implementation |
 | W-E17 | 2 | E17: Encounter generation and threat assessment | Owner | Phase 1 completion | Proposed | **Outstanding.** Pending in the Roadmap; no implementation |
 | W-E18 | 2 | E18: Adventure, dungeon and campaign design | Owner | Phase 1 completion | Proposed | **Outstanding.** Pending in the Roadmap; no implementation |
-| W-INT | Organizational integration | Integrate the ttrpg-foundations v1.0 framework and establish the permanent structure (CF-002 to CF-014) | Owner | Source a168fa4 | Implemented, pending owner review and merge | Self-verification only; independent verification pending. See the [verification report](../Validation/Release%20Acceptance/ORGANIZATIONAL-INTEGRATION-VERIFICATION.md) |
+| W-INT | Organizational integration | Integrate the ttrpg-foundations v1.0 framework and establish the permanent structure (CF-002 to CF-014) | Owner | Source a168fa4 | Implemented and merged (merge commit 814ea4a0070847d949d068b35a310fdd32dc24a8) | Self-verification only; Atlas targeted independent review of the corrections; comprehensive independent verification pending. See the [verification report](../Validation/Release%20Acceptance/ORGANIZATIONAL-INTEGRATION-VERIFICATION.md) |
 | W-REM | Remediation | Mechanical remediation of the open findings IS-001 to IS-010 | Owner | Owner decisions R1 to R12 of the remediation proposal | Proposed | Separately authorized assignment; **not begun** |
 | W-TPL | 4 | Complete the standardized development templates | Owner | Mechanics of E-series packages for dependent templates | In Development | Sixteen imported, five new independent templates (cosmology, culture, religion, species, kingdoms and nations); eight outstanding or partial (6 mechanically dependent, 2 partially covered). See [Template Inventory](../Templates/TEMPLATE-INVENTORY.md) |
 
@@ -72,7 +72,7 @@ Statuses: Proposed, Approved, In Development, Implemented, Verified, Closed, Blo
 
 | Milestone | State |
 |---|---|
-| Organizational integration completion | Implemented; pending owner review, independent verification and merge |
+| Organizational integration completion | Implemented and merged (814ea4a0070847d949d068b35a310fdd32dc24a8); comprehensive independent verification pending |
 | Mechanical implementation completion | Not complete (U18 to U21, E01 to E18 outstanding; remediation open) |
 | Mechanical desk verification | Not performed for the Foundation |
 | Cross-system integration verification | Not performed |
