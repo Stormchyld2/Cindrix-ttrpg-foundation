@@ -1,5 +1,7 @@
 # Survival
 
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
+
 ## U17 connection — sustainable production, property and utilities
 
 Use [Agriculture](Agriculture.md#u17--agriculture-full-owner-approved-provisions) for actual supported production, harvest, tenancy and storage and [Property and Facilities](Property%20and%20Facilities.md#u17--property-and-facilities-full-owner-approved-provisions) for actual utility states and shelter condition. The selected reference profiles retain their existing values and limitations; no automatic production or double stock debit. A household's reported shortage or a facility's missing utility is not automatically a deprivation counter: apply this file's existing mechanics to actual character supply and time. Standard has no mandatory residential utility accounting.

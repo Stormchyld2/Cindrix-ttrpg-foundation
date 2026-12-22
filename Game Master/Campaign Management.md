@@ -1,5 +1,7 @@
 # Campaign Management
 
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](../Rules%20and%20Mechanics/Catalogue%20Interfaces.md).
+
 ## U17 — Campaign configuration and applicable reference profiles
 
 Where the campaign uses construction, agricultural production or property/facilities, apply the complete approved [Construction](../Rules%20and%20Mechanics/Construction.md), [Agriculture](../Rules%20and%20Mechanics/Agriculture.md), [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md) and [U17 configuration](../Rules%20and%20Mechanics/Optional%20Rules.md#u17--construction-agriculture-property-and-facilities-configuration). Select actual setting-specific methods, resources, access, technology, crop/calendar profiles and authorized optional detail. Preserve actual work, stock, owner/tenant rights, facility condition and utility states across transitions; do not create jobs, harvest, title, proceeds or mode-dependent resource resets. Standard does not require a routine property ledger. Detailed provisional tables remain within their stated playtest scope; settlement governance and population expansion are not part of this approval.

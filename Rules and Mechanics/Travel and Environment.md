@@ -680,9 +680,9 @@ Example: Navigation 55 with two relevant helpers and difficult −20 gives targe
 
 ## 5. Regional exploration (Block 6.5)
 
-Optional map-based exploration: use a real geography or fictional regional map, with unknown locations distinguished from GM truth. A grid or hex is only a map notation; choose its real scale before use, not a universal distance or time rate. Track current position, known routes, landmarks, unresolved areas, actual route distance and conditions. Players choose a destination or area to examine; GM establishes F19 segment costs, any meaningful hazard and what can be seen. Resolve only meaningful uncertainty, update knowledge and time, retain unfinished routes. F24 records independent changes. No mandatory roll per cell, movement-point currency, or guaranteed encounter.
+Optional map-based exploration: use a real geography or fictional regional map, with unknown locations distinguished from GM truth. Geographical maps, distances, scales and regional boundaries are informational aids only; choose any scale before use, not a universal distance or time rate. No grid-based or grid-dependent gameplay mechanic is permitted (CF-034). Track current position, known routes, landmarks, unresolved areas, actual route distance and conditions. Players choose a destination or area to examine; GM establishes F19 segment costs, any meaningful hazard and what can be seen. Resolve only meaningful uncertainty, update knowledge and time, retain unfinished routes. F24 records independent changes. No mandatory roll per cell, movement-point currency, or guaranteed encounter.
 
-Example: a map cell shows a marked road and unverified bridge. The party can follow the road, ask a resident or inspect the crossing. Record the bridge as reported until verified; if unavailable, declare a new route or stop. Grid boundaries do not change actual travel distance. Core may use ordinary town maps; Signal Lost emphasizes access and changing services; Dead Zone emphasizes incomplete knowledge and changing routes.
+Example: a marked location on the map shows a road and unverified bridge. The party can follow the road, ask a resident or inspect the crossing. Record the bridge as reported until verified; if unavailable, declare a new route or stop. Regional boundaries on the map do not change actual travel distance.
 
 ## 6. Organized competitions (Block 6.6)
 

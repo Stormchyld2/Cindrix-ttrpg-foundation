@@ -1,5 +1,7 @@
 # Construction
 
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
+
 ## U17 — Construction: full owner-approved provisions
 
 **Authority:** Jay approved U17-01 through U17-33 on 2026-12-20 ("i approve and implement completely no summaries"). The following is the complete construction component of that approval. F22, F22D and F22H below retain the full source tables, examples, traceable decisions, materials, competencies, project worksheets, and individual approval/provisional classifications. Later approved rulings govern earlier working defaults. Construction is a selectable setting-independent Foundation module, not a compulsory system in every game. Reference figures are fictional tabletop abstractions and require playtesting, not real-world engineering estimates.

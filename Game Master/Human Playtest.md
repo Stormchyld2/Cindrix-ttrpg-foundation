@@ -1,5 +1,7 @@
 # Human playtest package
 
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](../Rules%20and%20Mechanics/Catalogue%20Interfaces.md).
+
 ## U17 — Approved mechanics and playtest boundary
 
 The complete U17 owner-approved rules are documented in [Construction](../Rules%20and%20Mechanics/Construction.md), [Agriculture](../Rules%20and%20Mechanics/Agriculture.md), [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md) and [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md#u17--construction-agriculture-property-and-facilities-configuration). Existing playtest cases remain as recorded. Before claiming calibration, test adjusted-hours scale transitions, supervision lapse/resumption, independent subproject dependencies and actual consumed resources, seasonal labor credit and ration-share area, tenancy stock transfer, annual upkeep/backlog and repair separation, utility-dependent capacity, and actual business demand/transaction limits. This is a verification agenda, not evidence of a human playtest or approval of provisional values. Do not mark unrun tests as passed.

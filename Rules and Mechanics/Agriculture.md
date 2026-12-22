@@ -1,5 +1,7 @@
 # Agriculture
 
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
+
 ## U17 — Agriculture: full owner-approved provisions
 
 **Authority:** Jay approved U17-01 through U17-33 on 2026-12-20 ("i approve and implement completely no summaries"). Agriculture is a selectable setting-independent Foundation module. The following implements the complete agriculture component, using F20A and F20D below as the detailed source procedures, tables, worksheets, scenarios and decision history. Values are fictional tabletop production references, not real-world dietary or farming guidance. Preserve the original approval classifications: F20A's adjustable reference parameters, conversion method, shortage handling and livestock framework are approved within their scope; independently unapproved food values, biological figures, and the overall detailed F20D Dead Zone household cycle retain their documented provisional/playtest status. The specific approved subrules of F20D remain approved. No requirement to use Blackbox era names, BVU, or the entire detailed household procedure in every game.
@@ -180,32 +182,7 @@ The author approved the energy bases in 5c on condition that each record was ver
 
 | Catalogue ID | Item | Sale unit | Ration units per sale unit by reference |
 |---|---|---|---|
-| DZ-LOCAL-001 | Animal feed | lb | No human ration credit |
-| DZ-LOCAL-018 | Carrots | lb | carrots, raw 0.09298643585 |
-| DZ-LOCAL-036 | Dried apples | lb | apples, dried, sulfured 0.55111472955 |
-| DZ-LOCAL-038 | Dried berries | lb | blueberries, dried, sweetened 0.71894390645 |
-| DZ-LOCAL-039 | Dried fish | lb | cod, dried and salted 0.6577089365 |
-| DZ-LOCAL-040 | Dried food | lot of 1 lb | Use identified ingredients only |
-| DZ-LOCAL-041 | Dried fruit | lot of 1 lb | apples, dried 0.55111472955 • apricots, dried 0.54657880585 • prunes, dried 0.544310844 • blueberries, dried, sweetened 0.71894390645 |
-| DZ-LOCAL-042 | Dried meat | lb | beef jerky, chopped and formed (default reference) 0.9298643585 • beef, cured, dried (documented alternative variant) 0.34699816305 |
-| DZ-LOCAL-050 | Fermented cabbage | lb | sauerkraut, canned, solids and liquids 0.04309127515 |
-| DZ-LOCAL-053 | Fish oil | US qt | cod liver oil 3.9266078676 |
-| DZ-LOCAL-059 | Fresh fish | lb | lean fish: Atlantic cod, raw 0.1859728717 • fatty fish: chinook salmon, raw 0.40596517115 |
-| DZ-LOCAL-060 | Fresh vegetables | lb | carrots 0.09298643585 • onions 0.090718474 • cabbage 0.05669904625 • tomatoes 0.0408233133 |
-| DZ-LOCAL-065 | Goat milk | US qt | goat milk, fluid 0.33672 |
-| DZ-LOCAL-073 | Hard bread | 1.7 oz cracker | matzo, plain (analog) 0.0951835238921875 |
-| DZ-LOCAL-074 | Hard cheese | lb | cheddar cheese (analog) 0.91398862555 |
-| DZ-LOCAL-075 | Hay | lb | No human ration credit |
-| DZ-LOCAL-078 | Honey | lb | honey 0.6894604024 |
-| DZ-LOCAL-083 | Jam | 16 oz jar | jams and preserves 0.6304933943 |
-| DZ-LOCAL-101 | Onions | lb | onions, raw 0.090718474 |
-| DZ-LOCAL-105 | Pickled vegetables | lb | sour cucumber pickles 0.02494758035 |
-| DZ-LOCAL-110 | Preserved fruit | lb | fruit cocktail, canned, extra heavy syrup 0.1995806428 |
-| DZ-LOCAL-123 | Salt | lb | table salt 0.00000 |
-| DZ-LOCAL-124 | Salted fish | lb | cod, dried and salted 0.6577089365 |
-| DZ-LOCAL-140 | Shellfish (seasonal) | lb shucked meat | clams, raw, edible meat 0.1950447191 |
-| DZ-LOCAL-142 | Smoked fish | lb | chinook salmon, smoked (lox) 0.26535153645 |
-| DZ-LOCAL-155 | Vinegar | US qt | cider vinegar 0.10038 |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone local ration records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Agriculture%20-%20Local%20Ration%20Records.md).* | | | |
 
 ## 5c-ii. R-02 — Additional food conversions (author-approved 2026-12-12)
 
@@ -214,8 +191,7 @@ These are fictional gameplay reference conventions under the existing 2,000 kcal
 | Catalogue ID | Reference | Ration equivalents |
 |---|---|---|
 | EXP-0017 | Five-pound net bag, dry long-grain white rice; 365 kcal/100 g standardized energy basis | 4.13903037625 per bag |
-| DZ-LOCAL-059 | Unidentified whole fish, 45% edible yield, 100 kcal/100 g edible flesh | 0.10205828325 per gross lb |
-| DZ-LOCAL-140 | Unidentified in-shell mollusks, 15% edible yield, 80 kcal/100 g edible meat | 0.0272155422 per gross lb |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone local ration records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Agriculture%20-%20Local%20Ration%20Records.md).* | | |
 
 The rice energy basis and generic fish and mollusk values are adopted game reference assumptions. Identified species-specific approved edible-energy values supersede generic values when applicable; apply edible yield only once. The existing edible fish and shucked shellfish conversions remain unchanged. In-shell weight must be recorded; no default sale package size is created. Crustaceans need their own applicable reference. Cooking water contributes no energy. Use these quantities in the F18C purchase ceiling and F20 consumption ledger; no additional stock or nutrition benefit is created.
 

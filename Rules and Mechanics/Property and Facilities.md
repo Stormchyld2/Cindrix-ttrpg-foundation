@@ -1,5 +1,7 @@
 # Property and Facilities
 
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
+
 ## U17 — Property and facilities: full owner-approved provisions
 
 **Authority:** Jay approved U17-01 through U17-33 on 2026-12-20 ("i approve and implement completely no summaries"). Property, ownership and facility operations are setting-independent selectable Foundation mechanics. The following is the complete property and facility component of the approval; F22A–G below preserve all detailed source procedures, tables, property cards, worked cases, historical rulings, rates and open findings. The individual approval/provisional statuses are retained. No independent final certification of proposed valuation, numerical capacity, density, staffing or balance is implied.

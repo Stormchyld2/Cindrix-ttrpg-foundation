@@ -1,5 +1,7 @@
 # Crafting
 
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
+
 ## U17 connection — construction projects and building repair
 
 The full approved [U17 Construction](Construction.md#u17--construction-full-owner-approved-provisions) and [Property and Facilities](Property%20and%20Facilities.md#u17--property-and-facilities-full-owner-approved-provisions) procedures use the F21 contract, actual materials and actual time, but F22D owns the ten-scale construction ladder, required stages at scale 8+, failure/rework and handover. The routine-workmanship choice does not replace the specific construction check, and the F21 item-repair procedure does not duplicate F22C building restoration. Apply the U17 owner procedures when the relevant module is selected. U16 remains authoritative for manufacturing/workmanship.
@@ -475,7 +477,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 | G-041 | Carpentry |
 | G-048 | Hand tool use |
 | G-058 | Adhesives and fastening |
-| DZ-G-091 | Manual sawmilling |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -502,7 +504,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 | G-052 | Blacksmithing fundamentals |
 | G-051 | Metalworking fundamentals |
 | G-060 | Workshop safety |
-| DZ-G-029 | Hand tool manufacturing |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -549,8 +551,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 | ID | Name |
 |---|---|
 | G-057 | Leatherworking |
-| DZ-G-037 | Traditional tanning |
-| DZ-G-016 | Working animal harness maintenance |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -570,9 +571,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 | ID | Name |
 |---|---|
 | G-056 | Sewing and textile repair |
-| DZ-G-034 | Hand spinning |
-| DZ-G-035 | Hand weaving |
-| DZ-G-038 | Clothing manufacture |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -671,8 +670,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 | G-005 | Food preservation |
 | G-006 | Butchery and meat preparation |
 | G-008 | Bulk meal preparation |
-| DZ-G-085 | Food dehydration systems |
-| DZ-G-012 | Traditional dairying |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -693,7 +691,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 
 | ID | Name |
 |---|---|
-| DZ-G-007 | Traditional fermentation |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 | G-003 | Food safety |
 | G-005 | Food preservation |
 
@@ -721,8 +719,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 | G-016 | Orchard management |
 | G-017 | Greenhouse cultivation |
 | G-199 | Community gardening |
-| DZ-G-001 | Seed saving and seed banking |
-| DZ-G-002 | Crop rotation and intercropping |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -748,12 +745,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 | G-018 | Poultry keeping |
 | G-019 | Livestock care |
 | G-020 | Beekeeping |
-| DZ-G-009 | Livestock breeding management |
-| DZ-G-010 | Pasture and forage management |
-| DZ-G-012 | Traditional dairying |
-| DZ-G-013 | Small-scale hatchery management |
-| DZ-G-014 | Animal feed production |
-| DZ-G-015 | Herd health observation |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -772,9 +764,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 
 | ID | Name |
 |---|---|
-| DZ-G-027 | Ceramics and pottery |
-| DZ-G-093 | Clay resource assessment |
-| DZ-G-028 | Brick and tile making |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -792,7 +782,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 
 | ID | Name |
 |---|---|
-| DZ-G-096 | Traditional soap making |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 | G-060 | Workshop safety |
 
 ##### Equipment refs
@@ -816,9 +806,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 | G-045 | Painting and finishing |
 | G-046 | Insulation and weatherproofing |
 | G-050 | Site measurement |
-| DZ-G-028 | Brick and tile making |
-| DZ-G-050 | Earthen construction |
-| DZ-G-051 | Dry stone construction |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -839,10 +827,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 
 | ID | Name |
 |---|---|
-| DZ-G-031 | Basketry |
-| DZ-G-030 | Traditional rope making |
-| DZ-G-094 | Natural fiber cordage production |
-| SL-G-003 | Ropework and knotcraft |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -866,7 +851,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 | G-057 | Leatherworking |
 | G-056 | Sewing and textile repair |
 | G-058 | Adhesives and fastening |
-| DZ-G-039 | Paper making |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -3128,39 +3113,7 @@ For CR-BP-038 write the crop, lot, packets opened, verified usable seed count an
 
 | ID | Name | Unit | Quantity | Status | Mass oz | Rule |
 |---|---|---|---|---|---|---|
-| CO-BP-001 | Small storage crate | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-002 | Desktop organizer | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-003 | Low shelf | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-004 | Drawer pull | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-005 | Document tray | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-006 | Decorative hook | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-007 | Decorative ring | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-008 | Cabinet pull | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-009 | Nameplate blank | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-010 | Cabinet bracket | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-011 | Cable guide | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-012 | Parts tray | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-013 | Label plate | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-014 | Document sleeve | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-015 | Accessory pouch | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-016 | Luggage tag | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-020 | Fabric pouch | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-029 | Prepared grain meal batch | batch | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit. |
-| CO-BP-030 | Bread batch | batch | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit. |
-| CO-BP-031 | Bean and vegetable meal batch | batch | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit. |
-| CO-BP-032 | Vegetable meal batch | batch | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit. |
-| CO-BP-033 | Bulk meal batch | batch | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit. |
-| CO-BP-034 | Fermented vegetable batch | batch | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit. |
-| CO-BP-035 | Fermented dairy batch | batch | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit. |
-| CO-BP-042 | Decorative clay dish | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-043 | Ceramic planter | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-044 | Prepared-base soap batch | count | 4 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-045 | Two decorative candles | count | 2 | blocked; not available as inventory definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-046 | Spacer set | count | 4 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-047 | Masonry sample | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-048 | Decorative edging sample | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-049 | Storage basket | count | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating |
-| CO-BP-050 | Decorative cord bundle | batch | 1 | proposed output definition | — | actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit. |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Blackbox Protocol era output definitions; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Output%20Definitions.md).* | | | | | | |
 
 ### Recipes
 
