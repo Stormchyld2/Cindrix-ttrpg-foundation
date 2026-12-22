@@ -1,0 +1,515 @@
+# Campaign Management - Setting Content
+
+Part of the Blackbox reference configuration (owner decision CF-036). Original source-game material relocated intact from the active files; it has no active authority and no active rule requires it to operate. To apply the Blackbox configuration, restore each entry at its stub in the stated file.
+
+Provenance: verbatim from Cindrix revision `f635c6019b10d3b0bd7b9a9d2c3f63cb2b2b2848` (the revision immediately before these relocations; line numbers are at that revision); the material's own source is the Blackbox-Protocol-Tabletop baseline `83ab535bed0596561356a465d32ea745d43029d5` (EX-001, ratified CF-023). Nothing was reworded.
+
+---
+
+## Entry 1: Blackbox alternate starting eras
+
+- File and lines: Game Master/Campaign Management.md, 318 to 320 (3 lines)
+- Controlling decision: CF-036
+- SHA-256 of the original (lines joined by LF): `2df96c6de5d89d9a4ec6485eb83275069a53d4b95fb42fd0511f7fcd095bff91`
+
+Original text (verbatim):
+
+~~~~~~
+## Alternate starting eras
+Signal Lost: start with the same interests but establish actual local service disruptions, accessible money and alternative training; no new creation grant for a transitioning character. Dead Zone: the workshop can operate through local agreements and barter, the library through recovered records and willing teachers, and the garden through actual seasonal production. Use F18/F20/F22 and F24 rather than assuming a universal scarcity level or forced conflict. A campaign can start in either era without playing the others. These are adaptation prompts, not fully authored alternate scenarios.
+
+~~~~~~
+
+---
+
+## Entry 2: Blackbox mission boards, per-mission skill tables and resolution notes
+
+- File and lines: Game Master/Campaign Management.md, 431 to 606 (176 lines)
+- Controlling decision: CF-036
+- SHA-256 of the original (lines joined by LF): `b83d2449f7db7346502da9719ee63dbfe45e7c11a7a88b4d698de5795f0fcad7`
+
+Original text (verbatim):
+
+~~~~~~
+# Mission boards — 10 sample missions per era
+
+Status: **Core and Signal Lost mission boards approved by project owner 2026-11-25; Dead Zone board nonmechanical setting content approved by project owner 2026-12-14; its pay values and other mechanical content keep their existing classifications.** A mission board presents choices with stakes and deadlines, never forced quests (F26). Players may decline, negotiate or pursue something else, and the world moves on without them (F24). Missions use only existing rules and the records in the sample settlements (settlements R1–R3) and the organization records (ORG-01 contractor, ORG-02 security and logistics, ORG-03 volunteer network). **Rewards are described in kind, not as prices:** in the Blackbox Protocol era the GM sets a fee in local currency from the catalogue (A2); in Signal Lost and Dead Zone the GM sets goods, labor or favors from local conditions (A3). No fixed amounts are approved. Every mission offers at least two approaches, and no essential information is gated behind one roll (F15, R02).
+
+Columns: **Where**, **Client**, **The job**, **Stakes and deadline**, **Approaches**, **Pay in kind**.
+
+## Participation and useful skills (approved design direction, 2026-11-25)
+All mission boards are **occupation-neutral**: any character may accept, decline, negotiate or contribute to any mission. The skills below are examples of useful approaches, **not eligibility requirements**, automatic successes or mandatory rolls. The GM chooses appropriate checks from actual actions and established rules; alternative creative approaches remain valid.
+
+| Core mission | Illustrative useful skills (not required) |
+|---|---|
+| B-01 | Communications, Electronics, Research, Search |
+| B-02 | Research, Surveillance, Persuasion, Search |
+| B-03 | Search, Surveillance, Mechanics, Persuasion |
+| B-04 | Survival, Construction, Leadership, Communications |
+| B-05 | Research, Persuasion, Navigation, Resource Management |
+| B-06 | Medicine, Communications, Navigation, Search |
+| B-07 | Research, Computing, Persuasion, Search |
+| B-08 | Research, Persuasion, Forensics, Surveillance |
+| B-09 | Mechanics, Electronics, Resource Management, Crafting |
+| B-10 | Electronics, Mechanics, Research, Search |
+
+These suggestions apply to the Core examples only; the Signal Lost and Dead Zone missions remain open to every occupation as well. No new occupation gate, skill bonus or competency prerequisite is introduced.
+
+## Blackbox Protocol era
+| # | Where | Client | The job | Stakes and deadline | Approaches | Pay in kind |
+|---|---|---|---|---|---|---|
+| B-01 | Fenwick | County emergency manager | Audit why three alert tests failed this quarter | Next storm in 10 days; a failed alert could cost lives | Review logs, interview technicians, inspect the hilltop site | Fee plus a letter of reference |
+| B-02 | Port Aldane | ORG-02 | Find where a container went missing between yard and truck | Contract renewal in two weeks | Records audit, stakeout, talk to the dock crew | Fee, future work |
+| B-03 | Alder Crossing | Feed store owner | Trace who is damaging grain deliveries | Harvest in six weeks; the store could fold | Watch the road, check suppliers, question drivers | Fee and discounted goods |
+| B-04 | Hollis Gap | ORG-03 | Run a winter-readiness check on the pass and the shelters | First snowfall in 3 weeks | Inspect, drill volunteers, negotiate with the road crew | Fee, volunteer goodwill |
+| B-05 | Kestrel Bay | Harbor master | Find the owner of an abandoned boat blocking the dock | Storm season begins in 8 days | Registry search, interviews, towing arrangement | Small fee, dock access |
+| B-06 | Fenwick | Hospital administrator | Escort and verify a delivery of restricted medication | Delivery tomorrow; theft risk | Unarmed escort, route change, verify paperwork | Fee, hospital credit |
+| B-07 | Port Aldane | University researcher | Recover stolen field-data drives from a lab | Grant deadline in 5 days | Investigate staff, trace the buyer, negotiate return | Fee, acknowledgement |
+| B-08 | Calder County | Newspaper editor | Check a tip that a contractor falsified inspections | Story runs in a week | Research records, find the source, confirm independently | Fee, publication credit |
+| B-09 | Alder Crossing | Volunteer fire captain | Repair a failing generator before the fair | Event on Saturday | Mechanics, parts hunt, borrow a unit | Goods, fair tickets |
+| B-10 | Hollis Gap | Mill owner | Find why dam output dips at night | Mill contracts at risk | Instrument the dam, interview crew, review logs | Fee, tools |
+
+## Core mission resolution notes (GM-facing draft, 2026-11-25)
+Status: **Nonmechanical narrative content approved by project owner 2026-12-14. Mechanical resolution requirements and procedures keep their existing classifications.**
+
+These are **optional, illustrative world-state outcomes**, not predetermined solutions. No new skill checks, reward amounts, permissions or mandatory quests are introduced. On refusal, advance the relevant deadline and faction/settlement situation using the established world-update procedure (F24). A partial success should preserve something important while leaving a credible unresolved cost. Players may use any occupation and alternative approaches.
+
+| Mission | Success | Partial success | Failure | Declined / ignored | Access, hazard and noncombat guidance |
+|---|---|---|---|---|---|
+| B-01 Alert failures | The cause is documented, corrective work is accepted and the emergency manager can schedule a verified retest | One failure mode is resolved, but coverage remains uncertain before the storm | The system remains unreliable and public warning is compromised when the storm arrives | Officials proceed with incomplete confidence; the storm deadline advances | Logs require authorization; interview staff and review public alert records before visiting a hazardous hilltop site |
+| B-02 Missing container | The container's chain of custody is established and the client can recover or formally account for it | The last confirmed handoff is found, but recovery or responsibility remains disputed | The container remains missing and the renewal dispute escalates | The contract review proceeds with the discrepancy unresolved | Port and customs areas remain controlled; pursue bills of lading, voluntary interviews and lawful requests rather than trespass |
+| B-03 Damaged grain | The cause is substantiated and deliveries are protected through an agreed remedy | A pattern is identified and losses slow, but the cause or restitution remains disputed | Further deliveries are damaged and the store's viability worsens | Harvest approaches without a solution; the owner seeks another response | Do not assume sabotage; inspect packaging, storage and route conditions with consent |
+| B-04 Winter readiness | Critical shelter and pass gaps are documented and responsible parties agree on workable preparations | Some sites improve, but an access, staffing or supply gap remains | Readiness remains poor as snowfall arrives | Volunteers and road crews prepare independently, with gaps uncoordinated | Site owners authorize entry; use drills, interviews and a negotiated work plan rather than forced access |
+| B-05 Abandoned boat | Ownership and lawful disposition are confirmed; the dock obstruction is removed by authorized parties | The owner is identified but removal is delayed or contested | The dock stays obstructed and storm exposure increases | Harbor staff initiate their own legal process as the deadline approaches | No unauthorized boarding or towing; registry checks, notices and consensual arrangements are valid paths |
+| B-06 Medication delivery | Authorized custodians verify receipt and chain of custody without loss or diversion | Delivery arrives late or documentation needs reconciliation, but custody remains intact | Shipment is lost, diverted or rejected; the hospital must activate contingency supply procedures | The hospital arranges another escort or accepts the delivery risk | Restricted medication stays with lawful custodians; player escorts gain no prescribing, dispensing or seizure authority; verify seals and paperwork nonviolently |
+| B-07 Stolen research drives | Drives or lawful copies are recovered and provenance is documented before the grant deadline | Essential data are recovered but custody or completeness remains uncertain | Data remain unavailable and the research deadline is jeopardized | Researchers pursue internal investigation or backup recovery | No blanket permission to hack or search; use interviews, purchase records, consent and negotiated return |
+| B-08 Inspection allegation | Independent evidence establishes what occurred, allowing accurate publication or correction | Some claims are verified, others remain unproven; publication is qualified | The allegation cannot be substantiated and an inaccurate report risks harm | The editor runs a narrower story, delays, or drops it as the deadline passes | Protect source confidentiality and consent; distinguish suspicion from fact; use public records and corroboration |
+| B-09 Fair generator | Generator is safely restored or a permitted substitute is operating before the event | Temporary power supports only priority activities | The event loses planned power and organizers cancel or scale back activities | Organizers seek a rental or accept a reduced event | Qualified repair, lockout and owner consent apply; parts sourcing and borrowing are alternatives to repair |
+| B-10 Nighttime dam output | Operators receive a substantiated diagnosis and can implement a safe corrective plan | A likely cause is isolated but output remains unstable pending repairs | Output continues to dip and mill contracts are disrupted | The operator continues monitoring as the contract deadline approaches | Dam access and instrumentation require operator authorization; compare logs, loads and measurements without presuming sabotage |
+
+**World update:** Record the chosen result in the relevant settlement, organization and deadline notes; update resource availability, trust, access or service continuity only where the fiction supports it. Rewards remain negotiated and GM-set, and no entry guarantees a particular outcome from one roll.
+
+## Signal Lost
+| # | Where | Client | The job | Stakes and deadline | Approaches | Pay in kind |
+|---|---|---|---|---|---|---|
+| S-01 | Fenwick | Hospital manager | Secure fuel for the generator | Fuel gone in 4 days | Escort a convoy, trade for fuel, ration load | Care access, goods |
+| S-02 | Alder Crossing | ORG-03 | Count and fairly distribute shelter supplies | Supplies short in 5 days | Audit stock, mediate, find extra | Shelter place, goodwill |
+| S-03 | Port Aldane | Dock union | Clear a blocked road to the port | Cargo spoils in 3 days | Negotiate with squatters, remove debris, reroute | Share of cargo |
+| S-04 | Kestrel Bay | Fishing co-op | Bring fuel for the boats | Boats idle a week | Overland run, barter, siphon stock fairly | Fish, passage |
+| S-05 | Hollis Gap | Dam crew | Find a spare relay part | Dam trips offline in two weeks | Search the depot, trade, jury-rig (scale 4) | Power access, tools |
+| S-06 | Fenwick | Council | Restore the county radio net | Communications failing | Repair site, recruit technicians, find batteries | Authority letter (may not hold) |
+| S-07 | Calder County | ORG-02 | Escort a convoy through a roadblock | Convoy leaves at dawn | Pay toll, bluff, take another road | Goods, escort pay |
+| S-08 | Alder Crossing | Farmer | Protect a late harvest from theft | 6 days of picking | Night watch, patrol, share with neighbors | Grain |
+| S-09 | Port Aldane | Clinic | Retrieve medical supplies from a warehouse | Supplies expire soon | Break in with permission, bargain with a guard, document | Care for family |
+| S-10 | Hollis Gap | Mountain rescue | Reach a stranded vehicle on the pass | Cold night coming | Climb, tow, send a radio team | Goodwill, supplies |
+
+## Signal Lost mission resolution notes (GM-facing draft, 2026-11-25)
+Status: **Nonmechanical narrative content approved by project owner 2026-12-14. Mechanical resolution requirements and procedures keep their existing classifications.**
+
+These are optional consequences under the existing F24 world-update rules, not fixed plot outcomes. Any occupation may participate; suggested skills are examples, not gates. Rewards depend on real local stock and negotiated obligations; **no automatic access, authority or new currency values** are granted.
+
+| Mission | Useful skills (examples only) | Success | Partial success | Failure | Ignored / declined | Access and noncombat guidance |
+|---|---|---|---|---|---|---|
+| S-01 Hospital fuel | Resource Management, Mechanics, Persuasion, Vehicle Operation | Enough lawful fuel is secured to sustain essential generator use through the immediate shortage | A smaller supply arrives and the hospital must prioritize loads | Fuel runs out before replacement; essential services contract | Hospital staff ration and seek other sources as four-day clock expires | Fuel ownership and safe handling matter; barter, load reduction and consent-based transport avoid violence |
+| S-02 Shelter distribution | Resource Management, Leadership, Persuasion, Search | Stock is counted transparently and an agreed distribution plan protects vulnerable residents | Inventory is reconciled but some households remain underserved | Supplies are disputed or depleted and trust fractures | Shortage worsens after five days without a common plan | Obtain custodians' consent; public accounting and mediation can resolve conflict without force |
+| S-03 Port road | Construction, Leadership, Persuasion, Navigation | A safe, agreed route restores cargo movement before spoilage | Limited traffic passes but some cargo spoils | Access remains blocked and perishables are lost | Dock crews seek their own route as three-day deadline advances | Do not presume people at roadblock are enemies; negotiate passage, assess debris and seek detours |
+| S-04 Fishing fuel | Resource Management, Navigation, Persuasion, Mechanics | The cooperative receives an agreed fuel allocation and resumes limited fishing | Enough fuel arrives for only priority trips | Boats stay idle and the food supply tightens | The co-op barters independently while boats remain idle | No unauthorized siphoning; verify ownership, containers and safe fuel handling; shared trips are an alternative |
+| S-05 Dam relay | Electronics, Mechanics, Research, Crafting | A compatible part or safely validated repair keeps the dam operating | Temporary repair buys time but reliability remains uncertain | Dam trips offline and local power availability falls | Crew continues rationing output while the two-week deadline runs | Dam entry and switching require operator authorization; search, barter or approved workshop repair |
+| S-06 County radio | Communications, Electronics, Resource Management, Leadership | A usable network is restored for priority messages and its limits are communicated | Only a few sites or time windows are restored | Messages fail to reach communities and coordination suffers | Council falls back to runners and local relays | Access to sites and batteries needs consent; no letter automatically binds independent groups |
+| S-07 Roadblock convoy | Navigation, Persuasion, Search, Vehicle Operation | Convoy passes with cargo and passengers accounted for | Convoy arrives late or relinquishes negotiated goods | Cargo cannot pass and recipients face shortage | Convoy chooses another escort or delays departure | Treat roadblock claims as negotiable; alternative routes and mediation are legitimate, not automatic combat |
+| S-08 Late harvest | Survival, Search, Leadership, Persuasion | Harvest is secured through an agreed protection and sharing arrangement | Some crop is saved but losses or distrust persist | Significant harvest is lost and food security weakens | Farmers organize their own watch as the six-day harvest clock runs | Watchkeeping, lighting, community agreements and mediation take priority over confrontation |
+| S-09 Clinic warehouse | Medicine, Resource Management, Persuasion, Search | Authorized supplies reach the clinic with condition and custody documented | Some usable supplies arrive but shortages remain | Supplies are inaccessible, damaged or expired; care capacity declines | Clinic seeks alternatives as viability window closes | Permission from lawful custodian is essential; no blanket right to break in, seize medicines or override medical scope |
+| S-10 Mountain rescue | Survival, Navigation, Communications, Mechanics | Stranded people reach safety before exposure worsens | People are located but evacuation or treatment is delayed | Exposure or injury worsens and rescuers need outside assistance | Weather closes in while other rescuers attempt contact | Risk assessment, communication and consensual tow support; do not mandate dangerous ascent |
+
+**GM follow-through:** Mark the actual outcome, elapsed time, resources spent and affected settlement/faction ledgers. Refusal is a legitimate choice, not an automatic punishment. Do not assume a particular culprit, hostile faction, skill roll, or solution. Hazards and scarcity must use existing systems rather than invented mission-specific modifiers.
+
+## Dead Zone
+| # | Where | Client | The job | Stakes and deadline | Approaches | Pay in kind |
+|---|---|---|---|---|---|---|
+| D-01 | Hollis Gap | Dam keepers | Rebuild a failing turbine bearing | Power fails in 3 weeks | Craft (scale 4), salvage, trade | Power hours, tools |
+| D-02 | Kestrel Bay | Council | Restock salting sheds before winter | First frost in 5 weeks | Trade, fish extra, ration | Winter stores |
+| D-03 | Fenwick | Clinic | Find a trained medic and basic supplies | Clinic closes if not staffed | Recruit, negotiate with a rival, scavenge | Care, labor |
+| D-04 | Alder Crossing | Cooperative | Guard seed stock from a blight or thief | Planting in 4 weeks | Inspect, isolate, patrol | Seed share |
+| D-05 | Port Aldane | Boat guild | Salvage fuel and parts from stranded containers | Season ends in 3 weeks | Dive, haul, bargain over shares | Parts, passage |
+| D-06 | Calder County | Settlement council | Open a trade road to a neighbor | Winter locks the road | Clear, negotiate, escort | Trade rights |
+| D-07 | Hollis Gap | Elder | Resolve a dispute over labor hours | Work stops until settled | Mediate, audit the ledger, propose a rota | Respect, favor |
+| D-08 | Fenwick | Council | Reopen the school workshop | Skills fading | Recruit teachers, find tools, schedule | Apprentices |
+| D-09 | Alder Crossing | Caravan trader | Verify a rumor of an old depot | Trader leaves in a week | Scout, bargain for share, avoid armed group | Goods |
+| D-10 | Kestrel Bay | Fisher families | Mediate with a raider band offering "protection" | They return in 10 days | Talk, bribe, organize watch | Safety, boats |
+
+## Dead Zone board as a survival economy (editorial implementation, 2026-11-25)
+Status: **Nonmechanical narrative approved by project owner 2026-12-14. Economic procedures, payment values and mechanical resolution keep their existing classifications.**
+
+The Dead Zone board is not merely a sequence of ten adventures. It is a **continuing source of livelihood, essential services, barter opportunities, labor exchanges and settlement obligations**. Any occupation can take any job; occupations and competencies shape how work is done, not who may accept it. The ten missions below are illustrative major postings, **not a limit on the number of available jobs**.
+
+A GM can present postings in four practical streams: **immediate survival** (food, water, shelter, heat, care), **maintenance and production** (repairs, farming, fishing, tools), **trade and transport** (caravans, salvage, routes, delivery), and **community stability** (mediation, education, watch, mutual aid). Smaller recurring jobs can arise naturally from the same settlements and their existing needs. Record who requests work, what tangible goods or services they can actually offer, how urgent it is, and what changes if nobody responds. Never assume every settlement can pay, or that accepting work guarantees survival.
+
+**Posting lifecycle:** available → accepted, negotiated, declined or expired → resolved or carried forward. Use existing F24 world updates and faction clocks where applicable; this is an editorial tracking pattern, **not a new mechanical subsystem**. An unclaimed job may worsen, be attempted by another group, or disappear when its resources are lost. A completed job can create follow-on work without imposing a quest chain. Compensation can be food, safe lodging, medicine access where lawful, repairs, labor, passage, materials, information, trust or a negotiated share, subject to actual availability. Keep obligations and payment terms explicit; distinguish a promised reward from goods actually delivered.
+
+### Dead Zone mission outcomes and livelihood links
+Status: **Illustrative narrative outcomes approved as optional content by project owner 2026-12-14; they are not predetermined events. Payment, economic and mechanical provisions keep their existing classifications.**
+
+| Mission | Useful competencies (illustrative, never mandatory) | Success | Partial success | Failure | Declined / ignored | Livelihood and permission notes |
+|---|---|---|---|---|---|---|
+| D-01 Turbine bearing | Mechanics, Crafting, Electronics, Resource Management | Safe repair restores agreed power service | Temporary repair gives limited power with further work needed | Turbine remains offline and dependent workshops lose power | Keepers ration remaining power as the three-week deadline passes | Follow-on maintenance, fabrication and fuel work; only authorized keepers permit turbine access |
+| D-02 Salting sheds | Resource Management, Fishing, Persuasion, Survival | Preserving supplies are secured before frost | Some stores are stocked; preservation must be prioritized | Fish and other perishables are harder to preserve through winter | Families conserve salt and seek substitutes as frost nears | Recurring fishing, transport, storage and preservation labor; trade must be voluntary |
+| D-03 Clinic staffing | Medicine, Leadership, Persuasion, Search | Qualified help and usable supplies keep clinic service operating | Limited hours or reduced treatment capacity continue | Clinic closes or must refer patients elsewhere | Residents seek distant care while staffing gap persists | Ongoing care, sanitation and supply delivery work; no automatic clinical authority or access to controlled drugs |
+| D-04 Seed stock | Farming, Search, Resource Management, Survival | Cause of loss is established and viable seed is secured | Some seed survives but planting capacity shrinks | Seed loss threatens the next crop | Cooperative plants what remains when four-week deadline arrives | Seasonal planting, storage, inspection and watch jobs; do not assume theft when blight is possible |
+| D-05 Container salvage | Navigation, Mechanics, Resource Management, Persuasion | Authorized salvage produces usable parts and agreed shares | Some material recovered, but transport or ownership remains disputed | Recovery is unsafe or unproductive and fleet repairs stall | Guild seeks alternate parts before season closes | Hauling, sorting, repair and passage work; hazardous dives are optional and ownership claims require resolution |
+| D-06 Trade road | Construction, Navigation, Leadership, Persuasion | Safe passage and mutually accepted trade terms reopen exchange | Limited or seasonal access allows only essential loads | Road remains unusable and isolation deepens | Settlements prepare for winter without the route | Repeatable escort, hauling, road upkeep and market work; passage agreements are not permanent authority over travelers |
+| D-07 Labor dispute | Persuasion, Leadership, Research, Resource Management | Parties agree to a workable and transparent labor arrangement | Some shifts resume while disputed hours remain | Essential work stalls and trust erodes | Dispute continues until shortages force renegotiation | Rotating labor, ledger keeping and mediation; no forced labor or automatic right to compel a rota |
+| D-08 School workshop | Crafting, Leadership, Research, Resource Management | Workshop reopens with instructors, tools and a workable schedule | Limited classes resume with scarce equipment | Skills transfer remains interrupted and repair capacity stagnates | Apprentices seek informal mentors elsewhere | Apprenticeship, teaching and tool maintenance opportunities; no free competency advancement outside learning rules |
+| D-09 Old depot | Navigation, Search, Persuasion, Survival | Depot claim is verified and lawful access or a fair share is negotiated | Location confirmed but goods, ownership or safety remain uncertain | Expedition yields nothing or creates a dispute | Trader leaves after a week and others may follow the rumor | Scouting, mapping, hauling and trade opportunities; rumor is not proof of stock and armed conflict is avoidable |
+| D-10 Protection demand | Persuasion, Leadership, Survival, Search | Families establish a durable, consensual safety arrangement without coercive payments | Immediate harm is averted but future demands remain unresolved | Threat persists and fishing activity contracts | Families choose their own defenses or negotiations before the ten-day return | Watch, communication, escort and fishing jobs; avoid treating payment to raiders as an endorsed or mandatory solution |
+
+**GM update:** After each job, record settlement stock and service changes, time elapsed, obligations fulfilled or broken, and new opportunities created. Make both short-term subsistence jobs and long-term rebuilding work visible; the board should support a living world even when the players pursue their own plans. Do not assign invented fixed reward quantities, modifiers or guaranteed access.
+
+### Dead Zone community exchange and work postings (proposed GM examples)
+Status: **Nonmechanical content approved by project owner 2026-12-14. Economic procedures, payment values and mechanical resolution keep their existing classifications; "proposed" in the heading now applies only to those.**
+
+A settlement board should connect people who **need something**, people who **have something**, and people willing to **work for compensation**. The ten D-series entries are substantial missions, not the whole board. Ordinary work, requests, offers and high-risk expeditions can appear side by side. Posting does not mean a buyer, seller, employer or reward is guaranteed.
+
+| Posting type | Example notice | Plausible exchange | What the GM tracks |
+|---|---|---|---|
+| Wanted / request | Household seeks a replacement stove grate | Spare part, fabrication time or repair in exchange for preserved food or labor | Condition and fit of part; who can supply it |
+| For sale / trade | Fisher offers preserved catch | Fish exchanged for salt, cloth, fuel or other agreed goods | Preservation, actual stock and perishability |
+| Service offered | Mechanic offers bicycle and pump repairs | Repair labor for parts, meals, lodging or agreed payment | Parts consumed, time and workmanship |
+| Day labor | Cooperative needs hands to unload grain | Food allotment, other goods or agreed local payment | Hours, safe handling and payment on completion |
+| Standing work | Clinic seeks regular water delivery and cleaning | Recurring goods, meals or agreed compensation | Reliable supply, sanitation and schedule |
+| Delivery / courier | Settlement needs a sealed package taken to a neighboring community | Negotiated payment, return cargo or passage | Route conditions, recipient, proof of delivery |
+| Procurement / bounty | Workshop seeks a specific working belt or bearing | Agreed reward only for a verified usable item | Exact specifications, ownership and scarcity |
+| Expedition / high-risk mission | Caravan seeks escorts or scouts through an uncertain route | Negotiated goods, passage or share | Threat evidence, informed consent and alternate routes |
+| Community mutual aid | Residents request help repairing a communal well | Shared access, reciprocal labor or voluntary contribution | Materials, water safety and community benefit |
+
+**Trade and money:** Barter is a viable option, but not every exchange needs to be a direct item-for-item swap. A character may earn locally accepted money **where a settlement actually uses it**, or negotiate goods, labor, credit, access or a future obligation. Do not assume one universal Dead Zone currency or fixed price list; those are separate economy decisions, not established by this board. A person may post an offer without accepting the first bid, and a requested item may be unavailable at any price.
+
+**Posting record (GM-facing, no new mechanics):** requester or offerer; location; wanted or offered item/service; quantity and condition where relevant; proposed compensation; deadline; fulfillment requirements; permission or safety considerations; current status; and resulting relationship or obligation. An item can be acquired through an offer, a search for a willing supplier, paid work, barter or a mission, but never materializes merely because someone posted a request.
+
+**Realism checks:** Food and medicine can spoil or expire; repair work consumes parts and time; transport requires capacity and viable routes; skills and credentials still matter for regulated or hazardous tasks; security work has consequences and should not become an automatic source of loot. Repeat postings should reflect season, harvest, infrastructure wear, labor availability and settlement inventories. Keep combat-oriented missions possible but **not the default way to earn a living**. Offer negotiation, reconnaissance, recovery, escort and avoidance routes when they make sense.
+
+**Editorial status:** The narrative content of these illustrative board formats and sample postings was approved by the project owner on 2026-12-14. It is not an approved universal economy or a new gameplay subsystem; economic provisions keep their existing classifications.
+
+### Party-based jobs and cooperative play (design clarification, 2026-11-25)
+The normal unit of play is a **group of player characters**, not a lone contractor. Dead Zone postings are offered to the party, or to individuals whose commitments may affect the party. The board is a shared community interface, not a separate solo job queue for each player. A group can negotiate one contract, divide responsibilities, pool tools and transport, and agree how compensation is shared. Individual members may also trade, work or maintain contacts independently without excluding the rest of the table.
+
+**GM presentation for group play:** State the objective, location, urgency, risk, available information and offered compensation so players can make a joint decision. Identify multiple meaningful contributions (for example, a road-clearing contract might need surveying, negotiation, lifting/repair work, lookout and hauling). Do not require every character to roll or invent a mandatory role; only call for checks when the existing rules and actual actions warrant them. A player whose occupation is not obviously relevant can contribute through preparation, logistics, communication, observation or relationships. If the group splits, track elapsed time and consequences for each subgroup without granting duplicated rewards.
+
+**Party compensation:** Agree whether payment goes to a shared pool, individual workers, a supplier, or a combination before the job when feasible. Track consumed supplies, promised shares, outstanding obligations and who owns recovered property. A settlement may offer one reward for the entire contract, not one identical reward per player. Group reputation and individual relationships can both change through play, subject to what actually happened.
+
+**Example party contract:** A cooperative needs a water pump restored before storage tanks empty. One character inspects the pump, another locates or trades for a fitting, another organizes transport, and another negotiates access and compensation. They may instead buy a replacement, arrange a temporary delivery or decline. The cooperative offers an agreed quantity of supplies or services to the **group**, with actual stock verified by the GM. This is a sample situation, not an additional approved numbered mission.
+
+**Action-oriented contracts:** Escort, scouting, recovery and settlement-defense jobs can support tense tactical encounters for the whole party, including combat if the situation and player choices lead there. They should also allow planning, negotiation, withdrawal and aftermath; never assume every job is a firefight or that combat loot substitutes for agreed payment.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+~~~~~~
+
+---
+
+## Entry 3: Blackbox adventure seeds S-01 to S-06
+
+- File and lines: Game Master/Campaign Management.md, 495 to 500 (6 lines)
+- Controlling decision: CF-036
+- SHA-256 of the original (lines joined by LF): `316348779be7516427739976817f99bb6486179b8913a7e4f2d525db3ea7650b`
+
+Original text (verbatim):
+
+~~~~~~
+| S-01 | Blackbox Protocol | The Missing Manifest | A port inspector finds container records that do not match. Hook: ORG-02 asks for quiet help. | Records vs. a smuggling ring. Approaches: audit, interviews, surveillance, negotiating with the shipper. | Port security tightens or a ring moves on. |
+| S-02 | Blackbox Protocol | Ice Storm Week | A severe storm threatens Hollis Gap's only road. Hook: mountain rescue needs more hands. | Rescue and logistics under time pressure. Approaches: rescue, supply run, negotiating with the road crew. | A strong or weak showing changes trust in ORG-03. |
+| S-03 | Signal Lost | The Fuel Convoy | Fenwick's hospital generator is running down. Hook: ORG-02 will move fuel if someone escorts it. | Escort, bribe, reroute or negotiate with a roadblock. | Hospital holds or drops to degraded care. |
+| S-04 | Signal Lost | Shelter Ledger | Alder Crossing's shelter has more people than stock. Hook: ORG-03 coordinator asks for an audit. | Rationing disputes. Approaches: count and verify, mediate, find supplies. | Fair distribution or lasting resentment. |
+| S-05 | Dead Zone | The Dam Keepers | Hollis Gap's dam crew needs a rare part. Hook: a salvage trader claims to have one. | Verify the part, bargain or build a substitute (B2). | The dam keeps running or loses capacity. |
+| S-06 | Dead Zone | Winter Stores | Kestrel Bay's salting sheds fail during a bad catch. Hook: a neighbour community offers grain for fish. | Trade terms, security of the route, spoilage. | Winter hunger or a stronger trade tie. |
+~~~~~~
+
+---
+
+## Entry 4: Blackbox Protocol Core world and campaign foundation
+
+- File and lines: Game Master/Campaign Management.md, 607 to 795 (189 lines)
+- Controlling decision: CF-036
+- SHA-256 of the original (lines joined by LF): `90f47c49badfa4a7bb24140b457a9af5e1bb96d74f8fccb77af59046d5afa2ba`
+
+Original text (verbatim):
+
+~~~~~~
+# BLACKBOX PROTOCOL: CORE — WORLD & CAMPAIGN FOUNDATION
+Status: Proposed Core setting expansion for editorial review, 2026-11-25. **Core-only**; no Signal Lost or Dead Zone lore is established here.
+Scope: Fictional alternate-history 2026, with recognizable real geography and national institutions. All named incidents and fictional people below are invented. This supplement does not amend F17/F18/F20/F21/F22 or other game mechanics.
+
+## 1. The playable promise
+Core is not a life simulator and not a compulsory conspiracy campaign. It is a contemporary geopolitical and investigative adventure setting in which players pursue meaningful objectives in a familiar but historically divergent world. Adventure can be civilian, criminal, investigative, humanitarian, corporate, security, diplomatic or military. World events provide opportunities, consequences and context; the GM never forces a single plot.
+
+The setting's moral baseline is neutral: governments and corporations contain honest and dishonest people, competing mandates, imperfect incentives, and real oversight. Good actions matter. Corruption can be exposed and punished. A secret is not automatically evidence of wrongdoing; a credible threat is not automatically fabricated.
+
+## 2. History at a glance: public-facing 2026
+
+**Complete history source:** Core History. This section is a navigation overview, **not a replacement** for the complete manuscript. GM Secret History is classified GM-only material and must not be reproduced in player-facing publications.
+
+1962: the Cuban Missile Crisis exposes the importance of reliable communication and responsible decision-making, and public emergency planning increasingly addresses the preservation of essential civilian services. 1963–1990: civil-defence research, infrastructure planning and public debate about civilian oversight continue. 1991: the Soviet Union dissolves. 1992 onward: continuity procurement agreements and a growing contractor economy emerge; some contractors deliver extraordinary results, others win contracts through political relationships, and oversight becomes uneven. 2001–2010: a security-contracting boom and the fictional Meridian Accords (2004). 2016: the fictional Harrowgate Affair exposes improper monitoring of civilians by a contractor and prompts investigations and reforms; public discussion of accountability and the preservation of essential services follows. 2026: daily life continues, but geopolitical competition, civic distrust and critical-infrastructure dependencies generate unease.
+
+Public knowledge is fragmentary. Most citizens have never heard the formal designation. Do not present classified details as common knowledge. This overview does not establish future collapse.
+
+## 3. World regions and agency
+These are starting points, not complete portrayals. Future regional books should be developed with locally grounded sources and diverse voices.
+
+**United States:** Political disagreement, regulatory oversight, regional economic disparities, corporate contracting, independent media and federal/state jurisdiction create multiple legitimate campaign approaches. Different communities experience national events differently.
+
+**Philippines and maritime Southeast Asia:** Trade, fishing, disaster response, maritime law, labor migration and regional diplomacy create stories beyond military conflict. Manila, Cebu and coastal communities provide distinct scales of play. Local protagonists, institutions and expertise lead their own stories; foreign actors are not the default heroes.
+
+**Europe:** Energy policy, data privacy, financial regulation, defense partnerships and historical memory complicate cross-border investigations. London, Brussels and Warsaw have different institutional perspectives.
+
+**Eastern Europe and Russia:** Diplomacy, contested security interests, commerce, journalism and ordinary civilian life coexist. Moscow is not a shorthand for villainy; state actors and individuals must be differentiated.
+
+**Africa:** Locally led technology, medicine, conservation, infrastructure investment and political reform intersect with competing external interests. Nairobi and Lagos are potential starting hubs; countries and communities require individual research.
+
+**Latin America:** Urban entrepreneurship, environmental protection, regional trade, investigative journalism and organized crime can each anchor campaigns. Bogotá and São Paulo are not interchangeable.
+
+**Middle East:** Diverse governments, communities and institutions navigate trade, security, water, energy, science and diplomacy. Avoid treating an entire region as one conflict.
+
+**Oceania and Pacific:** Island communities, disaster preparedness, fisheries, telecommunications and strategic logistics create civilian and military stories with local agency.
+
+## 4. Organizations: power is not morality
+Use the established Corporate and Retail Guide for corporate identities; this chapter adds only story-facing tensions.
+
+**Cindrix Corporation:** Its logistics, cloud, infrastructure, response and security divisions deliver useful services at immense scale. A public-interest operations director demands auditability; a contracts executive quietly suppresses adverse reports; ordinary workers face conflicting incentives. Neither character speaks for every division.
+
+**Veydran Group:** Researchers pursue real medical advances. An ethics board challenges an aggressive acquisition program. A senior investigator worries that confidentiality is being misused to obstruct safety reporting.
+
+**Vantrell Group:** Investment can revitalize failing infrastructure. Some managers favor long-term stewardship; a deal team pressures local governments through opaque financing. Its investors are not a single conspiratorial bloc.
+
+**Government and public institutions:** Legislators, regulators, courts, local officials, service members, emergency responders and investigators possess distinct authorities and constraints. An honest inspector and a compromised contracting officer can work in the same agency. Public accountability can succeed.
+
+**Independent organizations:** Local newspapers, labor associations, humanitarian groups, universities, neighborhood coalitions and independent retailers are active participants, not scenery.
+
+**Criminal actors:** Criminal enterprises have specific motives, resources and victims; avoid assigning collective guilt to ethnicities, migrants or protest movements.
+
+## 5. Six starting locations
+Status: **Nonmechanical setting content approved by project owner 2026-12-14. Mechanical classifications are unchanged.**
+
+Each location supports at least one ordinary, one investigative and one high-stakes campaign.
+
+### 5.1 Pittsburgh, Pennsylvania — The River Exchange
+**Public face:** A working metropolitan region with advanced manufacturing, universities, hospitals and river commerce.
+**Local tension:** An infrastructure modernization contract has stalled amid competing technical assessments.
+**Explore:** A public riverfront exhibition, a machine shop, a municipal records room, a contractor's training center, a historic tunnel with no secret significance unless the GM chooses.
+**People:** Mara Bell, municipal engineer who insists on transparent testing; Eli Navarro, contractor compliance officer under pressure to sign incomplete reports; Councilor Judith Amsel, sincere redevelopment advocate facing political backlash.
+**Adventure paths:** Help validate a bridge sensor failure; trace fraudulent invoices; escort a safety team to a damaged site. The faulty equipment and the fraud need not share a culprit.
+**Consequences:** Publishing accurate findings may delay construction but prevent injury; suppressing them preserves schedules at a cost.
+
+### 5.2 Washington, D.C. — The Oversight Corridor
+**Public face:** Institutions, museums, public records, advocacy groups, contracting offices and journalists.
+**Local tension:** An oversight committee receives conflicting testimony about an old continuity-related contract.
+**Explore:** Hearings, archives, public-interest offices, research libraries, neighborhoods beyond federal buildings.
+**People:** Dana Holloway, principled committee counsel; Victor Hale, retired procurement specialist who rationalizes a past omission; Nia Park, reporter who verifies evidence before publication.
+**Adventure paths:** Authenticate a document, protect a lawful whistleblower, identify a forged leak, represent an accused official. Different outcomes can vindicate or implicate different actors.
+
+### 5.3 Manila, Philippines — The Harbor Ledger
+**Public face:** A dynamic capital and transport hub linked to commerce, universities and regional diplomacy.
+**Local tension:** Disputed cargo records threaten a locally managed coastal communications upgrade.
+**Explore:** Port offices, public market streets, a university laboratory, local media offices, a ferry terminal.
+**People:** Dr. Isabel Reyes, Filipino communications researcher; Ramon dela Cruz, port safety investigator; Celina Bautista, cooperative organizer protecting fishing livelihoods.
+**Adventure paths:** Resolve shipping discrepancies, investigate a false customs allegation, coordinate a storm-response exercise, negotiate access for local repair teams.
+**Principle:** Filipino characters lead local decisions. A foreign contractor is a possible partner or obstacle, not the narrative center.
+
+### 5.4 London, United Kingdom — The Ledger House
+**Public face:** Financial services, journalism, science, civil society and multinational commerce.
+**Local tension:** An acquisition obscures who owns a data-storage subcontractor.
+**Explore:** Corporate filings, university seminars, a neighborhood legal clinic, historical sites.
+**People:** Amara Singh, forensic accountant; Peter Wren, company secretary guarding lawful client confidentiality; Dr. Oliver Price, cybersecurity scholar.
+**Adventure paths:** Untangle lawful shell structures from fraud, defend a wrongly accused employee, trace a genuine procurement conflict.
+
+### 5.5 Nairobi, Kenya — The Resilience Lab
+**Public face:** Technology, research, logistics and regional partnerships.
+**Local tension:** A locally designed emergency communications pilot is being squeezed by conflicting investor terms.
+**Explore:** Innovation hub, community meeting, public transit corridor, regional research partnership.
+**People:** Wanjiku Mwangi, systems engineer and project founder; David Otieno, public procurement auditor; Leila Hassan, emergency-response coordinator.
+**Adventure paths:** Secure a fair contract, investigate counterfeit components, test equipment in realistic field conditions.
+**Principle:** Local innovation is the driver, not a backdrop for outsiders.
+
+### 5.6 Briar Hollow, West Virginia — Fictional Appalachian town
+**Public face:** A fictional small town in West Virginia, surrounded by forest roads, local businesses, volunteer responders and former industrial sites. The town's county is intentionally unnamed; countywide authorities and records may appear when needed.
+**Local tension:** A land transfer, a road closure and a historic utility easement become the subject of contradictory rumors.
+**Explore:** County courthouse, volunteer fire hall, ridge overlook, old rail spur, family-owned diner.
+**People:** Sheriff Helen Stallard, accountable to the community; Owen Pike, surveyor whose records conflict with an online map; Ruth Harless, local historian who resists sensational claims.
+**Adventure paths:** Locate missing survey records, resolve a property dispute, investigate vandalism, assist a search-and-rescue operation.
+**GM truth:** At least one apparent conspiracy is a mundane clerical error. A separate procurement irregularity may be real. Keep them independent.
+
+## 6. Recurring cast: relationships over alignment
+Status: **Nonmechanical setting content approved by project owner 2026-12-14. Mechanical classifications are unchanged.**
+
+The following characters can cross campaigns but are not mandatory quest-givers.
+- **Mara Bell** — municipal engineer; strength: technical integrity; blind spot: distrust of politics; can become ally or adversary over disclosure timing.
+- **Dana Holloway** — oversight counsel; strength: procedural fairness; blind spot: assumes institutions can always correct themselves.
+- **Dr. Isabel Reyes** — communications researcher; strength: local technical expertise; blind spot: protective of her team.
+- **Wanjiku Mwangi** — founder and engineer; strength: practical ingenuity; blind spot: accepts personal risks to keep a project alive.
+- **Eli Navarro** — compliance officer; strength: knows contracting systems; compromise: concealed a report under pressure; capable of restitution.
+- **Victor Hale** — retired procurement specialist; strength: institutional memory; compromise: concealed a damaging decision he once believed necessary.
+- **Nia Park** — journalist; strength: source verification; vulnerability: public deadline pressures.
+- **Ruth Harless** — historian; strength: distinguishes evidence from legend; vulnerability: limited access to classified archives.
+
+Characters have goals and limits; none is guaranteed to be correct. Introduce recurring relationships through earned trust and concrete decisions.
+
+## 7. Mystery architecture: clues, not rails
+Status: **Nonmechanical setting content approved by project owner 2026-12-14. Mechanical classifications are unchanged.**
+
+**The Harrowgate remainder:** Public scandal files contain an unexplained contract number. Possible truths: a lawful successor contract; an improperly retained data store; a forged reference. GM selects the truth before play and plants multiple independent clues.
+
+**The Meridian account:** Vantrell-linked financing appears beside an old infrastructure consortium. Possible truths: ordinary refinancing; conflicts of interest; embezzlement by two managers. The corporation's entire leadership is not presumed involved.
+
+**The missing survey:** Two property maps conflict. The truth may be a recording error; a deliberate fraud; or a real but unrelated restricted easement. Player investigation determines what becomes public.
+
+**The phantom shipment:** A container is listed at two ports on the same date. Possible truths: reused tracking ID; smuggling; deliberately falsified customs records. Do not assume a geopolitical plot.
+
+**The old designation:** A declassified document uses 'Blackbox Initiative' while later papers use 'Blackbox Protocol'. This is an unexplained naming discrepancy, not proof of a connection or of wrongdoing. Possible truths include a draft title, a drafting error, a mislabelled archive or a genuine predecessor; the GM chooses before play, within H05 limits. Corroboration may lead to further declassified archives, but this document does not state what they contain. GM-facing clue design: do not reproduce in player-facing text.
+
+Every mystery must have: a factual GM answer, at least three independently discoverable clues, a plausible innocent explanation until disproven, and consequences for mistaken accusations. No required skill check should be the only route to essential evidence; use existing adjudication rules.
+
+## 8. Campaign frameworks
+**The Public Record (investigation):** Journalists, attorneys, auditors or civic volunteers investigate a procurement scandal. Opening: conflicting bids. Midpoint: credible exculpatory evidence. End: disclosure, prosecution, negotiated correction or justified closure.
+
+**Frontier Response (humanitarian):** Search-and-rescue and logistics specialists support communities during a severe regional emergency. Opening: broken supply coordination. Midpoint: competing priorities. End: restored service, accountability and lasting relationships.
+
+**Forward Watch (military):** Service members and supporting civilians at a fictional forward operating base respond to escalating regional incidents. Opening: ambiguous maritime report. Midpoint: disputed intelligence and command pressure. End: lawful de-escalation, rescue, detention or mission failure, subject to player choices. Use fictional units and operations; do not equate nationality with guilt.
+
+**Inside Cindrix (corporate):** Employees, contractors and investigators confront competing obligations over a public infrastructure bid. Opening: a compliance alert. Midpoint: management conflict. End: reform, resignation, exposure, or a defensible project outcome.
+
+**Briar Hollow (civilian exploration):** Residents and visitors pursue local work, relationships and historical discoveries. Opening: road closure. Midpoint: property records and community tensions. End: several unrelated mysteries resolved, with the town changed by players' choices.
+
+**Cross-Border Ledger (global):** A mixed team investigates falsified trade documents across Manila, London and Nairobi. Opening: mismatched manifests. Midpoint: competing jurisdictional claims. End: commercial correction, criminal exposure or unresolved legal dispute.
+
+Each framework can run without Blackbox secrets; the GM may add them as optional layers.
+
+## 9. First three sessions: Briar Hollow (ready-to-run narrative outline)
+**Session 1 — The Closed Road:** A town access road closes after an embankment inspection. PCs have personal reasons to visit: work, family, reporting, survey, volunteer response. Introduce Mercer, Pike and Calder. Three accessible leads: closure notice, local map, eyewitness account. End with a real discrepancy between a recorded easement and the physical marker.
+**Session 2 — Paper and Ground:** Players choose to inspect records, speak to residents or survey the area. One rumor proves false: a misdated photograph. An invoice reveals a separate billing irregularity. An independent witness confirms a contractor changed a marker without authorization. No combat required.
+**Session 3 — What the Town Keeps:** Players decide whether to disclose, seek formal review, negotiate a correction, or pursue criminal allegations. Evidence distinguishes the land issue from procurement misconduct. The town responds through plausible institutions. A faded reference to an old federal continuity contract can be an optional future thread, not a mandatory cliffhanger.
+
+GM preparation: Decide the exact document forgery culprit (if any), the billing irregularity's beneficiary, and the personal stakes of each PC. Keep a truthful paper trail. Do not change the culprit merely to defeat player reasoning.
+
+## 10. Living world without a new rules subsystem
+At each campaign interval, the GM records: (1) one local development, (2) one national or regional development, (3) one global headline, (4) which organizations acted, and (5) one consequence the players could notice. Use existing world-simulation and faction rules where defined; this is a preparation checklist, not a new numerical mechanic.
+
+Example week:
+- Local: town council commissions independent engineering review.
+- National: public debate over procurement transparency.
+- Global: maritime safety talks resume after a tense incident.
+- Organizational actions: Cindrix Response volunteers equipment; an unrelated contractor challenges the tender.
+- Observable effect: revised road access and a public hearing.
+
+Not every headline is a plot hook; ordinary good news and successful governance must appear.
+
+## 11. Player-facing versus GM-only publishing boundary
+**Player's World Guide:** Public timeline, everyday culture, accessible locations, known organizations, contested public events, common rumors clearly labeled, travel and occupational opportunities. No assertion of inevitable collapse.
+**GM Core Handbook:** Confirmed truths of individual scenarios, faction secrets, GM-only classified historical material, including the existence, design, intended purpose and historical development of Continuity Zero, NPC motives, optional clues, consequence guidance, and an optional classified late-Core strategic risk assessment. The warning is probabilistic, not prophecy.
+**Future eras:** Signal Lost starts in 2031 and Dead Zone starts in 2046 per approved era chronology. These dates are reference metadata only; no events, causal explanations or future lore are authored here. Core campaigns may continue beyond 2030.
+
+## 12. Production roadmap and editorial checks
+1. Reconcile this supplement with existing organizations, factions, occupation and campaign records before assigning canonical identifiers.
+2. Create a public Core World Guide using only public knowledge; reserve spoiler truths for the GM book.
+3. Develop a researched regional gazetteer with local subject-matter review and fictional divergences marked.
+4. Write full adventure modules with scenes, evidence handouts, locations, noncombat resolutions and consequences.
+5. Use existing rules for adjudication; do not introduce bonuses, clocks, damage or economic formulas without separate approval.
+6. Test one civilian, one investigative and one military campaign for agency, clarity and multiple viable outcomes.
+7. Audit every setting claim for consistency with the alternate-history manuscript and GM Secret History before declaring canon.
+
+**Editorial note:** Named people, city-specific incidents and the six campaign premises in this supplement are newly proposed fiction, not previously approved canon. The established historical foundations and the 2026/2031/2046 era starts are preserved.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+~~~~~~
+
+---
+
+## Entry 5: Blackbox era event tables
+
+- File and lines: Game Master/Campaign Management.md, 689 to 697 (9 lines)
+- Controlling decision: CF-036
+- SHA-256 of the original (lines joined by LF): `6bbf7246fb09f6c710edf637d43c2fd455024bd452dbdea9fbc2614e9aecc8a0`
+
+Original text (verbatim):
+
+~~~~~~
+**Blackbox Protocol era**
+1 Local power outage (grid −1 for a day) · 2 Heavy storm warning · 3 Road closure for repairs · 4 Hospital capacity alert (healthcare −1) · 5 Phone or network outage (communications −1) · 6 Water main break (water −1) · 7 Contract dispute at a utility · 8 Election or council fight · 9 Factory layoff (economy −1) · 10 Rumor of a data breach · 11 Fire at a warehouse · 12 Volunteer drive · 13 Fuel price spike · 14 Freight delay (food distribution −1) · 15 Missing person report · 16 Public safety campaign · 17 Heat wave or cold snap · 18 Opportunity: a new training grant · 19 Local festival boosts trade · 20 Quiet week.
+
+**Signal Lost**
+1 Rolling blackout (grid −1) · 2 Fuel convoy delayed (transport −1) · 3 Water pressure drops (water −1) · 4 Clinic runs out of a key supply (healthcare −1) · 5 Radio net restored (communications +1) · 6 Evacuee arrival (population stability −1 locally) · 7 Looting rumor (public order −1) · 8 Shared shelter formed (population stability +1) · 9 Market opens on barter · 10 Rumor of outside aid · 11 Official orders conflict · 12 Generator breaks down · 13 Food hoarding dispute · 14 Volunteer team formed (emergency services +1) · 15 Bridge or road washed out · 16 Insurance or bank limit announced (economy −1) · 17 Neighbor town asks for help · 18 Opportunity: a depot with spare parts · 19 Quiet, tense night · 20 Short-lived return of power.
+
+**Dead Zone**
+1 Harvest comes in light (food −1) · 2 Harvest comes in strong (food +1) · 3 Water source fouled (water −1) · 4 Source repaired (water +1) · 5 Salvage find: a warehouse · 6 Trader caravan arrives (economy +1) · 7 Disease cluster (healthcare strain) · 8 Raider sighting on the road (public order −1) · 9 Settlement dispute over labor hours · 10 Tool or part failure in a key workshop · 11 New arrivals ask to join (population stability ±) · 12 Council election or leadership change · 13 Winter stores run short · 14 School or clinic opens (relevant service +1) · 15 Radio contact with another settlement (communications +1) · 16 Fire in the settlement · 17 Animal sickness · 18 Opportunity: a skilled stranger offers training · 19 Quiet season · 20 Old-world cache discovered (GM decides content).
+
+~~~~~~
+
+---
+
+## Entry 6: Blackbox divergent futures and official collapse scenarios
+
+- File and lines: Game Master/Campaign Management.md, 864 to 912 (49 lines)
+- Controlling decision: CF-036
+- SHA-256 of the original (lines joined by LF): `e1918c1604803e0271e0458a78e95cdca332befa14053a4c221d7423c7542383`
+
+Original text (verbatim):
+
+~~~~~~
+## Divergent Futures — campaign materials
+
+Creator-approved publication brief (2026-11-28). Working title and pagination. Manuscript unwritten.
+
+Provide fourindependent playable short campaigns demonstrating reusable GM-defined collapse overlays, with an existing shared starting setting where practical. Include printable worksheets, maps, handouts, pregenerated and custom character support, multiple outcomes and recovery paths. Use existing rules and do not mandate collapse or transition. No purchase required. The supplement owns adventure content, not shared mechanics; the Player's Handbook introduces overlays, the GM Handbook owns comprehensive overlay guidance, and the Transition Handbook owns transition procedures. Zero Day remains the starter adventure.
+
+Human playtesting, rights/accessibility, disclosure review, production and release approval remain outstanding.
+
+**GM ONLY — END**
+
+---
+
+**GM ONLY — BEGIN**
+
+## Official collapse scenarios (fictional)
+
+Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §8.3. Status: approved 2026-11-25 (user decision), provisional, playtest required. Three original scenarios, each complete on its own; a campaign uses one, combines them or replaces them. None is mandatory. Numbers such as "1–2" are levels of the [world indicators](../Rules%20and%20Mechanics/World%20Simulation.md) (0–6); they do not trigger an era change by themselves. Names are working names.
+
+**1. Cascade** — infrastructure failure.
+- *Onset:* fast. A regional grid failure spreads through linked systems during an extreme-weather event; repairs are slowed by damaged control systems and long-lead replacement parts.
+- *Stages:* days 1–3 electricity and communications drop to 1–2, water and fuel distribution follow; weeks 1–2 healthcare, transport and food distribution reach 2–3 (Signal Lost eligible); months 2–12 partial restoration in some regions while others stay dark; Dead Zone only where restoration fails for a year.
+- *What survives:* buildings, vehicles without fuel, stored goods, local generators, people's skills. Batteries and refrigeration fail first.
+- *Recovery hooks:* local microgrids, fuel rationing, repairing substations, manual water systems.
+- *Early warning signs (for [Zero Day](../Archive/Blackbox%20Reference/Source%20Recovery/Adventures/Zero%20Day.md)):* rolling outages, falsified maintenance records, unexplained control-system faults.
+
+**2. Quiet Spread** — disease and supply-chain failure.
+- *Onset:* gradual. A severe, fictional respiratory illness with no named real pathogen. Absenteeism hollows out the workforce before services fail.
+- *Stages:* months 1–2 healthcare reaches 2, emergency services 3; months 3–6 transport, food distribution and industrial production fall as workers are sick or caring for family (Signal Lost eligible); year 1+ population stability and government decline; Dead Zone where depopulation makes services unsustainable.
+- *What survives:* infrastructure is physically intact but unstaffed. Power and water may run for months on automation and skeleton crews.
+- *Recovery hooks:* staffing skeleton services, quarantine-zone trade, training replacements, clinics. Tone stays grounded; there are no zombies (F25).
+- *Early warning signs:* clusters of illness, overloaded clinics, rumours dismissed by officials.
+
+**3. Insolvency** — financial and state failure.
+- *Onset:* stepped. A financial crisis leaves governments and utilities unable to pay staff or suppliers; currency loses trust.
+- *Stages:* months 1–3 economy 2, public order 3–4; months 3–9 government, emergency services and utilities degrade as workers go unpaid (Signal Lost eligible); year 1+ local authorities, companies and communities fill gaps unevenly; Dead Zone where no authority restores services.
+- *What survives:* everything physical. The collapse is of organization and money, which suits the [local-currency and barter rules](../Rules%20and%20Mechanics/Economics%20and%20Trade.md).
+- *Recovery hooks:* local scrip, cooperatives, private security, community governance, reopening services under new owners.
+- *Early warning signs:* missed payrolls, bank limits, contracts quietly cancelled.
+
+**Not included by default:** a climate/compound-disaster scenario and an anomalous cause. The GM can build these from the same template, and the anomalous cause belongs to the Anomaly Compendium.
+
+**GM ONLY — END**
+
+
+
+---
+
+Source: [Economics and Trade.md](../Rules%20and%20Mechanics/Economics%20and%20Trade.md) (source lines 1586–1713 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+
+~~~~~~

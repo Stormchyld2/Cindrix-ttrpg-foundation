@@ -13,6 +13,8 @@ Hold, intact and outside the active Foundation defaults, the source game's confi
 - [Era Definition Wording](Era%20Definition%20Wording.md): the original glossary definition of Era.
 - [Currency Unit BVU](Currency%20Unit%20BVU.md): lines whose BVU notation became VU (CF-032).
 - [Equipment Price Configuration](Equipment%20Price%20Configuration.md): original equipment price cells (CF-033).
+- [Game Master Setting Content](Game%20Master%20Setting%20Content/README.md): source-game material relocated under CF-036.
+- [Game Foundations Setting Content](Game%20Foundations%20Setting%20Content/README.md): source-game material relocated under CF-036.
 - [Catalogues](Catalogues/README.md): era-tagged catalogue records relocated by CF-031.
 
 ## Subject ownership
