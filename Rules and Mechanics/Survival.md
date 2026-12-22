@@ -257,7 +257,7 @@ No specific species bonuses, immunities or requirements are established by this 
 
 Ordinary food, water and shelter may be covered by lifestyle expenses when access is reliable.
 
-The individual game or campaign determines when detailed survival tracking becomes necessary. The existing Blackbox era-specific requirements remain preserved as setting configurations.
+The individual game or campaign determines when detailed survival tracking becomes necessary. The existing Blackbox reference requirements remain preserved as setting configurations.
 
 All exploration and environmental adjudication remains Theater of the Mind.
 
@@ -296,7 +296,7 @@ My recommendation is to approve all twenty-six decisions.
 
 Source reviewed: Survival.md.
 
-The source retrieval was partially truncated. Detailed packaged-food records and referenced GM deprivation procedures still require verification. Existing Dead Zone subsistence decisions, deferred compensation proposals and unresolved economic findings must be preserved without making them universal requirements.
+The source retrieval was partially truncated. Detailed packaged-food records and referenced GM deprivation procedures still require verification. Existing subsistence decisions of the Blackbox reference Dead Zone profile, deferred compensation proposals and unresolved economic findings must be preserved without making them universal requirements.
 
 No new numerical survival mechanics are proposed here.
 
@@ -375,7 +375,7 @@ Species profiles specify nutrition (type/quantity), hydration (water or alternat
 | Simulation | Detailed production, consumption and replenishment |
 | Custom | Selected compatible procedures |
 
-Ordinary food, water and shelter may be covered by lifestyle expenses when access is reliable. Game/campaign determines detailed tracking requirements; preserve Blackbox era-specific configurations as setting references. Theater of the Mind mandatory. No new numerical mechanics. Preserve packaged-food records, GM deprivation procedures, Dead Zone subsistence decisions, deferred compensation proposals and unresolved economic findings; complete source verification remains pending. All 26 decisions are recorded in the approval register.
+Ordinary food, water and shelter may be covered by lifestyle expenses when access is reliable. Game/campaign determines detailed tracking requirements; preserve the Blackbox reference configurations as setting references. Theater of the Mind mandatory. No new numerical mechanics. Preserve packaged-food records, GM deprivation procedures, Blackbox reference Dead Zone subsistence decisions, deferred compensation proposals and unresolved economic findings; complete source verification remains pending. All 26 decisions are recorded in the approval register.
 
 
 
@@ -422,7 +422,7 @@ Standard procedure. It uses the approved one ration of food and one of water per
 2. **One daily step.** At each day boundary subtract one day of food and one of water. If both categories are covered, nothing else happens and nothing is rolled. If a category falls short, run the deprivation lookup above once for that category and day (shortage ticks, stamina cost, recovery blocked where the fiction warrants); consequences when supplies run out or conditions worsen are exactly as approved.
 3. **Hazards.** Exposure, disease, exhaustion and environmental hazards act when the fiction and the declared conditions bring them in (shelter, sanitation or energy failure, weather, a contaminated source); time passing alone causes no extra roll.
 4. **Three kinds of action.** *Routine*: the character is qualified, has the equipment and faces no meaningful uncertainty, so it is resolved with no roll. *Consequential*: failure, time pressure, danger, scarcity or real uncertainty exists, so use the established D100 procedure once for that uncertainty. *Extended*: the activity truly needs several stages or changing conditions, so keep the existing staged procedure (F19D, F21, F22D). Competency gates, difficulty and meaningful failure are unchanged; travel, expedition and survival competency requirements remain.
-5. **Eras stay distinct.** *Core:* ordinary food, water, shelter and services are covered by the lifestyle (F18A section 0), so no supply tracking while access is normal; track days of supply only when a disruption, emergency, injury or unusual trip makes access uncertain. *Signal Lost:* track days of supply wherever access is disrupted or restricted; shortages, outages and restricted access follow F18C and F22B and persist until events change them. *Dead Zone:* days of food and water are always tracked and planned for any expedition together with load and equipment condition; scarce supplies, equipment degradation, isolation and failed resupply keep their full pressure.
+5. **Tracking follows the profile's supply conditions.** The triggers below are stated for the Blackbox reference profiles; a campaign applies the same triggers to its own profiles, and no particular set of profiles is required. *Reference profile Core:* ordinary food, water, shelter and services are covered by the lifestyle (F18A section 0), so no supply tracking while access is normal; track days of supply only when a disruption, emergency, injury or unusual trip makes access uncertain. *Reference profile Signal Lost:* track days of supply wherever access is disrupted or restricted; shortages, outages and restricted access follow F18C and F22B and persist until events change them. *Reference profile Dead Zone:* days of food and water are always tracked and planned for any expedition together with load and equipment condition; scarce supplies, equipment degradation, isolation and failed resupply keep their full pressure.
 6. **Keeping the days-of-supply number.** It is a derived view, never a second ledger: **physical stock is owned by F17**, and days of supply is that stock divided by the people it feeds. (a) Days remaining is derived from the authoritative F17 stock. (b) Resupply and transfers change the F17 stock once; then read the days-remaining line again. (c) A change in group size recalculates days remaining from the same stock and the new head count. (d) Under the approved Standard deprivation procedure (the restated §7.3 rule), half a ration or more counts as supplied. Advanced and Simulation keep their F17 lots and fractional accounting, and F19 travel consumption stays a declared supply cost that subtracts days as above.
 7. **Water planning unit (provisionally approved 2026-12-09).** For Standard planning, **one US quart of water is one water ration unit.** It is a planning convention used only to relate container capacities to ration units (a one-quart bottle holds 1, a 32 fl oz bottle 1, a 16 fl oz bottle one half, a five-gallon jug 20); the ration stays an abstract daily need, not a claim about physiological requirement or real survival guidance. It changes no demand, doubling rule, deprivation threshold or consumption rule; its one mass use is the simplified gameplay mass of **2.1 lb per US quart** counted in Advanced and Simulation carried load only (author-approved 2026-12-10; a gameplay simplification, not a redefinition of the quart; the carry-capacity document section 7 item 3). Standard counts items, not pounds. The same unit is the water unit of F19A section 6 for animals (daily amounts are the F19A section 6a table).
 8. **Packaged food (author-approved 2026-12-10, C1 and C2).** A package is never assumed to be one ration unit. A packaged food adds ration units to stock only through an approved conversion: ration units = the package's edible energy in kcal divided by 2,000 (F20A 5a), as recorded in the [F20A tables](Agriculture.md#5c-energy-bases-for-the-other-26-catalogue-foods-see-c5-below). The emergency food rations pack (EQ-077) is **1.8 ration units** (nine 400 kcal bars; the bars are servings, and the three-day label is an advertised duration, neither is a ration count). The canned food case (EQ-078, twelve cans) is **2.0655 ration units**, 0.172125 a can (the standardized kidney-bean reference, 344.25 kcal a can; representative cans range from 0.099 to 0.251, so the reference is a median, not an average); a specific product with established nutritional values may use its own conversion. A package with no approved row is added only by a conversion the author has approved; the GM invents none. Keep fractions: Standard still counts half a ration as supplied and Advanced and Simulation keep fractional accounting. Add the package to F17 stock once; days of supply is stock divided by people; each day removes one ration unit per person; a partly eaten package keeps its gross catalogue mass for load until it is empty.
@@ -433,9 +433,9 @@ Paper play needs only the group's days-of-supply line, the stamina and shortage 
 
 Source: [Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md) · blob `77edc4f2b3f0a5218ecc94080ce03fd6edc3b9c3`.
 
-# F20B Dead Zone Subsistence Economy: Design Intent and Affordability Reconciliation
+# F20B Subsistence Economy (Blackbox reference Dead Zone values): Design Intent and Affordability Reconciliation
 
-Status: **Approved setting and design intent (2026-12-09, DR-26 Option A); no value changed.** The intent is the approved setting. The calculations below are an analysis of the existing reference values; they are **not** proof that those values are balanced, and findings RF-21, RF-23, RF-24 and RF-78 remain recorded observations (RF-22 is closed by D-P4-03 below; RF-75 to RF-77 by the household procedure; RF-70 is closed as an accepted design decision, below). Era: Dead Zone only; Core and Signal Lost wages are in dollars and are not covered.
+Status: **Approved setting and design intent (2026-12-09, DR-26 Option A); no value changed.** The intent is the approved setting. The calculations below are an analysis of the existing reference values; they are **not** proof that those values are balanced, and findings RF-21, RF-23, RF-24 and RF-78 remain recorded observations (RF-22 is closed by D-P4-03 below; RF-75 to RF-77 by the household procedure; RF-70 is closed as an accepted design decision, below). Scope: the Blackbox reference Dead Zone profile only; the wages of the reference Core and Signal Lost profiles are in dollars and are not covered.
 
 **Crew provisions (RF-78).** Construction crew cost figures count wages only. Where a table uses the Proposed [helper rules](Factions%20and%20Followers.md#3-cost-p) for crew members, their food and water are a separate stock cost the hirer supplies, not part of the wage figure. No value changes.
 
@@ -444,7 +444,7 @@ Status: **Approved setting and design intent (2026-12-09, DR-26 Option A); no va
 **Author decision D-P4-03 (2026-12-14): household wages alone are not guaranteed to cover household expenses.** This is intentional setting hardship and resolves RF-22. No wage, price, rent or requirement changes to remove the gap. Households make it up, where the fiction and existing rules allow, through [household food production](Agriculture.md#f20d-dead-zone-household-food-production-procedure), further working members, [trade and barter](Economics%20and%20Trade.md), scavenging and agreed help. None is guaranteed, and an unmet need remains a shortage under the existing survival rules.
 
 ## 1. Economic design intent (approved setting)
-The Dead Zone economy is primarily a **subsistence and mixed-production economy**.
+The economy of the Blackbox reference Dead Zone profile is primarily a **subsistence and mixed-production economy**.
 - Many households produce some or most of their own food; farming, household labor, trade and barter are important sources of livelihood.
 - Paid wage labor may **supplement** household production.
 - **Landless workers and households need explicit consideration.** Nothing here says every household farms, and no rule guarantees a landless character access to land, a plot, tools or seed.
@@ -455,7 +455,7 @@ This records the setting. It does not claim the calculations are balanced, and i
 **Output-to-wage ratios (RF-70, Option A approved 2026-12-09).** Agricultural production primarily supports household subsistence. Access to productive land is controlled by established settlement and GM procedures. Paid employment provides compensation under the existing wage rules. Agricultural output is not automatically converted into cash income, and farm labor hired by another household is compensated under the applicable existing wage and employment procedures. The ratios in F20A 9a (owner about 24.9 times, tenant about 18.7 times the level 1 daily wage) are a **production comparison, not an income comparison**; they do not show equivalent personal income, cash earnings or realized profit. Land ownership does not guarantee profit and production cannot always be sold. The disparity is accepted as consistent with this subsistence economy, where land, seed, tools and other resources constrain production. Findings on wages, rents, employment availability and household affordability stay open, as do capital depreciation, operating costs, risk frequency and surplus-sale procedures.
 
 ## 2. Values kept unchanged
-The 1 VU per ration anchor; Dead Zone wages of 2, 3, 5, 8 and 12 VU a day; agricultural yields and land values; the 25% landlord share; construction labor costs; facility costs; rents; equipment and kit values; household food requirements.
+The 1 VU per ration anchor; the reference Dead Zone wages of 2, 3, 5, 8 and 12 VU a day; agricultural yields and land values; the 25% landlord share; construction labor costs; facility costs; rents; equipment and kit values; household food requirements.
 
 ## 3. Reproduced affordability results
 Units: 1 VU = one ration (anchor); grain 1.3333 VU a ration at catalogue prices; level 1 wage 2 VU a paid day, at most **159.6 paid days a year** (F20A: 266 usable days less the 40% household share; a year of 319.2 VU; corrected from 266 paid days on 2026-12-09, RF-86); food is eaten on 365 days.
@@ -478,7 +478,7 @@ Units: 1 VU = one ration (anchor); grain 1.3333 VU a ration at catalogue prices;
 | 2. Landless household of four, one earner | needs 1946.67 VU of grain a year, 6.10 times the level 1 earnings of 319.20; level 3 covers 41.0%, level 4 covers 65.6% | arithmetic only | no rule for dependants' labor, a second earner, gleaning or shared meals; wage-only shortfall is intended hardship (D-P4-03) |
 | 3. Farming household with land | 2 workers, household of four, 3.11 cultivated acres: production 1752 against need 1460, spare days 224 (F20A section 8); on leased land at the 25% share the household keeps 1314 and is short 146 until it works about 4.15 acres | yes for an owner or custodian | tenant sizing undefined (RF-75); land access is not guaranteed (RF-77) |
 | 4. Agriculture plus paid work | spare 224 days at level 1 earns 448 VU and at level 2 672 VU (F20A spare days; same basis as RF-24) | partly | availability, season and continuity of paid work undefined (RF-76) |
-| 5. Food-production interruption | poor year: 1051 produced against 1,460 needed, unmet 409 rations (a shortage, not a debt); buying it costs 545.33 VU at 1.3333 per ration against 448 VU of level 1 spare-day wages; one normal year rebuilds a store of 263 | yes | no relief or credit procedure; no Dead Zone seasonal price rule (RF-28) |
+| 5. Food-production interruption | poor year: 1051 produced against 1,460 needed, unmet 409 rations (a shortage, not a debt); buying it costs 545.33 VU at 1.3333 per ration against 448 VU of level 1 spare-day wages; one normal year rebuilds a store of 263 | yes | no relief or credit procedure; no seasonal price rule in the reference Dead Zone profile (RF-28) |
 
 ## 5. Cross-system check
 Agriculture, wages, food prices, property, construction and survival were checked for consistency: the units and the 266 and 365 day bases agree. The new inconsistencies are the tenant sizing (F20A assumes the household keeps the harvest, F22G takes 25%), and F23A's hirer provisions against F22D crew costs that count wages only.
@@ -494,15 +494,15 @@ Two unapproved mechanisms are compared in F20C. Neither is authorized.
 
 Source: [Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md) · blob `5d8cb525b9681e3ca2ff3627f9cc1e4d9370b448`.
 
-# F20C Dead Zone Supplemental Subsistence Mechanisms: Proposals B1 and B2
+# F20C Supplemental Subsistence Mechanisms (Blackbox reference Dead Zone): Proposals B1 and B2
 
-Status: **Proposed (P), not canonical; not approved for play (DR-26 follow-up, 2026-12-09).** Both proposals are for the author's decision. They introduce no executable rule, no rate, no wage change and no ration entitlement. Every figure below comes from existing canonical data ; every assumption that would be needed is labeled **ASSUMPTION** and needs approval. Dead Zone only.
+Status: **Proposed (P), not canonical; not approved for play (DR-26 follow-up, 2026-12-09).** Both proposals are for the author's decision. They introduce no executable rule, no rate, no wage change and no ration entitlement. Every figure below comes from existing canonical data ; every assumption that would be needed is labeled **ASSUMPTION** and needs approval. Blackbox reference Dead Zone values only.
 
 ## 1. The problem both address
 Wage employment alone does not support a household at the reference values (F20B): one level 1 earner, paid for at most 159.6 days (RF-86, 2026-12-09), covers 16.4% of the grain of a household of four . B1 adds food to hired work; B2 counts a household's own production. They are alternatives and can be combined.
 
 ## 2. Proposal B1: in-kind compensation
-**Reusable mechanics.** F23A already says a hirer supplies one food and one water ration unit a day to a hireling, and that Dead Zone pay is usually goods or supply lots. F18 obligations record the hire. The F20 ration and the 1 VU anchor give the valuation.
+**Reusable mechanics.** F23A already says a hirer supplies one food and one water ration unit a day to a hireling, and that pay in a low-market profile such as the reference Dead Zone is usually goods or supply lots. F18 obligations record the hire. The F20 ration and the 1 VU anchor give the valuation.
 
 **Questions and what the data shows.**
 - **Included or added.** If the ration is **included** in the existing wage, a level 1 worker's pay is unchanged in value: 319.2 VU becomes about 159.6 cash plus 159.6 rations (the earlier 532, 266 and 266 assumed 266 paid days). Nothing is gained. If it is **added**, total pay is 478.8 VU at the anchor.
@@ -603,7 +603,7 @@ Availability of paid work (RF-76), land access (RF-77), tenant sizing (RF-75), c
 
 ---
 
-## Dead Zone food energy reference
+## Food energy reference (Blackbox reference Dead Zone values)
 
 - **Decision** — DR-01 Option B with safeguards, 2026-12-08; follow-up interpretations approved 2026-12-08
 - **Decision Note** — C5 (author, 2026-12-10): approval conditional on individual verification; all records passed: 23 with verified energy values, 2 not human food (no ration units), the remainder convert by identified contents. The four earlier interpretations are preserved.
@@ -670,7 +670,7 @@ Use the following thresholds in all modes; Standard uses the whole-day lookup (a
 
 ### B05
 
-**Changing from Advanced or Simulation to Standard · Core, Signal Lost and Dead Zone.** At the agreed boundary, check each character separately. Other mechanics change normally. If both food and water shortage are zero, use Standard immediately. Otherwise mark **fractional active, Standard pending**. Keep both counters exactly, even whole values, and keep the next review, protected stamina loss and supply history. Never round a balance, reassess a past day or charge for the switch.
+**Changing from Advanced or Simulation to Standard · every profile.** At the agreed boundary, check each character separately. Other mechanics change normally. If both food and water shortage are zero, use Standard immediately. Otherwise mark **fractional active, Standard pending**. Keep both counters exactly, even whole values, and keep the next review, protected stamina loss and supply history. Never round a balance, reassess a past day or charge for the switch.
 
 While either counter remains above zero, apply the Advanced/Simulation method to **both** categories, including new shortages. Resolve each daily review once, then test both balances together. Repeated preset changes do not restart recovery, change the balances or create another review. Returning to Advanced or Simulation cancels the pending switch. Re-selecting Standard repeats the same check.
 

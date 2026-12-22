@@ -346,7 +346,7 @@ Standard recipe card and completion block; Advanced components, substitutions an
 The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.4). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
 
 ## Progressive crafting expansion
-User-approved direction 2026-11-25: specialist-oriented small Core crafting system and corporate supplier opportunities, expanded Signal Lost crafting, comprehensive post-collapse Dead Zone crafting. Discipline mapping and projects are in the sections below. Existing F21 project contract remains authoritative; proposed ratings and recipe allocations are not final mechanics.
+User-approved direction 2026-11-25, stated for the Blackbox reference profiles (a campaign sets its own scope): a specialist-oriented small crafting system and corporate supplier opportunities (Core), expanded crafting under disrupted supply (Signal Lost) and comprehensive post-collapse crafting (Dead Zone). Discipline mapping and projects are in the sections below. Existing F21 project contract remains authoritative; proposed ratings and recipe allocations are not final mechanics.
 
 ## Amendment history (moved)
 
@@ -401,7 +401,7 @@ Status: user-approved direction 2026-11-25; detailed numerical mechanics and rec
 ## Discipline map
 Occupation IDs below verified against the starting inventory packages for occupation names and lead skills; these are candidate occupational routes, not competency IDs or automatic qualifications. Generalist and adjacent occupations require specific competency verification. Agriculture and husbandry remain F20 production; construction remains F22; F21 handles applicable processing and projects without duplicating ledgers.
 
-| Discipline ID | Discipline | Candidate governing skills | Occupation references | Product scope | Potential buyer | Cumulative recipe allocation BP / SL / DZ |
+| Discipline ID | Discipline | Candidate governing skills | Occupation references | Product scope | Potential buyer | Cumulative recipe allocation (Blackbox reference profiles BP / SL / DZ) |
 |---|---|---|---|---|---|---|
 | CRD-01 | Carpentry and woodworking | Construction / Crafting | O-145, O-161, O-167 | Crates, handles, shelving | Ironfield; Cindrix | 5 / 12 / 32 |
 | CRD-02 | Blacksmithing | Crafting / Mechanics | O-154, O-166 | Hooks, hinges, hand tools | Ironfield | 4 / 10 / 35 |
@@ -421,12 +421,12 @@ Occupation IDs below verified against the starting inventory packages for occupa
 | CRD-16 | Basketry and cordage | Crafting | O-344 | Baskets, woven goods, cordage | Harvest; Ridgeline | 2 / 6 / 12 |
 | CRD-17 | General handicrafts | Crafting | O-344 | Household accessories | Cindrix | 0 / 6 / 8 |
 
-Targets: 50 contemporary, 150 Signal Lost, 400 Dead Zone cumulative recipe records; 100 and 250 additional records respectively. Era feasibility is contextual, not automatic inheritance of modern supply chains. Allocations are editorial planning estimates, not quotas for new skills.
+Reference targets for the Blackbox reference profiles (a campaign sets its own): 50 contemporary (Core), 150 Signal Lost and 400 Dead Zone cumulative recipe records; 100 and 250 additional records respectively. Profile feasibility is contextual, not automatic inheritance of modern supply chains. Allocations are editorial planning estimates, not quotas for new skills.
 
-## Era progression
-- Core: small specialist-oriented chapter; ordinary tools/materials, time, competency and one uncertain completion check. Personal crafting, maintenance, repair, commissions and supplier contracts. Routine feasible work needs no roll. No detailed production chains required.
-- Signal Lost: salvage, shortages, substitute materials, refurbishment, local workshops and disrupted corporate contracts; existing F18 local quotes and F20 stock constraints.
-- Dead Zone: full post-collapse crafting supplement, traditional and low-power workshops, material processing, apprenticeships, production chains, settlement industries and regional merchant trade. Corporate survival remains undecided per corporate guide.
+## Progression by profile (Blackbox reference profiles; optional)
+- Reference profile Core: small specialist-oriented chapter; ordinary tools/materials, time, competency and one uncertain completion check. Personal crafting, maintenance, repair, commissions and supplier contracts. Routine feasible work needs no roll. No detailed production chains required.
+- Reference profile Signal Lost: salvage, shortages, substitute materials, refurbishment, local workshops and disrupted corporate contracts; existing F18 local quotes and F20 stock constraints.
+- Reference profile Dead Zone: full post-collapse crafting supplement, traditional and low-power workshops, material processing, apprenticeships, production chains, settlement industries and regional merchant trade. Corporate survival remains undecided per corporate guide.
 
 ## Equipment and repair mapping
 Candidate durability and repairability ratings 1–5 for applicable durable items; separate current functional condition, commercial condition and performance. Durability only affects explicit significant wear events, not routine skill bonuses. Repairability informs declared project feasibility, tools, labor and parts; no universal repair discount. Quality 1–5 and complexity 1–5 are optional proposed descriptors, not automatic bonuses. Consumables may have null ratings. Existing usable/degraded/unusable rules preserved. Numerical reliability target and modifier proposal require explicit calibration; no automatic wear checks after every use. Repair updates existing instance; salvage consumes or retires source once and credits declared recovered materials once.
@@ -435,16 +435,16 @@ Candidate durability and repairability ratings 1–5 for applicable durable item
 Potential buyers are proposals, not guaranteed buyers. Corporate supplier portal is future standalone marketplace feature. Contract ID, buyer, supplier, approved recipe/output, quantity, unit payment, minimum acceptance criteria, delivery location/deadline, materials responsibility, inspection, rejection/rework terms, payment timing and status. Use F18 quotes, consent and integer currency; no guaranteed demand or automatic retail-price resale. F21 project reserves materials and labor; delivery transfers accepted goods once; payment occurs once on agreed terms. Means mode uses GM adjudication instead of cash ledger. Gross margin = accepted revenue minus materials, freight, fees and other declared costs; labor opportunity cost and overhead separately recorded. SL contracts require functioning local buyer; DZ local barter or scrip, no universal USD rate.
 
 ## Recipe record and dependencies
-Stable recipe ID/version, discipline, era feasibility, output EQ/SKU or material ID and quantity/unit, competency IDs and minimum levels, tools, workspace, input lots/quantities, substitutions, labor hours, minimum elapsed time, capacity, difficulty, quality criteria, failure/rework and waste, repair target if applicable. Use F21 project state machine. No real-world hazardous fabrication instructions. New materials require stable IDs; no free conversion of retail packages into ration units. F17 owns stock and condition; F18 owns quotes/payment; F20 owns resources; F22 owns facility capacity; F24 owns world availability; F36 owns tests. 
+Stable recipe ID/version, discipline, profile feasibility, output EQ/SKU or material ID and quantity/unit, competency IDs and minimum levels, tools, workspace, input lots/quantities, substitutions, labor hours, minimum elapsed time, capacity, difficulty, quality criteria, failure/rework and waste, repair target if applicable. Use F21 project state machine. No real-world hazardous fabrication instructions. New materials require stable IDs; no free conversion of retail packages into ration units. F17 owns stock and condition; F18 owns quotes/payment; F20 owns resources; F22 owns facility capacity; F24 owns world availability; F36 owns tests. 
 
 ## Work sequence
 1. Resolve actual competency IDs and prerequisite/qualification gates for all 17 disciplines; audit adjacent occupation routes and missing coverage before adding any competency.
 2. Define material/component schema and map existing EQ records; identify missing safe household goods and workshop inputs without duplicating SKUs.
 3. Calibrate durability/repairability and repair project requirements; classify all applicable equipment and reconcile product variants.
-4. Author 50 Core recipes and supplier acceptance profiles; validate input/output units, costs, labor and non-guaranteed margins.
-5. Add 100 SL recipes and 250 DZ recipes; check era feasibility, substitutions, salvage yields and facility constraints.
+4. Author 50 recipes for the Core reference profile and supplier acceptance profiles; validate input/output units, costs, labor and non-guaranteed margins.
+5. Add 100 Signal Lost and 250 Dead Zone reference-profile recipes; check profile feasibility, substitutions, salvage yields and facility constraints.
 6. Validate cross-system transactions, project interruptions, repair identity, stock conservation, supplier rejection and settlement capacity; record Claude-assisted tests separately from human playtests.
-7. Integrate Core, Signal Lost, Dead Zone and Equipment/Survival compendiums; publication integration remains pending.
+7. Integrate the compendiums of the Blackbox reference profiles (Core, Signal Lost, Dead Zone) and Equipment/Survival compendiums; publication integration remains pending.
 
 Open decisions: exact competency mappings, durability calibration, material catalogue, actual recipes and prices, supplier acceptance thresholds, corporate survival, and publication chapter placement. No recipes or new mechanical bonuses are authorized by this mapping alone.
 
@@ -564,7 +564,7 @@ Open decisions: exact competency mappings, durability calibration, material cata
 
 - **ID** — CRD-05
 - **Name** — Sewing and textiles
-- **Scope** — Core repair scope; garment manufacture needs appropriate specialty.
+- **Scope** — repair scope of the Core reference profile; garment manufacture needs appropriate specialty.
 
 ##### Competencies
 

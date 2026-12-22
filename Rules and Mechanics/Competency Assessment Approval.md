@@ -2,7 +2,7 @@
 
 > **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
 
-**Status: Author-approved, 2026-12-12.** Applies to Core, Signal Lost and Dead Zone. This ruling supersedes only the Proposed classification of the common assessment rubric in [Competencies](Competencies.md), Record conventions. It does not replace the individual competency requirements or confer approval on other proposed provisions.
+**Status: Author-approved, 2026-12-12.** Applies to every campaign profile (the Blackbox reference profiles are Core, Signal Lost and Dead Zone). This ruling supersedes only the Proposed classification of the common assessment rubric in [Competencies](Competencies.md), Record conventions. It does not replace the individual competency requirements or confer approval on other proposed provisions.
 
 | Level | Standard | Fictional tabletop assessment |
 |---|---|---|
@@ -40,7 +40,7 @@ Use [Competencies](Competencies.md) for the ID, governing skill, complexity and 
 
 For example, O-001 lists G-122 III. If its grant was validated, a project to reach IV uses the complexity 2 **IV** row. The III witness interview is background evidence only. For IV, the player describes the character's decisions in a complex fictional interview. The GM checks the existing consent, feedback, assessor and evidence requirements before recording a result. If mandatory criteria cannot be established, record the missing reference and leave the outcome pending. When pausing, carry hours forward and apply the existing slot rule. Neither a story nor a roll replaces evidence.
 
-Computing (INT) governs G-081–089, P-018, P-045 and P-101–110, including P-105 and P-106. Apply the same fictional evidence test. A player can describe choices and refer to an in-world report. No live system, software or real professional performance is required. An era change can change access to evidence without changing the governing skill.
+Computing (INT) governs G-081–089, P-018, P-045 and P-101–110, including P-105 and P-106. Apply the same fictional evidence test. A player can describe choices and refer to an in-world report. No live system, software or real professional performance is required. A profile change can change access to evidence without changing the governing skill.
 
 ## Individual assessment records
 

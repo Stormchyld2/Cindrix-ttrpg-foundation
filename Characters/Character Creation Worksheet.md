@@ -9,7 +9,7 @@ Supplementary paper record for one character ([Character Creation 7.1.16](../Rul
 | Entry | Record |
 |---|---|
 | Character / player | |
-| Campaign and era; origin era if different | |
+| Campaign and profile; origin profile if different | |
 | Ruleset version (rules revision date, YYYY-MM-DD) | |
 | Optional modules enabled; tracking mode | |
 | Campaign limits and starting-resource entry ([7.1.3](../Rules%20and%20Mechanics/Character%20Creation.md#713-campaign-configuration)) | |
@@ -74,12 +74,12 @@ Personal competency budget ______ (the value set by the campaign configuration, 
 
 | Entry | Record |
 |---|---|
-| Funds grant for the origin era, entered once | |
+| Funds grant for the origin profile, entered once | |
 | Kit received; anything not personally owned and its access terms | |
 | Starting assets and how each was acquired | |
 | Debts and obligations | |
 
-## 6. Transition history (only for a character who starts after their origin era)
+## 6. Transition history (only for a character who starts after their origin profile)
 
 | Transition and dates | Development plan and resources | Credited milestones, levels and checks | GM acceptance |
 |---|---|---|---|

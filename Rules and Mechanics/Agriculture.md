@@ -66,7 +66,7 @@ Under D-94A/RF-87, supported fraction = minimum of 1, timely credited/required l
 
 ### U17-16 — Household production and storage
 
-The detailed household production framework is selectable, not universally mandatory; the existing Dead Zone ten-step cycle remains below with approved subrules and overall provisional implementation status. When adopted, record members and individual in-game needs, land actually held, tenancy, opening stock and currency, actual available positions and time budgets, actual timely field labor, supported area and net harvest, tenant obligation, wages, purchases, allocated consumption, actual shortages and carry-forward. Respect the cycle in order:
+The detailed household production framework is selectable, not universally mandatory; the existing ten-step cycle of the Blackbox reference Dead Zone profile remains below with approved subrules and overall provisional implementation status. When adopted, record members and individual in-game needs, land actually held, tenancy, opening stock and currency, actual available positions and time budgets, actual timely field labor, supported area and net harvest, tenant obligation, wages, purchases, allocated consumption, actual shortages and carry-forward. Respect the cycle in order:
 
 1. Establish total in-game household need from member requirements over the interval.
 2. Record actual held plots, opening stocks and established jobs; unknown availability contributes nothing.
@@ -120,7 +120,7 @@ Net rations already remove the seed kept for the next planting (10%, 15% and 8%)
 Declared for the region by the world-state indicators (F24), never by a roll: **favorable ×1.25, normal ×1.00, unfavorable ×0.60, failure ×0.20**. A condition can apply to one crop (a root-crop blight is a failure for potatoes only).
 
 ## 4. Methods (field labor multiplier)
-Human-powered ×1.00 (hand tools, EQ-120). Animal-assisted ×0.65 (a draft animal for each 8 cultivated acres, care 0.25 worker-day per day). Mechanically assisted ×0.33 needs a tractor (EQ-114, Rare in the Dead Zone) and fuel, so it is an exception and is not part of ordinary Dead Zone farming.
+Human-powered ×1.00 (hand tools, EQ-120). Animal-assisted ×0.65 (a draft animal for each 8 cultivated acres, care 0.25 worker-day per day). Mechanically assisted ×0.33 needs a tractor (EQ-114, Rare in the Blackbox reference Dead Zone profile) and fuel, so it is an exception and is not part of ordinary farming in the reference Dead Zone profile.
 
 ## 5. Household, surplus and other work
 A household needs 1 ration per person per day. The 2,000 kcal ration is a **production-modelling unit only**: play never requires counting calories. A cultivated area is chosen to cover need times a margin (the 20% margin is a planning assumption). Production above need is the **marketable surplus**, in rations. Each household also owes about 60 worker-days a year to building, tool and fence repair and trade trips. Labor left after field work and those obligations is spare for crafting, construction, livestock and trade.
@@ -158,7 +158,7 @@ The author approved the conversion method on 2026-12-08 (kcal per sale unit divi
 
 Rules that apply to every row:
 - A ration-equivalent is an **energy equivalent only**. It does not say that the food, alone or in any mix, is nutritionally adequate.
-- Nothing here changes a food price, a VU valuation or an era price.
+- Nothing here changes a food price, a VU valuation or a profile price.
 - Where the catalogue item is a **lot of identified contents** (dried food, dried fruit) or covers many kinds (fresh fish, fresh vegetables), the lot converts by the identified ingredient's record. The table gives reference records that bracket the range and invents no average.
 - Animal feed and hay are livestock fodder, not human rations: no human value applies.
 - Four catalogue interpretations were approved on 2026-12-08 preceded the separate C5 record approvals: dried meat defaults to beef jerky (cured dried beef is a documented alternative variant, not interchangeable); a jar of jam is 16 oz (1 lb, 453.59237 g) of net edible contents, container weight excluded from nutrition and counted in inventory weight where applicable, a catalogue definition and not a USDA packaging specification; a hard bread cracker is 1.7 oz (48.1941893125 g), a standardized reference and not a universal historical weight; the shellfish sale unit is one pound of shucked edible meat, and shellfish sold in the shell needs a separately established edible-yield conversion that is never replaced by the shucked value.
@@ -237,8 +237,8 @@ Livestock are a supplement, not the staple. Reference defaults per animal (the f
 - **Draft animals: forage requirement and carrying capacity (documented limitation, approved 2026-12-08).** Each draft animal needs 1 acre of forage in addition to the cultivated acres it serves (one animal per 8 cultivated acres, section 4). The cultivated acres in the animal-assisted scenarios of section 8 do not include that forage: the cooperative farm (15.56 cultivated acres, 2 animals) needs 2 more acres, so cultivated land is about 0.886 of the land used, and 8 acres served by 1 animal is 0.889 of 9. The 1 acre per head figure holds only on fertile non-irrigated land (USU Extension, for a horse); poorer or drier land carries fewer animals per acre, the procedure gives no figure for it, and winter needs stored hay. This is a limit on the model, not a new number: section 4 is unchanged.
 - **Status of the biological figures (approved 2026-12-08):** every mortality, reproduction, weaning, milk, meat, spoilage and care figure above stays **Proposed** pending further validation. None may be rebalanced without approval.
 
-## 7. Eras
-Core, Signal Lost and Dead Zone use the same procedure. Seed, tools and containers follow the catalogue codes of the cited items for the era. In the Dead Zone, mechanical farming is exceptional and fuel-dependent.
+## 7. Profiles
+Every profile uses the same procedure (the Blackbox reference profiles are Core, Signal Lost and Dead Zone). Seed, tools and containers follow the catalogue codes of the cited items for the profile. In the reference Dead Zone profile, mechanical farming is exceptional and fuel-dependent.
 
 ## 8. Reference scenarios
 | Scenario | Fields (cultivated) | Production vs need (rations) | Peak-quarter field-days vs capacity | Spare worker-days |
@@ -265,7 +265,7 @@ The reference parameters are approved. Still open: review of the food values in 
 
 Source: [Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md) · blob `8d6a8986fc81363d711979a6773dcef8a7e22a5d`.
 
-# F20D Dead Zone Household Food Production Procedure
+# F20D Household Food Production Procedure (Blackbox reference Dead Zone)
 
 Status: **Proposed (P), not canonical; rules approved by the author (DR-26C, 2026-12-09), verification and open dependencies below.** The eight household-production rules are approved and implemented here as an ordered yearly cycle. The document stays Proposed because the dependencies in section 9 are unresolved and no human playtest has been run. The cycle composes existing mechanics (F20 ration, F20A crop rates, ration-share sizing, field labor by quarter, household share, maintenance days, the 5b shortage ledger and 10% carry loss, F20 food counters, the F18 catalogue price, the approved wage scale and the 25% landlord share). No yield, ration requirement, acreage multiplier, wage, price, share, rent or kit value is changed. B1 in-kind compensation is deferred. Dead Zone only.
 
@@ -443,7 +443,7 @@ The annual rule never gives less than the window rule. Where they differ, the di
 
 ### 16a. Seasonal worksheet for the ten-step household cycle
 
-Use the F20A Agriculture calendar wherever the production procedure applies. The F20D household settlement below is for Dead Zone. A season closes when the campaign calendar exits that quarter. No additional date inside the quarter is imposed.
+Use the F20A Agriculture calendar wherever the production procedure applies. The F20D household settlement below is stated for the Blackbox reference Dead Zone profile. A season closes when the campaign calendar exits that quarter. No additional date inside the quarter is imposed.
 
 **First, reserve time.** Use one row per worker per quarter, sharing the same dates with settlement projects and paid work. Start with 266 usable days less 106.4 household days per worker. Allocate the household's 60 maintenance days once across workers inside the remaining budget. Include qualifying home maintenance there. Do not charge it a second time. Record other settlement work, care, construction and wage commitments against the same available days. Reassign a conflict before crediting work. An absent worker or an unfilled position supplies no labor.
 

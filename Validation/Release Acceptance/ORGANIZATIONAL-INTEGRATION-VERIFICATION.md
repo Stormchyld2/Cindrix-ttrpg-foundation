@@ -275,3 +275,19 @@ Run by the implementing session. Not independent verification (Atlas review pend
 Each evidence file lists every changed line before and after. Archived originals: [Rules Setting Content](../../Archive/Blackbox%20Reference/Configuration/Rules%20Setting%20Content/README.md). A link-repair commit (37c79a6) followed the first file. Active links: 0 broken outside Archive.
 
 Not shown: mechanical equivalence by play or full recomputation; absence of source-game names in Crafting (18 lines), Survival (14 lines) and other files outside this directive; independence of the three-role procedure split from the Blackbox structure. No provision required a new mechanical decision, so no blocker is recorded.
+
+## 20. IS-006 round 2: Crafting, Survival and completeness sweep (CF-042), self-verification only
+
+Run by the implementing session. Not independent verification (Atlas pending), not mechanical equivalence by play, not human playtesting. Base revision: `dbadd10`.
+
+| Check | Result |
+|---|---|
+| Scope | Crafting 18 and Survival 14 identified lines converted; role labels made optional; one sweep over Rules and Mechanics, Game Master and Characters: 183 line changes in 29 files |
+| Undo reconstruction | Reversing every recorded change reproduces each of the 29 files at `dbadd10` exactly |
+| Numbers | The multiset of every number in each of the 29 files is unchanged |
+| Operation without archived content | Crafting and Survival reference the archive only through the interface note and relocation stubs; catalogue keys are campaign-catalogue keys (Catalogue Interfaces rule 1) |
+| Active links | 0 broken outside Archive |
+| Not shown | Equivalence by play or recomputation; that the described behaviors (market, disrupted-market, no-market) are not a de facto three-way structure in the procedures (Atlas to review); NPC archetype and seed-table Blackbox content still active as labelled reference content |
+
+Evidence: [index](IS-006%20Evidence/Round%202/README.md).
+

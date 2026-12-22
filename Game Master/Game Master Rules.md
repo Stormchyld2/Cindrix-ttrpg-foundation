@@ -105,7 +105,7 @@ Copy one card per region. It pre-fills nothing; the GM enters each value and its
 
 **Value entries (recordkeeping only).** Write a number from 0 to 6 once established. Write *Unknown* if not yet established. Write *N/A* if the indicator is not applicable under the selected rules configuration. A written 0 means an established value of zero, never unknown or not applicable. These distinctions change no value or calculation.
 
-Region: ______ Era and campaign date: ______ Visible to: players / GM only
+Region: ______ Profile and campaign date: ______ Visible to: players / GM only
 
 | Indicator | Essential | Value (0–6, Unknown, N/A) | Source | Trend | Last update | Cause | Local exceptions | Dependencies | Recovery projects | Who can see it |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -126,7 +126,7 @@ Region: ______ Era and campaign date: ______ Visible to: players / GM only
 
 A reusable summary of existing settlement records, expandable as required. It adds no rule, does not replace the authoritative detailed records and introduces no competing calculation. Use existing fields and units only. Property: F22. Money and markets: F18. Stock: F17 and F20. Construction and projects: F21. Organizations: F16 and F23. Events: F24. Separate installed capacity, operational capacity, demand and actual service.
 
-Settlement ID: ______ Name: ______ Location or map: ______ Era and campaign date: ______ Population: ______ Leadership and authority (F16, F23): ______
+Settlement ID: ______ Name: ______ Location or map: ______ Profile and campaign date: ______ Population: ______ Leadership and authority (F16, F23): ______
 
 | Function | Installed capacity | Operational capacity | Demand | Actual service | Notes |
 |---|---|---|---|---|---|
@@ -156,7 +156,7 @@ Use one ledger for faction actions, legal follow-ups, outbreaks, property events
 | | | | | | |
 | | | | | | |
 
-Example: A road repair event restores access; a linked market reopening remains blocked until stock and access prerequisites both hold. Record the road event once and reschedule the market review explicitly. No separate world clock or automatic era transition.
+Example: A road repair event restores access; a linked market reopening remains blocked until stock and access prerequisites both hold. Record the road event once and reschedule the market review explicitly. No separate world clock or automatic profile transition.
 
 ## Project and development desk references
 Use the existing development and extended-task trackers; no new form is necessary. For skill advancement (F10), one eligible mark per meaningful scenario or 40 active practice hours, D100 strictly above underlying skill, then D20 quarter-band gain 1–4 capped at 99. Attribute checks require approved monthly evidence including at least 20 active hours and at least 30 days of development (F10B); resolve skill checks before the attribute check and then recalculate derived statistics; consecutive-month nominations are permitted; one eligible attribute per checkpoint, roll above underlying for +1 capped at 100. Competency training uses F09, F10 and MANUAL-CHARTS MC-02–06; CDR grants capacity, not a global eligibility gate. Check the current approved training table and prerequisite equivalency rules before assigning hours.
@@ -171,21 +171,21 @@ Use the existing development and extended-task trackers; no new form is necessar
 | 6 | 400 | 4 | IV |
 | 7 | 1,200 | 6 | V |
 
-| Construction size (Dead Zone base) | Labor hours | Max crew |
+| Construction size (low-mechanization base) | Labor hours | Max crew |
 |---|---:|---:|
 | Small | 40 | 2 |
 | Medium | 400 | 4 |
 | Large | 2,000 | 8 |
 | Major | 8,000+ | 12 to 20, by ladder scale |
 
-The F22D ladder governs crews (author decision 2026-12-09, RF-47). Read the era hours first; the scale read sets the crew maximum (Construction sections 6.5b and 6.5c).
+The F22D ladder governs crews (author decision 2026-12-09, RF-47). Read the profile hours first; the scale read sets the crew maximum (Construction sections 6.5b and 6.5c).
 
 Apply declared prerequisites, capacity, actual worker hours, elapsed minimum and material commitments. Construction workdays = adjusted labor / (actual eligible crew × 8 active hours), plus applicable calendar waiting. Read scale from adjusted hours: scales 1–7 normally one check, 8–10 mandatory stages; above 20,000 hours divide into independent subprojects. Apply the F22D stage-failure and dependency procedure. Completion is not automatic service: F22 limits operation by installed, staffing and input capacity. Qualified routine crafting can choose guaranteed Standard. For rolled workmanship use F21's approved roll-under table: on success, Exceptional first at L3/4/5 on rolls ≤6/11/16; otherwise Superior at L2+ with margin ≥ceil(0.35T), Standard at margin ≥ceil(0.15T), otherwise Basic. Natural 100 fails; tier gates remain. These values are approved but require playtest; historical roll-high tables are not operational.
 
 *The earlier construction-elapsed-days reference was superseded by U17-33 and is preserved intact in [Archive/Superseded Material](../Archive/Superseded%20Material/Blackbox%20Superseded%20Passages.md) (CF-026). The generic class label does not determine stages; the actual adjusted scale does.*
 
-## Era and mode transition check (F10, F18–F20, F24, F28)
-Use the existing campaign agreement, event ledger and adaptation tracker. Record old/new era and date, local infrastructure and access, accepted tender and accessible balances, carried stock and obligations, training progress and contextual deficits, and next review. No new starting funds, equipment, CDR or creation budget; no automatic reset of HP, stress or time. Apply only the largest relevant adaptation deficit; each distinct accepted milestone removes up to 5. Regional eligibility (Design Notes §8.1): Signal Lost when four of twelve indicators are ≤3 for 14 days, or two of electricity, communications, water and government are ≤2 for seven days. Dead Zone when eight indicators are ≤2 for 365 days and no outside restoration is expected. GM adjudicates, not automatic transition. Recovery does not reverse an established era. Mode changes preserve history and earned progress.
+## Profile and mode transition check (F10, F18–F20, F24, F28)
+Use the existing campaign agreement, event ledger and adaptation tracker. Record old/new profile and date, local infrastructure and access, accepted tender and accessible balances, carried stock and obligations, training progress and contextual deficits, and next review. No new starting funds, equipment, CDR or creation budget; no automatic reset of HP, stress or time. Apply only the largest relevant adaptation deficit; each distinct accepted milestone removes up to 5. Regional eligibility (Design Notes §8.1): Signal Lost when four of twelve indicators are ≤3 for 14 days, or two of electricity, communications, water and government are ≤2 for seven days. Dead Zone when eight indicators are ≤2 for 365 days and no outside restoration is expected. GM adjudicates, not automatic transition. Recovery does not reverse an established era. Mode changes preserve history and earned progress.
 
 ## Open-world play: everyday life and commerce (OW-1/2)
 Tabletop guidance, not new mechanics. Use the following procedures when the players choose ordinary life, work or enterprise as the focus of a session or campaign. Apply F10A, F18/F18A, F22A and F19D; use GM-07 for social adjudication, GM-10 for finances and the existing worksheets above. No mission, antagonist or combat encounter is required.
@@ -221,7 +221,7 @@ Opening accessible funds ____ | Actual receipts ____ | Paid operating costs ____
 Unpaid receivables/payables (F18 references) ____ | Stock/project/staff references ____ | Next commitment or choice ____.
 For Standard, one summary line is enough when no detailed transactions matter. For Advanced/Simulation, reference the existing transaction and facility records. No new compulsory record or accounting mechanic.
 
-### Campaign use and era continuity
+### Campaign use and profile continuity
 A non-adventure session may end with a fulfilled job, a family visit, a completed repair, an agreed contract, or an unfinished objective. The session close reviews actual consequences and eligible training; no XP or automatic skill award. In Signal Lost and Dead Zone, change access, customers, tender, infrastructure and commitments as established by the world; do not automatically reset ownership, cash, credentials or skills. A cooperative workshop, barter service or community kitchen can use the same procedure with local agreements. The GM can offer a new opportunity but players may decline.
 
 **Acceptance:** Editorial support for OW-1/2; illustrative paper walkthrough only. Human playtesting, print layout and editorial integration of the approved optional F22A business-demand table remain open. No new mechanic, automatic profit or mandatory random event procedure.
@@ -293,7 +293,7 @@ Establish the community's actual authority, population, facilities, staff, input
 
 **Example:** A clinic has installed capacity 10, staffing-supported capacity 6, input-supported capacity 4 and demand 8 in consistent service units. It delivers at most 4, leaving shortfall 4. If an actual supply delivery raises input-supported capacity to 7 and staffing remains 6, delivered capacity becomes 6 and shortfall 2. Do not automatically add deaths, stress or standing loss; apply existing governing rules only when an actual event justifies them. A new building alone does not improve staffing or supplies.
 
-### GM records and era continuity
+### GM records and profile continuity
 Reuse GM-09 resource ledger, GM-17 property/project/organization records and event ledger, GM-10 market card and GM-08 route worksheet. For a production activity add source/lot reference, required inputs, work and completion date, declared output and actual output/loss. For a facility record installed/staff/input capacity, demand, delivered service and next dependency review. These are optional annotations, not extra ledgers. Standard records only meaningful constraints; Advanced/Simulation may detail season, schedules and resource flows. In Core, ordinary services and suppliers may already meet needs; Signal Lost may disrupt them; Dead Zone may require local production. Never assume collapse, scarcity or institutional failure merely from player preference.
 
 **Acceptance:** Desk examples only. F36 human testing, print layout, specialized recipe/yield content remains open; use the approved F22 calibration in [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md) (historical §8.4). No new numerical defaults, agricultural yield table, universal disease procedure or survival resource pool adopted.
@@ -699,7 +699,7 @@ Recovery index = floor((2×CON + WIL)/3). One qualified care assessment per 24-h
 | Severe | 7 days |
 | Critical | 14 days |
 
-**Injury penalty ends only when both** current HP is at maximum **and** the minimum eligible rest for the injury's severity has elapsed (A-7). These are **not automatic cures**. Conditions may persist; record function, care, resources and reassessment. Same rates across all eras, but care availability changes.
+**Injury penalty ends only when both** current HP is at maximum **and** the minimum eligible rest for the injury's severity has elapsed (A-7). These are **not automatic cures**. Conditions may persist; record function, care, resources and reassessment. Same rates across all profiles, but care availability changes.
 
 ## Worked case
 A character with recovery index **65**, stable and eligible to rest, gains **2 HP** after 24 hours. A qualified Medicine check at **strong** success with supplies adds **1 HP**, totaling **3 HP** that day. A second helper cannot add another recovery bonus.
@@ -1026,7 +1026,7 @@ Source: [Resolution.md](../Rules%20and%20Mechanics/Resolution.md) (source lines 
 
 ### GM chance roll
 
-In Core, Signal Lost and Dead Zone, use this only for an uncertain circumstance governed entirely by probability when no ability check or existing procedure applies. Resolve certain or impossible outcomes directly. If skill or raw capacity matters, use the normal character check. Keep named procedures, including the optional R04 consequence die, in their own scope. Never resolve the same uncertainty twice.
+In every campaign profile, use this only for an uncertain circumstance governed entirely by probability when no ability check or existing procedure applies. Resolve certain or impossible outcomes directly. If skill or raw capacity matters, use the normal character check. Keep named procedures, including the optional R04 consequence die, in their own scope. Never resolve the same uncertainty twice.
 
 The GM states the event and fixes its probability **before** rolling one D20. The event occurs on a result **less than or equal to the target**. Intermediate integer targets are allowed. Each face is five percentage points. A natural 1 or 20 has no automatic critical effect.
 
@@ -1148,7 +1148,7 @@ Use the following thresholds in all modes; Standard uses the whole-day lookup (a
 
 ### B05
 
-**Changing from Advanced or Simulation to Standard · Core, Signal Lost and Dead Zone.** At the agreed boundary, check each character separately. Other mechanics change normally. If both food and water shortage are zero, use Standard immediately. Otherwise mark **fractional active, Standard pending**. Keep both counters exactly, even whole values, and keep the next review, protected stamina loss and supply history. Never round a balance, reassess a past day or charge for the switch.
+**Changing from Advanced or Simulation to Standard · every profile.** At the agreed boundary, check each character separately. Other mechanics change normally. If both food and water shortage are zero, use Standard immediately. Otherwise mark **fractional active, Standard pending**. Keep both counters exactly, even whole values, and keep the next review, protected stamina loss and supply history. Never round a balance, reassess a past day or charge for the switch.
 
 While either counter remains above zero, apply the Advanced/Simulation method to **both** categories, including new shortages. Resolve each daily review once, then test both balances together. Repeated preset changes do not restart recovery, change the balances or create another review. Returning to Advanced or Simulation cancels the pending switch. Re-selecting Standard repeats the same check.
 
@@ -1208,7 +1208,7 @@ Source: [Travel and Environment.md](../Rules%20and%20Mechanics/Travel%20and%20En
 | Step | GM decision |
 |---|---|
 | 1. Route | Origin, destination, distance, known/unknown route, alternative paths |
-| 2. Access | Roads, bridges, permissions, terrain, infrastructure and era |
+| 2. Access | Roads, bridges, permissions, terrain, infrastructure and profile |
 | 3. Conditions | Weather, shelter, exposure, load, transport condition |
 | 4. Resources | Time, fuel, food, water, equipment, safe stops |
 | 5. Hazard | Roll **only** when outcome is uncertain and consequential, using R01–R03 |

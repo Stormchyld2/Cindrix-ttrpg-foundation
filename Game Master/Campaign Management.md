@@ -25,7 +25,7 @@ Campaigns select a versioned Foundation configuration and active modules, includ
 This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F26, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
 
 ## Adventure contract
-Support starter, case file, operation, incident, crisis, expedition, survival scenario, campaign, sandbox, chronicle and toolkit. Template: ID/version, premise, era/date, audience, duration, tone/boundaries, prerequisites, briefing, locations, NPCs/factions, objectives, essential/optional clues, events, obstacles, alternative approaches, consequences, scaling, handouts and continuation. GM-only truth separate from player materials. No forced plot outcome or mandatory combat.
+Support starter, case file, operation, incident, crisis, expedition, survival scenario, campaign, sandbox, chronicle and toolkit. Template: ID/version, premise, profile/date, audience, duration, tone/boundaries, prerequisites, briefing, locations, NPCs/factions, objectives, essential/optional clues, events, obstacles, alternative approaches, consequences, scaling, handouts and continuation. GM-only truth separate from player materials. No forced plot outcome or mandatory combat.
 ## Preparation and play
 Validate references, feasible entry points, F15 clue redundancy, timeline dependencies, resources and alternative approaches. Mission board presents choices with stakes and deadlines, not forced quests. Resolve using shared mechanics; failed actions alter time/resources/knowledge rather than arbitrary dead ends. Scale by declared fictional circumstances and available resources, not hidden retroactive target changes. Pregen and custom characters use F07 rules; no mandatory occupation. End with consequences, F10 advancement review and F24 world updates.
 ## Zero Day teaching sequence
@@ -83,7 +83,7 @@ Print this section alone; use the reverse or a separate sheet if longer notes ar
 
 | Topic | Questions to settle | Notes |
 |---|---|---|
-| Setting | Which era to start in, the starting year (default 2026), real or fictional geography, optional collapse scenario | __________ |
+| Setting | Which campaign profile to start in, the starting year (default 2026), real or fictional geography, optional collapse scenario | __________ |
 | Tone | Grounded, tense, hopeful, dark; how serious or light | __________ |
 | Realism | How strictly to apply injury, shortage and logistics | __________ |
 | Complexity | Standard, Advanced or Simulation; which optional modules to enable | __________ |
@@ -91,13 +91,13 @@ Print this section alone; use the reverse or a separate sheet if longer notes ar
 | Character relationships | How the characters know each other and why they work together; no mandatory party roles | __________ |
 | Content boundaries | Topics to avoid or handle off-screen; safety tools the group uses; consent | __________ |
 | Optional horror and anomalies | Whether anomalies are in play and which readings (grounded, ambiguous, supernatural) | __________ |
-| Campaign objectives | Short case, long campaign, sandbox; whether the group wants a transition between eras | __________ |
-| Character continuity | New characters or persistent ones; how deaths, retirement and successors are handled; carrying records between eras | __________ |
+| Campaign objectives | Short case, long campaign, sandbox; whether the group wants a transition between profiles | __________ |
+| Character continuity | New characters or persistent ones; how deaths, retirement and successors are handled; carrying records between profiles | __________ |
 | Table logistics | Physical dice, schedule | __________ |
 
 **Campaign agreement**
 
-Era/date: __________ Place: __________
+Profile/date: __________ Place: __________
 
 Tone: __________ Lethality (F28B): __________
 
@@ -129,7 +129,7 @@ When discussing the existing Character continuity question, consult F07A's propo
 Printable single-page aid, for the opening session. **Status: Proposed.** It reproduces no rules and adds no mechanic: each line points to the rule that owns it. Tick the box or fill the blank. Use it after Session Zero ([worksheet](../Rules%20and%20Mechanics/Game%20Foundations.md#f0202-canon-principles-and-session-zero)) and before the first dice.
 
 ## 1. Campaign frame
-- [ ] Era: Blackbox Protocol / Signal Lost / Dead Zone. ______ Start year (default 2026): ______ Place: ______
+- [ ] Profile (Blackbox reference profiles: Blackbox Protocol / Signal Lost / Dead Zone). ______ Start year (default 2026): ______ Place: ______
 - [ ] Complexity preset (F28): Quick Start / Casual / Standard / Advanced / Simulation / Custom. Optional modules on: ______
 - [ ] Tone and lethality dials written on the campaign agreement (F28B): Tone ______ Lethality ______
 - [ ] Resource tier: constrained / ordinary / well-supported
@@ -200,13 +200,13 @@ Status: Owner-approved GM guidance (2026-12-01); reference scenarios passed; pro
 A campaign is a shared place and history in which characters pursue their own purposes. It may follow a single case, a sequence of contracts, an ordinary household, a business, an institution or the rebuilding of a community. The GM establishes circumstances and portrays people whose lives do not depend on the party accepting a job. Players decide which possibilities matter. Structured adventures and open exploration may coexist; neither is compulsory. Prepare only what the next meaningful decisions require.
 
 ## Quick start
-Choose era, date, location, premise, boundaries and characters; record accessible opportunities, relevant NPCs and any due world events. Start play even when no mission is selected.
+Choose profile, date, location, premise, boundaries and characters; record accessible opportunities, relevant NPCs and any due world events. Start play even when no mission is selected.
 
 ## Guided Campaign Creation — ten steps
 | Step | GM and player decisions | Record / readiness |
 |---|---|---|
 | 1. Concept | Agree what kind of life or activity interests the group. Choose sandbox, episodic, structured, persistent or generational format, or blend them. Discuss scale and desired duration, not a fixed plot. | One-sentence premise, scale, preferred activities; F01/F03/F26 |
-| 2. Starting world | Choose era, year, locality, public knowledge, functioning services and relevant divergence. Decide whether future transition is even desired. | F02/F24; starting location and dated world snapshot |
+| 2. Starting world | Choose profile, year, locality, public knowledge, functioning services and relevant divergence. Decide whether future transition is even desired. | F02/F24; starting location and dated world snapshot |
 | 3. Table agreement | Discuss boundaries, tone, lethality, resources, complexity, optional modules and house rules. Session Zero recommended, not compulsory. Record unresolved decisions and revisit. | GM-16, F27/F28/F28B; no default hero resource |
 | 4. Characters | Create under F07–F10 or validate existing characters; establish actual credentials, occupations, personal connections, goals, resources and shared reason to play. | Existing sheets, F10A goals, F18/F17 holdings; no extra grant |
 | 5. Local world | Map only relevant places, routes, services, homes, workplaces and access. Establish observable facts versus private GM truth. | GM-08 map/route notes, GM-06 when evidence matters; no compulsory grid |
@@ -216,7 +216,7 @@ Choose era, date, location, premise, boundaries and characters; record accessibl
 | 9. Opening session | Give public facts; ask for first intent. Prepare feasible alternatives and relevant references. Validate character sheets; use GM-14 selectively. No required clue, danger, opponent or dice roll. | Opening situation; playable entry and fallback; F26 |
 | 10. Continue or conclude | After each session review actual consequences, progress, obligations, recovery and next player choices. Revisit scope, retire/replace characters or close by agreement. Transition only under existing criteria and GM adjudication if appropriate. | Session close record below, F07A/F10/F24/F28 |
 
-A playable prequel is play with recorded consequences; Session Zero is agreement, not a source of free training, assets or history changes. Neither is required. A campaign can start in any era without playing another.
+A playable prequel is play with recorded consequences; Session Zero is agreement, not a source of free training, assets or history changes. Neither is required. A campaign can start in any profile without playing another.
 
 ## Organizational authority (F16/F23)
 Record issuer, holder, organization, appointment/rank, scope, jurisdiction, validity, restrictions and delegation source. A routine feasible authorized instruction needs no roll. Uncertain cooperation uses the applicable existing F16 skill and R01–R03; impossible or unauthorized concessions are not unlocked by a roll. Players retain control of their characters; refusal is a choice, with only evidenced and GM-adjudicated consequences. No automatic standing penalty, bonus or resource transfer. NPCs have independent capabilities and motivations. Conflicting instructions pause the affected task pending GM adjudication of scope, issuer and validity. Delegation cannot exceed the delegator's scope or validity; succession, revocation and temporary authority are dated records. F17 owns assets and access; F18 obligations; F23 organization membership; F16 standing. Rank alone is not authority outside scope. Applies equally to civilian, military, corporate and other organizations.
@@ -247,7 +247,7 @@ During play: ask intent and approach; establish feasible stakes and time. Resolv
 
 At close: record actual elapsed date/time, changed facts, resources, outstanding agreements, injuries/conditions and eligible recovery, learning evidence and projects, scoped standing events, and next choices. Review F10 advancement only for qualifying evidence; no automatic XP. Review income/lifestyle/debt only at relevant intervals; use actual receipts for businesses. Preserve unfinished goals and unresolved events. Invite feedback and update the campaign agreement by consent. If a player declines every prepared opportunity, ask for their own next goal rather than manufacturing an attack. If players split, alternate meaningful scenes and reconcile elapsed time.
 
-Long campaigns: use F07A retirement/succession and F28B for selected lethality. F10 preserves earned knowledge and actual surviving assets across eras; F24 handles eligibility and GM authorization, not automatic collapse. Changes of mode or house rules are explicit and recorded, not retroactive. Campaign closure may be a fulfilled objective, agreed retirement, change of focus, or simply a mutually chosen ending.
+Long campaigns: use F07A retirement/succession and F28B for selected lethality. F10 preserves earned knowledge and actual surviving assets across profiles; F24 handles eligibility and GM authorization, not automatic collapse. Changes of mode or house rules are explicit and recorded, not retroactive. Campaign closure may be a fulfilled objective, agreed retirement, change of focus, or simply a mutually chosen ending.
 
 ## Choose the support that matches the campaign
 | Interest | Existing support |
@@ -277,7 +277,7 @@ Keep the group together when their goals and actions naturally overlap. Do not r
 **Standard-mode notes:** One shared date/time, one line per meaningful unfinished activity, and the next relevant event are sufficient. Advanced/Simulation can expand existing records. Do not require continuous individual timelines when the group acts together. This guidance is an application of existing F11/F24, not new mechanical calibration.
 
 ## Worksheets (printable layout sources)
-Campaign setup: era/date | premise | location | boundaries/options | characters | opportunities | obligations | due events.
+Campaign setup: profile/date | premise | location | boundaries/options | characters | opportunities | obligations | due events.
 Authority: ID | organization | issuer | holder | role | scope | jurisdiction | valid from/to | restrictions | delegation source | revoked | visibility.
 Activity: ID | actor | intent | exclusive/passive | start | expected end | actual end | prerequisites | reservation | progress | status | outcome ID.
 Boundary: instant | due event IDs | affected actors | GM ruling | resource/credit references | next instant.
@@ -313,7 +313,7 @@ If the players chose to lease the workshop and have agreed customers, establish 
 ## Session four — voluntary production and continuity (after the operating interval, if chosen)
 For this illustrative branch the operating interval closes June 7; the group may choose the garden afterward. If the workshop was declined, establish the garden date from the actual campaign clock instead. The group decides to support a community garden. Establish land permission, existing inputs, labor, season, completion date and declared fictional output. The garden is not a survival requirement in this campaign. Opening six food units minus four actually consumed leaves two; only after the agreed harvest is complete add eight, then record one established spoiled unit, leaving nine. These values demonstrate conservation, not universal crop yields. The association may continue without the characters. A player who prefers another activity may pursue it.
 
-At the next session close, record actual date, commitments, stock changes, business records if applicable, qualified study hours, scoped standing events, and each player's next goal. A character may change career, retire under F07A, or remain involved. There is no automatic era transition, adventure reward, or forced plot. If the group decides to stop the campaign, record a shared ending without resolving every world event.
+At the next session close, record actual date, commitments, stock changes, business records if applicable, qualified study hours, scoped standing events, and each player's next goal. A character may change career, retire under F07A, or remain involved. There is no automatic profile transition, adventure reward, or forced plot. If the group decides to stop the campaign, record a shared ending without resolving every world event.
 
 *The walkthrough's alternate starting eras are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own; the universal procedure is stated in this file.*
 
@@ -348,7 +348,7 @@ Alternative branch: all four players decline the workshop, association and garde
 
 - **There is no experience award.** Advancement is competency-based: it comes from completed learning (F10, CCDD-19), not from kills, treasure or session count. A reward never grants levels, CDR or free skill. A reward can, however, **open a door to learning** (section 4).
 - **Rewards are things the world would plausibly give.** A job pays what the client can pay. An abandoned cache holds what people left. An opponent carries what they would carry (F17), not a treasure hoard. The GM does not generate loot to balance a fight.
-- **Scarcity is the baseline.** In Signal Lost and Dead Zone, goods are worth more than money and a full cache can be life changing. Core settings run on ordinary pay (GM-10, F18).
+- **Scarcity is the baseline.** In the reference Signal Lost and Dead Zone profiles, goods are worth more than money and a full cache can be life changing. Core settings run on ordinary pay (GM-10, F18).
 - **Variety beats volume.** Money, goods, access, information, standing, equipment, assets and learning are all rewards. Give a mix.
 - **Rewards follow stakes and time, not violence.** A dangerous job pays more than a safe one. A job solved by talk pays the same as one solved with force.
 - **No obligation to reward.** Some jobs pay nothing but good will; some pay late; some pay in a favor (F18 obligations).
@@ -456,7 +456,7 @@ The GM can run the same historical world and rules with different independently 
 5. Campaign canon: recorded outcomes unique to that campaign. Never silently write these back into official canon or another campaign.
 
 ## GM preparation template (proposed, nonmechanical)
-- Scenario name and starting era/date; affected regions and unaffected regions.
+- Scenario name and starting profile/date; affected regions and unaffected regions.
 - One or more independent or interacting causes; distinguish known conditions from hypotheses and concealed information.
 - Initial infrastructure, institutional, economic and community conditions; relevant existing world-system references.
 - Actors, competing objectives, credible responses, warning signs and information accessible to characters.
@@ -476,7 +476,7 @@ Use existing publication scopes, particularly Signal Lost, Dead Zone, Transition
 ## Required publication delivery and free showcase — 2026-11-28
 Creator directs brief player-facing treatment in Player's Handbook and comprehensive GM-facing treatment in GM Handbook, and now requires a free promotional supplement demonstrating replayability. Adopt four playable short campaigns under the working title *Blackbox Protocol: Divergent Futures*, targeting 96–128 illustrated pages. This is the required thirteenth planned publication, additional to the original twelve, not a replacement for Zero Day or a required purchase. See F29's dated addendum; the original branch-only planning restriction is historical; this framework is now consolidated on main without editing the paused handbook manuscript.
 
-Player's Handbook: concise explanation of campaign-specific causes, optional transitions, player agency and replayability; no restricted scenario secrets. GM Handbook: complete overlay preparation, existing-rule references, initial conditions, competing pressures, regional variation, warning signs, institutional responses, mitigation/recovery, campaign record separation, reusable worksheets and worked examples. Transition Handbook retains detailed cross-era transition guidance; avoid duplicate authoritative procedures.
+Player's Handbook: concise explanation of campaign-specific causes, optional transitions, player agency and replayability; no restricted scenario secrets. GM Handbook: complete overlay preparation, existing-rule references, initial conditions, competing pressures, regional variation, warning signs, institutional responses, mitigation/recovery, campaign record separation, reusable worksheets and worked examples. Transition Handbook retains detailed cross-profile transition guidance; avoid duplicate authoritative procedures.
 
 Showcase design: use a common starting community and recurring NPCs where practical, with independent scenario overlays and no predetermined collapse. Planned four adventures: The Long Winter (environmental and supply pressures); Fractured Nations (diplomatic and trade disruption); The Silent Network (infrastructure dependency and failures); The Price of Continuity (institutional corruption and conflicting Blackbox responses). Each contains a complete playable opening, locations, NPCs, clues, handouts, existing-rule references, branching consequences, GM preparation, recovery options and alternate outcomes. Each can run independently; compare outcomes across replays. Provide printable overlay worksheets and a player-safe introduction. Final title, pagination, licensing terms and release placement remain subject to production review. No new mechanics or completed adventures are claimed.
 
@@ -488,9 +488,9 @@ Showcase design: use a common starting community and recurring NPCs where practi
 **GM ONLY — BEGIN**
 
 ## Adventure seeds (F26 template, abbreviated)
-Each seed gives premise, date and era, audience, duration, tone, entry hook, core conflict, two or more approaches, consequences and the F24 world update. Not full adventures.
+Each seed gives premise, date and profile, audience, duration, tone, entry hook, core conflict, two or more approaches, consequences and the F24 world update. Not full adventures.
 
-| ID | Era | Seed | Premise and hook | Core conflict and approaches | Consequence |
+| ID | Profile | Seed | Premise and hook | Core conflict and approaches | Consequence |
 |---|---|---|---|---|---|
 | *Adventure seeds S-01 to S-06 of the source game relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own seeds in this format.* | | | | | |
 
@@ -515,7 +515,7 @@ Approved direction, 2026-11-25. Seed text remains provisional.
 | Physical cash + bank deposits | Must sum to **$2,500**; not separate grants |
 | Extra assets/debts | Require documented background and GM approval |
 | Occupational equipment | Separate; never convert kit to free money |
-| SL / DZ transition | No new $2,500 grant; retain only actual accessible assets |
+| Transition to a disrupted-market or no-market profile | No new $2,500 grant; retain only actual accessible assets |
 
 **Example:** $400 physical cash + $2,100 bank = **$2,500 total**.
 
@@ -540,7 +540,7 @@ Approved direction, 2026-11-25. Seed text remains provisional.
 **Figures:** F18A gives Poverty $1,400, Modest $2,600, Comfortable $4,200, Affluent $7,500 and Wealthy $15,000 per month, with net-income bands. Approved by Jason 2026-11-30; playtest required.
 
 ## Scarcity and access (F18)
-| Signal Lost market state | Price factor |
+| Market state (Blackbox reference Signal Lost profile) | Price factor |
 |---|---|
 | Surplus | ×0.75 |
 | Normal | ×1.00 |
@@ -549,7 +549,7 @@ Approved direction, 2026-11-25. Seed text remains provisional.
 | Critical | ×2.00 |
 | Unavailable | No ordinary purchase |
 
-These are the approved F18C states (DR-20, 2026-12-09) and apply to Signal Lost only; the earlier ×2–5 and ×5–20 ranges are superseded, and ×3 or ×10 are exceptional crisis options (F18C section 2). Core and Dead Zone use explicit local quotes (F18). Confirm stock, accepted tender, access and agreement before transactions. In Signal Lost, currency works only where accepted. In Dead Zone, barter, labor and local accounting are defaults; no universal exchange rate. Record both sides of barter.
+These are the approved F18C states (DR-20, 2026-12-09) and apply to the Blackbox reference Signal Lost profile only; the earlier ×2–5 and ×5–20 ranges are superseded, and ×3 or ×10 are exceptional crisis options (F18C section 2). the other reference profiles (Core, Dead Zone) use explicit local quotes (F18). Confirm stock, accepted tender, access and agreement before transactions. In Signal Lost, currency works only where accepted. In Dead Zone, barter, labor and local accounting are defaults; no universal exchange rate. Record both sides of barter.
 
 ## Optional Means alternative (never combine with cash accounting)
 | Means tier | Label | Reference 2026 USD price tier |
@@ -565,10 +565,10 @@ These are the approved F18C states (DR-20, 2026-12-09) and apply to Signal Lost 
 Below Means: routine; at Means: roughly once monthly without strain; above Means: needs arrangement, savings, credit or sale. Means changes with documented events, not minor purchases. Choose **Means or currency**, never both for the same character.
 
 ## Local market card
-Market ____ | Era/date ____ | Accepted tender ____ | Item ____ | Stock ____ | Market state ____ | Quote ____ | Access ____ | Counterparty ____ | Trade result ____.
+Market ____ | Profile/date ____ | Accepted tender ____ | Item ____ | Stock ____ | Market state ____ | Quote ____ | Access ____ | Counterparty ____ | Trade result ____.
 
 ## Purchase financing quick reference (F18B)
-Cindrix Financial is available across eligible retailers in Core. Proposed working defaults, pending explicit numerical ratification and playtest: 10% minimum down, 25% combined debt-to-net-income cap, 10% flat financed charge; affordability after lifestyle and debts required. Add payment once to monthly expenses; remove at payoff. Paper note: asset / payment / remaining installments. No credit score or additional character-sheet section. Notice at one overdue payment, suspend new financing at two, default at three with GM discretion; no automatic seizure or extra interest. See F18B for terms and era rules.
+Cindrix Financial is available across eligible retailers in a market-priced profile (reference Core). Proposed working defaults, pending explicit numerical ratification and playtest: 10% minimum down, 25% combined debt-to-net-income cap, 10% flat financed charge; affordability after lifestyle and debts required. Add payment once to monthly expenses; remove at payoff. Paper note: asset / payment / remaining installments. No credit score or additional character-sheet section. Notice at one overdue payment, suspend new financing at two, default at three with GM discretion; no automatic seizure or extra interest. See F18B for terms and era rules.
 
 ## Exceptional repossession (F18B §7)
 After three currently unpaid monthly installments, the GM may choose REPO on the individual agreement in the character's financial modal; two unpaid installments suspend new financing but do not permit repossession. Confirm actual recovery and use existing custody rules; record REPO history, settle the agreement and stop installments under the owner-approved simple closure default (2026-12-03), or explicitly agree any residual obligation. No automatic seizure or credit score. Future financing requires discretionary GM review; larger down payment, normal approval or refusal are options. History is campaign + character scoped, not player scoped. Fresh campaigns/characters do not inherit it.
@@ -607,7 +607,7 @@ Round billable parcel weight up to next whole pound, including packing allowance
 ## Logistics
 Each retailer has a virtual national warehouse network and regional outlets. Initial stock per SKU is a scenario seed, not unlimited inventory. GM assigns region, facility, accessible stock, service coverage, working days and local lead-time modifier. No exact facility locations are canon yet. Standard delivery defaults to upper end of quoted window for deterministic simulation; GM can set exact arrival. Order states: draft, quoted, reserved, paid, processing, dispatched, delivered, collected, cancelled, failed, returned. Collection skips dispatch. Quote expires after one campaign day by default. Validate stock, funds, restrictions, destination, service and consent at confirmation. Record payment and stock reservation together under one unique transaction ID. Confirm only once. On dispatch move reserved stock to shipment; on delivery or collection transfer once to inventory. No inventory transfer at payment. Cancel before dispatch releases stock and refunds payment; after dispatch GM adjudicates loss or return. Default return window 30 campaign days for unused eligible merchandise; consumables opened, controlled goods and special orders require GM review. Refund actual paid merchandise and applicable tax; original shipping refunded only for seller fault by default. No real calendar dependency.
 
-## Era behavior
+## Behavior by profile
 BP: normal service unless scenario overrides. SL: GM enables only surviving regions, facilities, payment methods and routes; use explicit local quotes, revised stock and delivery estimates. No automatic universal inflation or guaranteed shipping. DZ: storefronts offline by default; browse archived catalogue for reference, not live orders. Local trade uses F18 accepted units and barter; no automatic USD conversion. Existing orders and currency ownership persist as records even when fulfillment or acceptance fails.
 
 ## Cross-system reconciliation addendum

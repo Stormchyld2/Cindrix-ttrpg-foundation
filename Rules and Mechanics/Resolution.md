@@ -208,7 +208,7 @@ Optional, GM declares before D100 only when an independent uncertainty matters (
 
 ### GM chance roll
 
-In Core, Signal Lost and Dead Zone, use this only for an uncertain circumstance governed entirely by probability when no ability check or existing procedure applies. Resolve certain or impossible outcomes directly. If skill or raw capacity matters, use the normal character check. Keep named procedures, including the optional R04 consequence die, in their own scope. Never resolve the same uncertainty twice.
+In every campaign profile, use this only for an uncertain circumstance governed entirely by probability when no ability check or existing procedure applies. Resolve certain or impossible outcomes directly. If skill or raw capacity matters, use the normal character check. Keep named procedures, including the optional R04 consequence die, in their own scope. Never resolve the same uncertainty twice.
 
 The GM states the event and fixes its probability **before** rolling one D20. The event occurs on a result **less than or equal to the target**. Intermediate integer targets are allowed. Each face is five percentage points. A natural 1 or 20 has no automatic critical effect.
 

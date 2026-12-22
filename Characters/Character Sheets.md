@@ -8,7 +8,7 @@ Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original v
 
 These govern where older text below differs. The source game's printable template (Rev5, the baseline sheet of author decision D-P3-03, 2026-12-14) is game-specific branding and layout; it and its predecessors are preserved as historical reference in [Source Recovery](../Archive/Blackbox%20Reference/Source%20Recovery/Characters/Printable/) and are not Foundation assets. A derived game produces its own printable sheet from this structure.
 
-- One universal five-page sheet for every campaign configuration and era. Earlier provision for separate primary sheets is superseded. Keep the existing visual template and page organization; add no pages.
+- One universal five-page sheet for every campaign configuration and profile. Earlier provision for separate primary sheets is superseded. Keep the existing visual template and page organization; add no pages.
 - No optional-module section and no complexity-setting field. Enabled modules may be written in notes. Artwork, PDF production and fillable forms are deferred.
 - Page 1 shows **Base** prominently in each attribute box with a small **Modifier** field (no Effective or Notes field), and prints the eight derived formulas under their labels.
 - Languages are a standard mechanic: expressive, receptive, reading, writing and a history or evidence reference ([F07B](../Rules%20and%20Mechanics/Character%20Creation.md#f07b--languages)).
@@ -101,7 +101,7 @@ Carry an unresolved requirement as pending. On resumption check the outcome ID b
 
 | Sheet area | Source |
 |---|---|
-| Identity, origin and campaign era, occupation ID, career ID | [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md); career IDs in [Occupations](../Rules%20and%20Mechanics/Occupations.md) |
+| Identity, origin and campaign profile, occupation ID, career ID | [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md); career IDs in [Occupations](../Rules%20and%20Mechanics/Occupations.md) |
 | Attributes (345 by one F07.2 method + five primary = 350, protected minimum 15 + award, maximum 80, cap 100, monthly advancement) | [Attributes](../Rules%20and%20Mechanics/Attributes.md), [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md) |
 | Derived statistics and formulas | [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md) (F07.7 and the derived-stat revision) |
 | Health track, 0 HP, deterioration boxes, recovery | F13/F28B/F07A; selected mortality and lethality configuration |

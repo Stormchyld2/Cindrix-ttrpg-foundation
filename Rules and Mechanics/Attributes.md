@@ -65,8 +65,8 @@ This is where we remove the assumptions inherited from Blackbox.
 | Occupation-specific attribute awards | Configurable character creation awards |
 | Human age bands | Species-specific life stages |
 | Human physical limitations | Species-specific physiological profiles |
-| Era-specific creation budgets | Game-specific creation budgets |
-| Era transitions | Setting or campaign transitions |
+| Profile-specific creation budgets | Game-specific creation budgets |
+| Profile transitions | Setting or campaign transitions |
 
 ### 4. Species and supernatural considerations
 
@@ -175,7 +175,7 @@ This section establishes approved universal application; existing detailed proce
 
 ## Reading the sheet — owner ruling, 2026-12-12
 
-In Core, Signal Lost and Dead Zone, record two fields per attribute.
+In every campaign profile, record two fields per attribute.
 
 - **Base** is the permanent value, including any legal creation trade and earned advancement. Temporary effects never change Base.
 - **Modifier** is the net temporary numerical adjustment explicitly authorized for that attribute. Apply the governing stacking restrictions before totaling it. Count each effect once. Write 0 when none apply. Keep the sources and durations with the relevant conditions.
@@ -210,7 +210,7 @@ Only point allocation uses discretionary spending and reclamation. For the other
 
 After choosing your primary occupation and any permitted secondary backgrounds, assign the seven values in the Standard Array row above. Cross off each value as you use it. Each attribute gets one value. Check the original assignment against the row before applying any additions. A total of 345 alone does not establish a valid array.
 
-Use the array instead of discretionary spending and reclamation. Never combine generation methods or split values. The assignment is a creation record. Keep it separate from later changes to Base. No career change, retraining or era transition grants another array.
+Use the array instead of discretionary spending and reclamation. Never combine generation methods or split values. The assignment is a creation record. Keep it separate from later changes to Base. No career change, retraining or profile transition grants another array.
 
 ### Random Attribute Generation
 

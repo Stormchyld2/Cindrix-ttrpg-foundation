@@ -197,7 +197,7 @@ Class-specific transitions, multiclass development and associated obligations wi
 
 ### 9. Adaptation and downtime
 
-Retain the existing adaptation system, generalized beyond Blackbox's era transitions.
+Retain the existing adaptation system, generalized beyond Blackbox's profile transitions.
 
 It could apply to unfamiliar technology, environments, cultural practices, equipment or working conditions.
 
@@ -281,7 +281,7 @@ At least30 in-world days of sustained relevant development, documented evidence 
 Use F09 sequential gates, supporting prerequisites or approved target-specific equivalency, access, resources, assessment, shared slots and hours. Follow the author-approved [R-01.1–R-01.3 assessment rubric, advancement workflow and ledger clarification](Competency%20Assessment%20Approval.md). Missing mandatory individual assessment or resource evidence keeps the affected project pending or paused; the common rubric does not waive the requirement. Award incremental CDR only on approved completion; no character XP or level. Career retraining is a project classification within shared capacity, not another reward. Preserve earned learning when access lapses.
 
 ## 4. Adaptation
-Track context-specific deficit magnitude separately from underlying skill. Do not stack era defaults; prior relevant history can reduce or waive deficit. Each distinct accepted milestone removes min(5,outstanding deficit). Familiarization, guided practice, independent application and advanced adaptation are evidence types, not automatic weekly awards. Normally at least8 active hours plus demonstration, or GM-approved equivalent meaningful field experience. No duplicated evidence. Leadership75 with DZ deficit10 resolves at65 before other modifiers; two distinct milestones restore75. Missing facilities remain feasibility constraints. Declare new learning objectives on transition; no fresh creation package or budget.
+Track context-specific deficit magnitude separately from underlying skill. Do not stack profile defaults; prior relevant history can reduce or waive deficit. Each distinct accepted milestone removes min(5,outstanding deficit). Familiarization, guided practice, independent application and advanced adaptation are evidence types, not automatic weekly awards. Normally at least8 active hours plus demonstration, or GM-approved equivalent meaningful field experience. No duplicated evidence. Leadership75 with DZ deficit10 resolves at65 before other modifiers; two distinct milestones restore75. Missing facilities remain feasibility constraints. Declare new learning objectives on transition; no fresh creation package or budget.
 
 ### Character Development Plan at transitions
 
@@ -373,7 +373,7 @@ Downtime is time in the world, not the gap between real sessions. The GM establi
 
 Example: a restaurant employee has a free Saturday afternoon after an ordinary shift. They choose four active hours of qualifying study and reserve the evening for family. Only the four hours enter F10; the family visit may be meaningful but earns no automatic advancement. Routine salary follows F18, not a second daily payment. If an unexpected obligation interrupts after two hours, credit only the two completed hours. The player may decline a proposed complication.
 
-In Signal Lost a disrupted employer or training facility may change access, not erase learning; in Dead Zone ordinary work may be labor exchange rather than salary. No assumed universal eight-hour day, work/rest ratio or new cap.
+In a disrupted-supply profile (reference Signal Lost) a disrupted employer or training facility may change access, not erase learning; in a low-market profile (reference Dead Zone) ordinary work may be labor exchange rather than salary. No assumed universal eight-hour day, work/rest ratio or new cap.
 
 ## 2. Personal and group objectives (Block 5.2)
 
@@ -401,7 +401,7 @@ F10 career history and F16 authority are separate from actual skill. Record titl
 | Trade certification | Evidence of assessed work scope, not guaranteed success |
 | Delegated community office | Authority within one community; does not transfer automatically elsewhere |
 
-In Core, an institution may enforce authorization; in Signal Lost verification may be delayed; in Dead Zone a community may accept a documented demonstration or another settlement's endorsement. Do not present fictional examples as actual law.
+In a profile with functioning institutions (reference Core) an institution may enforce authorization; in a disrupted one (reference Signal Lost) verification may be delayed; in a low-market one (reference Dead Zone) a community may accept a documented demonstration or another settlement's endorsement. Do not present fictional examples as actual law.
 
 ### Credential procedure (author decision D3, 2026-12-13; provisional, playtest required)
 
@@ -411,14 +411,14 @@ A credential records what an institution or community recognizes. It never adds 
 
 **2. Acquisition.**
 - Meet the stated competency and evidence requirements. Training toward them is an ordinary training project; the credential itself uses no training slot and earns no hours.
-- Apply, and pay the stated cost in the current era's money, goods or service. Record the payment once.
+- Apply, and pay the stated cost in the current profile's money, goods or service. Record the payment once.
 - Let the stated time pass on the campaign calendar. Waiting time is not training time. A required supervised period is served as actual time.
 - The issuer reviews the evidence. The GM records **granted**, **refused** with the missing item, or **pending**. Only a genuinely uncertain review calls for a roll.
 - After a refusal the character may apply again once the missing item is supplied. The GM states whether a new fee applies before the new application.
 
 **3. Recording.** On the character record write: title, issuer, holder, scope, issue date, expiry or "none", restrictions, evidence reference and status (valid, expired, suspended, revoked or unverified).
 
-**4. Validity.** A valid credential is recognized within its scope by its issuer and by anyone who accepts that issuer. Someone who cannot check it may treat it as unverified. It may not be recognized in another place or era.
+**4. Validity.** A valid credential is recognized within its scope by its issuer and by anyone who accepts that issuer. Someone who cannot check it may treat it as unverified. It may not be recognized in another place or profile.
 
 **5. Renewal.** Apply before expiry with the stated evidence, time and cost. A renewal pending at expiry is valid only if the issuer's stated terms say so; otherwise the status becomes expired until renewal is granted.
 
@@ -991,7 +991,7 @@ Catalogue requirements, prerequisite levels, hours and assessment remain mandato
 
 Publication reference only. The approved November 26 progression applies. CDR grants extra concurrent slots. There is no global CDR eligibility gate. Preserve the illustrative examples separately from current catalogue assignments.
 
-### MC-01 Catalogue coverage (Core, Signal Lost, Dead Zone)
+### MC-01 Catalogue coverage (Blackbox reference profiles)
 | Publication | New general | New occupational | New total | Cumulative total |
 |---|---:|---:|---:|---:|
 | *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Advancement%20and%20Training.md).* | | | | |
@@ -1108,11 +1108,11 @@ Total 1240 hours; excludes prerequisite training, assessment and interruptions. 
 
 These are reference examples. Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §1.7 and §5.3; delegated, provisional game-design estimates that require playtest. References elsewhere to the "Section 5.3 table" mean source table 1.
 
-Both columns are totals for a Blackbox Protocol-trained character in unfamiliar conditions. Never add them together. Apply a value only to genuinely unfamiliar methods; reduce or waive it where history justifies. Native characters have no automatic deficit.
+Both columns are totals for a character trained in a prior profile (in the reference configuration, a Blackbox Protocol-trained character) in unfamiliar conditions. Never add them together. Apply a value only to genuinely unfamiliar methods; reduce or waive it where history justifies. Native characters have no automatic deficit.
 
 **Signal Lost-trained character meeting unfamiliar Dead Zone conditions:** reference deficit = Dead Zone value − Signal Lost value, minimum 0, only if documented Signal Lost experience covers the matching methods. Otherwise use the Blackbox Protocol-trained Dead Zone value adjusted for actual experience. Native Dead Zone experience does not give universal familiarity.
 
-**Blackbox Protocol-trained character entering Dead Zone:** start from the Dead Zone value and subtract 5 for each earlier accepted milestone whose evidence still applies. Count other justified experience only once. Record the transfer reason and keep the original evidence.
+**Character trained in a prior profile entering a later one (reference configuration: Blackbox Protocol-trained character entering Dead Zone):** start from the later profile's value (the Dead Zone value in the reference configuration) and subtract 5 for each earlier accepted milestone whose evidence still applies. Count other justified experience only once. Record the transfer reason and keep the original evidence.
 
 Examples: Computing references are 15 (SL) and 25 (DZ). Two applicable Signal Lost milestones reduce the Dead Zone value to 15; unrelated milestones reduce nothing. A Signal Lost-trained user with matching demonstrated methods starts at 10.
 

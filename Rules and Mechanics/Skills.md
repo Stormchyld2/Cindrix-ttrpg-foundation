@@ -391,7 +391,7 @@ Retain 30 skills as selectable library; games select, rename, adapt, exclude or 
 Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
 
 
-Across all eras, use the permanent score for underlying skill bases. The permanent score includes its share of the primary’s five points at native creation. Apply the row before halving. For example, 59 + 1 gives Base 60 and skill base 30. Secondary backgrounds never increase Base. A temporary attribute Modifier never rewrites learned points. For a declared alternative attribute apply floor(effective alternative/2) − floor(default Base/2) once. Keep check penalties separate. See [Attributes](Attributes.md) and [Resolution](Resolution.md).
+Across all profiles, use the permanent score for underlying skill bases. The permanent score includes its share of the primary’s five points at native creation. Apply the row before halving. For example, 59 + 1 gives Base 60 and skill base 30. Secondary backgrounds never increase Base. A temporary attribute Modifier never rewrites learned points. For a declared alternative attribute apply floor(effective alternative/2) − floor(default Base/2) once. Keep check penalties separate. See [Attributes](Attributes.md) and [Resolution](Resolution.md).
 
 Existing general skill names and governing attributes are preserved. Example task difficulties are given below as Proposed; no approved difficulty changes are introduced.
 

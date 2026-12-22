@@ -2,7 +2,7 @@
 
 > **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
 
-> **Profile roles (CF-036, IS-006).** This file names campaign profiles by economic role: **market profile** (priced in the profile currency, markets work), **disrupted-market profile** (priced, but markets and utilities can fail) and **no-market profile** (labor, custody, barter and profile value units). Any number of profiles may fill these roles, one profile may fill several, and a campaign may define its own. The Blackbox reference configuration fills them with Core, Signal Lost and Dead Zone ([Campaign Profiles](Campaign%20Profiles.md)). Dollar and VU amounts, wages and day counts are the Blackbox reference values in the profile currency; a campaign supplies its own through its profile and catalogue. No formula, threshold, procedure or value is changed by this wording.
+> **Profile role labels (CF-036, CF-041, IS-006).** In this file "market profile", "disrupted-market profile" and "no-market profile" are optional descriptive labels for the economic behavior of the Blackbox reference profiles (Core, Signal Lost, Dead Zone: [Campaign Profiles](Campaign%20Profiles.md)). They are **not** campaign-profile categories: a campaign need not define any of them, any particular number of profiles or any transition, and a profile may match one description, several or none. Where a provision names a label it applies to a profile that has the behavior described (priced in the profile currency with working markets; priced but with markets and utilities that can fail; or labor, custody, barter and profile value units); a profile without that behavior simply does not use that provision. Dollar and VU amounts, wages and day counts are Blackbox reference values in the profile currency; a campaign supplies its own through its profile and catalogue. No formula, threshold, procedure or value is changed by this wording.
 
 ## U12 — Full recovered owner-approved design provisions
 
@@ -616,9 +616,9 @@ C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare
 | Ra | Rare | Show as scarce/special-order/known-source only; availability requires a specific seller, faction, salvage source or event; rare does **not** mean illegal |
 | U | Unavailable | No ordinary marketplace purchase; keep the item visible for catalogue/reference and existing-owned inventories; GM may introduce through scenario provenance |
 
-**Interpretation by profile role:**
+**Interpretation by profile behavior:**
 
-| Profile role | Market authority and supply | Restricted stock | Currency and acquisition |
+| Profile behavior | Market authority and supply | Restricted stock | Currency and acquisition |
 |---|---|---|---|
 | *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Inventory%20Rules.md).* | | | |
 
@@ -905,7 +905,7 @@ Start with the F07 personal list after shared-access corrections. Add only the e
 | EQ-094 | PS-123 |
 | EQ-135 | PS-124 |
 
-Read the exact ID in [Blackbox reference: Core](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Core%20Inventory.md), the [Blackbox reference: Signal Lost overlay](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Signal%20Lost%20Inventory.md) or the separate [Blackbox reference: Dead Zone inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md) as applicable. F17D access, GM review, date and local restrictions still govern. A shared ID does not carry current availability or price across eras.
+Read the exact ID in [Blackbox reference: Core](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Core%20Inventory.md), the [Blackbox reference: Signal Lost overlay](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Signal%20Lost%20Inventory.md) or the separate [Blackbox reference: Dead Zone inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md) as applicable. F17D access, GM review, date and local restrictions still govern. A shared ID does not carry current availability or price across profiles.
 
 Record the item once with its location and supported mass. A planning total cannot establish a particular model, grant contents or prove a project prerequisite. On a partial lookup identify the missing field beside the item. Leave any dependent exact load, use or valuation unresolved unless supported independently. Preserve documented kit entitlement and shared access. Never charge starting funds for the same grant.
 
@@ -930,8 +930,8 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 - **Dollar Price Rationale** — the earlier proposal's recorded range ($60–$180 for 96 oz) scaled to the bundle's 60 oz gives $37.50–$112.50, rounded to $40–$120. It sits between the first aid kit ($25–$75) and the trauma kit ($60–$180), with the same one-to-three spread. The reference price is the midpoint. Applies to market and disrupted-market profiles; disrupted-market profile market states apply as for other goods. No-market profile stays 5.62 VU
 - **Availability** — C/C/C
 - **Availability Basis** — approved R11 category rule for ordinary durable goods (C/C for market and disrupted-market profiles) and the same third code C that the durable animal-husbandry goods EQ-120 to EQ-125 carry; no-market profile date eligibility is not established (F17B)
-- **DZ VU** — 5.62
-- **DZ VU Method** — labor content: 9 hours at level 3 (5 VU per 8-hour day) = 5.625, shown to the cent; no dollar conversion
+- **Profile VU** — 5.62
+- **Profile VU Method** — labor content: 9 hours at level 3 (5 VU per 8-hour day) = 5.625, shown to the cent; no dollar conversion
 - **Competencies** — G-019 Livestock care · DZ-G-015 Herd health observation
 - **Access** — no licence for the equipment; contains no prescription medication; prescribing and independent veterinary practice follow the occupation's qualification and local law, never the kit
 
@@ -978,8 +978,8 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 - **Lead Skills** — Animal Husbandry · Medicine
 - **Access** — no licence for the equipment; contains no prescription medication; prescribing and independent veterinary practice follow the occupation's qualification and local law, never the kit
 - **Maintenance** — clean and disinfect after each animal; the two consumable items are used up in 10 uses and restocked from EQ-064 style supplies; the tools do not wear in normal use
-- **DZ VU** — 8.12
-- **DZ VU Method** — labor content: 13 hours at level 3 (5 VU per 8-hour day); no dollar conversion
+- **Profile VU** — 8.12
+- **Profile VU Method** — labor content: 13 hours at level 3 (5 VU per 8-hour day); no dollar conversion
 - **Profiles Note** — no-market profile date eligibility: hand tools and handling gear exist in every campaign year; the consumables are the rare part (F17B)
 
 ##### Contents

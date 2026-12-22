@@ -205,7 +205,7 @@ G-100 is professional signed-language interpretation. It is distinct from ordina
 
 A project stays pending where mandatory evidence cannot be established.
 
-## Era-neutral professional qualification routes (CCDD-22)
+## Profile-neutral professional qualification routes (CCDD-22)
 
 Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), CCDD-22 (delegated correction). Professional competency is distinct from credential, appointment and jurisdictional authority. These routes apply to every professional competency in all settings. A modern discipline does not require a surviving modern institution. The professional access gate is met when the GM validates evidence for one route:
 

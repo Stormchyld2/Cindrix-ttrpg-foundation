@@ -266,7 +266,7 @@ Source: [Rules/World-Systems/F16A-Law-and-Legal-Consequences.md](https://github.
 
 # F16A — Law and Legal Consequences
 
-Fictional tabletop reference. Companion to F16 (authority and standing), F18 (obligations and fines), F23 (factions), F15 (evidence) and F11 (clock). **Status: six-step fictional legal procedure and era adaptation owner-approved (Block 4, decision 7); OD-29 (2026-12-18) approves the existing §§1–9 severity, legal ladder and clock, defense and adviser reference as working game rules; playtest required.** Prior (P) notes in F16A refer to historical proposed status. No real law. OD-30 F16B adds scoped recognition, not a second legal consequence track. F16 covers *authority* (who may do or order what). It has no answer to "what happens when a character breaks a rule or is accused of it". This file gives a generic, fictional procedure. It describes no real law, court or statute and gives no legal guidance.
+Fictional tabletop reference. Companion to F16 (authority and standing), F18 (obligations and fines), F23 (factions), F15 (evidence) and F11 (clock). **Status: six-step fictional legal procedure and profile adaptation owner-approved (Block 4, decision 7); OD-29 (2026-12-18) approves the existing §§1–9 severity, legal ladder and clock, defense and adviser reference as working game rules; playtest required.** Prior (P) notes in F16A refer to historical proposed status. No real law. OD-30 F16B adds scoped recognition, not a second legal consequence track. F16 covers *authority* (who may do or order what). It has no answer to "what happens when a character breaks a rule or is accused of it". This file gives a generic, fictional procedure. It describes no real law, court or statute and gives no legal guidance.
 
 Source: [owner-approved tabletop OD-29](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/2098e1e8971a0068089db2eefc2a8a04bd32610d), adopted in Cindrix Foundations by owner direction 2026-12-18; playtest required.
 
@@ -299,7 +299,7 @@ The GM may raise or lower severity by one step for context (self-defense, necess
 
 ## 4. The ladder *(P)*
 
-When an enforcer with evidence acts, ordinarily move one step at a time. The GM chooses the applicable step from severity and the enforcer's stance; the existing Signal Lost exception permits skipped or delayed steps where institutions are disrupted. No automatic escalation.
+When an enforcer with evidence acts, ordinarily move one step at a time. The GM chooses the applicable step from severity and the enforcer's stance; the existing exception for disrupted institutions (reference Signal Lost profile) permits skipped or delayed steps where institutions are disrupted. No automatic escalation.
 
 | Step | What happens | Standing and time |
 |---|---|---|
@@ -337,7 +337,7 @@ Uncertain steps use existing checks; routine ones need none.
 
 A **lawyer, advocate or legal adviser** is an ally or hireling (F23A). They add the R02 helper bonus (+5) to advocacy checks and know the setting's procedures.
 
-## 6. Era and setting
+## 6. Profile and setting
 
 | Setting | How law behaves |
 |---|---|
@@ -353,7 +353,7 @@ Questions of justice, punishment and policing can be sensitive. Session Zero ([w
 2. The six-step ladder, with standing effects (−1 per notice or uncooperative contact, −3 at sanction) and clocks (4, 6, 8) from F23.
 3. Typical highest step by severity (3, 5, 6).
 4. Defense checks and the lawyer's R02 helper bonus.
-5. Era behavior (Core strict, Signal Lost inconsistent, Dead Zone local).
+5. Behavior by profile (in the Blackbox reference profiles: Core strict, Signal Lost inconsistent, Dead Zone local).
 
 ## 9. Acceptance
 

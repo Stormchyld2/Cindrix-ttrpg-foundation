@@ -223,9 +223,9 @@ Eleven of the fourteen exceed the original scale 7 ceiling of 1,200 hours. Infra
 3. Use [Property and Facilities](Property%20and%20Facilities.md) F22F §§8–10 for utility needs, operation and function-specific capacities.
 
 ## 5. Open decisions
-Approved: scales, the 2.0 hours per square foot, complexity factors, typical areas, supervising leads. See DR-06 for crew mix, DR-07 for era, site and curing defaults and DR-08 for provisional infrastructure rates. The service-unit rule is replaced by the function-specific capacities of block D.
+Approved: scales, the 2.0 hours per square foot, complexity factors, typical areas, supervising leads. See DR-06 for crew mix, DR-07 for profile, site and curing defaults and DR-08 for provisional infrastructure rates. The service-unit rule is replaced by the function-specific capacities of block D.
 
-## 6. Crew valuation, era mechanization and infrastructure (PROPOSED, added 2026-12-07)
+## 6. Crew valuation, profile mechanization and infrastructure (PROPOSED, added 2026-12-07)
 The author approved scales 8, 9 and 10, supervising leads at 9 and 10, mandatory declared stages from scale 8, the 14 facility mappings, 2.0 hours per square foot (low mechanization) and the complexity factors as **adjustable defaults**. This section adds the pieces the author required. Crew shares, profile factors, site factors, curing days and infrastructure rates began as assumptions subject to the decisions below (the Core factor is the BLS 1969 ratio, 0.82 / 2.0).
 
 ### 6.1 Five things kept apart
@@ -240,7 +240,7 @@ Worked example, family house (2,000 hours, 250 worker-days, required level 5; wa
 
 **Recorded finding RF-32 (unresolved; not a decision that the table is wrong).** In the approved wage table general labor (level 2, 3 VU a day) is paid more than the lead and skilled roles at required level 1 (lead 2, skilled 2), and more than the skilled role at required level 2 (lead 3, skilled 2). Blended wages for levels 1 and 2 (2.50 and 2.65) include this effect. No economic explanation is assumed and it is not assumed to be intentional. No wage floor, new wage or balancing change is made. The final comprehensive audit must determine whether the inversion is intentional, economically justified, or caused by inconsistent source tables.
 
-### 6.3 Era mechanization
+### 6.3 Profile mechanization
 Hours in section 2 are the low-mechanization base. Multiply by the profile factor: the factor supplied by the campaign profile for its construction method (the Blackbox reference profiles supply **0.41** for powered tools, delivered materials and machine excavation (BLS 1969 mechanized house 0.82 h/sq ft), **0.70** for some powered tools and salvaged machinery with fuel and parts uncertain (ASSUMPTION), and **1.00** for hand tools and draft animals, the 2.0 h/sq ft low-mechanization base). The ladder scale is read from the **profile-adjusted** hours. **The crew maximum is that scale's own** (N-1, author direction 2026-12-09): a profile factor that moves a project to a lower scale gives it that scale's smaller crew maximum, one that moves it to a higher scale the larger, and the same crew maximum is used for every scheduling and elapsed-time figure. Hours, the ladder and curing are unchanged. A community that regains machinery earns the factor of the more mechanized profile for projects that use it (0.70 in the Blackbox reference profiles), which is a campaign fact the table does not decide.
 
 | Facility | Scale (base) | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-10)) |
@@ -260,14 +260,14 @@ Hours in section 2 are the low-mechanization base. Multiply by the profile facto
 | multi-unit residence | 10 | PS-119 |
 | industrial hall | 10 | PS-120 |
 
-### 6.3a Era and site factors: author decision DR-07 and worked comparison
+### 6.3a Profile and site factors: author decision DR-07 and worked comparison
 **Decision (DR-07, 2026-12-08, Option B).** The profile multipliers (the Blackbox reference profiles supply 0.41, 0.70 and 1.00), the site factors (easy 0.90, ordinary 1.00, difficult 1.25, severe 1.50), the curing durations (0, 7, 14, 28 days) and the stacking calculation (facility complexity already in the base hours, then profile, then site, each multiplying, no cap) are **adjustable defaults**. They are not universally validated construction productivity rates. Approved with five unresolved findings (RF-33 to RF-37); not fully validated or publication-ready. No cap, revised multiplier or new mechanic is added.
 
 **Labor hours and elapsed time stay separate.** Final labor hours = baseline hours × profile factor × site factor (rounded once to a whole hour). Curing is calendar waiting. It is added to elapsed time only and is **never** added to labor hours, never paid as labor and never enters the VU crew value of DR-06. Elapsed time is given below only at the maximum crew of the ladder scale read from the final profile-adjusted hours (F22D 6.3, N-1), the one crew size the existing rules state for that scale; crew availability is a ceiling, not a promise, and no other crew size is assumed. Earlier versions of this table used the base scale's crew (8 workers) for every era; the Core rows that changed are listed in 6.3b.
 
 Same baseline project, 2,000 hours (family house, timber frame, curing 0 days; and workshop, masonry or mortar, curing 7 days):
 
-| Era (factor) | Site (factor) | Final labor hours | Crew at scale | Labor days at that crew | Elapsed, family house | Elapsed, workshop |
+| Profile (factor) | Site (factor) | Final labor hours | Crew at scale | Labor days at that crew | Elapsed, family house | Elapsed, workshop |
 |---|---|---:|---|---:|---:|---:|
 | *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Construction.md).* | | | | | | |
 
@@ -287,7 +287,7 @@ Stacking is shown without any cap: on a 1,000-hour baseline the lowest combinati
 The required competency level of a scale that changes with the profile (for example the hut: scale 5 level III at factor 0.41 and scale 6 level IV at factor 1.00) is not addressed here and is not changed.
 
 ### 6.4 Infrastructure without floor area
-Infrastructure is measured in its own unit with low-mechanization hours per unit (ASSUMPTION), then adjusted by era and site like any facility. Examples use a stated quantity.
+Infrastructure is measured in its own unit with low-mechanization hours per unit (ASSUMPTION), then adjusted by profile and site like any facility. Examples use a stated quantity.
 
 | Item | Unit | Hours per unit | Example quantity | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-09)) | Lead competency | Level |
 |---|---|---|---|---|---|---|
@@ -360,7 +360,7 @@ For detailed procurement, leave undefined quantities open. The provisional labor
 Findings RF-39 and RF-40 are closed by this decision.
 
 ### 6.5 DESIGN-NOTES 7.4 reconciliation
-After verification, DESIGN-NOTES 7.4 carries a pointer that the 1,200-hour ceiling is the **approved ladder**, and that scales 8 to 10 and the crew, era and infrastructure procedures here extend it as author-approved defaults. The approved rows and the rule text are unchanged.
+After verification, DESIGN-NOTES 7.4 carries a pointer that the 1,200-hour ceiling is the **approved ladder**, and that scales 8 to 10 and the crew, profile and infrastructure procedures here extend it as author-approved defaults. The approved rows and the rule text are unchanged.
 
 ### 6.5a Source authority and generic size-class reconciliation (author decision DR-09, 2026-12-09)
 **Decision (DR-09, Option B).** F22D is confirmed as the authoritative source for named-facility construction requirements. The generic classes in DESIGN-NOTES 7.4 remain rough defaults for structures without an applicable approved mapping. Approved F22D values and the 7.4 values are both unchanged; no value is replaced, no formula added. Approved with documented unresolved findings (RF-44 to RF-48); not fully reconciled or publication-ready.
@@ -398,7 +398,7 @@ Percent is (F22D − generic) ÷ generic. The latrine comparison uses the F22D 6
 
 **Findings (all unresolved for final publication review; not downgraded because the calculations pass):** RF-44 the generic classes and the approved F22D values disagree for the named facilities above; RF-45 the application of profile factors to the generic classes is undefined; RF-46 no F22D mapping for the shed; RF-47 no F22D mapping for the defensive wall, whose generic class is open-ended (8,000+ hours) with a crew of 30 against a ladder maximum of 20; RF-48 F21 and F22 do not point to F22D and a duplicate of the generic bullet in the gap register carries no pointer.
 
-### 6.5b Generic size classes: base, eras and the wall (author decision D2, 2026-12-09)
+### 6.5b Generic size classes: base, profiles and the wall (author decision D2, 2026-12-09)
 **Decision (D2, approved with consistency verification).** The generic hours in DESIGN-NOTES 7.4 (Small 40, Medium 400, Large 2,000, Major 8,000+) are the **low-mechanization base**, the same base as every F22D named-facility value. For an unmapped structure the profile hours are the base hours times the approved profile factor (the Blackbox reference profiles supply 0.41, 0.70 and 1.00; site factors as in 6.3a), rounded to a whole hour. The ladder scale and its crew maximum are then read from the profile hours (6.3b). A named facility still follows precedence 1 in 6.5a (its F22D row), so the disagreement in 6.5a between a generic value and a named-facility value is settled by that precedence, not by averaging. No factor, hour or crew value is added.
 
 | Generic class | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-06)) |
@@ -437,7 +437,7 @@ This section is the standard procedure. It changes no value; sections 1 to 6 are
 
 **Three sizes.** A *small repair* (scale 1 to 3) is one check with no stages. *Ordinary construction* (scale 4 to 7) is one check. A *major project* (scale 8 and above, including a fortified compound, a workshop complex or infrastructure) is staged and keeps the full lookup depth above.
 
-**Optional detail, not required for play.** The mixed-crew VU valuation (6.2), era and site factor arithmetic (6.3a), crew-maximum productivity (6.3b), the generic class table (6.5b) and the infrastructure labor rates (6.4a) remain for a GM who wants to price or plan a project; the standard procedure never needs them.
+**Optional detail, not required for play.** The mixed-crew VU valuation (6.2), profile and site factor arithmetic (6.3a), crew-maximum productivity (6.3b), the generic class table (6.5b) and the infrastructure labor rates (6.4a) remain for a GM who wants to price or plan a project; the standard procedure never needs them.
 
 ### 7a. Crew and stage record (R-03.1, 2, 5 and 6)
 

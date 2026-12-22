@@ -24,7 +24,7 @@ This existing playtest kit is a Blackbox-derived reference scenario, not a unive
 
 **Print with the legacy trackers.** Include the [tracker corrections and continuation fields](../Characters/Character%20Sheets.md) with pages 1, 2 and 4. For Standard check half supply and just below half separately. The first counts as supplied and the second incurs one shortage day and the applicable 5 stamina loss. Record any participant who instead follows the older footer. Test whether a second GM can resume the same development project without repeating its award.
 
-**Sheet check in every era.** Record permanent Base and net temporary Modifier after stacking limits. With Base 65 and an authorized +3, expect effective 68 and underlying skill base 32. A situational skill penalty leaves both fields unchanged unless its rule explicitly adjusts the attribute. Remove +3 and confirm the effective score returns to 65. Refresh derived statistics without restoring spent pools.
+**Sheet check in every profile.** Record permanent Base and net temporary Modifier after stacking limits. With Base 65 and an authorized +3, expect effective 68 and underlying skill base 32. A situational skill penalty leaves both fields unchanged unless its rule explicitly adjusts the attribute. Remove +3 and confirm the effective score returns to 65. Refresh derived statistics without restoring spent pools.
 
 **GM ONLY — BEGIN**
 
@@ -48,7 +48,7 @@ This existing playtest kit is a Blackbox-derived reference scenario, not a unive
 ### 1. Preparation checklist (all tracks)
 - [ ] Record the repository commit (rules version) on the session record.
 - [ ] Print or open: the sheet or pregens for the track, trackers, the GM references named in the track file, and 06 REFERENCE SHEETS.
-- [ ] Complete GM 14 FIRST SESSION CHECKLIST (era, preset, dials, resource tier) and, for new groups, GM 16 SESSION ZERO.
+- [ ] Complete GM 14 FIRST SESSION CHECKLIST (profile, preset, dials, resource tier) and, for new groups, GM 16 SESSION ZERO.
 - [ ] Set the preset to **Standard** (F28). Note any optional module you turn on and why.
 - [ ] Have D100 and D20 dice. Decide a timer method (phone stopwatch is fine; it is not a game tool).
 - [ ] Brief players: this is a test of the rules, not of them; say "I do not understand this" freely.
@@ -76,7 +76,7 @@ Distinguish: a **genuine rules defect** (class above), a **missing playtest inst
 | Session id (A1, A2, B1, C1, C2, X) | |
 | Date / start / end | |
 | Rules version (commit) | |
-| Era / preset / modules | |
+| Profile / preset / modules | |
 | Players (experience: novice / experienced, anonymized) | |
 | GM and observer | |
 | Materials used | |
@@ -97,14 +97,14 @@ Bookkeeping burden per hour: items written down ____; items forgotten ____; subj
 | Id | Session | Scene | Class (one of five) | Subsystem | What happened (reproduction) | Rule cited | Expected vs observed | Evidence (time, quote) | Proposed fix | Owner | Status |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 
-Link any finding to the human playtest register ids it answers (C5b recovery pacing, C9a low-HP lethality, S3c Dead Zone starting advantage, P-01 to P-05).
+Link any finding to the human playtest register ids it answers (C5b recovery pacing, C9a low-HP lethality, S3c starting advantage (reference Dead Zone profile), P-01 to P-05).
 
 ### 5. Rules for ending a session
 Stop at the time limit even mid-scene. Write down the state so the next session can resume. Never fix a rule at the table; log it. After the session the GM writes the findings log within one day.
 
 *The source game's Tracks A, B and C (sessions A1, A2, B1, C1, C2 and their scenes) are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
 
-## 05 · Cross-era comparison and preset validation
+## 05 · Cross-profile comparison and preset validation
 
 **NONCANONICAL — PLAYTEST ONLY.** No new presets are created. The six approved presets are quick-start, casual, standard (default), advanced, simulation and custom (F28 module manifest.v1, key `presets`; summary in F28 Complexity and Optional Rules §"Presets").
 
@@ -116,7 +116,7 @@ Use the manifest, not memory. For each preset the GM checks one line per item an
 1. The preset id exists in `presets`, and exactly one preset is marked default (standard).
 2. The preset only changes detail and record depth; arithmetic and character systems are unchanged (manifest `invariants`).
 3. Leave proposed options off in these exercises. The F20A (Disease) profiles are retained, but granular illness procedures and epidemic clocks remain proposed. F28A Resolve numbers remain proposed. This exercise does not test approved F23A, F19A, F19C or F19D applications; omit them here and keep F18B proposed options off. Approval is not human playtest evidence.
-4. Era applicability: the options the scene uses apply to the era (Core, Signal Lost, Dead Zone); no Dead Zone barter in Signal Lost, no dollars in Dead Zone.
+4. Profile applicability: the options the scene uses apply to the profile (the Blackbox reference profiles are Core, Signal Lost, Dead Zone); no barter-only provisions of the reference Dead Zone profile in the reference Signal Lost profile, no dollars in the reference Dead Zone profile.
 5. Tracking fields: the sheet or tracker has a field for every record the preset asks for (table in section 4).
 6. Standard versus Advanced: run S-B in Standard, then in Advanced with F17A encumbrance (option `blackbox:f28:option:f17a-encumbrance`, off in Quick Start, Casual and Standard; Advanced and Simulation detail; Custom may select it).
 7. Dependencies: each selected option's `dependencies` entries are active; if not, the GM stops and uses the recovery step below.
@@ -141,7 +141,7 @@ The recovery rule is in the manifest (`moduleLifecycle.recoveryPolicy`): explici
 
 *The source game's Core reference and the Signal Lost and Dead Zone start cards are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
 
-### 4. Deprivation quick card (Standard, all eras)
+### 4. Deprivation quick card (Standard, all profiles)
 A day with at least half a ration counts as supplied. Four consecutive fully supplied days remove one counted day. Counted days of water 2, 3, 5 and of food 4, 7, 21 mark the three lookup steps; flat 5 stamina for each unmet category each day. Source: F20 F20 Survival and Resources §"Block 5: survival at the table (author direction 2026-12-09)" and GM 09 SURVIVAL AND RESOURCES REFERENCE §"Deprivation quick reference — approved, playtest required".
 
 ### 5. Days-of-supply and start-state worksheet

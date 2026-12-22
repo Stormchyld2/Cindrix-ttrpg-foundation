@@ -705,7 +705,7 @@ Standard: declare intent, meaningful stakes, owner, duration and cost; use no ro
 
 # Core Travel and Transportation — Approved Working Rules
 **Precedence.** [F19 and F19B](#f19b--travel-speed-and-exertion-calibration) are the travel-time and exertion authorities (F19D; author decision D-P2-03, 2026-12-13). The table below covers only the modes F19B does not, such as rail, air and ship.
-Status: Owner-approved 2026-11-25. Speeds are planning defaults, not maximum speeds or verified specifications for a particular vehicle. Expanded transport speeds remain subject to calibration against representative real-world vehicles. Applies to Blackbox Protocol (2026), Signal Lost, and Dead Zone; availability changes by era, not the underlying travel calculation.
+Status: Owner-approved 2026-11-25. Speeds are planning defaults, not maximum speeds or verified specifications for a particular vehicle. Expanded transport speeds remain subject to calibration against representative real-world vehicles. Stated for the Blackbox reference profiles (Blackbox Protocol 2026, Signal Lost, Dead Zone); availability changes by era, not the underlying travel calculation.
 
 ## Scope and calculation
 Travel time in motion = route distance ÷ applicable average speed. Total journey time also includes access, loading/boarding, stops, transfers, delays, rest, and required preparations. These values describe strategic/overland movement, **not tactical combat movement**. GM adjusts for terrain, weather, visibility, encumbrance, fatigue, road/track/waterway/airspace conditions, infrastructure, vehicle condition, traffic, fuel/power, and crew/operator qualifications. Never treat listed speeds as permission to ignore laws, hazards, route access, or equipment limits.
@@ -738,10 +738,10 @@ A bus or coach uses the F19B motor vehicle row. **Units:** kilometres and km/h t
 4. Compute moving time, then add stops, access, loading, boarding, transfers, rest, and delays. A 20 km walk at 4 km/h is 5 hours moving time before breaks.
 5. For multi-leg trips, calculate each leg separately. A vehicle cannot traverse impassable infrastructure simply because it has a speed rating.
 
-## Era application
-- **Blackbox Protocol:** functioning transport networks may be available, subject to scenario and location.
-- **Signal Lost:** disrupted scheduling, fuel, services, communications, maintenance, and routes can reduce or eliminate availability.
-- **Dead Zone:** damaged infrastructure, scarce fuel, limited crews, and improvised transport may dominate; retain the same calculation and adjust actual achievable speed and route access.
+## Application by profile (Blackbox reference profiles)
+- **Blackbox reference Core profile (Blackbox Protocol):** functioning transport networks may be available, subject to scenario and location.
+- **Blackbox reference Signal Lost profile:** disrupted scheduling, fuel, services, communications, maintenance, and routes can reduce or eliminate availability.
+- **Blackbox reference Dead Zone profile:** damaged infrastructure, scarce fuel, limited crews, and improvised transport may dominate; retain the same calculation and adjust actual achievable speed and route access.
 
 ## Integration and future calibration
 Transport records should reference mode, representative vehicle class, route, condition, operating infrastructure, fuel/power, crew/operator requirements, maintenance, cargo capacity, and loading/access time. Fuel consumption, cargo, and maintenance must be specified in their respective systems rather than inferred from speed alone. Later calibration should compare representative real vehicles and terrain, then test total journey time and extreme cases. No untested numerical weather/terrain/fatigue modifiers are established by this document.
@@ -782,7 +782,7 @@ For a different distance, divide by the speed. Walking, cycling and rowing follo
 | Step | GM decision |
 |---|---|
 | 1. Route | Origin, destination, distance, known/unknown route, alternative paths |
-| 2. Access | Roads, bridges, permissions, terrain, infrastructure and era |
+| 2. Access | Roads, bridges, permissions, terrain, infrastructure and profile |
 | 3. Conditions | Weather, shelter, exposure, load, transport condition |
 | 4. Resources | Time, fuel, food, water, equipment, safe stops |
 | 5. Hazard | Roll **only** when outcome is uncertain and consequential, using R01–R03 |

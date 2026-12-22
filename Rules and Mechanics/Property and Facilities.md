@@ -2,7 +2,7 @@
 
 > **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
 
-> **Profile roles (CF-036, IS-006).** This file names campaign profiles by economic role: **market profile** (priced in the profile currency, markets work), **disrupted-market profile** (priced, but markets and utilities can fail) and **no-market profile** (labor, custody, barter and profile value units). Any number of profiles may fill these roles, one profile may fill several, and a campaign may define its own. The Blackbox reference configuration fills them with Core, Signal Lost and Dead Zone ([Campaign Profiles](Campaign%20Profiles.md)). Dollar and VU amounts, wages and day counts are the Blackbox reference values in the profile currency; a campaign supplies its own through its profile and catalogue. No formula, threshold, procedure or value is changed by this wording.
+> **Profile role labels (CF-036, CF-041, IS-006).** In this file "market profile", "disrupted-market profile" and "no-market profile" are optional descriptive labels for the economic behavior of the Blackbox reference profiles (Core, Signal Lost, Dead Zone: [Campaign Profiles](Campaign%20Profiles.md)). They are **not** campaign-profile categories: a campaign need not define any of them, any particular number of profiles or any transition, and a profile may match one description, several or none. Where a provision names a label it applies to a profile that has the behavior described (priced in the profile currency with working markets; priced but with markets and utilities that can fail; or labor, custody, barter and profile value units); a profile without that behavior simply does not use that provision. Dollar and VU amounts, wages and day counts are Blackbox reference values in the profile currency; a campaign supplies its own through its profile and catalogue. No formula, threshold, procedure or value is changed by this wording.
 
 ## U17 — Property and facilities: full owner-approved provisions
 
@@ -211,7 +211,7 @@ Disrupted-market profile values are quoted in dollars. F18 Block 4 governs accep
 ## 3. Operating costs (per review interval)
 Use F22C §6d first. Standard play has no scheduled upkeep charge. For optional detailed maintenance apply the annual rule in F22C §§2–5, including household coverage, vacancy and lease terms. A weekly or monthly review never creates a second annual requirement. Commit staffing hours once. Distinguish continuing utility service from consumed stock under F22F §8. Record ordinary market profile housing within lifestyle and keep business receipts separate from personal pay.
 
-## 4. Eras
+## 4. Profiles
 Market profile: dollars, leases and purchase for cash (no real-property financing, section 6), utilities assumed unless declared disrupted. Disrupted-market profile: dollar quotes with locally accepted settlement under F18 Block 4, weekly review, utilities may fail by recorded event. No-market profile: VU or labor, monthly review, custody and labor-paid agreements are the normal route; a purchase needs a seller with an actual recorded asset, never an automatic market. **Starting housing (Block 2):** in disrupted-market and no-market profiles every character begins with assigned housing or shelter that needs no purchase, rent or affordability calculation and confers no transferable ownership (F22G 16).
 
 ## 5. Open decisions for the creator
@@ -330,7 +330,7 @@ Review examples (sixteen scenarios: cosmetic, degraded, unusable and destroyed o
 **Standard play.** A character who lives in, owns or uses a property does no routine property bookkeeping: no maintenance ledger, no annual hours, no household maintenance budget, no depreciation or reserve. A property stays in its recorded condition (usable, degraded, unusable, destroyed) while someone uses and tends it. Condition changes only when something happens: a damage event (6b), a long stretch of abandonment or neglect that the GM announces (a full year with no one using or tending it steps condition down once), or a character's own project. Repairs and renovations stay meaningful projects (6a, section 1): a repair restores event damage by condition step; a renovation or improvement is a voluntary project.
 
 **Optional detail.** The annual requirement R, the backlog and recovery rules (sections 2 to 4), vacancy pro rata (section 5) and the depreciation reading in section 6c are kept for a GM who wants a detailed operating ledger for a business, settlement or compound; they are never required for a character's home or ordinary use.
-## 7. Eras
+## 7. Profiles
 market and disrupted-market profiles cost in dollars at F18 quotes; no-market profile in labor-days at the approved wages or goods. Nothing converts between systems. Review intervals are unchanged (weekly in disrupted-market profile, monthly in no-market profile); the annual assessment is tracked across them.
 
 
@@ -585,7 +585,7 @@ Approve or change the service lives, the owner return, the 25% ceiling, the 25% 
 
 **Rent examples and the productive-value cap** (market profile in dollars a year, no-market profile in VU a year):
 
-| Facility | Era | Cost rent | Productive value | 25% cap | Reference rent | Cap binds | Margin (cap minus cost rent) |
+| Facility | Profile | Cost rent | Productive value | 25% cap | Reference rent | Cap binds | Margin (cap minus cost rent) |
 |---|---|---:|---:|---:|---:|---|---|
 | *Catalogue records relocated intact to the Blackbox reference configuration (profile-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Property%20and%20Facilities.md).* | | | | | | | |
 
@@ -603,7 +603,7 @@ No F22H ratio is substituted: F22H is Proposed, its take-off exists only for the
 
 **Upkeep and depreciation.** Cost rent adds three terms to the value: straight-line depreciation (value ÷ service life), the 2% owner return, and annual upkeep (F22C, 10% of construction labor hours). The service lives carry no stated assumption about maintenance, and F22C has no end-of-life event for a facility maintained in full, so it is not established whether depreciation and upkeep fund the same deterioration and replacement or separate costs. Terms and sensitivity (the last column shows the rent if the depreciation term overlapped upkeep; it is not a change to the rule):
 
-| Facility | Era | Life (years) | Depreciation | Owner return | Upkeep | Depreciation share | Upkeep share | Rent without depreciation |
+| Facility | Profile | Life (years) | Depreciation | Owner return | Upkeep | Depreciation share | Upkeep share | Rent without depreciation |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | *Catalogue records relocated intact to the Blackbox reference configuration (profile-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Property%20and%20Facilities.md).* | | | | | | | | |
 

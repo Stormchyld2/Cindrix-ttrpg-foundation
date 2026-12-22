@@ -28,7 +28,7 @@ The award itself provides no competency levels, prerequisite waivers, cost reduc
 
 ## After finalization
 
-The allocation is a one-time part of native creation. Retain permanent Base on a career change, retraining, later secondary background, new qualification, additional competency or era transition. Never replace or repeat the award, even when moving to another era’s occupational profile. Follow [normal advancement](Advancement%20and%20Training.md) with natural ceiling 100. Keep creation records separate from subsequent development.
+The allocation is a one-time part of native creation. Retain permanent Base on a career change, retraining, later secondary background, new qualification, additional competency or profile transition. Never replace or repeat the award, even when moving to another profile’s occupational profile. Follow [normal advancement](Advancement%20and%20Training.md) with natural ceiling 100. Keep creation records separate from subsequent development.
 
 ## Primary allocations by O-ID
 

@@ -11,6 +11,7 @@ A **campaign profile** is a named, configurable set of parameter values that a c
 3. The Game Master records which profile applies to a given region, scene, group or period. Foundation rules do not otherwise define how or when a campaign changes profile.
 4. The Foundation supplies **no default values** for slots. The values for the source game are held in the archived [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Era%20Profile%20Configuration.md), for historical reference and optional deliberate adoption.
 5. Changing a slot's value is a campaign configuration, not a change to the Foundation. Formulas and procedures in the rules stay as written.
+6. **Optional descriptive labels (CF-041).** Some rules describe a provision as applying to a profile that is "market", "disrupted-market" or "no-market" (or name the Blackbox reference profiles Core, Signal Lost and Dead Zone as examples). These are optional descriptions of economic behavior, not campaign-profile categories. A campaign need not define any of them; a profile may match one description, several or none, and a provision whose described behavior no profile has is simply unused.
 
 ## Currency and economic configuration (CF-032)
 
