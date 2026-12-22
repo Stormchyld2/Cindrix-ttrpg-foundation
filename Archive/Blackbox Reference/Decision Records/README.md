@@ -42,7 +42,7 @@ Archive owns recovered source records. The Phase 1 Owner Approval Register owns 
 
 ## Authoritative source boundaries
 
-Unaltered; do not edit. A located record is not an approval verdict: it shows where a decision is recorded, not that it is approved or implemented. Two identifiers (DR-26B, DR-26C) have no separate source record and are recorded as documented gaps. Nothing was fabricated.
+Unaltered; do not edit. A located record is not an approval verdict: it shows where a decision is recorded, not that it is approved or implemented. Two identifiers (DR-26B, DR-26C) have no separate decision record; they were examined individually (CF-028) and are evidenced only by the citing rule text and dated source commits, recorded in the Source Decision Index as explicit evidence gaps. Nothing was fabricated.
 
 ## Applicable governance
 
