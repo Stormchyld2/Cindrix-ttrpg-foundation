@@ -1,5 +1,33 @@
 # Game Master
 
-GM procedures and reference material.
+## Purpose
 
-Follow [AGENTS.md](../AGENTS.md) and applicable governance. This placeholder is not completed game content.
+GM procedures and reference material: owns GM-specific procedures, GM reference material, GM tools, classified information and secret history.
+
+## Intended contents
+
+- **Existing GM mechanical files (6 files, unchanged paths):** [Campaign Management](Campaign%20Management.md), [Disease Profiles](Disease%20Profiles.md), [Game Master Rules](Game%20Master%20Rules.md), [Human Playtest](Human%20Playtest.md) (the existing playtest package; no human playtest has been performed or recorded), [NPCs](NPCs.md) and [Pressure Examples](Pressure%20Examples.md).
+- [Gamemaster Guides](Gamemaster%20Guides/README.md), [GM Tools and Tables](GM%20Tools%20and%20Tables/README.md) and [Secret History](Secret%20History/README.md): the permanent directories for a derived game's GM material.
+
+## Subject ownership
+
+Game Master owns GM-specific procedures, GM reference material, GM tools, classified information and secret history.
+
+## Authoritative source boundaries
+
+GM-only labels are publication labels, not access controls. This directory is the single GM directory; there is no competing Gamemaster Resources directory. Mechanics that apply to all players are authoritative in Rules and Mechanics.
+
+## Applicable governance
+
+- [Rules Development Standards](../Governance/RULES-DEVELOPMENT-STANDARDS.md)
+- [AGENTS.md](../AGENTS.md)
+- [Repository Standards](../Governance/REPOSITORY-STANDARDS.md)
+
+## Relationships with other directories
+
+- [Rules and Mechanics](../Rules%20and%20Mechanics/README.md): the rules the GM procedures apply.
+- [Adventures](../Adventures/README.md): adventures that use GM procedures.
+
+## Development scope
+
+Both: the Foundation provides the structure and each derived game populates it as needed.

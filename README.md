@@ -1,13 +1,26 @@
-# TTRPG Foundations
+# Cindrix TTRPG Foundation
 
-Template version: 1.0 — accepted and closed by owner on 2026-12-13. Verified baseline: 9956584f3edf44a69e1d4964a5da7f4d3d4674f5. [Acceptance evidence](Validation/TEMPLATE-ACCEPTANCE-REPORT.md).
+**Build the foundation once. Build each game upon it.**
 
-Reusable governance and organization for independently playable paper tabletop RPGs. No game-specific rules or companion software are included.
+Cindrix-ttrpg-foundation is the single authoritative reusable tabletop RPG development template for all Cindrix Games tabletop RPG projects. It contains the complete organizational framework and the universal mechanical Foundation. Both are inherited by every derived game.
+
+## Status
+
+| Identifier | Value |
+|---|---|
+| Inherited organizational framework | v1.0, accepted by the owner 2026-12-13 (ttrpg-foundations baseline 9956584f3edf44a69e1d4964a5da7f4d3d4674f5; source revision a168fa4 imported). [Source manifest](Archive/Template%20History/ttrpg-foundations%20v1.0/SOURCE-MANIFEST.md) |
+| Cindrix mechanical Foundation | In development. No version has been accepted. Packages U01 to U17 are owner-approved and documented; U18 to U21 and E01 to E18 are outstanding. Verification and human playtesting are pending |
+| Approved ruleset revision date | Recorded in the owning rule documents |
+| GitHub template status | Disabled until the owner accepts the completed Foundation v1.0 release |
+
+The organizational integration is not mechanical Foundation acceptance. The original [ttrpg-foundations](https://github.com/Stormchyld2/ttrpg-foundations) repository is the accepted historical source of the framework and is unchanged.
+
+Independently playable paper tabletop RPGs. The Foundation is genre-neutral and tabletop-first; no software is a dependency of the rules.
 
 ## Start here
 1. Read [AGENTS.md](AGENTS.md).
-2. Follow [Initialization](Governance/PROJECT-INITIALIZATION.md).
-3. Complete [Project Definition](Development/PROJECT-DEFINITION.md) and obtain owner approval.
+2. For Foundation development, read the [Development records](Development/README.md) and the [Foundation Development Roadmap](Development/Foundation%20Development%20Roadmap.md).
+3. To start a game from this template, follow [Initialization](Governance/PROJECT-INITIALIZATION.md), complete the [Project Definition](Development/PROJECT-DEFINITION.md) and obtain owner approval.
 4. Follow the [Development Lifecycle](Governance/DEVELOPMENT-LIFECYCLE.md).
 
 ## Governance
@@ -20,13 +33,18 @@ Reusable governance and organization for independently playable paper tabletop R
 - [DECISION-MANAGEMENT](Governance/DECISION-MANAGEMENT.md)
 - [AUDIT-AND-VALIDATION-PROTOCOLS](Governance/AUDIT-AND-VALIDATION-PROTOCOLS.md)
 - [PUBLICATION-STANDARDS](Governance/PUBLICATION-STANDARDS.md)
+- [PROJECT-INITIALIZATION](Governance/PROJECT-INITIALIZATION.md)
 - [TEMPLATE-MAINTENANCE](Governance/TEMPLATE-MAINTENANCE.md)
 - [Controlled Extraction Protocols](Controlled%20Extraction%20Protocols.md): internal authorized extraction only.
 
-## Records and content
-- [Development records](Development/README.md)
-- [Templates](Templates/README.md)
-- [Validation](Validation/README.md)
-- [Rules](Rules/README.md), [Character](Character/README.md), [Equipment](Equipment/README.md), [World](World/README.md), [Adventures](Adventures/README.md), [Game Master](Game%20Master/README.md), [Publication](Publication/README.md).
+## Repository directories
+- Foundation mechanics: [Rules and Mechanics](Rules%20and%20Mechanics/README.md), [Characters](Characters/README.md), [Game Master](Game%20Master/README.md), [Equipment](Equipment/README.md).
+- Setting and play resources (for derived games): [Worldbuilding](Worldbuilding/README.md), [Player Resources](Player%20Resources/README.md), [Adventures](Adventures/README.md).
+- Production (for derived games): [Art and Branding](Art%20and%20Branding/README.md), [Publication](Publication/README.md).
+- Development framework: [Development](Development/README.md), [Templates](Templates/README.md), [Validation](Validation/README.md).
+- History: [Archive](Archive/README.md), including the preserved [ttrpg-foundations v1.0 history](Archive/Template%20History/ttrpg-foundations%20v1.0/README.md).
 
-Template maintenance history belongs to the template repository; derived projects initialize their own active records. Do not mistake inherited template approvals for game approvals.
+The subject-ownership rules for each directory are in [Repository Standards](Governance/REPOSITORY-STANDARDS.md).
+
+## Inherited approvals
+Approvals inherited from the organizational framework (TF-001 to TF-023) are template-maintenance decisions. They are not Cindrix mechanical approvals; mechanical approvals are recorded in the [Phase 1 Owner Approval Register](Development/Phase%201%20Owner%20Approval%20Register.md). Derived games initialize their own active records and must not mistake inherited approvals for game approvals.

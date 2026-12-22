@@ -1,0 +1,31 @@
+# Species and Cultures
+
+## Purpose
+
+Own a setting's species, peoples and cultures as lore.
+
+## Intended contents
+
+- Species descriptions, cultures, customs and societies. Use the [matching template](../../Templates/CULTURE.md) where one applies.
+
+## Subject ownership
+
+Worldbuilding owns setting-specific lore, history, chronology, geography, cultures, organizations, cosmology, mythology and religion.
+
+## Authoritative source boundaries
+
+Species mechanics (traits, modifiers) are not yet developed; they wait for their approved E-series packages and belong in Rules and Mechanics. One subject, one authoritative location: cross-reference rather than duplicate.
+
+## Applicable governance
+
+- [Worldbuilding Standards](../../Governance/WORLDBUILDING-STANDARDS.md)
+- [AGENTS.md](../../AGENTS.md)
+- [Repository Standards](../../Governance/REPOSITORY-STANDARDS.md)
+
+## Relationships with other directories
+
+- [Mechanical Index](../../Development/MECHANICAL-INDEX.md): tracks species mechanics as outstanding.
+
+## Development scope
+
+Derived-game development.

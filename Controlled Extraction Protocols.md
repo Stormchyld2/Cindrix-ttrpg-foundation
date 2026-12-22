@@ -2,6 +2,8 @@
 
 Version 1.0 — 2026-12-13. Owner-authorized controlling document for future TTRPG foundation extraction. Read alongside AGENTS.md; reconcile any conflict before execution. This document establishes future procedure, not authorization to begin extraction.
 
+**Status notice (2026-12-22):** the original text below is preserved unchanged. Section 6 records which provisions the owner's later decisions superseded; where it conflicts with sections 1 and 4, section 6 governs.
+
 ## 1. Repository responsibilities
 - ttrpg-foundations: development governance, reusable templates and proven workflows.
 - Blackbox-Protocol-Tabletop: complete original game, its mechanics, setting and canon.
@@ -28,3 +30,13 @@ Apply AGENTS.md phase gates, Anti-Hamster Protocol, five-question completeness a
 The long-term objective is to enable creation of a new genre-specific tabletop game in approximately two to three days, with most effort devoted to setting, history and worldbuilding rather than rebuilding mechanics. This is a design target, not a demonstrated capability or guaranteed schedule.
 
 Maintain this document as current controlling guidance: integrate proven improvements, remove superseded wording and reconcile conflicts immediately with AGENTS.md. Preserve history in Git. No extraction or Cindrix development is authorized by creation of this document.
+
+## 6. Status under the owner's decisions of 2026-12-22
+
+Added by the Cindrix organizational integration (decision CF-002). The text of sections 1 to 5 above is the original and is retained for provenance; this section states what has changed.
+
+- **Section 1 (repository responsibilities) is superseded.** Cindrix-ttrpg-foundation is now the single authoritative reusable tabletop RPG development template and contains both the complete organizational framework and the universal mechanical Foundation. Stormchyld2/ttrpg-foundations remains the accepted historical source of the organizational framework (v1.0) and is unchanged. Blackbox-Protocol-Tabletop remains the origin of the extracted mechanics. The earlier direction of transferring completed Cindrix mechanics into ttrpg-foundations is superseded.
+- **Section 4 (subsequent expansion) is superseded in sequencing.** Development of the Foundation follows the Foundation Development Roadmap (packages U01 to U21 and E01 to E18), as updated under the same decisions. Genre-specific modules remain distinct from universal mechanics.
+- **Section 3, step 6 (one extraction register)** is satisfied by Development/EXTRACTION-REGISTER.md, which records the known extraction events and their source pins.
+- **Section 2 (entry gate).** The extraction of 2026-12-16 is recorded in the Extraction Register. No record of the owner's approval of the pinned Blackbox baseline has been located in this repository; the question is treated as unresolved and is not assumed in the owner's favor. The organizational integration performed no extraction and did not read or modify any Blackbox Protocol repository.
+- Sections 2, 3 and 5 otherwise remain controlling for any future extraction. Mechanical remediation and source recovery are separately authorized assignments.

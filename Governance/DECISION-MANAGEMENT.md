@@ -3,6 +3,21 @@ Record explicit owner decisions with stable IDs, rationale, scope, affected docu
 
 ## Proportional change procedure
 1. Identify decision or requirement ID, scope, authority and current revision.
-2. Identify affected content, inbound and outbound dependencies, audience, approvals, terminology, records and publication assets. Classify impact as local editorial, cross-document, or substantive design/authority change. A local edit needs only affected checks; cross-document changes require dependency reconciliation; substantive design changes require explicit owner authority and relevant mechanical or setting verification.
+2. Identify affected content, inbound and outbound dependencies, audience, approvals, terminology, records and publication assets. Classify impact as administrative, local editorial, cross-document, or substantive design/authority change. A local edit needs only affected checks; cross-document changes require dependency reconciliation; substantive design changes require explicit owner authority and relevant mechanical or setting verification.
 3. Record expected acceptance criteria and unresolved dependencies in Change Register before substantive edits. Implement authorized changes together with dependent corrections; preserve unrelated content.
-4. Verify actual changed content and affected references, record revision and evidence, and update statuses. Reopen only affected verified work when evidence warrants. Escalate unauthorized scope or ambiguous authority; continue independent work.
+4. Verify actual changed content and affected references, record owner authorization, implementation evidence, revision and verification results, and update statuses. Reopen only affected verified work when evidence warrants. Escalate unauthorized scope or ambiguous authority; continue independent work.
+
+## Identifier namespaces (Cindrix)
+
+Each existing namespace is preserved and no identifier is ever reused:
+
+| Namespace | Meaning | Where recorded |
+|---|---|---|
+| TF-### | Template-maintenance approvals of the inherited organizational framework v1.0 (not Cindrix mechanical approvals) | Decision Register, inherited provenance section; originals in the archived Template History |
+| U##-## (package U##) | Owner-approved Foundation mechanical packages and decisions | Phase 1 Owner Approval Register |
+| OD, DR, RF, D-P | Decision identifiers cited from the Blackbox Protocol source records | Cited in rule files; only those with their own entry are recorded in Phase 1 records |
+| CF-### | Cindrix repository and organizational decisions | Decision Register |
+| IS-### | Issue Register findings | Issue Register |
+| MR-#### | Master Register entries | Master Register |
+
+Approval classification (Approved, Proposed, Provisional, Superseded) is distinct from implementation status and verification status; the three are recorded separately.

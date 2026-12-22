@@ -1,0 +1,65 @@
+# Rules and Mechanics
+
+## Purpose
+
+Authoritative tabletop mechanical systems: the universal Foundation, its optional modules and, in a derived game, that game's mechanical extensions.
+
+## Intended contents
+
+- **Existing universal mechanical files (29 files, unchanged paths):**
+- [Game Foundations](Game%20Foundations.md): owning document of package U01 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Attributes](Attributes.md): owning document of package U02 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Resolution](Resolution.md): owning document of package U03 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Character Creation](Character%20Creation.md): owning document of package U04 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Skills](Skills.md): owning document of package U05 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Competencies](Competencies.md): owning document of package U05 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Occupations](Occupations.md): owning document of package U05 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Advancement and Training](Advancement%20and%20Training.md): owning document of package U06 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Time and Actions](Time%20and%20Actions.md): owning document of package U07 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Combat](Combat.md): owning document of package U08 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Injuries and Recovery](Injuries%20and%20Recovery.md): owning document of package U09 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Disease](Disease.md): owning document of package U09 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Psychology](Psychology.md): owning document of package U10 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Investigation](Investigation.md): owning document of package U11 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Social Interaction](Social%20Interaction.md): owning document of package U11 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Inventory Rules](Inventory%20Rules.md): owning document of package U12 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Economics and Trade](Economics%20and%20Trade.md): owning document of package U13 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Travel and Environment](Travel%20and%20Environment.md): owning document of package U14 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Survival](Survival.md): owning document of package U15 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Crafting](Crafting.md): owning document of package U16 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Construction](Construction.md): owning document of package U17 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Agriculture](Agriculture.md): owning document of package U17 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Property and Facilities](Property%20and%20Facilities.md): owning document of package U17 (see the [Phase 1 Owner Approval Register](../Development/Phase%201%20Owner%20Approval%20Register.md)).
+- [Competency Assessment Approval](Competency%20Assessment%20Approval.md), [Occupational Attribute Development](Occupational%20Attribute%20Development.md) and the CSV [Occupational Attribute Allocations (Rebalanced, Proposed)](Occupational_Attribute_Allocations_Rebalanced_Proposed.csv): supporting records for the occupation and competency packages; their approval classification is recorded section by section in the Canon Register, not by file.
+- [Optional Rules](Optional%20Rules.md), [Factions and Followers](Factions%20and%20Followers.md) and [World Simulation](World%20Simulation.md): Foundation rules documents whose package mapping is not recorded in the Phase 1 Owner Approval Register; their classification is recorded in the Canon Register.
+- **Optional mechanical modules:** modules are rules documents in this directory that their approval records designate optional (for example the optional rules and the presets in Optional Rules). There is no separate directory for them; a derived game selects the modules it uses and records the selection in the Mechanical Index.
+- [Game-specific mechanical extensions](Game-specific%20mechanical%20extensions/README.md): where a derived game's own mechanical extensions live.
+- **Known gaps recorded as open findings:** hazards, equipment references, missing catalogues and other defects in these files are tracked in the [Issue Register](../Development/ISSUE-REGISTER.md); this README does not correct them.
+
+## Subject ownership
+
+Rules and Mechanics owns authoritative universal mechanical rules, resolution procedures, calculations, mechanical subsystems, optional modules and approved game-specific mechanical extensions.
+
+## Authoritative source boundaries
+
+Universal character creation mechanics, universal inventory, equipment quality, load, crafting and equipment-resolution mechanics are authoritative here. Setting lore is not. Blackbox-derived content in these files is preserved reference material pending the separately authorized remediation; it is not default setting canon. Approval status is recorded in the Phase 1 Owner Approval Register and, section by section, in the Canon Register; a file is not approved as a whole merely because it sits here.
+
+## Applicable governance
+
+- [Rules Development Standards](../Governance/RULES-DEVELOPMENT-STANDARDS.md)
+- [Canon Management](../Governance/CANON-MANAGEMENT.md)
+- [Mechanical Index](../Development/MECHANICAL-INDEX.md)
+- [AGENTS.md](../AGENTS.md)
+- [Repository Standards](../Governance/REPOSITORY-STANDARDS.md)
+
+## Relationships with other directories
+
+- [Canon Register](../Development/CANON-REGISTER.md): section-level approval classifications.
+- [Characters](../Characters/README.md): character records and sheets.
+- [Equipment](../Equipment/README.md): game-specific equipment catalogues.
+- [Game Master](../Game%20Master/README.md): GM procedures that apply these rules.
+- [Worldbuilding](../Worldbuilding/README.md): setting lore.
+
+## Development scope
+
+Both: the Foundation provides the structure and each derived game populates it as needed.

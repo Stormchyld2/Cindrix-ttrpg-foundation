@@ -6,3 +6,11 @@ Pin the authoritative source revision and identify approved clauses, values, tab
 
 ## Source acceptance and rights
 Identify source, creator or rights holder where known, revision/date, origin, intended use and permission or license evidence before incorporating material. Internally owned sources require explicit extraction authorization; third-party research may inform original work but does not authorize copying protected expression. Record attribution and license conditions, including redistribution restrictions, in Canon Register or linked source evidence. Distinguish original, licensed, public-domain, research-only and unresolved-rights material; verify the applicable basis rather than assuming public availability grants permission. Keep unresolved-rights material out of approved distributable content until resolved or replaced. Record relevant generated-asset provenance and review rights and disclosure requirements before publication.
+
+## Classification granularity and archive (Cindrix)
+
+Approval classifications are Approved, Proposed, Provisional and Superseded. A single file may contain approved rules, proposed rules, provisional values and superseded provisions; such a file must not receive a blanket classification that promotes its contents to Approved. Classify at section, rule or decision level wherever required, preserve the owner's existing classifications, and record a classification that cannot be established from evidence as **unresolved** rather than inferring owner approval.
+
+Maintain these distinctions in the Canon Register: universal Foundation mechanics; optional mechanical modules; game-specific configurations; proposed mechanics; provisional mechanics; superseded mechanics; historical source material; player-facing information; GM-only information. Distinguish also universal mechanics, reusable configurable reference material, Blackbox-specific content, historical source material and provenance records. Blackbox-specific setting material must not become active default content in a derived game.
+
+Superseded material may be relocated intact into Archive/Superseded Material with documented authority, provenance, replacement references and repaired links; it is never deleted or summarized. Archived material has no active authority.
