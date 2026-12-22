@@ -1,0 +1,181 @@
+# Organizational integration verification report
+
+**Status: implementation self-verification only. Independent verification is pending.** This report was written by the agent that performed the integration. A second pass by that agent is not independent verification (AGENTS.md section 7). Section 8 gives a separate reviewer the commands to reproduce every result.
+
+| Item | Value |
+|---|---|
+| Source | Stormchyld2/ttrpg-foundations, revision `a168fa41e7411dcd16b4198921a06371c3d9d758` (accepted baseline `9956584f3edf44a69e1d4964a5da7f4d3d4674f5`, framework v1.0) |
+| Destination baseline | Stormchyld2/Cindrix-ttrpg-foundation, revision `7fbe1563263f6580c2113eaae271737b1a54692b` (56 files) |
+| Authorization | Owner directive of 2026-12-22 (CF-002 to CF-014) and the owner's pre-merge corrections directive of 2026-12-22 (CF-015 to CF-018), both in the [Decision Register](../../Development/DECISION-REGISTER.md) |
+| Verified revision | The pull request #1 head after the pre-merge corrections commit (the commit that contains this version of this file; its identifier is shown in the pull request). Commits 1 to 4 are `e94df92`, `6f3cb12`, `bcc46f3`, `e6bf508`. The merge has not occurred; the final revision is recorded in the Development Log by the post-merge read-back |
+| Date | 2026-12-22 |
+
+## 1. Source coverage (criterion V1)
+
+- Source files in `ttrpg-foundations` at the pinned revision: **52**. Rows in the [source manifest](../../Archive/Template%20History/ttrpg-foundations%20v1.0/SOURCE-MANIFEST.md): **52**. The set of source paths equals the set of manifest paths: **True**.
+- Every source file has a documented disposition and a destination that exists: **52 of 52**.
+- Dispositions (manifest codes): verbatim retained 17; verbatim import then adapted 28; historical archive copy with a new active record 4; historical archive copy only 1 (the framework acceptance report); replaced placeholder merged into a new directory README 2. Total 52.
+- The three framework provisions most likely to be lost were checked by reading the adapted text: owner authority, Anti-Hamster Protocol and the file-mobility section of Repository Standards are all present in full (section 5).
+- No applicable approved organizational provision was omitted: every source file has an exact copy in the snapshot, and every adapted active file keeps the original text except the targeted replacements listed in the manifest's Adaptation record column and in the retention table below. The replaced originals remain in the snapshot.
+
+## 2. Source preservation (criteria V2, V3)
+
+- Exact snapshot copies whose git blob identifier equals the source blob: **52 of 52**; mismatches: none.
+- Active files imported verbatim and still byte-identical to the source: **17** (all 17 files with disposition "verbatim retained": True). The 16 original templates are byte-identical to the source: **16 of 16**.
+- Active files imported verbatim in commit 1 and later adapted: **28**. Each is identified as adapted in the manifest and the [Change Register](../../Development/CHANGE-REGISTER.md); none is described as byte-for-byte identical. Its original is the exact snapshot copy.
+- Source revisions, source paths, source blob identifiers, destination paths and adaptation records are recorded in the manifest.
+- The snapshot's own relative links: **167** checked, **0** broken (the snapshot is link-valid in itself, as the source repository was).
+- Unsupported verbatim claims: none identified in the repository; the manifest's "Active state" column is generated from actual blob comparison.
+
+### Line retention in the 28 adapted Markdown files
+
+A source line counts as "retained verbatim" if the identical line (ignoring surrounding whitespace) appears in the adapted active file. Every line that is not retained was replaced or reworded deliberately; the cause is stated in the manifest's Adaptation record, and the original is in the snapshot. Files with every source line retained: 12 of 28.
+
+| Adapted file | Non-blank source lines | Not retained verbatim | Reason (see manifest) |
+|---|---|---|---|
+| AGENTS.md | 63 | 15 | Targeted replacement or extension of a sentence for Cindrix; substance retained |
+| .github/README.md | 3 | 2 | Placeholder or index rewritten to the seven-point README standard, or rows filled in |
+| Adventures/README.md | 3 | 2 | Placeholder or index rewritten to the seven-point README standard, or rows filled in |
+| Development/MECHANICAL-INDEX.md | 17 | 13 | Placeholder or index rewritten to the seven-point README standard, or rows filled in |
+| Development/PROJECT-DEFINITION.md | 12 | 10 | Placeholder or index rewritten to the seven-point README standard, or rows filled in |
+| Development/README.md | 11 | 9 | Placeholder or index rewritten to the seven-point README standard, or rows filled in |
+| Equipment/README.md | 3 | 2 | Placeholder or index rewritten to the seven-point README standard, or rows filled in |
+| Game Master/README.md | 3 | 2 | Placeholder or index rewritten to the seven-point README standard, or rows filled in |
+| Governance/DECISION-MANAGEMENT.md | 7 | 2 | Targeted replacement or extension of a sentence for Cindrix; substance retained |
+| Governance/PROJECT-INITIALIZATION.md | 8 | 1 | Targeted replacement or extension of a sentence for Cindrix; substance retained |
+| Governance/REPOSITORY-STANDARDS.md | 5 | 2 | Targeted replacement or extension of a sentence for Cindrix; substance retained |
+| Governance/TEMPLATE-MAINTENANCE.md | 4 | 1 | Targeted replacement or extension of a sentence for Cindrix; substance retained |
+| Publication/README.md | 3 | 2 | Placeholder or index rewritten to the seven-point README standard, or rows filled in |
+| README.md | 26 | 11 | Placeholder or index rewritten to the seven-point README standard, or rows filled in |
+| Validation/README.md | 4 | 2 | Placeholder or index rewritten to the seven-point README standard, or rows filled in |
+| World/README.md | 3 | 3 | Placeholder or index rewritten to the seven-point README standard, or rows filled in |
+
+## 3. Existing Cindrix preservation (criteria V4, V5)
+
+- Baseline files at `7fbe156`: **56**. All present at the same paths: **True**. Deleted or renamed files: none.
+- Baseline files byte-identical to their baseline blobs: **53 of 56**. All 29 files of Rules and Mechanics, all 6 of Game Master and all 18 of Characters are identical **except** the amendment below.
+- Baseline files changed: **3**, all by pure addition (0 deleted lines across all baseline files):
+
+| File | Added lines | Deleted lines | Amendment (authorized by the owner's directive) |
+|---|---|---|---|
+| Rules and Mechanics/Game Foundations.md | 7 | 0 | **Nonmechanical architecture note** appended at the end ("Repository architecture note — nonmechanical documentation amendment"). It changes no rule, value, formula, table, classification or approved provision |
+| Development/Foundation Development Roadmap.md | 13 | 0 | Dated update note inserted after the first status paragraph, and a supersession record appended. Historical roadmap text preserved |
+| Development/Phase 1 Owner Approval Register.md | 25 | 0 | Section "Organizational decisions of 2026-12-22 (CF-001 to CF-014)" inserted after the title. Records no mechanical approval |
+
+- **Criterion V4 accounting.** The only edit to a file in Rules and Mechanics, Game Master or Characters is the nonmechanical Game Foundations architecture note above. The other 53 baseline files are byte-identical to the pinned baseline, so no substantive mechanical wording, numerical value, formula, rule, table or approved provision was altered. Git added files inside those three directories: 9, all new README index or directory files (listed in the PR).
+- Files changed against the baseline: added **159**, modified **3**, deleted 0, renamed 0 (git `--name-status`: {'A': 159, 'M': 3}).
+
+## 4. Organizational completeness
+
+- Approved permanent directories and subdirectories checked: **56**; missing: none; with a README: **56 of 56**; without: none.
+- READMEs checked for the required explanation (purpose, subject ownership, authoritative source boundaries, applicable governance, relationships with other directories, development scope; the Intended contents are in each file's body): missing sections: none.
+- Competing authoritative directories (World, Rules, Character, Gamemaster Resources, Inventory): none. Top-level directories: 15 (.github, Adventures, Archive, Art and Branding, Characters, Development, Equipment, Game Master, Governance, Player Resources, Publication, Rules and Mechanics, Templates, Validation, Worldbuilding).
+- `Characters/Pre-generated Characters/` exists as approved and holds only its README; the existing `Characters/Pregenerated/` files stay where they are (CF-016, resolving OQ-1). "Optional mechanical modules" is not a directory (the directive calls it descriptive).
+- Standards, indexes and lifecycle documents were updated to the actual structure (Repository Standards architecture and ownership sections; root README; Rules and Mechanics and Characters indexes).
+
+## 5. Governance completeness
+
+Checked in the active [AGENTS.md](../../AGENTS.md) and Governance documents by text search and reading:
+
+| Requirement | Present |
+|---|---|
+| Owner authority | True |
+| Full documentation requirement | True |
+| Source preservation (including archive relocation rule) | True |
+| Anti-Hamster Protocol including "remains open until resolved and verified" | True |
+| Decision and change management (administrative, local, cross-document, substantive) | Decision Management adapted |
+| Development continuity checkpoint | True |
+| Five-question verification and verification independence | True / True |
+| Four distinct version identifiers | True |
+| Default AI roles or Atlas role removed | True |
+| Codex or model switching only with explicit owner authorization | Each mention is a prohibition: ['- Owner retains final design authority. Do not assign permanent default responsibilities to specific'] |
+
+Files outside the snapshot that mention "Codex": AGENTS.md, Rules and Mechanics/Game Foundations.md, Archive/Template History/ttrpg-foundations v1.0/SOURCE-MANIFEST.md, Development/PROJECT-DEFINITION.md, Development/DECISION-REGISTER.md, Development/Phase 1 Owner Approval Register.md, Validation/TEMPLATE-ACCEPTANCE-CHECKLIST.md, Validation/Release Acceptance/ORGANIZATIONAL-INTEGRATION-VERIFICATION.md. Each mention was read; every one is a prohibition or an explanation of a removed provision, none grants a role. No unauthorized Codex or model-switching provision was introduced.
+
+## 6. Development record accuracy (criterion V7)
+
+- Issue Register: **10** findings initialized, **10 Open**, 0 closed. The nine existing findings plus one observation (IS-010).
+- Development Register: 21 U-package rows and 18 E-package rows. U01 to U17 recorded as Approved and Implemented (documented), verification **not verified**: 17 rows. U18 to U21 and E01 to E18 recorded as outstanding (Proposed): 22 of 22; marked complete: 0.
+- Decision Register: 18 CF decisions; 23 TF rows, all labelled inherited framework provenance and not mechanical approvals. Existing namespaces TF, U, OD, DR, RF and D-P preserved; none reused.
+- Master Register: 8 reconstructed milestones, explicitly labelled as reconstructed from Git history, none backdated or given invented approval evidence: True.
+- Canon Register: 56 rows covering **56 of 56** baseline files; rows with a blanket "Approved" classification: **0** (mixed and unresolved classifications are recorded as such).
+- Mechanical Index: 25 rows; links to rule files resolve: 37 of 37.
+
+## 7. Link integrity (criterion V6)
+
+Method: every Markdown link to a file path in the whole repository (excluding external URLs and in-page anchors; anchors are not checked), 1617 links.
+
+| Measure | Count |
+|---|---|
+| Baseline broken links (at `7fbe156`, 10 files, 9 distinct targets) | 23 |
+| Integration-related link repairs | 5 link targets re-pointed in adapted active files (README.md: acceptance report, Rules, Character, World; Validation/README.md: acceptance report). The 35 repairs the integration plan anticipated for archived registers were avoided because the archived copies are exact and link-valid in the snapshot |
+| Newly introduced broken links | **0**  |
+| Remaining pre-existing broken links | **23** |
+
+**Repository link integrity is NOT complete:** 23 known pre-existing broken links remain, all documented as open finding IS-005. They were not repaired because their targets are missing source material (hazards, catalogues, worksheets, sheets, migration records, an adventure) whose recovery is the separately authorized remediation. The remaining links, by missing target:
+
+| Missing target | Links | Citing files |
+|---|---|---|
+| `Inventory/Dead Zone Inventory.md` | 6 | Game Master/Campaign Management, Rules and Mechanics/Economics and Trade, Rules and Mechanics/Inventory Rules |
+| `Characters/Character Creation Worksheet.md` | 1 | Rules and Mechanics/Character Creation |
+| `Archive/Migration History/F28 Reconciliation Record.md` | 1 | Rules and Mechanics/Optional Rules |
+| `Inventory/Core Inventory.md` | 2 | Rules and Mechanics/Inventory Rules |
+| `Inventory/Signal Lost Inventory.md` | 2 | Rules and Mechanics/Inventory Rules |
+| `Archive/Migration History/Migration Register.md` | 3 | Rules and Mechanics/Combat, Rules and Mechanics/Game Foundations, Rules and Mechanics/Occupations |
+| `Worldbuilding/Hazards and Animals.md` | 3 | Rules and Mechanics/Combat, Rules and Mechanics/Disease, Rules and Mechanics/Game Foundations |
+| `Adventures/Zero Day.md` | 4 | Game Master/Campaign Management, Rules and Mechanics/Game Foundations |
+| `Characters/Character Sheets.md` | 1 | Game Master/Human Playtest |
+
+## 8. Template completeness
+
+- The sixteen original templates are preserved: 16 of 16 byte-identical. Five independent templates were added (cosmology, culture, religion, species, kingdoms and nations); 21 templates in all.
+- Outstanding templates and their dependencies are in the [Template Inventory](../../Templates/TEMPLATE-INVENTORY.md). **The complete standardized template requirement is not fulfilled**: of the 24 Roadmap Phase 4 types, 11 are covered by imported templates, 5 are newly completed, and 8 remain outstanding or partial (6 mechanically dependent, 2 partially covered). The counts are identical in the Template Inventory, the Development Register and this report.
+
+## 9. Mechanical noninterference (criterion V12)
+
+- No mechanical value, formula or procedure changed: the baseline files in the three mechanical directories are byte-identical to `7fbe156`, apart from the documentation note in section 3.
+- U18 not resumed; no E-series package implemented; no mechanical remediation performed (all ten findings Open); no Blackbox Protocol repository read or modified; ttrpg-foundations unchanged (head `a168fa41e7411dcd16b4198921a06371c3d9d758`, origin main `a168fa41e7411dcd16b4198921a06371c3d9d758`, 0 uncommitted changes in the working copy).
+- Game-specific default canon: none introduced. The Foundation contains no new setting material; new directories hold only README files; the existing Blackbox-derived content is preserved unchanged (IS-006).
+- GitHub template status was not enabled (the integration made no repository settings change).
+
+## 10. Derived-game desk walkthrough (criterion V10) — implementer's desk check only
+
+Reading [Project Initialization](../../Governance/PROJECT-INITIALIZATION.md) with only the repository's instructions: step 1 (record release and revision) maps to Project Definition and the Extraction Register; step 2 (preserve inherited records) names `Archive/Inherited Foundation Records/`, the owner-approved destination (CF-018, resolving OQ-3), which is created in the derived game and does not exist in the Foundation; steps 3 to 9 are executable with the existing registers and the Mechanical Index. No hypothetical derived repository was actually created; this is a reading check, not an executed walkthrough.
+
+## 11. Verification limitations and what is not claimed
+
+- Implementation self-verification only. **Independent verification is pending.**
+- Not performed or claimed: independent verification, human playtesting, mechanical desk verification of the Foundation, cross-system integration verification, calibration and balancing, GitHub template activation, or owner release acceptance.
+- Link checking covers file existence, not anchors or the truth of what a link's text says.
+- Blackbox sources were not read, so extraction records could not be checked against their pinned sources.
+- The count of "word occurrences" in the Canon Register is a reading aid and not a classification.
+- Section-level classification of the Foundation files against the owner's approvals remains outstanding work.
+- The merge has not occurred; the final integration revision and the post-merge read-back are pending and are not claimed. The identifier of the pre-merge corrections commit is shown in the pull request and recorded in the Development Log after the merge.
+
+## 12. Pre-merge corrections pass (CF-015 to CF-018)
+
+Self-verification results for the owner's corrections directive:
+
+| Directive item | Result |
+|---|---|
+| 1. File movement authority reconciled in active governance (Repository Standards, AGENTS.md); the archived original unchanged | Active text states the three-way distinction and the preservation conditions: True / True. Phrase "without separate approval" remaining in active Governance or AGENTS.md: none. Snapshot copies unchanged (section 2: 52 of 52 blobs equal the source) |
+| 2. Commits 3 and 4 recorded; no merge claimed | Identifiers present in Development Register, Development Log, Master Register and Change Register: {'Development/DEVELOPMENT-REGISTER.md': True, 'Development/DEVELOPMENT-LOG.md': True, 'Development/MASTER-REGISTER.md': True, 'Development/CHANGE-REGISTER.md': True}. No merge identifier invented: True |
+| 3. Pre-generated characters | All 17 existing characters byte-identical to the baseline: 17 of 17; index file identical: True; `Characters/Pre-generated Characters/` contains ['README.md']. Distinction documented in both Characters READMEs. OQ-1 resolved |
+| 4. Species and Kingdoms and Nations templates | Created (12 and 16 sections; 3093 and 3872 characters). Species template defines no attributes, modifiers, abilities or balancing values; Kingdoms and Nations assumes no medieval fantasy setting. Inventory marks Species, Kingdoms and nations, Cultures, Religions and Cosmology as newly completed: {'Species': True, 'Kingdoms and nations': True, 'Cultures': True, 'Religions': True, 'Cosmology': True}. Inventory states 21 templates and the directory holds 21: True. Development Register agrees: True. OQ-2 resolved |
+| 5. Inherited Foundation Records | Approved destination recorded (CF-018) in the Decision Register, Project Initialization and Archive README. Directory exists in the Foundation: False (it must not). No active record moved. OQ-3 resolved |
+| 6. Finding traceability and count reconciliation | Nine original findings and the tenth observation remain distinguished in the Issue Register: True; 10 of 10 Open. Template coverage counts reconciled across the three documents (see section 8) |
+| 7. Decision, Development, Log, Change and Master Registers updated; only answered questions resolved | CF-015 to CF-018 present: True. Resolved: ['OQ-1', 'OQ-2', 'OQ-3', 'OQ-4']. Still open: ['OQ-5', 'OQ-6', 'OQ-7'] |
+| Verification: no new broken links; no unauthorized changes | Newly introduced broken links: 0. Baseline files changed: 3 (the same three additive amendments); deleted or renamed: none; 0 lines deleted from any baseline file |
+
+## 13. How a separate reviewer can verify (commands)
+
+```
+git clone https://github.com/Stormchyld2/ttrpg-foundations && git -C ttrpg-foundations rev-parse a168fa4
+# each manifest row: source blob and snapshot blob must be equal
+git -C ttrpg-foundations rev-parse a168fa4:"<source path>"
+git hash-object "Archive/Template History/ttrpg-foundations v1.0/Source Snapshot/<source path>"
+# existing files unchanged except three additive amendments
+git diff --numstat 7fbe156 HEAD -- "Rules and Mechanics" "Game Master" "Characters" "Development"
+git diff --name-status -M 7fbe156 HEAD     # expect only A (added) and three M, no D or R
+# links: resolve every relative Markdown link target; expect exactly the 23 baseline failures
+```

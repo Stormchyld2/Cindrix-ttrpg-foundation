@@ -1,0 +1,39 @@
+# Templates
+
+Copy the applicable format into the authoritative subject directory and adjust relative links to its new location. Preserve stable record IDs. Follow [AGENTS.md](../AGENTS.md).
+
+- [MECHANICAL-SUBSYSTEM](MECHANICAL-SUBSYSTEM.md)
+- [INDIVIDUAL-RULE](INDIVIDUAL-RULE.md)
+- [CHARACTER-ATTRIBUTE](CHARACTER-ATTRIBUTE.md)
+- [SKILL-OR-COMPETENCY](SKILL-OR-COMPETENCY.md)
+- [CHARACTER-CREATION](CHARACTER-CREATION.md)
+- [EQUIPMENT-CATEGORY](EQUIPMENT-CATEGORY.md)
+- [SETTING-OR-REGION](SETTING-OR-REGION.md)
+- [HISTORICAL-EVENT](HISTORICAL-EVENT.md)
+- [ORGANIZATION-OR-FACTION](ORGANIZATION-OR-FACTION.md)
+- [NPC-OR-CREATURE](NPC-OR-CREATURE.md)
+- [ADVENTURE-OR-SCENARIO](ADVENTURE-OR-SCENARIO.md)
+- [AUTHOR-DECISION](AUTHOR-DECISION.md)
+- [AUDIT-REPORT](AUDIT-REPORT.md)
+- [PLAYTEST-REPORT](PLAYTEST-REPORT.md)
+- [PHASE-CLOSURE-REPORT](PHASE-CLOSURE-REPORT.md)
+- [PUBLICATION-READINESS-REPORT](PUBLICATION-READINESS-REPORT.md)
+
+Added under decisions CF-010 and CF-017 (independent of unfinished mechanics):
+
+- [COSMOLOGY-OR-MYTHOLOGY](COSMOLOGY-OR-MYTHOLOGY.md)
+- [CULTURE](CULTURE.md)
+- [RELIGION-OR-DIVINE-TRADITION](RELIGION-OR-DIVINE-TRADITION.md)
+- [SPECIES](SPECIES.md) (narrative and worldbuilding information only; no mechanics)
+- [KINGDOMS-AND-NATIONS](KINGDOMS-AND-NATIONS.md) (genre-neutral; any political system)
+
+The [Template Inventory](TEMPLATE-INVENTORY.md) records every template, which Foundation Roadmap Phase 4 template types they cover, which remain outstanding and what each outstanding template depends on. **The standardized-template requirement is not fulfilled by the sixteen imported templates;** see the inventory.
+
+## Directory guide
+
+- **Purpose:** standard formats for development records, rules, setting material, adventures and reports.
+- **Subject ownership:** Development and Governance owns the templates; the subject directories own the records created from them.
+- **Authoritative source boundaries:** a template defines what information to develop, never creative content or mechanics. A populated template is not verified work.
+- **Applicable governance:** [AGENTS.md](../AGENTS.md), [Rules Development Standards](../Governance/RULES-DEVELOPMENT-STANDARDS.md), [Worldbuilding Standards](../Governance/WORLDBUILDING-STANDARDS.md), [Repository Standards](../Governance/REPOSITORY-STANDARDS.md).
+- **Relationships with other directories:** copy a template into the owning subject directory (for example [Worldbuilding](../Worldbuilding/README.md) or [Rules and Mechanics](../Rules%20and%20Mechanics/README.md)) and adjust its relative links.
+- **Development scope:** Foundation development (completing the template set) and derived-game development (using it).
