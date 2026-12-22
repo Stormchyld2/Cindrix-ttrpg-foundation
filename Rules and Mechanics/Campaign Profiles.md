@@ -1,0 +1,81 @@
+# Campaign Profiles
+
+## Purpose
+
+A **campaign profile** is a named, configurable set of parameter values that a campaign supplies to the Foundation's rules. The Foundation defines formulas, relationships, procedures and constraints. Where a rule needs a value that depends on the campaign's setting (time period, technology, economy, scale), the table row shows a **profile slot** (`PS-nnn`) instead of a value, and the campaign profile supplies the value. This implements owner decision CF-027 (OQ-11).
+
+## Rules for using profiles
+
+1. A campaign uses **one or several** profiles. There is no required number, no required names and no required order; a derived game is not required to use three.
+2. A profile gives a value for every slot the campaign actually uses. A campaign that never uses a rule may leave that rule's slots undefined.
+3. The Game Master records which profile applies to a given region, scene, group or period. Foundation rules do not otherwise define how or when a campaign changes profile.
+4. The Foundation supplies **no default values** for slots. The values for the source game are held in the archived [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Era%20Profile%20Configuration.md), for historical reference and optional deliberate adoption.
+5. Changing a slot's value is a campaign configuration, not a change to the Foundation. Formulas and procedures in the rules stay as written.
+
+## Profile-slot tables
+
+Each table below keeps its original structure with the era-specific columns replaced by a single profile-slot column. The line under each heading names the kinds of value each slot supplies, taken from the original column headings with the era names removed.
+
+### PT-01
+
+Advancement and Training, section "Source table 2: Occupational career examples — manuscript reference". Each slot supplies: value.
+
+### PT-02
+
+Advancement and Training, section "Source table 1: Transitional Skill Deficit System — delegated extension to 1.7". Each slot supplies: trained, unfamiliar.
+
+### PT-03
+
+Character Creation, section "Creation budgets at a glance". Each slot supplies: value.
+
+### PT-04
+
+Construction, section "Exact price lookup for §9". Each slot supplies: Exact BVU per unit; per unit.
+
+### PT-05
+
+Construction, section "2. Forms, trade units and packages". Each slot supplies: BVU per unit; Availability.
+
+### PT-06
+
+Construction, section "6.5b Generic size classes: base, eras and the wall (author decision D2, 2026-12-09)". Each slot supplies: base hours; hours (scale, crew max.
+
+### PT-07
+
+Construction, section "6.5a Source authority and generic size-class reconciliation (author decision DR-09, 2026-12-09)". Each slot supplies: percent of generic; value.
+
+### PT-08
+
+Construction, section "6.4a Infrastructure rates: author decision DR-08, worked examples and findings". Each slot supplies: hours; severe site.
+
+### PT-09
+
+Construction, section "6.4 Infrastructure without floor area". Each slot supplies: Example hours; Mixed-crew BVU.
+
+### PT-10
+
+Construction, section "6.3 Era mechanization". Each slot supplies: hours; mixed-crew BVU; all-specialist BVU; elapsed days at max crew.
+
+### PT-11
+
+Inventory Rules, section "Looking up a kit when the supporting EQ table has no row". Each slot supplies: product rows and overlay keys; legacy rows.
+
+### PT-12
+
+Occupations, section "Family index". Each slot supplies: value.
+
+### PT-13
+
+Property and Facilities, section "4. Valuation and rental reference". Each slot supplies: labor value $; rent $/yr; rent with materials sensitivity; labor value BVU; rent BVU/yr; with materials sensitivity; rent in level III worker-days (share of usable days.
+
+### PT-14
+
+Property and Facilities, section "3. Wages used". Each slot supplies: $ per day; BVU per day; blended $; blended BVU.
+
+### PT-15
+
+Property and Facilities, section "2. The three procedures". Each slot supplies: value.
+
+## Not converted by this document
+
+The following remain, and are reported as unresolved in the Issue Register (IS-006): era-labelled prose parameters outside tables; catalogue and setting content that carries era identifiers and is cited by other rules (for example `DZ-LOCAL`, `DZ-G`, `SL-G` records); the setting identity and era-transition provisions of the Game Foundations and World Simulation; and the currency unit BVU. Each needs an owner decision on whether it is universal, configurable or game-specific.

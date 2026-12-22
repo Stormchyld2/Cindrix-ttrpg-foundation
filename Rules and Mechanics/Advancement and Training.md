@@ -1320,54 +1320,54 @@ Examples: Computing references are 15 (SL) and 25 (DZ). Two applicable Signal Lo
 
 ### Source table 1: Transitional Skill Deficit System — delegated extension to 1.7
 
-| Skill | Default governing attribute | BP-trained, unfamiliar SL | BP-trained, unfamiliar DZ |
-|---|---|---:|---:|
-| Athletics | STR | 0 | 0 |
-| Endurance | CON | -5 | -10 |
-| Close Combat | DEX | 0 | 0 |
-| Firearms | DEX | 0 | 0 |
-| Archery | DEX | 0 | 0 |
-| Stealth | DEX | 0 | 0 |
-| Vehicle Operation | DEX | -5 | -10 |
-| Search | PER | 0 | 0 |
-| Surveillance | PER | -10 | -15 |
-| Forensics | INT | -15 | -20 |
-| Research | INT | -15 | -20 |
-| Streetwise | PER | -10 | -15 |
-| Electronics | INT | -10 | -15 |
-| Mechanics | INT | -5 | -10 |
-| Computing | INT | -15 | -25 |
-| Science | INT | -10 | -15 |
-| Communications | INT | -15 | -20 |
-| Medicine | INT | -10 | -20 |
-| Crafting | DEX | -5 | -10 |
-| Construction | INT | -5 | -10 |
-| Agriculture | INT | -10 | -15 |
-| Animal Husbandry | INT | -5 | -10 |
-| Survival | CON | -10 | -15 |
-| Navigation | PER | -10 | -15 |
-| Scavenging | PER | -5 | -10 |
-| Resource Management | INT | -10 | -15 |
-| Persuasion | PRE | 0 | 0 |
-| Intimidation | PRE | 0 | 0 |
-| Leadership | PRE | -5 | -10 |
-| Deception | PRE | 0 | 0 |
+| Skill | Default governing attribute | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-02)) |
+|---|---|---|
+| Athletics | STR | PS-015 |
+| Endurance | CON | PS-016 |
+| Close Combat | DEX | PS-017 |
+| Firearms | DEX | PS-018 |
+| Archery | DEX | PS-019 |
+| Stealth | DEX | PS-020 |
+| Vehicle Operation | DEX | PS-021 |
+| Search | PER | PS-022 |
+| Surveillance | PER | PS-023 |
+| Forensics | INT | PS-024 |
+| Research | INT | PS-025 |
+| Streetwise | PER | PS-026 |
+| Electronics | INT | PS-027 |
+| Mechanics | INT | PS-028 |
+| Computing | INT | PS-029 |
+| Science | INT | PS-030 |
+| Communications | INT | PS-031 |
+| Medicine | INT | PS-032 |
+| Crafting | DEX | PS-033 |
+| Construction | INT | PS-034 |
+| Agriculture | INT | PS-035 |
+| Animal Husbandry | INT | PS-036 |
+| Survival | CON | PS-037 |
+| Navigation | PER | PS-038 |
+| Scavenging | PER | PS-039 |
+| Resource Management | INT | PS-040 |
+| Persuasion | PRE | PS-041 |
+| Intimidation | PRE | PS-042 |
+| Leadership | PRE | PS-043 |
+| Deception | PRE | PS-044 |
 
 ### Source table 2: Occupational career examples — manuscript reference
 
-| Family | Blackbox Protocol | Signal Lost | Dead Zone |
-|---|---|---|---|
-| Investigator | Criminal Detective | Crisis Investigator | Settlement Investigator |
-| Law Enforcement | Sheriff's Deputy | Crisis Sheriff | Settlement Marshal |
-| Military | Military Officer | Military Crisis Coordinator | Militia Officer |
-| Medical | Physician | Triage Physician | Settlement Physician |
-| Scientist | Environmental Scientist | Water Quality Scientist | Water Scientist |
-| Technology Specialist | Radio Communications Specialist | Emergency Communications Technician | Signal Keeper |
-| Engineer | Civil Engineer | Infrastructure Engineer | Reconstruction Engineer |
-| Tradesperson | Welder | Emergency Fabricator | Fabricator |
-| Outdoorsman | Wilderness Guide | Evacuation Guide | Pathfinder |
-| Agriculturalist | Crop Farmer | Emergency Food Producer | Agricultural Cooperative Manager |
-| Emergency Responder | Firefighter | Disaster Response Coordinator | Community Fire Warden |
-| Criminal | Smuggler | Black Market Trader | Merchant |
-| Academic & Researcher | Librarian | Knowledge Preservation Specialist | Knowledge Keeper |
-| Civilian | Chef | Emergency Kitchen Manager | Settlement Cook |
+| Family | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-01)) |
+|---|---|
+| Investigator | PS-001 |
+| Law Enforcement | PS-002 |
+| Military | PS-003 |
+| Medical | PS-004 |
+| Scientist | PS-005 |
+| Technology Specialist | PS-006 |
+| Engineer | PS-007 |
+| Tradesperson | PS-008 |
+| Outdoorsman | PS-009 |
+| Agriculturalist | PS-010 |
+| Emergency Responder | PS-011 |
+| Criminal | PS-012 |
+| Academic & Researcher | PS-013 |
+| Civilian | PS-014 |

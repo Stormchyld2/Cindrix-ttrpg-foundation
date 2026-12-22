@@ -253,12 +253,12 @@ All character creation mechanics must conform to the established foundation rule
 
 A summary of the values set out under [Canonical reconciliation](#canonical-reconciliation--controlling-rules-references), which controls.
 
-| Allocation | Blackbox Protocol | Signal Lost | Dead Zone |
-|---|---|---|---|
-| Attributes (stage 04) | 345, then the five-point primary award, total 350 | same | same |
-| Occupational skill points (stage 06), 100 total | Primary 100 (30/25/20/15/10) | Primary 80 (25/20/15/10/10), one secondary 20 (10/5/5) | Primary 60 (20/15/10/10/5), two secondaries 20 each (10/5/5) |
-| Personal skill points (stage 07) | 100 | 100 | 100 |
-| Personal competency points (stage 08) | 10 | 15 | 20 |
+| Allocation | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-03)) |
+|---|---|
+| Attributes (stage 04) | PS-045 |
+| Occupational skill points (stage 06), 100 total | PS-046 |
+| Personal skill points (stage 07) | PS-047 |
+| Personal competency points (stage 08) | PS-048 |
 
 Combined occupational points: at most 30 per skill. Personal points: at most 20 per skill (25 in one skill at age 50 or over). Skill ceiling at creation: 85.
 

@@ -7,7 +7,7 @@ Hold, intact and outside the active Foundation defaults, the source game's confi
 ## Intended contents
 
 - [Mount Restriction](Mount%20Restriction.md): the horses-only riding restriction.
-- Era profile configuration: added by the era-profile universalization (see the Development Log).
+- [Era Profile Configuration](Era%20Profile%20Configuration.md): the original three-era values of 15 tables (154 rows), keyed by profile slot, with the restoration and equivalence method.
 
 ## Subject ownership
 

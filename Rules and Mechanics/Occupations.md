@@ -82,23 +82,23 @@ Advantages must be grounded, contextual and verified, not guaranteed success. Re
 
 Presentation aid only. It changes no occupation definition, allocation, eligibility or catalogue content. Occupations are backgrounds, not classes. Ranges and counts were checked against the 352 profiles below.
 
-| Occupation family | Occupation ID range | Blackbox Protocol (Core) | Signal Lost | Dead Zone | Total |
-|---|---|---|---|---|---|
-| Investigator | O-001 to O-017 | 7 | 5 | 5 | 17 |
-| Law Enforcement | O-018 to O-034 | 7 | 5 | 5 | 17 |
-| Military | O-035 to O-054 | 9 | 5 | 6 | 20 |
-| Medical | O-055 to O-081 | 11 | 7 | 9 | 27 |
-| Scientist | O-082 to O-104 | 10 | 6 | 7 | 23 |
-| Technology Specialist | O-105 to O-124 | 8 | 6 | 6 | 20 |
-| Engineer | O-125 to O-144 | 8 | 6 | 6 | 20 |
-| Tradesperson | O-145 to O-179 | 14 | 7 | 14 | 35 |
-| Outdoorsman | O-180 to O-200 | 8 | 5 | 8 | 21 |
-| Agriculturalist | O-201 to O-228 | 10 | 6 | 12 | 28 |
-| Emergency Responder | O-229 to O-248 | 8 | 6 | 6 | 20 |
-| Criminal | O-249 to O-267 | 8 | 5 | 6 | 19 |
-| Academic & Researcher | O-268 to O-290 | 11 | 5 | 7 | 23 |
-| Civilian | O-291 to O-352 | 26 | 12 | 24 | 62 |
-| **Total** | O-001 to O-352 | **145** | **86** | **121** | **352** |
+| Occupation family | Occupation ID range | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-12)) | Total |
+|---|---|---|---|
+| Investigator | O-001 to O-017 | PS-125 | 17 |
+| Law Enforcement | O-018 to O-034 | PS-126 | 17 |
+| Military | O-035 to O-054 | PS-127 | 20 |
+| Medical | O-055 to O-081 | PS-128 | 27 |
+| Scientist | O-082 to O-104 | PS-129 | 23 |
+| Technology Specialist | O-105 to O-124 | PS-130 | 20 |
+| Engineer | O-125 to O-144 | PS-131 | 20 |
+| Tradesperson | O-145 to O-179 | PS-132 | 35 |
+| Outdoorsman | O-180 to O-200 | PS-133 | 21 |
+| Agriculturalist | O-201 to O-228 | PS-134 | 28 |
+| Emergency Responder | O-229 to O-248 | PS-135 | 20 |
+| Criminal | O-249 to O-267 | PS-136 | 19 |
+| Academic & Researcher | O-268 to O-290 | PS-137 | 23 |
+| Civilian | O-291 to O-352 | PS-138 | 62 |
+| **Total** | O-001 to O-352 | PS-139 | **352** |
 
 ## Executed structural audit
 

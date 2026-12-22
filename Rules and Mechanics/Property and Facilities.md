@@ -342,13 +342,13 @@ Status: **Bases of holding and era procedures approved by the author (2026-12-07
 Each property record already holds owner or custodian, access, terms and obligations (F22A). Add one line: **basis of holding**, one of title, lease, custody, possession, recognized claim. Keep three things separate: **title** (who owns), **access** (who may enter) and **use** (who operates it). A change to one never changes the others unless an event is recorded.
 
 ## 2. The three procedures
-| | Core | Signal Lost | Dead Zone |
-|---|---|---|---|
-| Basis of holding | Conventional legal title; leases; custody by employer or agreement | Existing title persists; emergency restrictions may suspend access or use | Possession; recognized settlement claim; negotiated transfer; custody by local agreement |
-| Acquire | F22B route: purchase, lease or construction; seller consent and a recorded F18 transaction | Same, where institutions still record; otherwise a written or witnessed agreement | Take possession of a place with no holder, or negotiate a transfer with the holder; price in labor, goods or agreement, never converted from dollars |
-| Transfer | Seller consent plus payment, then the record changes | Seller consent plus agreement; an evacuation order or requisition moves access or use only, for the period and issuer recorded | Recorded agreement between holder and recipient, recognized by the settlement authority where it has jurisdiction (required) |
-| Leave or lose | Title ends only by sale, gift, inheritance or a legal consequence under F16A | Displacement keeps title and may lose access; no automatic loss | **Abandonment claim:** one full maintenance year without contact, occupation or maintenance (F22C) gives **grounds for an abandonment claim**. It does not extinguish ownership automatically; the claim is decided under section 3 |
-| Dispute | F16A applies; GM adjudicates | Compare documents, witnesses and the issuing institution's standing; GM adjudicates | Ladder below |
+|  | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-15)) |
+|---|---|
+| Basis of holding | PS-150 |
+| Acquire | PS-151 |
+| Transfer | PS-152 |
+| Leave or lose | PS-153 |
+| Dispute | PS-154 |
 
 ## 3. Dead Zone claim ladder
 1. **Agreement.** The claimants settle between themselves; record the terms.
@@ -543,24 +543,24 @@ Purchase, rental, lease, custody, cooperative ownership, labor agreements and re
 - **Land:** Dead Zone cultivated land has a use value from yield (sections 5 and 10), used in Dead Zone only. Core and Signal Lost land is valued by the **recorded land quote** of section 11, a dollar amount in the property record; there is no reference price table.
 
 ## 3. Wages used
-| Level | Core $ per day | Dead Zone BVU per day | Core blended $ | Dead Zone blended BVU |
-|---:|---:|---:|---:|---:|
-| 1 | 101.38 | 2 | 110.60 | 2.50 |
-| 2 | 119.82 | 3 | 113.37 | 2.65 |
-| 3 | 172.81 | 5 | 127.77 | 3.30 |
-| 4 | 264.98 | 8 | 160.14 | 4.45 |
-| 5 | 414.75 | 12 | 214.87 | 6.10 |
+| Level | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-14)) |
+|---|---|
+| 1 | PS-145 |
+| 2 | PS-146 |
+| 3 | PS-147 |
+| 4 | PS-148 |
+| 5 | PS-149 |
 
 ## 4. Valuation and rental reference
 **Replacement value** = (mixed-crew labor value + materials) × condition. **Cost rent per year** = (replacement value × (1 / service life + owner return) + annual upkeep) × market state, where annual upkeep is **zero for a qualifying single-household residence** (section 12) and the F22C amount for every other facility. Service life: timber frame 40 years, masonry or mortar 60, earthen 30, concrete 80 (P). Owner return 2% a year (P). **Reference rent** = the cost rent, limited for a productive facility to **25% of the annual productive value** of its installed capacity (stations × 266 usable days × the level III wage; P). Where that ceiling is below the cost rent, the facility cannot be leased on a commercial basis and the realistic arrangement is custody, cooperative ownership or a labor agreement. A purchase price is the replacement value of the improvements; a lease or rent is the reference rent of the improvements. Land is a separate term (section 11 for Core and Signal Lost, sections 5 and 10 for Dead Zone). No formula divides price by a fixed number of months.
 
-| Facility | Core labor value $ | Core rent $/yr | Core rent with materials sensitivity | DZ labor value BVU | DZ rent BVU/yr | DZ with materials sensitivity | DZ rent in level III worker-days (share of usable days) |
-|---|---:|---:|---:|---:|---:|---:|---|
-| family house | 22024 | 991 | 1487 | 1525 | 69 | 103 | 13.8 (0.05) |
-| kitchen or restaurant | 39644 | 5418 | 6144 | 2745 | 375 | 425 | 75.0 (0.28) |
-| barn | 33036 | 4791 | 5534 | 2288 | 332 | 383 | 66.4 (0.25) |
-| industrial hall | 198218 | 26264 | 29485 | 13725 | 1818 | 2041 | 363.6 (1.37) |
-| workshop | 22024 | 3010 | 3413 | 1525 | 208 | 236 | 41.6 (0.16) |
+| Facility | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-13)) |
+|---|---|
+| family house | PS-140 |
+| kitchen or restaurant | PS-141 |
+| barn | PS-142 |
+| industrial hall | PS-143 |
+| workshop | PS-144 |
 
 Condition 0.65 lowers the rent by 35% for a qualifying residence (no upkeep term, section 12; family house 991 to 644) and by less where upkeep is charged (barn 4,791 to 4,271, about 11%); the market state 1.5 raises it by 50%. The industrial hall serves 24 worker-stations, so its rent is shared among its workers or a cooperative; one tenant household cannot bear it.
 

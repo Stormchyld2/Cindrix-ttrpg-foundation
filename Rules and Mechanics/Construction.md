@@ -241,22 +241,22 @@ Worked example, family house (2,000 hours, 250 worker-days, required level 5; wa
 ### 6.3 Era mechanization
 Hours in section 2 are the low-mechanization (Dead Zone) base. Multiply by the era factor: **Core 0.41** (powered tools, delivered materials, machine excavation (BLS 1969 mechanized house 0.82 h/sq ft)), **Signal Lost 0.70** (some powered tools and salvaged machinery, fuel and parts uncertain (ASSUMPTION)), **Dead Zone 1.00** (hand tools and draft animals; the 2.0 h/sq ft low-mechanization base). The ladder scale is read from the **era-adjusted** hours. **The crew maximum is that scale's own** (N-1, author direction 2026-12-09): an era factor that moves a project to a lower scale gives it that scale's smaller crew maximum, one that moves it to a higher scale the larger, and the same crew maximum is used for every scheduling and elapsed-time figure. Hours, the ladder and curing are unchanged. A Dead Zone community that regains machinery earns the Signal Lost factor for projects that use it, which is a campaign fact the table does not decide.
 
-| Facility | Scale (base) | Core hours | Signal Lost hours | Dead Zone hours | DZ mixed-crew BVU | DZ all-specialist BVU | DZ elapsed days at max crew |
-|---|---:|---|---|---|---:|---:|---:|
-| shelter hut | 6 | 92 (s5) | 158 (s6) | 225 (s6) | 125 | 225 | 7.0 |
-| small dwelling | 7 | 328 (s6) | 560 (s7) | 800 (s7) | 610 | 1200 | 16.7 |
-| family house | 8 | 820 (s7) | 1400 (s8) | 2000 (s8) | 1525 | 3000 | 31.2 |
-| granary or storage | 7 | 369 (s6) | 630 (s7) | 900 (s7) | 686 | 1350 | 18.8 |
-| barn | 8 | 1230 (s8) | 2100 (s8) | 3000 (s8) | 2288 | 4500 | 46.9 |
-| workshop | 8 | 820 (s7) | 1400 (s8) | 2000 (s8) | 1525 | 3000 | 38.2 |
-| office | 8 | 656 (s7) | 1120 (s7) | 1600 (s8) | 1220 | 2400 | 25.0 |
-| kitchen or restaurant | 9 | 1476 (s8) | 2520 (s8) | 3600 (s9) | 2745 | 5400 | 44.5 |
-| clinic | 9 | 1845 (s8) | 3150 (s9) | 4500 (s9) | 3431 | 6750 | 53.9 |
-| school | 9 | 1538 (s8) | 2625 (s8) | 3750 (s9) | 2859 | 5625 | 46.1 |
-| warehouse | 9 | 1845 (s8) | 3150 (s9) | 4500 (s9) | 3431 | 6750 | 46.9 |
-| community hall or headquarters | 9 | 2050 (s8) | 3500 (s9) | 5000 (s9) | 3812 | 7500 | 59.1 |
-| multi-unit residence | 10 | 3936 (s9) | 6720 (s9) | 9600 (s10) | 7320 | 14400 | 67.0 |
-| industrial hall | 10 | 7380 (s9) | 12600 (s10) | 18000 (s10) | 13725 | 27000 | 140.5 |
+| Facility | Scale (base) | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-10)) |
+|---|---|---|
+| shelter hut | 6 | PS-107 |
+| small dwelling | 7 | PS-108 |
+| family house | 8 | PS-109 |
+| granary or storage | 7 | PS-110 |
+| barn | 8 | PS-111 |
+| workshop | 8 | PS-112 |
+| office | 8 | PS-113 |
+| kitchen or restaurant | 9 | PS-114 |
+| clinic | 9 | PS-115 |
+| school | 9 | PS-116 |
+| warehouse | 9 | PS-117 |
+| community hall or headquarters | 9 | PS-118 |
+| multi-unit residence | 10 | PS-119 |
+| industrial hall | 10 | PS-120 |
 
 ### 6.3a Era and site factors: author decision DR-07 and worked comparison
 **Decision (DR-07, 2026-12-08, Option B).** The era multipliers (Core 0.41, Signal Lost 0.70, Dead Zone 1.00), the site factors (easy 0.90, ordinary 1.00, difficult 1.25, severe 1.50), the curing durations (0, 7, 14, 28 days) and the stacking calculation (facility complexity already in the base hours, then era, then site, each multiplying, no cap) are **adjustable defaults**. They are not universally validated construction productivity rates. Approved with five unresolved findings (RF-33 to RF-37); not fully validated or publication-ready. No cap, revised multiplier or new mechanic is added.
@@ -311,16 +311,16 @@ The required competency level of a scale that changes with the era (for example 
 ### 6.4 Infrastructure without floor area
 Infrastructure is measured in its own unit with low-mechanization hours per unit (ASSUMPTION), then adjusted by era and site like any facility. Examples use a stated quantity.
 
-| Item | Unit | Hours per unit | Example quantity | Example hours (DZ) | Example hours (Core) | Lead competency | Level | Mixed-crew BVU (DZ) |
-|---|---|---:|---:|---:|---:|---|---:|---:|
-| hand-dug well, lined | foot of depth | 10 | 40 | 400 | 164 | G-043 or DZ-G-051 | 3 | 165 |
-| water distribution, trenched | foot of line | 0.60 | 500 | 300 | 123 | G-043 | 3 | 124 |
-| latrine pit and shelter | each | 24 | 1 | 24 | 10 | G-041 | 2 | 8 |
-| septic or sanitation system | each | 80 | 1 | 80 | 33 | G-043 | 4 | 44 |
-| small power installation | kW installed | 40 | 3 | 120 | 49 | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | 4 | 67 |
-| power wiring run | foot of run | 0.10 | 300 | 30 | 12 | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | 3 | 12 |
-| gravel track or road | foot of length at 10 ft width | 0.60 | 500 | 300 | 123 | G-050 | 2 | 99 |
-| post-and-rail fence | foot of length | 0.30 | 1000 | 300 | 123 | G-041 | 1 | 94 |
+| Item | Unit | Hours per unit | Example quantity | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-09)) | Lead competency | Level |
+|---|---|---|---|---|---|---|
+| hand-dug well, lined | foot of depth | 10 | 40 | PS-099 | G-043 or DZ-G-051 | 3 |
+| water distribution, trenched | foot of line | 0.60 | 500 | PS-100 | G-043 | 3 |
+| latrine pit and shelter | each | 24 | 1 | PS-101 | G-041 | 2 |
+| septic or sanitation system | each | 80 | 1 | PS-102 | G-043 | 4 |
+| small power installation | kW installed | 40 | 3 | PS-103 | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | 4 |
+| power wiring run | foot of run | 0.10 | 300 | PS-104 | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | 3 |
+| gravel track or road | foot of length at 10 ft width | 0.60 | 500 | PS-105 | G-050 | 2 |
+| post-and-rail fence | foot of length | 0.30 | 1000 | PS-106 | G-041 | 1 |
 
 F22H §§8–9 now identify pipe, building wire and sanitary forms and the applicable pricing rules. The labor rates do not specify required quantities. Report a labor-only floor until all required quantities and valuations are known. That floor cannot clear a material shortage. Power installations above a few kW and large water systems are not mapped.
 
@@ -329,16 +329,16 @@ F22H §§8–9 now identify pipe, building wire and sanitary forms and the appli
 
 **Worked examples.** Each uses the existing formula: baseline hours = rate × quantity; era hours = baseline × era factor (Core 0.41, Signal Lost 0.70, Dead Zone 1.00), rounded to a whole hour; site factor ordinary 1.00 except the last column, which applies the severe site factor 1.50 to the Dead Zone figure. **The quantities are example inputs only, not canonical requirements.**
 
-| Item | Unit | Example input quantity | Hours per unit | Baseline hours | Core hours | Signal Lost hours | Dead Zone hours | Dead Zone, severe site |
-|---|---|---:|---:|---:|---:|---:|---:|---:|
-| hand-dug well, lined | foot of depth | 40 | 10 | 400 | 164 | 280 | 400 | 600 |
-| water distribution, trenched | foot of line | 500 | 0.60 | 300 | 123 | 210 | 300 | 450 |
-| latrine pit and shelter | each | 1 | 24 | 24 | 10 | 17 | 24 | 36 |
-| septic or sanitation system | each | 1 | 80 | 80 | 33 | 56 | 80 | 120 |
-| small power installation | kW installed | 3 | 40 | 120 | 49 | 84 | 120 | 180 |
-| power wiring run | foot of run | 300 | 0.10 | 30 | 12 | 21 | 30 | 45 |
-| gravel track or road | foot of length at 10 ft width | 500 | 0.60 | 300 | 123 | 210 | 300 | 450 |
-| post-and-rail fence | foot of length | 1000 | 0.30 | 300 | 123 | 210 | 300 | 450 |
+| Item | Unit | Example input quantity | Hours per unit | Baseline hours | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-08)) |
+|---|---|---|---|---|---|
+| hand-dug well, lined | foot of depth | 40 | 10 | 400 | PS-091 |
+| water distribution, trenched | foot of line | 500 | 0.60 | 300 | PS-092 |
+| latrine pit and shelter | each | 1 | 24 | 24 | PS-093 |
+| septic or sanitation system | each | 1 | 80 | 80 | PS-094 |
+| small power installation | kW installed | 3 | 40 | 120 | PS-095 |
+| power wiring run | foot of run | 300 | 0.10 | 30 | PS-096 |
+| gravel track or road | foot of length at 10 ft width | 500 | 0.60 | 300 | PS-097 |
+| post-and-rail fence | foot of length | 1000 | 0.30 | 300 | PS-098 |
 
 Values in BVU at the DR-06 default crew mix are in the 6.4 table and are unchanged.
 
@@ -411,24 +411,24 @@ Percent is (F22D − generic) ÷ generic. The latrine comparison uses the F22D 6
 
 **Era factors.** The generic classes state no era or mechanization level. F22D 6.3 says its hours are the low-mechanization (Dead Zone) base and multiplies them by the era factors (Core 0.41, Signal Lost 0.70, Dead Zone 1.00); F22G uses the era-adjusted F22D hours. No source says whether the generic class hours are era-neutral, a Dead Zone base or something else, and no factor is applied to them here. Applying the F22D factors does not reproduce the generic values in any single era:
 
-| Structure | Generic hours | Core (percent of generic) | Signal Lost | Dead Zone |
-|---|---:|---|---|---|
-| latrine | 40 | 10 (−75.0%) | 17 (−57.5%) | 24 (−40.0%) |
-| workshop | 400 | 820 (+105.0%) | 1,400 (+250.0%) | 2,000 (+400.0%) |
-| clinic | 2,000 | 1,845 (−7.8%) | 3,150 (+57.5%) | 4,500 (+125.0%) |
-| barn | 2,000 | 1,230 (−38.5%) | 2,100 (+5.0%) | 3,000 (+50.0%) |
+| Structure | Generic hours | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-07)) |
+|---|---|---|
+| latrine | 40 | PS-087 |
+| workshop | 400 | PS-088 |
+| clinic | 2,000 | PS-089 |
+| barn | 2,000 | PS-090 |
 
 **Findings (all unresolved for final publication review; not downgraded because the calculations pass):** RF-44 the generic classes and the approved F22D values disagree for the named facilities above; RF-45 the application of era factors to the generic classes is undefined; RF-46 no F22D mapping for the shed; RF-47 no F22D mapping for the defensive wall, whose generic class is open-ended (8,000+ hours) with a crew of 30 against a ladder maximum of 20; RF-48 F21 and F22 do not point to F22D and a duplicate of the generic bullet in the gap register carries no pointer.
 
 ### 6.5b Generic size classes: base, eras and the wall (author decision D2, 2026-12-09)
 **Decision (D2, approved with consistency verification).** The generic hours in DESIGN-NOTES 7.4 (Small 40, Medium 400, Large 2,000, Major 8,000+) are the **Dead Zone low-mechanization base**, the same base as every F22D named-facility value. For an unmapped structure the era hours are the base hours times the approved era factor (Core 0.41, Signal Lost 0.70, Dead Zone 1.00; site factors as in 6.3a), rounded to a whole hour. The ladder scale and its crew maximum are then read from the era hours (6.3b). A named facility still follows precedence 1 in 6.5a (its F22D row), so the disagreement in 6.5a between a generic value and a named-facility value is settled by that precedence, not by averaging. No factor, hour or crew value is added.
 
-| Generic class | Dead Zone base hours | Core hours (scale, crew max) | Signal Lost hours (scale, crew max) | Dead Zone hours (scale, crew max) |
-|---|---:|---|---|---|
-| Small (shed, latrine) | 40 | 16 (3, 2) | 28 (4, 2) | 40 (4, 2) |
-| Medium (cabin, workshop) | 400 | 164 (6, 4) | 280 (6, 4) | 400 (6, 4) |
-| Large (clinic, barn) | 2,000 | 820 (7, 6) | 1,400 (8, 8) | 2,000 (8, 8) |
-| Major (water system, defensive wall) | 8,000 | 3,280 (9, 12) | 5,600 (9, 12) | 8,000 (9, 12) |
+| Generic class | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-06)) |
+|---|---|
+| Small (shed, latrine) | PS-083 |
+| Medium (cabin, workshop) | PS-084 |
+| Large (clinic, barn) | PS-085 |
+| Major (water system, defensive wall) | PS-086 |
 
 **Defensive wall and other open-ended Major projects.** The wall has no F22D row and no per-length rate. Its Dead Zone base hours are **declared once**, before work begins, in the project record (at least 8,000), with the stage plan required at scale 8 and above (section 1). This declaration is the only definition of the hours; every later procedure (era hours, scale, crew, elapsed days, cost in 6.2) refers to the declared figure and does not restate or re-derive it. The era hours then follow the rule above. The crew maximum is the ladder maximum of the scale read, which reaches 20 only at scale 10 (era hours above 8,000 up to 20,000); no crew above 20 exists.
 
@@ -548,25 +548,25 @@ Existing records stay: softwood MAT-001, plywood MAT-003, sand MAT-047, gravel M
 ## 2. Forms, trade units and packages
 Each trade unit has a stated dimension basis and its own mass, so **no universal mass conversion** is used. **Net** quantity is the mass of the material; **shipping** mass adds crating, pallet or packaging (the shipping factor). A **bulk package** is a number of trade units sold as a lot (a pallet, a bundle); a **small crafting package** is the smallest purchase for a repair or craft.
 
-| Id | Family | Form | Trade unit | Net oz per unit | Shipping oz per unit | Bulk / small (units) | DZ BVU per unit | Availability (SL/DZ) |
-|---|---|---|---|---:|---:|---|---:|---|
-| MAT-086 | Roofing | Asphalt shingle | bundle (one bundle covering about 33 square feet) | 1040.0 | 1092.0 | 40 / 1 | 2.25 | C/C |
-| MAT-087 | Roofing | Clay roof tile | square foot of coverage (one square foot of finished roof) | 160.0 | 200.0 | 100 / 10 | 0.75 | C/C |
-| MAT-088 | Insulation | Fibre batt insulation | roll (one roll covering about 40 square feet) | 160.0 | 168.0 | 10 / 1 | 1.88 | C/C |
-| MAT-089 | Insulation | Loose-fill insulation | bag (one bag of 25 lb net) | 400.0 | 408.0 | 20 / 1 | 1.00 | C/C |
-| MAT-090 | Weatherproofing | Weather membrane | roll (one roll covering 150 square feet) | 192.0 | 201.6 | 4 / 1 | 2.25 | C/C |
-| MAT-091 | Weatherproofing | Sealant cartridge | cartridge (one 10 fl oz cartridge) | 14.4 | 15.8 | 12 / 1 | 0.75 | C/Ra |
-| MAT-092 | Glazing | Window glass sheet | square foot (one square foot of 1/8 inch sheet) | 26.2 | 34.1 | 102 / 6 | 0.625 | C/Ra |
-| MAT-093 | Pipe | Copper pipe, 1/2 inch | foot (one foot of 1/2 inch nominal pipe) | 4.6 | 5.1 | 100 / 10 | 0.25 | C/Ra |
-| MAT-094 | Pipe | Plastic pipe, 1/2 inch | foot (one foot of 1/2 inch nominal pipe) | 2.6 | 2.9 | 100 / 10 | 0.19 | C/Ra |
-| MAT-095 | Building wire | Building wire, 12 AWG cable | foot (one foot of insulated twelve-gauge cable) | 0.5 | 0.5 | 250 / 25 | 1.00 | C/Ra |
-| MAT-096 | Sanitary fittings | Toilet fixture | each (one complete fixture) | 1120.0 | 1288.0 | 4 / 1 | 7.50 | C/Ra |
-| MAT-097 | Sanitary fittings | Lavatory basin | each (one basin with fittings) | 480.0 | 552.0 | 4 / 1 | 5.00 | C/Ra |
-| MAT-098 | Ventilation | Duct section | each (one 6 inch by 5 foot sheet-metal duct) | 64.0 | 70.4 | 20 / 1 | 1.88 | C/Ra |
-| MAT-099 | Ventilation | Louvred vent | each (one wall or roof vent) | 48.0 | 52.8 | 20 / 1 | 0.75 | C/C |
-| MAT-100 | Binder | Portland cement | bag (one 94 lb bag) | 1504.0 | 1549.1 | 40 / 1 | 16.00 | C/Ra |
-| MAT-101 | Binder | Hydrated lime | bag (one 50 lb bag) | 800.0 | 824.0 | 40 / 1 | 6.25 | C/Ra |
-| MAT-102 | Structural steel | Structural steel angle, 2 x 2 x 1/4 inch | foot (one foot of angle) | 51.0 | 52.0 | 100 / 6 | 3.99 | C/Ra |
+| Id | Family | Form | Trade unit | Net oz per unit | Shipping oz per unit | Bulk / small (units) | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-05)) |
+|---|---|---|---|---|---|---|---|
+| MAT-086 | Roofing | Asphalt shingle | bundle (one bundle covering about 33 square feet) | 1040.0 | 1092.0 | 40 / 1 | PS-066 |
+| MAT-087 | Roofing | Clay roof tile | square foot of coverage (one square foot of finished roof) | 160.0 | 200.0 | 100 / 10 | PS-067 |
+| MAT-088 | Insulation | Fibre batt insulation | roll (one roll covering about 40 square feet) | 160.0 | 168.0 | 10 / 1 | PS-068 |
+| MAT-089 | Insulation | Loose-fill insulation | bag (one bag of 25 lb net) | 400.0 | 408.0 | 20 / 1 | PS-069 |
+| MAT-090 | Weatherproofing | Weather membrane | roll (one roll covering 150 square feet) | 192.0 | 201.6 | 4 / 1 | PS-070 |
+| MAT-091 | Weatherproofing | Sealant cartridge | cartridge (one 10 fl oz cartridge) | 14.4 | 15.8 | 12 / 1 | PS-071 |
+| MAT-092 | Glazing | Window glass sheet | square foot (one square foot of 1/8 inch sheet) | 26.2 | 34.1 | 102 / 6 | PS-072 |
+| MAT-093 | Pipe | Copper pipe, 1/2 inch | foot (one foot of 1/2 inch nominal pipe) | 4.6 | 5.1 | 100 / 10 | PS-073 |
+| MAT-094 | Pipe | Plastic pipe, 1/2 inch | foot (one foot of 1/2 inch nominal pipe) | 2.6 | 2.9 | 100 / 10 | PS-074 |
+| MAT-095 | Building wire | Building wire, 12 AWG cable | foot (one foot of insulated twelve-gauge cable) | 0.5 | 0.5 | 250 / 25 | PS-075 |
+| MAT-096 | Sanitary fittings | Toilet fixture | each (one complete fixture) | 1120.0 | 1288.0 | 4 / 1 | PS-076 |
+| MAT-097 | Sanitary fittings | Lavatory basin | each (one basin with fittings) | 480.0 | 552.0 | 4 / 1 | PS-077 |
+| MAT-098 | Ventilation | Duct section | each (one 6 inch by 5 foot sheet-metal duct) | 64.0 | 70.4 | 20 / 1 | PS-078 |
+| MAT-099 | Ventilation | Louvred vent | each (one wall or roof vent) | 48.0 | 52.8 | 20 / 1 | PS-079 |
+| MAT-100 | Binder | Portland cement | bag (one 94 lb bag) | 1504.0 | 1549.1 | 40 / 1 | PS-080 |
+| MAT-101 | Binder | Hydrated lime | bag (one 50 lb bag) | 800.0 | 824.0 | 40 / 1 | PS-081 |
+| MAT-102 | Structural steel | Structural steel angle, 2 x 2 x 1/4 inch | foot (one foot of angle) | 51.0 | 52.0 | 100 / 6 | PS-082 |
 
 Existing records get trade-unit conversions by dimension and density:
 
@@ -611,25 +611,25 @@ Construction materials are pricing class **materials** (RF-106): a Dead Zone pur
 
 Pinned RF05-RF07-CONSTRUCTION-PRICING-2026-12-10, blob 62d3f8e. Read the price decision after the earlier holds. Use §2 for forms, §5 for era restrictions and F18 for the transaction. The dollar column is a valuation reference only. Quote requires an explicit amount. Package counts are in the row's trade unit.
 
-| ID | Form | Trade unit | Bulk / small | Exact DZ BVU per unit | Core / Signal Lost per unit |
-|---|---|---|---:|---:|---:|
-| MAT-086 | Asphalt shingle | bundle | 40 / 1 | 2.25 | Quote |
-| MAT-087 | Clay roof tile | square foot of coverage | 100 / 10 | 0.75 | Quote |
-| MAT-088 | Fibre batt insulation | roll | 10 / 1 | 1.875 | Quote |
-| MAT-089 | Loose-fill insulation | bag | 20 / 1 | 1 | Quote |
-| MAT-090 | Weather membrane | roll | 4 / 1 | 2.25 | Quote |
-| MAT-091 | Sealant cartridge | cartridge | 12 / 1 | 0.75 | Quote |
-| MAT-092 | Window glass sheet | square foot | 102 / 6 | 0.625 | Quote |
-| MAT-093 | Copper pipe, 1/2 inch | foot | 100 / 10 | 0.25 | $4.31 |
-| MAT-094 | Plastic pipe, 1/2 inch | foot | 100 / 10 | 0.1875 | Quote |
-| MAT-095 | Building wire, 12 AWG cable | foot | 250 / 25 | 1 | $0.47 |
-| MAT-096 | Toilet fixture | each | 4 / 1 | 7.5 | Quote |
-| MAT-097 | Lavatory basin | each | 4 / 1 | 5 | Quote |
-| MAT-098 | Duct section | each | 20 / 1 | 1.875 | $21.32 |
-| MAT-099 | Louvred vent | each | 20 / 1 | 0.75 | $15.99 |
-| MAT-100 | Portland cement | bag | 40 / 1 | 16 | Quote |
-| MAT-101 | Hydrated lime | bag | 40 / 1 | 6.25 | Quote |
-| MAT-102 | Structural steel angle, 2 x 2 x 1/4 inch | foot | 100 / 6 | 3.9875 | $12.11 |
+| ID | Form | Trade unit | Bulk / small | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-04)) |
+|---|---|---|---|---|
+| MAT-086 | Asphalt shingle | bundle | 40 / 1 | PS-049 |
+| MAT-087 | Clay roof tile | square foot of coverage | 100 / 10 | PS-050 |
+| MAT-088 | Fibre batt insulation | roll | 10 / 1 | PS-051 |
+| MAT-089 | Loose-fill insulation | bag | 20 / 1 | PS-052 |
+| MAT-090 | Weather membrane | roll | 4 / 1 | PS-053 |
+| MAT-091 | Sealant cartridge | cartridge | 12 / 1 | PS-054 |
+| MAT-092 | Window glass sheet | square foot | 102 / 6 | PS-055 |
+| MAT-093 | Copper pipe, 1/2 inch | foot | 100 / 10 | PS-056 |
+| MAT-094 | Plastic pipe, 1/2 inch | foot | 100 / 10 | PS-057 |
+| MAT-095 | Building wire, 12 AWG cable | foot | 250 / 25 | PS-058 |
+| MAT-096 | Toilet fixture | each | 4 / 1 | PS-059 |
+| MAT-097 | Lavatory basin | each | 4 / 1 | PS-060 |
+| MAT-098 | Duct section | each | 20 / 1 | PS-061 |
+| MAT-099 | Louvred vent | each | 20 / 1 | PS-062 |
+| MAT-100 | Portland cement | bag | 40 / 1 | PS-063 |
+| MAT-101 | Hydrated lime | bag | 40 / 1 | PS-064 |
+| MAT-102 | Structural steel angle, 2 x 2 x 1/4 inch | foot | 100 / 6 | PS-065 |
 
 For example, a recorded seven square feet of glazing needs two small panes if purchased from zero stock. Twelve square feet purchased at the reference gives 7.50 BVU before any applicable settlement adjustment. Five square feet remain if usable. The seven consumed square feet have a reference value of 4.375 BVU before adjustment. Do not charge both figures.
 
