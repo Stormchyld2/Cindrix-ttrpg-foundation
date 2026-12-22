@@ -7,6 +7,7 @@ GM procedures and reference material: owns GM-specific procedures, GM reference 
 ## Intended contents
 
 - **Existing GM mechanical files (6 files, unchanged paths):** [Campaign Management](Campaign%20Management.md), [Disease Profiles](Disease%20Profiles.md), [Game Master Rules](Game%20Master%20Rules.md), [Human Playtest](Human%20Playtest.md) (the existing playtest package; no human playtest has been performed or recorded), [NPCs](NPCs.md) and [Pressure Examples](Pressure%20Examples.md).
+- [Hazards and Animals](Hazards%20and%20Animals.md): configurable reference catalogue of 22 real-world hazards (H-01 to H-22) and 12 animals (AN-01 to AN-12), restored from the pinned source under IS-001 (not a game-specific record; a derived game may replace or extend it).
 - [Gamemaster Guides](Gamemaster%20Guides/README.md), [GM Tools and Tables](GM%20Tools%20and%20Tables/README.md) and [Secret History](Secret%20History/README.md): the permanent directories for a derived game's GM material.
 
 ## Subject ownership

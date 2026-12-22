@@ -11,6 +11,8 @@ One authoritative owner per subject. Historical and proposed content is not appr
 - Category distinctions maintained per row: universal Foundation mechanics; optional mechanical modules; game-specific configurations; proposed, provisional and superseded mechanics; historical source material; player-facing and GM-only information. Game-specific configurations: none exist in the Foundation.
 - The word-occurrence counts are a reading aid for locating mixed content, not classifications.
 
+**Relocation note (mechanical remediation, 2026-12-22, CF-021, CF-022).** The rows for the pregenerated characters and the occupation allocation CSV now link to their relocated copies in [Archive/Blackbox Reference](../Archive/Blackbox%20Reference/README.md); those files are classified **game-specific historical reference** (not Foundation content), moved intact by Git move with their approval classifications untouched. The occupation catalogue data, per-occupation kits and per-occupation practice rows that were sections of the Occupations, Character Creation and Advancement and Training files are likewise archived intact (13 hash-verified ranges); the register rows for those files describe the files as they stood before the relocation and are otherwise unchanged. Hazards and Animals is a new row's subject: a configurable reference catalogue, recorded in the source as owner-approved 2026-11-25 and provisional until playtested.
+
 ## Register (seeded 2026-12-22: one row per rules, Game Master and character file, plus the Phase 1 development records)
 
 | ID | Subject | Authoritative path / section | Approval classification | Source / rights | Applicability / audience | Dependencies |
