@@ -26,3 +26,12 @@ Added under decision CF-010 (independent of unfinished mechanics):
 - [RELIGION-OR-DIVINE-TRADITION](RELIGION-OR-DIVINE-TRADITION.md)
 
 The [Template Inventory](TEMPLATE-INVENTORY.md) records every template, which Foundation Roadmap Phase 4 template types they cover, which remain outstanding and what each outstanding template depends on. **The standardized-template requirement is not fulfilled by the sixteen imported templates;** see the inventory.
+
+## Directory guide
+
+- **Purpose:** standard formats for development records, rules, setting material, adventures and reports.
+- **Subject ownership:** Development and Governance owns the templates; the subject directories own the records created from them.
+- **Authoritative source boundaries:** a template defines what information to develop, never creative content or mechanics. A populated template is not verified work.
+- **Applicable governance:** [AGENTS.md](../AGENTS.md), [Rules Development Standards](../Governance/RULES-DEVELOPMENT-STANDARDS.md), [Worldbuilding Standards](../Governance/WORLDBUILDING-STANDARDS.md), [Repository Standards](../Governance/REPOSITORY-STANDARDS.md).
+- **Relationships with other directories:** copy a template into the owning subject directory (for example [Worldbuilding](../Worldbuilding/README.md) or [Rules and Mechanics](../Rules%20and%20Mechanics/README.md)) and adjust its relative links.
+- **Development scope:** Foundation development (completing the template set) and derived-game development (using it).

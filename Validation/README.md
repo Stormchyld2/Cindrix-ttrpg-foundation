@@ -15,3 +15,12 @@ Validation evidence and standards for the framework, the Foundation and derived 
 ## Foundation validation and release (Roadmap Phase 5)
 
 Before the Foundation is declared ready for use, the Roadmap requires verification that there are: no active dependencies on Blackbox-specific content; no missing foundational mechanics; no contradictory or duplicated mechanical authorities; no broken internal references; compatibility between mandatory and optional modules; preservation of existing approved decisions; clear separation of approved and proposed mechanics; mechanical validation and appropriate playtesting; and version control and inheritance procedures. None of these has been satisfied or verified yet. The acceptance requirements are in [Template Maintenance](../Governance/TEMPLATE-MAINTENANCE.md).
+
+## Directory guide
+
+- **Purpose:** hold verification standards and evidence for the framework, the Foundation and derived games.
+- **Subject ownership:** Development and Governance owns verification requirements; evidence is recorded in the subdirectories.
+- **Authoritative source boundaries:** evidence here records what was actually checked at which revision. It never replaces the authoritative rule or record it tests, and an unperformed test is never recorded as passed.
+- **Applicable governance:** [AGENTS.md](../AGENTS.md), [Audit and Validation Protocols](../Governance/AUDIT-AND-VALIDATION-PROTOCOLS.md), [Template Maintenance](../Governance/TEMPLATE-MAINTENANCE.md).
+- **Relationships with other directories:** [Development](../Development/README.md) holds the registers that cite this evidence; [Game Master/Human Playtest](../Game%20Master/Human%20Playtest.md) is the existing playtest package.
+- **Development scope:** Foundation development and derived-game development.

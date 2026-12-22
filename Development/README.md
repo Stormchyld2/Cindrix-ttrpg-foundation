@@ -33,3 +33,12 @@ These are the authoritative Foundation mechanical development records. They are 
 The template-maintenance registers of the organizational framework (decisions TF, issues TA and FAT, master entries MR-0001 to MR-0010) are preserved in [Archive/Template History](../Archive/Template%20History/ttrpg-foundations%20v1.0/README.md). They are not Cindrix records.
 
 Use stable record identifiers and links rather than copying specialist details. Master Register records chronology; Development Register records current work and handoff.
+
+## Directory guide
+
+- **Purpose:** record owner decisions, development progress, findings, changes and provenance, and hold project direction material.
+- **Subject ownership:** Development and Governance owns project direction, owner decisions, development records, standards, verification requirements and controlled development procedures.
+- **Authoritative source boundaries:** mechanical approvals are authoritative in the Phase 1 Owner Approval Register; repository decisions in the Decision Register; rules in Rules and Mechanics. Records here point to, and do not restate, authoritative content.
+- **Applicable governance:** [AGENTS.md](../AGENTS.md), [Development Governance](../Governance/DEVELOPMENT-GOVERNANCE.md), [Decision Management](../Governance/DECISION-MANAGEMENT.md), [Canon Management](../Governance/CANON-MANAGEMENT.md).
+- **Relationships with other directories:** [Governance](../Governance/README.md) defines the procedures; [Validation](../Validation/README.md) holds verification evidence; [Archive](../Archive/README.md) holds preserved history.
+- **Development scope:** Foundation development and derived-game development; a derived game starts fresh active records (see Project Initialization).
