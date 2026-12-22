@@ -488,7 +488,7 @@ Source: [Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md](http
 
 # F17B Dead Zone campaign-date applicability
 
-**Status:** Proposed (P), 2026-12-07, under the creator's decision to keep one authoritative Dead Zone catalogue ([Dead Zone Inventory](../Inventory/Dead%20Zone%20Inventory.md), reference baseline 2051) with campaign-date applicability. Gaps: `Development/Audits/DZ-CHRONOLOGY-GAPS-2026-12-07.md`.
+**Status:** Proposed (P), 2026-12-07, under the creator's decision to keep one authoritative Dead Zone catalogue ([Dead Zone Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md), reference baseline 2051) with campaign-date applicability. Gaps: `Development/Audits/DZ-CHRONOLOGY-GAPS-2026-12-07.md`.
 
 **Rule.** The Dead Zone begins in 2046. A campaign set in 2046 to 2050 uses the same catalogue as a campaign in 2051, **filtered by the campaign year**. The 2051 reference never makes every product, manufacturer, supplier or settlement retroactively available. Availability codes (F17D) and every other rule are unchanged; this rule only decides what exists yet.
 
@@ -611,7 +611,7 @@ Source: [Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md](https://
 
 **Status:** authoritative rule reference. Created 2026-12-06 under the owner ruling of the same date. The text below is copied verbatim from `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` (where it was written 2026-11-25); no rule has changed. It is the rule owner for the availability codes (C, R, Ra, U), their order (Blackbox Protocol / Signal Lost / Dead Zone) and the per-era access procedure.
 
-**Where the records are.** The equipment archetypes and EQ identifiers are in [Equipment archetype reference](#equipment-archetype-reference--partial) in this file; that reference holds no product pricing or stock. The authoritative inventory catalogues are [Core Inventory](../Inventory/Core%20Inventory.md), [Signal Lost Inventory](../Inventory/Signal%20Lost%20Inventory.md) and [Dead Zone Inventory](../Inventory/Dead%20Zone%20Inventory.md); their per-item availability codes are read with this section. Dead Zone campaign-date applicability (F17B, Proposed) never changes a code. Signal Lost market states and purchase limits are in [Economics and Trade](Economics%20and%20Trade.md) (F18C, Proposed).
+**Where the records are.** The equipment archetypes and EQ identifiers are in [Equipment archetype reference](#equipment-archetype-reference--partial) in this file; that reference holds no product pricing or stock. The authoritative inventory catalogues are [Core Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Core%20Inventory.md), [Signal Lost Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Signal%20Lost%20Inventory.md) and [Dead Zone Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md); their per-item availability codes are read with this section. Dead Zone campaign-date applicability (F17B, Proposed) never changes a code. Signal Lost market states and purchase limits are in [Economics and Trade](Economics%20and%20Trade.md) (F18C, Proposed).
 
 ## Availability codes
 C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare, U Unavailable. Order is Blackbox Protocol era / Signal Lost / Dead Zone. Defaults are per category; overrides are per item. All provisional until playtested.
@@ -1092,7 +1092,7 @@ Start with the F07 personal list after shared-access corrections. Add only the e
 | EQ-094 | SKU-0373 through SKU-0376 | SKU-EQ-094 |
 | EQ-135 | SKU-0535 through SKU-0538 | No matching legacy link |
 
-Read the exact ID in [Core](../Inventory/Core%20Inventory.md), the [Signal Lost overlay](../Inventory/Signal%20Lost%20Inventory.md) or the separate [Dead Zone inventory](../Inventory/Dead%20Zone%20Inventory.md) as applicable. F17D access, GM review, date and local restrictions still govern. A shared ID does not carry current availability or price across eras.
+Read the exact ID in [Core](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Core%20Inventory.md), the [Signal Lost overlay](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Signal%20Lost%20Inventory.md) or the separate [Dead Zone inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md) as applicable. F17D access, GM review, date and local restrictions still govern. A shared ID does not carry current availability or price across eras.
 
 Record the item once with its location and supported mass. A planning total cannot establish a particular model, grant contents or prove a project prerequisite. On a partial lookup identify the missing field beside the item. Leave any dependent exact load, use or valuation unresolved unless supported independently. Preserve documented kit entitlement and shared access. Never charge starting funds for the same grant.
 
@@ -1439,6 +1439,24 @@ Distinguish ownership, custody, location and authorized access. Employer-issued 
 Equipment is recorded by stable catalogue ID, name, unit, quantity, compatibility, owner/custodian, location, access, condition and maintenance state as required by F17 and Design Notes §7.1. The authoritative item-record mass uses **US customary pounds and ounces per unit**. Use pounds for load calculations, converting ounces to fractional pounds as needed (16 oz = 1 lb). Dimensions use inches and feet, and distances use feet or miles as appropriate. No metric conversion is required. Optional bulk 0–3 is used only in Advanced or Simulation, not automatically in Standard. The contemporary Blackbox Protocol era is the reference for the listed **fictional game-estimate USD price bands**; these are not verified retail quotations. The Signal Lost and Dead Zone eras use the catalogue's availability codes and established campaign economy rather than invented future prices. An item's description is not permission to bypass a skill check or create an unlisted bonus.
 
 **Availability:** C = Common; R = Restricted (requires appropriate game-world access); Ra = Rare; U = Unavailable. A listing is not a guarantee that a merchant has stock. The GM establishes access and actual stock according to the era and scenario.
+
+## Restored archetype rows (identifier resolution, IS-002)
+
+The eleven equipment archetype identifiers below are cited by other rule files but had no row in the tables above. Their rows are restored verbatim from the authoritative supporting equipment reference (Blackbox-Protocol `c7802a9`, `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md`, line numbers in the right-hand column; the complete unaltered file is preserved in [Source Recovery](../Archive/Blackbox%20Reference/Source%20Recovery/upstream%20c7802a9/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md)). **Classification: configurable reference archetypes.** Prices, weights and availability codes (BP/SL/DZ) are source-game estimates, not Foundation values; the "harm profile" entries are the source's provisional abstractions and are not new mechanics. Seven other archetypes absent from this file (EQ-028, EQ-031, EQ-103, EQ-105, EQ-106, EQ-107, EQ-136) are not cited by any active file and are not restored here; they remain available in the preserved source and are listed in the [equipment identifier resolution record](../Development/EQUIPMENT-IDENTIFIER-RESOLUTION.md).
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date | Source line |
+|---|---|---|---|---|---|---|---|
+| EQ-032 | Felling axe | harm High profile, two-handed | C/C/R | 5 lb | $35–$100 | Game-reference estimate, 2026-11-25; Full-size axe | | 79 |
+| EQ-034 | Crowbar | harm Moderate profile | C/C/R | 3 lb | $15–$40 | Game-reference estimate, 2026-11-25; General pry bar | | 81 |
+| EQ-049 | Machete (existing) | **High profile retained** | Engaged; cumbersome in tight spaces, as fiction warrants | Brush clearing | | 568 |
+| EQ-097 | Protective suit (chemical) | specialist hazard protection | R/R/Ra | 3 lb | $50–$200 | Game-reference estimate, 2026-11-25; Specialist protective garment | | 163 |
+| EQ-098 | Improvised weapon | harm Low–Moderate profile | C/C/C | 2 lb | $0–$20 | Game-reference estimate, 2026-11-25; Abstract improvised item | | 170 |
+| EQ-099 | Baton or club | harm Moderate profile, engaged | C/C/C | 2 lb | $10–$40 | Game-reference estimate, 2026-11-25; Generic fictional club | | 171 |
+| EQ-100 | Heavy hand weapon | harm High profile, engaged | R/C/C | 5 lb | $30–$100 | Game-reference estimate, 2026-11-25; Generic fictional heavy hand weapon | | 172 |
+| EQ-101 | Bow | harm High profile, near and far at −20 | C/C/C | 3 lb | $100–$300 | Game-reference estimate, 2026-11-25; Generic fictional bow | | 173 |
+| EQ-102 | Crossbow | harm High profile, near and far at −20 | C/C/C | 7 lb | $150–$400 | Game-reference estimate, 2026-11-25; Generic fictional crossbow | | 174 |
+| EQ-104 | Long gun (hunting) | harm Extreme profile, near and far | R/R/Ra | 8 lb | $400–$900 | Game-reference estimate, 2026-11-25; Fictional generic game category | | 176 |
+| EQ-118 | Hand cart or wheelbarrow | — | C/C/C | 35 lb | $60–$150 | Game-reference estimate, 2026-11-25; Empty wheelbarrow | | 196 |
 
 ## Kit items without a catalogue row
 

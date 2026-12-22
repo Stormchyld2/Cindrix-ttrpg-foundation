@@ -343,7 +343,7 @@ Original approval and playtest statuses retained. Core, Signal Lost and Dead Zon
 | Lookup | How to read the retained inventory |
 |---|---|
 | Core and Signal Lost | Match the product ID before consulting a listing. The shared retained set has 2,060 products and 2,146 listings (EQ-146 added 2026-12-13, D-P2-01). A second listing or an era-specific market reference does not create a second product. Apply the current era’s access and supply tests separately. |
-| Dead Zone legacy | Match the inherited ID in [Dead Zone Inventory](../Inventory/Dead%20Zone%20Inventory.md) before consulting the supplier link. Apply the campaign date and local availability. The 450 records and 2,417 links do not establish a seller’s stock or a BVU conversion. |
+| Dead Zone legacy | Match the inherited ID in [Dead Zone Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md) before consulting the supplier link. Apply the campaign date and local availability. The 450 records and 2,417 links do not establish a seller’s stock or a BVU conversion. |
 | Dead Zone local | Of 176 provisional local identities, 173 have separate price entries. DZ-LOCAL-030, DZ-LOCAL-112 and DZ-LOCAL-147 are aliases. Follow the referenced identity without adding another price or counting stock twice. The 265 local links are separate from legacy links. |
 
 **Source limits.** The consolidated legacy reference cites Core ccd2f04 and its master cites 041afb6. The pinned comparison used blob 63b82a3. The twenty shared product fields agree in the retained comparison (Migration Register, 38cbd49). This does not settle revision authority. Check disclosure separately for each source. A price or a listing cannot release GM-only information. Leave conflicting visibility flags and held barter values unresolved.
@@ -364,7 +364,7 @@ Use the exact catalogue ID, package, era and date first. Retain the last approve
 
 **GM ONLY — BEGIN**
 
-For the [Dead Zone local references](../Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
+For the [Dead Zone local references](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
 
 **GM ONLY — END**
 

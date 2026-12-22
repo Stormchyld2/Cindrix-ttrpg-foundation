@@ -450,7 +450,7 @@ Handguns are one-handed; other ranged weapons need two hands. There is no hit-lo
 
 A weapon that cannot spend the loads an action needs cannot take that action, and a reload never exceeds capacity or the loads held. A relevant critical failure may jam or empty the weapon, costing a main action to clear; it is not automatic breakage. A Suppress from a support weapon may cover up to the near band; other weapons cover one engaged band or a doorway, corridor or window.
 
-**Suppress** (F12, approved rule recovered 2026-12-13 from [F12](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F12-Combat.md)). Instead of dealing immediate harm, make one Firearms D100 check at ordinary difficulty to establish temporary covering pressure over a feasible area until the shooter's next turn. On success, exposed characters in the area take **−10 to attacks** while the pressure lasts; cover and fictional positioning matter. It takes the place of the attack. It causes no automatic harm, free attack, loss of reaction or separate stress roll. **Load cost:** the F12A value of 6 controls. F12's earlier provision that the fixed six-load draft is not adopted is superseded on the load cost only (owner determination 2026-12-13; [Migration Register](../Archive/Migration%20History/Migration%20Register.md)). The automatic free attack remains not adopted.
+**Suppress** (F12, approved rule recovered 2026-12-13 from [F12](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F12-Combat.md)). Instead of dealing immediate harm, make one Firearms D100 check at ordinary difficulty to establish temporary covering pressure over a feasible area until the shooter's next turn. On success, exposed characters in the area take **−10 to attacks** while the pressure lasts; cover and fictional positioning matter. It takes the place of the attack. It causes no automatic harm, free attack, loss of reaction or separate stress roll. **Load cost:** the F12A value of 6 controls. F12's earlier provision that the fixed six-load draft is not adopted is superseded on the load cost only (owner determination 2026-12-13; [Migration Register](../Archive/Blackbox%20Reference/Source%20Recovery/Archive/Migration%20History/Migration%20Register.md)). The automatic free attack remains not adopted.
 
 ### Armor
 
@@ -567,7 +567,7 @@ Called shots do not exist. The Advanced functional objective option (F12, −20)
 
 ### 4. Vehicle combat
 
-Vehicles reuse the chase subsystem (F12), the collision hazard H-12 and the ordinary action economy. Vehicle Operation is the skill for driving; passengers use their own skills. Animals and riders use the animal's Health ([Hazards and Animals](../Worldbuilding/Hazards%20and%20Animals.md)) and the same rules where applicable.
+Vehicles reuse the chase subsystem (F12), the collision hazard H-12 and the ordinary action economy. Vehicle Operation is the skill for driving; passengers use their own skills. Animals and riders use the animal's Health ([Hazards and Animals](../Game%20Master/Hazards%20and%20Animals.md)) and the same rules where applicable.
 
 Cargo and passenger capacity is in the [vehicle cargo table](Travel%20and%20Environment.md#vehicle-cargo-capacity).
 

@@ -484,7 +484,7 @@ Complexity selects detail, not tone, canon, mandatory content or approval status
 
 ## F28.9 — Consolidated six-preset master matrix and closure rules (2026-12-06)
 
-**Purpose and authority.** F28.1–F28.8 are the detailed six-column configuration matrices. This section is their consolidated index and governing interpretation, not a replacement for their owner-specific rows. The [F28 reconciliation record](../Archive/Migration%20History/F28%20Reconciliation%20Record.md) keeps the supporting inventories. If a summary conflicts with a detailed owner row or the owning rule, the current owning rule and its explicit approval record prevail; the discrepancy must be logged and corrected rather than guessed. No matrix entry creates a new mechanic or changes a source rule.
+**Purpose and authority.** F28.1–F28.8 are the detailed six-column configuration matrices. This section is their consolidated index and governing interpretation, not a replacement for their owner-specific rows. The [F28 reconciliation record](../Archive/Blackbox%20Reference/Source%20Recovery/Archive/Migration%20History/F28%20Reconciliation%20Record.md) keeps the supporting inventories. If a summary conflicts with a detailed owner row or the owning rule, the current owning rule and its explicit approval record prevail; the discrepancy must be logged and corrected rather than guessed. No matrix entry creates a new mechanic or changes a source rule.
 
 ### Master matrix index
 

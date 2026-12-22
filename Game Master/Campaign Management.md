@@ -882,7 +882,7 @@ Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/b
 - *Stages:* days 1–3 electricity and communications drop to 1–2, water and fuel distribution follow; weeks 1–2 healthcare, transport and food distribution reach 2–3 (Signal Lost eligible); months 2–12 partial restoration in some regions while others stay dark; Dead Zone only where restoration fails for a year.
 - *What survives:* buildings, vehicles without fuel, stored goods, local generators, people's skills. Batteries and refrigeration fail first.
 - *Recovery hooks:* local microgrids, fuel rationing, repairing substations, manual water systems.
-- *Early warning signs (for [Zero Day](../Adventures/Zero%20Day.md)):* rolling outages, falsified maintenance records, unexplained control-system faults.
+- *Early warning signs (for [Zero Day](../Archive/Blackbox%20Reference/Source%20Recovery/Adventures/Zero%20Day.md)):* rolling outages, falsified maintenance records, unexplained control-system faults.
 
 **2. Quiet Spread** — disease and supply-chain failure.
 - *Onset:* gradual. A severe, fictional respiratory illness with no named real pathogen. Absenteeism hollows out the workforce before services fail.
@@ -1044,7 +1044,7 @@ Source: [Economics and Trade.md](../Rules%20and%20Mechanics/Economics%20and%20Tr
 
 **GM ONLY — BEGIN**
 
-For the [Dead Zone local references](../Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
+For the [Dead Zone local references](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
 
 **GM ONLY — END**
 

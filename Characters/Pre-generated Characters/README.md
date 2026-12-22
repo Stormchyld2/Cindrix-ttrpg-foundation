@@ -7,7 +7,7 @@ Hold a derived game's own game-specific pre-generated characters.
 ## Intended contents
 
 - Game-specific pre-generated characters created for one derived game, each with the creation record needed to reproduce it from the authoritative mechanics. The Foundation holds none here.
-- **Inherited reference characters are elsewhere.** The 17 existing Blackbox-derived pre-generated characters remain at their current locations: the index is [Pregenerated Characters](../Pregenerated%20Characters.md) and the individual records are in [Pregenerated](../Pregenerated/). They were not relocated, duplicated, rewritten or deleted (decision CF-016). They are inherited reference characters, not game-specific characters; any later reclassification or archival relocation of them belongs to separately authorized remediation.
+- **Inherited reference characters are in the Archive.** The 17 existing Blackbox-derived pre-generated characters were not duplicated, rewritten or deleted (decision CF-016); under the later-authorized mechanical remediation (IS-006, 2026-12-22) they were relocated intact, by Git move, to [Archive/Blackbox Reference/Pregenerated Characters](../../Archive/Blackbox%20Reference/Pregenerated%20Characters/README.md). They are inherited reference characters and game-specific historical reference, not Foundation or default characters.
 
 ## Subject ownership
 
@@ -15,7 +15,7 @@ Characters owns pregenerated characters and related character resources.
 
 ## Authoritative source boundaries
 
-Inherited reference characters (the 17 in `Characters/Pregenerated/`) and game-specific characters (this directory) are distinct. A game-specific character is created for one derived game and does not copy or rewrite an inherited reference character. Universal character creation mechanics remain authoritative in Rules and Mechanics.
+Inherited reference characters (the 17 archived under `Archive/Blackbox Reference/Pregenerated Characters/`) and game-specific characters (this directory) are distinct. A game-specific character is created for one derived game and does not copy or rewrite an inherited reference character. Universal character creation mechanics remain authoritative in Rules and Mechanics.
 
 ## Applicable governance
 
@@ -26,7 +26,7 @@ Inherited reference characters (the 17 in `Characters/Pregenerated/`) and game-s
 ## Relationships with other directories
 
 - [Characters](../README.md): the full index of character records.
-- [Pregenerated Characters](../Pregenerated%20Characters.md): index of the inherited reference characters.
+- [Pregenerated Characters](../../Archive/Blackbox%20Reference/Pregenerated%20Characters/Pregenerated%20Characters.md): index of the inherited reference characters.
 
 ## Development scope
 

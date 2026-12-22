@@ -233,7 +233,12 @@ Fictional tabletop reference. Companion to F15A (physical security), F15B (techn
 - **Never a dead end.** There is always another way (F15 clue rules). A blown job changes the situation; it does not end the campaign.
 - **Honest consequences.** What happens afterward is F16A (law), F23 (factions) and F24 (world events).
 
-**Stage 1 alert clarification:** apply F15B's owner-approved three-state scope and fictional causality. No duplicate escalation for the same event; no automatic detection in the absence of a plausible cause. No new skill or bonus.
+## Stage 1 owner ruling — alert scope
+Retain Quiet, Noticed and Locked down as the only three alert states. A transition requires a plausible fictional detection or institutional response; a failed check alone does not establish detection where no relevant monitoring, witness or response exists. Resolve one event once, not separate duplicate site and system escalation for the same consequence. Record the actual scope and available response; no new alert pool or universal response timetable. Existing numerical effects and detailed grade/interval proposals remain at their existing review status. P-105 and P-106 remain authorized defensive competencies; F09 governs their use and nonstacking.
+
+*Restored under the mechanical remediation (IS-009, 2026-12-22). The text above is the complete original ruling, unaltered: Cindrix commit `7e0d4a4` (Investigation, lines 68 to 69), identical to Blackbox-Protocol-Tabletop `83ab535`, lines 68 to 69. It was previously held in this file only as the shortened clarification below.*
+
+**Stage 1 alert clarification (summary; the complete ruling above governs):** apply F15B's owner-approved three-state scope and fictional causality. No duplicate escalation for the same event; no automatic detection in the absence of a plausible cause. No new skill or bonus.
 
 ## Running an operation (approved optional; playtest required)
 

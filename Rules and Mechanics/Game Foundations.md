@@ -436,7 +436,7 @@ User authorizes recommended options and supporting principles consistent with es
 - F37: all twenty approved guardrails; authoritative mechanics, dependencies, research, versioning, no duplication or silent changes.
 Exact procedures, numerical balance, research and publication manuscripts remain unfinished. No new specialized publications authorized.
 
-**Historical sources.** A citation marked "historical" or "historical source" names where a rule came from; it does not control. The owning tabletop file governs. The [Design Notes and Decision Register](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) stays unchanged in the original repository. Open findings are in the [Migration Register](../Archive/Migration%20History/Migration%20Register.md).
+**Historical sources.** A citation marked "historical" or "historical source" names where a rule came from; it does not control. The owning tabletop file governs. The [Design Notes and Decision Register](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) stays unchanged in the original repository. Open findings are in the [Migration Register](../Archive/Blackbox%20Reference/Source%20Recovery/Archive/Migration%20History/Migration%20Register.md).
 
 ## Foundation review
 - User accepts consolidated sections I, III, V and VI; section IV accepted in direction, with publication content subject to user reading and feedback. Section II working defaults are established; audit items remain under delegated development.
@@ -548,7 +548,7 @@ One owning book per mechanic. Other books summarize and reference; they never re
 | Dead Zone timeframe | Dead Zone | 8.2 |
 | Investigation and evidence | Investigation Handbook | F15 |
 | Anomalies | Anomaly Compendium | F25, [Anomaly catalogue](Optional%20Rules.md#anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25) |
-| Starter adventure | Zero Day | F26, [Zero Day](../Adventures/Zero%20Day.md) |
+| Starter adventure | Zero Day | F26, [Zero Day](../Archive/Blackbox%20Reference/Source%20Recovery/Adventures/Zero%20Day.md) |
 | Homebrew and packages | Homebrew Creator's Guide | F27 |
 | Complexity modes | Core Rulebook | F28 |
 
@@ -611,14 +611,14 @@ Rules are cited by code. Look the code up here.
 | F23, F23A | [Factions and Followers](Factions%20and%20Followers.md) |
 | F24 | [World Simulation](World%20Simulation.md) |
 | F25, F27, F28, F28A, F28B | [Optional Rules](Optional%20Rules.md) |
-| F26 | [Campaign Management](../Game%20Master/Campaign%20Management.md), [Zero Day](../Adventures/Zero%20Day.md) |
+| F26 | [Campaign Management](../Game%20Master/Campaign%20Management.md), [Zero Day](../Archive/Blackbox%20Reference/Source%20Recovery/Adventures/Zero%20Day.md) |
 | F29, F30, F37 (publication and governance) | No play rule; see the foundation authorization in this file |
 | F33, F35, F36 (playtest and service labels) | No separate tabletop rule; F36 is human playtesting |
 | GM-01 | [Resolution](Resolution.md) |
 | GM-02 (Proposed) | [Encounter danger](../Game%20Master/Game%20Master%20Rules.md#gm-02--encounter-danger-proposed) |
 | GM-03, GM-04, GM-06 to GM-12, GM-14, GM-16 to GM-18 | Headed sections carrying that code, in the subject files and the Game Master folder |
 | GM-05 | [NPCs](../Game%20Master/NPCs.md) |
-| GM-13 | [Zero Day](../Adventures/Zero%20Day.md) |
+| GM-13 | [Zero Day](../Archive/Blackbox%20Reference/Source%20Recovery/Adventures/Zero%20Day.md) |
 
 ## 2026-11-26 rule update
 The former global CDR eligibility matrix is retired. Supporting-prerequisite equivalency is a GM-approved, evidence-backed waiver scoped to one prerequisite and target competency/level; it grants no level, CDR, hours, bonus or license. [Competencies](Competencies.md) and [Advancement and Training](Advancement%20and%20Training.md) are authoritative.
@@ -695,7 +695,7 @@ Each line has one owning book. These subdivide the broad index entries, not relo
 | Legal consequences | GM Handbook | F16A |
 | Lifestyle and income | Core Rulebook | F18A |
 | Core hazard procedure | Core Rulebook | F19C |
-| Hazard and animal catalogue | Survival Handbook | [Hazards and Animals](../Worldbuilding/Hazards%20and%20Animals.md), F19A |
+| Hazard and animal catalogue | Survival Handbook | [Hazards and Animals](../Game%20Master/Hazards%20and%20Animals.md), F19A |
 | Disease catalogue | Survival Handbook | F20A (Disease) |
 | Helpers | GM Handbook | F23A |
 | Optional Resolve | Core Rulebook | F28A |
