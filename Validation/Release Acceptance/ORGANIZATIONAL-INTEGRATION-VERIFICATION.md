@@ -218,3 +218,16 @@ Scope: the owner's remediation directive of 2026-12-22, starting from main `2f84
 
 **Limitations and honest gaps.** (1) Universalization is not complete: 1,679 lines in 38 active files still carry source-game terms, mainly the three era profiles as parameter-table columns ([Universalization Classification](../../Development/UNIVERSALIZATION-CLASSIFICATION.md)); that count is a pattern search, not a classification. (2) The genre-neutral worksheet and sheet reproduce the source structure and constants; they were not play-tested or checked by an independent reader. (3) A located decision record is not proof of approval (OQ-12). (4) Equipment-row and hazard restoration approves no values. (5) The link check is file-existence only. (6) Relocated occupation data keeps its original approval wording and some rules text elsewhere still cites occupation identifiers whose records are now archived; the cited schema and procedures remain active. (7) The remediation commits were made on main as the directive's "final main revision" implies; no pull request was used.
 
+## 16. Final remediation (CF-023 to CF-030), self-verification only
+
+Run by the implementing session. This is **not** independent verification and not human playtesting.
+
+| Check | Result |
+|---|---|
+| Profile equivalence (`verify_era.py`) | 285 of 285 slot rows: original present at the pre-change revision, archived with matching SHA-256, non-profile cells identical, reconstruction equals the original cells |
+| Superseded passages | 13 relocated with SHA-256; operative qualifications kept in place |
+| Mount restriction | 17 edits archived; no mount statistic or procedure added |
+| DR-26B, DR-26C | Examined individually; evidenced by in-text author-approval statements and dated source commits; no separate decision record; classification not raised |
+| Active links | 0 broken outside Archive (archived verbatim copies keep their original links by design) |
+| Not achieved | No mandatory era structure remains: **not met**. About 1,870 active lines in 30 files still carry source-game terms (cited catalogue records, prose parameters, setting content, BVU). U01 to U17 completeness recheck, worksheet and sheet consistency recheck and an independent review are pending |
+
