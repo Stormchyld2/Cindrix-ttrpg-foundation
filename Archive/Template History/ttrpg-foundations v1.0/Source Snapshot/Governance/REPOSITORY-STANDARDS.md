@@ -1,0 +1,8 @@
+# Repository Standards
+Permanent directories: Governance, Development, Rules, Character, Equipment, World, Adventures, Game Master, Validation, Publication, Templates, .github. Root AGENTS.md and README.md provide instructions and navigation. Existing root Controlled Extraction Protocols.md remains authoritative. One subject has one authoritative location; use stable IDs and relative links. Prefer main and minimal branches; no restructuring without owner approval. Empty directories use README placeholders. No software directories or deliverables. Preserve concurrent changes and verify intended branch.
+
+## File mobility and dependency integrity
+
+The permanent directory architecture is stable; individual documents may be moved or renamed within it during authorized work without separate approval. Preserve stable subject and record IDs, canonical status, content, provenance and audience. Paths are locators, not identities. Use the Canon Register or applicable specialist register to resolve stable IDs to current authoritative locations. Relative links are navigation aids and must be maintained.
+
+Before moving a file, identify inbound and outbound links, register locators, anchors, references and any path-dependent checks. Move the document and update affected references in the same coherent change; preserve history and avoid duplicate active copies. Verify that old active locators are removed or intentionally redirected, new links resolve, and dependencies still identify the same content. Record substantive moves in the Change Register with evidence. Historical commit references remain unchanged. If a move cannot preserve integrity, defer it until the dependency can be resolved. Architecture changes still require owner approval.

@@ -1,0 +1,2 @@
+# Rules Development Standards
+Use the Mechanical Index to assess subsystem applicability as required, optional or not applicable. Document purpose, prerequisites, inputs, procedure, resolution, outcomes, exceptions, tables, examples, dependencies and applicability. Use abstract fictional mechanics. Maintain consistent terminology and player/GM disclosure boundaries. Character records must reconcile with mechanics. Verify paper execution without external services.
