@@ -19,11 +19,13 @@ Copy the applicable format into the authoritative subject directory and adjust r
 - [PHASE-CLOSURE-REPORT](PHASE-CLOSURE-REPORT.md)
 - [PUBLICATION-READINESS-REPORT](PUBLICATION-READINESS-REPORT.md)
 
-Added under decision CF-010 (independent of unfinished mechanics):
+Added under decisions CF-010 and CF-017 (independent of unfinished mechanics):
 
 - [COSMOLOGY-OR-MYTHOLOGY](COSMOLOGY-OR-MYTHOLOGY.md)
 - [CULTURE](CULTURE.md)
 - [RELIGION-OR-DIVINE-TRADITION](RELIGION-OR-DIVINE-TRADITION.md)
+- [SPECIES](SPECIES.md) (narrative and worldbuilding information only; no mechanics)
+- [KINGDOMS-AND-NATIONS](KINGDOMS-AND-NATIONS.md) (genre-neutral; any political system)
 
 The [Template Inventory](TEMPLATE-INVENTORY.md) records every template, which Foundation Roadmap Phase 4 template types they cover, which remain outstanding and what each outstanding template depends on. **The standardized-template requirement is not fulfilled by the sixteen imported templates;** see the inventory.
 

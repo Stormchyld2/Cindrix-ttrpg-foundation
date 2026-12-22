@@ -10,6 +10,7 @@ Preserve original source material, superseded material, historical records and m
 - [Superseded Material](Superseded%20Material/README.md): approved or published provisions that a later owner decision replaced, preserved intact.
 - [Template History](Template%20History/README.md): the accepted organizational framework ttrpg-foundations v1.0 and its template-maintenance history.
 - [Migration History](Migration%20History/README.md): evidence of moves, copies and reconciliations.
+- **Inherited Foundation Records** (`Archive/Inherited Foundation Records/`): the approved permanent destination (decision CF-018) for the Foundation's inherited development records when a derived game is initialized. The directory does not exist in the Foundation itself, and the Foundation's active development records are never moved into it; see [Project Initialization](../Governance/PROJECT-INITIALIZATION.md).
 
 ## Subject ownership
 

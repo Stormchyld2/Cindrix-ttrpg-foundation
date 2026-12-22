@@ -6,7 +6,7 @@ Own a setting's species, peoples and cultures as lore.
 
 ## Intended contents
 
-- Species descriptions, cultures, customs and societies. Use the [matching template](../../Templates/CULTURE.md) where one applies.
+- Species descriptions, cultures, customs and societies. Use the [matching template](../../Templates/CULTURE.md) where one applies. Species records use the [Species template](../../Templates/SPECIES.md); culture records use the Culture template.
 
 ## Subject ownership
 

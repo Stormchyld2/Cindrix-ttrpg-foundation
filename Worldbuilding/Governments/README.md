@@ -2,11 +2,11 @@
 
 ## Purpose
 
-Own a setting's governments, laws and political structures.
+Own a setting's kingdoms, nations, governments, laws and political structures, in any genre or form of government.
 
 ## Intended contents
 
-- Polities, offices, legal systems, succession and diplomacy. Use the [matching template](../../Templates/ORGANIZATION-OR-FACTION.md) where one applies.
+- Polities, offices, legal systems, succession and diplomacy. Use the [matching template](../../Templates/KINGDOMS-AND-NATIONS.md) where one applies.
 
 ## Subject ownership
 

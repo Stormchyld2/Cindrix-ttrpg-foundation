@@ -2,20 +2,20 @@
 
 ## Purpose
 
-Hold a derived game's pre-generated characters.
+Hold a derived game's own game-specific pre-generated characters.
 
 ## Intended contents
 
-- Pre-generated characters created for one derived game.
-- The Foundation's own 17 pre-generated characters remain at their existing paths: the index is [Pregenerated Characters](../Pregenerated%20Characters.md) and the individual files are in the sibling [Pregenerated](../Pregenerated/) directory. They were not moved. This directory exists because the approved permanent structure names it; whether the Foundation's existing files should eventually consolidate here is an open owner decision (see the Decision Register).
+- Game-specific pre-generated characters created for one derived game, each with the creation record needed to reproduce it from the authoritative mechanics. The Foundation holds none here.
+- **Inherited reference characters are elsewhere.** The 17 existing Blackbox-derived pre-generated characters remain at their current locations: the index is [Pregenerated Characters](../Pregenerated%20Characters.md) and the individual records are in [Pregenerated](../Pregenerated/). They were not relocated, duplicated, rewritten or deleted (decision CF-016). They are inherited reference characters, not game-specific characters; any later reclassification or archival relocation of them belongs to separately authorized remediation.
 
 ## Subject ownership
 
-Characters owns pregenerated characters.
+Characters owns pregenerated characters and related character resources.
 
 ## Authoritative source boundaries
 
-The existing `Characters/Pregenerated/` files are Blackbox-derived reference material and are not setting defaults for derived games. No competing copy is created here.
+Inherited reference characters (the 17 in `Characters/Pregenerated/`) and game-specific characters (this directory) are distinct. A game-specific character is created for one derived game and does not copy or rewrite an inherited reference character. Universal character creation mechanics remain authoritative in Rules and Mechanics.
 
 ## Applicable governance
 
@@ -26,6 +26,7 @@ The existing `Characters/Pregenerated/` files are Blackbox-derived reference mat
 ## Relationships with other directories
 
 - [Characters](../README.md): the full index of character records.
+- [Pregenerated Characters](../Pregenerated%20Characters.md): index of the inherited reference characters.
 
 ## Development scope
 

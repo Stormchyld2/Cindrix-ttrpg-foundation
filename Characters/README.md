@@ -8,7 +8,7 @@ Character creation, advancement and paper records: owns character records, chara
 
 - [Pregenerated Characters](Pregenerated%20Characters.md): index and shared guidance for the 17 existing pregenerated characters; the individual records are in [Pregenerated](Pregenerated/) (existing files, unchanged paths).
 - [Character Sheets](Character%20Sheets/README.md): the directory for sheets and worksheets (none exist yet; see the open finding IS-003).
-- [Pre-generated Characters](Pre-generated%20Characters/README.md): the approved permanent directory for a derived game's pregenerated characters; see its README for the relationship to the existing `Pregenerated/` files.
+- [Pre-generated Characters](Pre-generated%20Characters/README.md): the permanent directory for a derived game's own game-specific pre-generated characters (decision CF-016). The 17 existing Blackbox-derived characters stay where they are in `Pregenerated/`; they are inherited reference characters, not game-specific characters.
 
 ## Subject ownership
 
@@ -16,7 +16,7 @@ Characters owns character records, character sheets, pregenerated characters and
 
 ## Authoritative source boundaries
 
-Universal character creation mechanics remain authoritative in Rules and Mechanics (Character Creation and the related packages). The 17 existing pregenerated characters are Blackbox-derived reference records; they are preserved unchanged and are not default characters for derived games.
+Universal character creation mechanics remain authoritative in Rules and Mechanics (Character Creation and the related packages). The 17 existing pregenerated characters in `Pregenerated/` are inherited Blackbox-derived reference characters; they are preserved unchanged at their current locations and are not default characters for derived games. Game-specific characters belong in `Pre-generated Characters/`.
 
 ## Applicable governance
 
