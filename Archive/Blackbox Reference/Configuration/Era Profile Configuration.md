@@ -1126,3 +1126,945 @@ Slots (original row, verbatim, with SHA-256):
 ~~~~
 | Dispute | F16A applies; GM adjudicates | Compare documents, witnesses and the issuing institution's standing; GM adjudicates | Ladder below |
 ~~~~
+
+---
+
+## PT-16: Rules and Mechanics/Inventory Rules.md (original table at line 1208; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-155** · SHA-256 `f848b41a9506b31e55c895b53de5e4d61e05b2ad4dbbfd506b21da216d9ca22f`
+
+~~~~
+| EQ-001 | GMRS handheld radio pair | short range voice; licence in BP | C/R/Ra | 12 oz | $40–$120 | Game-reference estimate, 2026-11-25; Two handheld units with batteries |
+~~~~
+
+**PS-156** · SHA-256 `9202b61a428858be5f127bc31cd52e2c63109349972db4b13b5f38af1a73aba0`
+
+~~~~
+| EQ-002 | Amateur handheld radio | licence in BP; programmable | C/R/Ra | 10 oz | $40–$150 | Game-reference estimate, 2026-11-25; Handheld with battery |
+~~~~
+
+**PS-157** · SHA-256 `4597cbd51e7957eae70421845756f909d123e0d3da40625745cc4daccfc21995`
+
+~~~~
+| EQ-003 | HF base radio and antenna | long range; needs power and antenna work | R/R/Ra | 15 lb | $700–$1,800 | Game-reference estimate, 2026-11-25; Base radio, antenna and power supply |
+~~~~
+
+**PS-158** · SHA-256 `3ccac66f73d86b7a85e3382efae0f673e24e0aef18900adbc611847e07ae22a9`
+
+~~~~
+| EQ-004 | CB radio (vehicle) | short range; no licence | C/R/Ra | 2 lb | $60–$150 | Game-reference estimate, 2026-11-25; Vehicle radio unit |
+~~~~
+
+**PS-159** · SHA-256 `86b33e38d246f01d0a2e06f202a8a419f6d67f524671f4992972778ed0765eee`
+
+~~~~
+| EQ-005 | Smartphone | needs network; useless without service | C/Ra/U | 7 oz | $150–$900 | Game-reference estimate, 2026-11-25; General-purpose smartphone |
+~~~~
+
+**PS-160** · SHA-256 `ee68780957165804e10978a6b03feeba09af071d23582013099044bbdc7f3997`
+
+~~~~
+| EQ-006 | Satellite messenger | text only; subscription | R/Ra/U | 3.5 oz | $250–$400 | Game-reference estimate, 2026-11-25; Rechargeable satellite text messenger; service separate |
+~~~~
+
+**PS-161** · SHA-256 `a04015dd71a9807fd28f0164b173134e23a07d7d902e2cfadba1325a64c8a97d`
+
+~~~~
+| EQ-007 | Hand-crank emergency radio | receive only; self-powered | C/C/R | 1 lb 8 oz | $40–$90 | Game-reference estimate, 2026-11-25; Broadcast receiver with crank and rechargeable battery |
+~~~~
+
+**PS-162** · SHA-256 `64b17e8b752ef5871dae94003644cbf2c7f5a778254b0553a2c69f259033ae9e`
+
+~~~~
+| EQ-008 | Antenna and cable kit | improves range of a radio | C/R/Ra | 1 lb | $30–$100 | Game-reference estimate, 2026-11-25; General radio antenna and cable |
+~~~~
+
+**PS-163** · SHA-256 `bf4b327bdfef0d6d88534af0fba9387d991c0c9c8b36245b39e5b51e6ecf9f37`
+
+~~~~
+| EQ-009 | Signal mirror | line-of-sight signalling | C/C/C | 2 oz | $8–$20 | Game-reference estimate, 2026-11-25; Pocket signalling mirror |
+~~~~
+
+**PS-164** · SHA-256 `fd612877294a5dbf738107aa0225e5b71512863c8c255d13ae8df9089c552c34`
+
+~~~~
+| EQ-010 | Whistle | simple alert | C/C/C | 1 oz | $5–$15 | Game-reference estimate, 2026-11-25; Emergency whistle |
+~~~~
+
+**PS-165** · SHA-256 `1002994eccda72f02ba7e08f978920a7b909654f07f02c7eb03133e3f0e1f52b`
+
+~~~~
+| EQ-011 | Signal flare kit | one-use visible signal | R/R/Ra | 1 lb | $20–$50 | Game-reference estimate, 2026-11-25; Packaged emergency signalling kit |
+~~~~
+
+**PS-166** · SHA-256 `5f15d12e956e9eed898bfe64d8aa7ae31dca2e54c2e32ec4d6253341f3eac305`
+
+~~~~
+| EQ-012 | Field intercom set | wired site communications | R/R/Ra | 5 lb | $80–$250 | Game-reference estimate, 2026-11-25; Two-station wired intercom set |
+~~~~
+
+---
+
+## PT-17: Rules and Mechanics/Inventory Rules.md (original table at line 1227; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-167** · SHA-256 `eb7d50ebd1dc076e2ed405b778918a02af53826501bcc4c096d2dd5c599aa66c`
+
+~~~~
+| EQ-013 | Portable power station | battery pack with inverter | C/R/Ra | 13 lb | $250–$600 | Game-reference estimate, 2026-11-25; Portable battery station, approximately 500 Wh |
+~~~~
+
+**PS-168** · SHA-256 `ef960dd13adcf048d8a737d4bda889c1ab801a08add0d329cbfec6ac43160e1f`
+
+~~~~
+| EQ-014 | Solar panel 100 W | recharges power station in daylight | C/R/Ra | 9 lb | $100–$250 | Game-reference estimate, 2026-11-25; Foldable 100 W panel |
+~~~~
+
+**PS-169** · SHA-256 `0eee74b31a27f44f5f010c50066c394c351dc395b6b5dac9de0558178b5cc18d`
+
+~~~~
+| EQ-015 | Inverter generator | fuel-powered electricity; noisy | C/R/Ra | 47 lb 6 oz | $500–$1,200 | Game-reference estimate, 2026-11-25; Portable inverter generator, dry weight; price band spans budget/new and used units through higher-tier models, not a verified premium-model price range |
+~~~~
+
+**PS-170** · SHA-256 `98363e318c5872e590abc38695a778839a9239ebe72848544bdd9273f3520718`
+
+~~~~
+| EQ-016 | Fuel can 20 L | fuel storage; stock tracked in F20 uses | C/R/Ra | 8 lb | $35–$80 | Game-reference estimate, 2026-11-25; Empty five-gallon fuel container |
+~~~~
+
+**PS-171** · SHA-256 `2e2932566e7ae8a00f1c7c298b69168135b19ce6f7d7aad0f55c0d17f0016034`
+
+~~~~
+| EQ-017 | Deep-cycle battery | heavy; needs charger | C/R/Ra | 55 lb | $120–$250 | Game-reference estimate, 2026-11-25; 12 V deep-cycle battery, approximately 100 Ah |
+~~~~
+
+**PS-172** · SHA-256 `6a769e34c826cca5b572d79ad1195fe5e128732312401446f2c7dc63ece00086`
+
+~~~~
+| EQ-018 | Rechargeable battery set (AA) | small devices | C/R/Ra | 4 oz | $10–$25 | Game-reference estimate, 2026-11-25; Four rechargeable AA cells |
+~~~~
+
+**PS-173** · SHA-256 `9f1c4940039a028781880a83d75a48f961a8059e1abfbcc2323984a3cd4c3455`
+
+~~~~
+| EQ-019 | Hand-crank charger | slow, self-powered | C/C/R | 8 oz | $15–$40 | Game-reference estimate, 2026-11-25; Manual emergency charger |
+~~~~
+
+**PS-174** · SHA-256 `08d293055677d1240b9cecbfafea2298e390fe0822a666543c908d912c018bac`
+
+~~~~
+| EQ-020 | Extension cord and power strip | distribution | C/R/Ra | 5 lb | $30–$70 | Game-reference estimate, 2026-11-25; 50 ft extension cord and power strip |
+~~~~
+
+**PS-175** · SHA-256 `b91aa147f465a317aaa7d6737c7b1bdae8a60d1687941cd8452d7cce0a3c0b5b`
+
+~~~~
+| EQ-021 | Battery charger (mains) | needs mains or generator | C/R/Ra | 1 lb | $15–$40 | Game-reference estimate, 2026-11-25; Four-slot household battery charger |
+~~~~
+
+**PS-176** · SHA-256 `043d5da4155b96d26739a0ee52781abf1a70d4d7572a12b6f774c5f99bd57083`
+
+~~~~
+| EQ-022 | Wind or micro-hydro kit | small renewable source; needs setup (Construction) | R/R/R | 35 lb | $300–$1,000 | Game-reference estimate, 2026-11-25; Small renewable generation kit; installation materials separate |
+~~~~
+
+---
+
+## PT-18: Rules and Mechanics/Inventory Rules.md (original table at line 1244; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-177** · SHA-256 `7cdd273401ce4fb552d5dae575911210f8511b478279a7fd96f5dcd4f5e4070d`
+
+~~~~
+| EQ-023 | LED flashlight | needs batteries | C/C/R | 6 oz | $15–$50 | Game-reference estimate, 2026-11-25; Handheld LED light with batteries |
+~~~~
+
+**PS-178** · SHA-256 `03392931035a1c9e5be9f61b7e840fd4ea72be9a80240a6a8ac9bc6aaf48a98b`
+
+~~~~
+| EQ-024 | Headlamp | hands-free light | C/C/R | 3.2 oz | $15–$35 | Game-reference estimate, 2026-11-25; Headlamp with batteries |
+~~~~
+
+**PS-179** · SHA-256 `8a7fec4041670460cfe0b64399eb57b7ca02d21e594fe4efb33bec836e123293`
+
+~~~~
+| EQ-025 | Battery lantern | area light | C/C/R | 1 lb | $20–$50 | Game-reference estimate, 2026-11-25; Portable battery lantern |
+~~~~
+
+**PS-180** · SHA-256 `6786bc88b2ce26e4b3bcf82387155066aa7e0d1b1c7aaf9005200c3a57fcc93a`
+
+~~~~
+| EQ-026 | Oil lamp | fuel-burning light | C/C/C | 1 lb 8 oz | $15–$40 | Game-reference estimate, 2026-11-25; Empty household oil lamp |
+~~~~
+
+**PS-181** · SHA-256 `3fc8134cc3c271f5a509a050226a49c158b8175d781d4f6030aec7108421c8b4`
+
+~~~~
+| EQ-027 | Candles (pack) | simple light, fire risk | C/C/C | 1 lb | $5–$15 | Game-reference estimate, 2026-11-25; Pack of household candles |
+~~~~
+
+---
+
+## PT-19: Rules and Mechanics/Inventory Rules.md (original table at line 1256; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-182** · SHA-256 `88fdb1c4c7c14dcd4c3165e3899d65d2b4f000c3a9110941f2a363cbd2065b51`
+
+~~~~
+| EQ-030 | Hand saw | — | C/C/R | 1 lb 4 oz | $15–$35 | Game-reference estimate, 2026-11-25; General-purpose hand saw |
+~~~~
+
+**PS-183** · SHA-256 `da8a6f16a75291c7252fb512f688773c53ecbc6ad92dc206822ec5b65b0fb3e5`
+
+~~~~
+| EQ-033 | Shovel | — | C/C/R | 4 lb | $20–$50 | Game-reference estimate, 2026-11-25; Full-size shovel |
+~~~~
+
+**PS-184** · SHA-256 `a5a985776b5cc76bcdc7a122a7a4af254e8a9a0f18725b97602f8b56ea643c7a`
+
+~~~~
+| EQ-035 | Pliers set | — | C/C/R | 2 lb | $20–$60 | Game-reference estimate, 2026-11-25; Three-piece pliers set |
+~~~~
+
+**PS-185** · SHA-256 `11701075295b02033b62ecc2b4e0dfee52ddda80e2ea955fc16ea5f345cd9770`
+
+~~~~
+| EQ-036 | Wrench and socket set | — | C/C/R | 8 lb | $40–$150 | Game-reference estimate, 2026-11-25; General mechanic socket and wrench set |
+~~~~
+
+**PS-186** · SHA-256 `96ec377b91ba50cfe0cf7faa0bbf40d9946980bb4905e7e7f24ff98b71815466`
+
+~~~~
+| EQ-037 | Screwdriver set | — | C/C/R | 2 lb | $15–$50 | Game-reference estimate, 2026-11-25; Assorted screwdrivers |
+~~~~
+
+**PS-187** · SHA-256 `eccce2bdc55b069fe8062dbe446ea219a2fae44976b09b085cd2f17e9a294f36`
+
+~~~~
+| EQ-038 | Multimeter | Electronics checks | C/C/R | 12 oz | $20–$100 | Game-reference estimate, 2026-11-25; Digital multimeter |
+~~~~
+
+**PS-188** · SHA-256 `0d36237957d64733ca7844e9da83ad9973932265fcfa908d8a42fded3d871fc6`
+
+~~~~
+| EQ-039 | Soldering iron | needs power | C/R/Ra | 8 oz | $15–$50 | Game-reference estimate, 2026-11-25; Electric soldering iron |
+~~~~
+
+**PS-189** · SHA-256 `233764ef9f6d45c1103667cc99331b32dc97e45e591d381ba3a669535ce732ed`
+
+~~~~
+| EQ-040 | Cordless drill | needs battery power | C/R/Ra | 4 lb | $80–$200 | Game-reference estimate, 2026-11-25; Drill with battery and charger |
+~~~~
+
+**PS-190** · SHA-256 `64c43f269e273790b995f1e666d8e378b7b954bce7e23f6bb3bec2def015e53d`
+
+~~~~
+| EQ-041 | Hand drill and bits | no power needed | C/C/R | 3 lb | $30–$80 | Game-reference estimate, 2026-11-25; Manual drill and assorted bits |
+~~~~
+
+**PS-191** · SHA-256 `c7ffcbf37f2d7f9f71d2136d190836dbc27a2bbe640f49e9030b303f6639fa55`
+
+~~~~
+| EQ-042 | Chainsaw | harm High profile if misused; needs fuel | C/R/Ra | 12 lb | $150–$350 | Game-reference estimate, 2026-11-25; General chainsaw, dry |
+~~~~
+
+**PS-192** · SHA-256 `62057a257a6023fa5756ff77dd249b1d37fe4f966cde8999a43f08a4b21b1829`
+
+~~~~
+| EQ-043 | Bolt cutters | — | C/C/R | 5 lb | $25–$70 | Game-reference estimate, 2026-11-25; General bolt cutters |
+~~~~
+
+**PS-193** · SHA-256 `55ac4be4046cf5aa967a63117d6948cea11eade83d5803527d8735eed1d2f330`
+
+~~~~
+| EQ-044 | Tape measure and level | — | C/C/R | 2 lb | $20–$50 | Game-reference estimate, 2026-11-25; Tape measure and spirit level |
+~~~~
+
+**PS-194** · SHA-256 `9f760539083beccf93b8a70db2681d14d0b2916be275feea6a279b04f8681211`
+
+~~~~
+| EQ-045 | Rope 15 m | — | C/C/R | 2 lb | $15–$40 | Game-reference estimate, 2026-11-25; Approximately 50 ft utility rope |
+~~~~
+
+**PS-195** · SHA-256 `b5d0742c950fc7af26741b9a9ba8d21a0294a7b083df7554387eabe987e04d8a`
+
+~~~~
+| EQ-046 | Duct tape and zip ties | repair supplies | C/C/R | 1 lb | $10–$25 | Game-reference estimate, 2026-11-25; One tape roll and assorted ties |
+~~~~
+
+**PS-196** · SHA-256 `7d61b550290e3601ce3f1f35714dfdd91ef7cc28a24da0c074a1e90e2ef1bd44`
+
+~~~~
+| EQ-047 | Tarpaulin | shelter or cover | C/C/R | 3 lb | $15–$40 | Game-reference estimate, 2026-11-25; General utility tarp |
+~~~~
+
+**PS-197** · SHA-256 `730404e566df63946d4b2508b2d10267844ad3952b1c9492fa79de37c4b1b19f`
+
+~~~~
+| EQ-048 | Work gloves | — | C/C/R | 5 oz | $10–$30 | Game-reference estimate, 2026-11-25; Pair of work gloves |
+~~~~
+
+**PS-198** · SHA-256 `b457746800ae404669751c1a9bcde4c9e991b643f300e5ad96a1db5adbfe52a3`
+
+~~~~
+| EQ-051 | Multitool | — | C/C/R | 8 oz | $25–$100 | Game-reference estimate, 2026-11-25; General multitool |
+~~~~
+
+**PS-199** · SHA-256 `5e0f4d2868128c30ea958001632b61ef5c915e4f5b335d464fede4232155095e`
+
+~~~~
+| EQ-054 | Welding kit | needs power and fuel; scale 4+ projects | R/R/Ra | 55 lb | $250–$800 | Game-reference estimate, 2026-11-25; Portable welding equipment; consumables separate |
+~~~~
+
+---
+
+## PT-20: Rules and Mechanics/Inventory Rules.md (original table at line 1281; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-200** · SHA-256 `95077bed1e2ca33a4d7a7fa1b4d4cd7fb8053126a8d544f9c74de65d31eacad0`
+
+~~~~
+| EQ-055 | First aid kit | supports routine care; 1 care-use per daily assessment | C/R/Ra | 1 lb 8 oz | $25–$75 | Game-reference estimate, 2026-11-25; General household or field first aid kit |
+~~~~
+
+**PS-201** · SHA-256 `e573adfb2a1dbc819cb633afcccae0f2e8ecfd15ff78f3d325ac40f2851fe57a`
+
+~~~~
+| EQ-056 | Trauma kit | supports stabilization attempts (one use each) | R/R/Ra | 2 lb | $60–$180 | Game-reference estimate, 2026-11-25; Packaged trauma supplies |
+~~~~
+
+**PS-202** · SHA-256 `3fbb4e3dc97490f044e00430bc0e06b1d66b438caaa38b374c11d15ddd477bcc`
+
+~~~~
+| EQ-057 | Bandage and dressing set | — | C/R/Ra | 8 oz | $10–$30 | Game-reference estimate, 2026-11-25; Assorted dressings |
+~~~~
+
+**PS-203** · SHA-256 `80f73098e543aedf19f25c3e6e06a4e763c5b5441aaa34e44e1494e82478ab73`
+
+~~~~
+| EQ-058 | Antiseptic and wound-care set | — | C/R/Ra | 12 oz | $10–$30 | Game-reference estimate, 2026-11-25; Packaged wound-care supplies |
+~~~~
+
+**PS-204** · SHA-256 `7f642cf3879fbefd83ce4493cc2bbac2a444538a34512561a088a54b3954b772`
+
+~~~~
+| EQ-059 | Splint set | — | C/R/Ra | 8 oz | $15–$40 | Game-reference estimate, 2026-11-25; Portable splint set |
+~~~~
+
+**PS-205** · SHA-256 `2560a1f732c6bf3593299737ce115700096c8a27dba2cf617556a80b89a0f923`
+
+~~~~
+| EQ-060 | Stethoscope and thermometer | assessment aids | R/R/Ra | 8 oz | $25–$100 | Game-reference estimate, 2026-11-25; Basic assessment instruments |
+~~~~
+
+**PS-206** · SHA-256 `54c90bc0fe84c4b403bd7777b6b6301f2dcdb04cdf6d5998e2c347284bab88a5`
+
+~~~~
+| EQ-061 | Pulse oximeter | assessment aid; needs battery | C/R/Ra | 2 oz | $20–$50 | Game-reference estimate, 2026-11-25; Battery-powered fingertip instrument |
+~~~~
+
+**PS-207** · SHA-256 `d91ec6eae13f925c530359da85b5bf1536e2fcce6eea0fc4b2fc5ccf34ce9c19`
+
+~~~~
+| EQ-062 | Blood pressure cuff | assessment aid | C/R/Ra | 1 lb | $25–$60 | Game-reference estimate, 2026-11-25; Manual blood pressure instrument |
+~~~~
+
+**PS-208** · SHA-256 `2d6a98723a342453a95325282a7be4cfeac1bcd297c64d0b1cf11136496d76d0`
+
+~~~~
+| EQ-063 | Field surgical kit | qualified use; restricted | R/R/Ra | 2 lb | $100–$300 | Game-reference estimate, 2026-11-25; Specialist medical instrument kit |
+~~~~
+
+**PS-209** · SHA-256 `6769631a9219bd891172e664d7345b43f7e8a783fc693fb494bd1134429128a8`
+
+~~~~
+| EQ-064 | Common medications (assorted) | supports care; expiry tracked | C/R/Ra | 8 oz | $15–$50 | Game-reference estimate, 2026-11-25; Assorted nonprescription supplies |
+~~~~
+
+**PS-210** · SHA-256 `7da8f98a9960c97f30df6ff5cb6b9fcde61c8fc44a2ea3c3d7234b5985e35581`
+
+~~~~
+| EQ-065 | Hygiene and sanitation kit | sanitation supplies | C/R/Ra | 2 lb | $20–$50 | Game-reference estimate, 2026-11-25; Personal hygiene kit |
+~~~~
+
+**PS-211** · SHA-256 `6b5d3ce039c9123a161a498782bf046e3ca5f9e988b4614db3def867035359cf`
+
+~~~~
+| EQ-066 | Water purification tablets | safer water supplies | C/C/R | 1 oz | $10–$20 | Game-reference estimate, 2026-11-25; Packaged water treatment tablets |
+~~~~
+
+---
+
+## PT-21: Rules and Mechanics/Inventory Rules.md (original table at line 1300; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-212** · SHA-256 `00a2a4481c535aa32d3939a9b8b7ae82ced8f703b1a60d848f210d376a9b3b3e`
+
+~~~~
+| EQ-067 | Backpack 40 L | carries load | C/C/R | 3 lb | $60–$180 | Game-reference estimate, 2026-11-25; Approximately 40 L backpack |
+~~~~
+
+**PS-213** · SHA-256 `e96fd88caef3bf6f0df8da62e7f578df4cdef244d94849bce90aa15d7ba194c5`
+
+~~~~
+| EQ-068 | Tent, two person | shelter | C/C/R | 3 lb 4 oz | $100–$550 | Game-reference estimate, 2026-11-25; Two-person three-season tent, packaged |
+~~~~
+
+**PS-214** · SHA-256 `66d06616a6e33356169ae163e8df38c68ca533adc507c1e1cff2022566062782`
+
+~~~~
+| EQ-069 | Sleeping bag | cold weather protection | C/C/R | 3 lb | $50–$180 | Game-reference estimate, 2026-11-25; General three-season sleeping bag |
+~~~~
+
+**PS-215** · SHA-256 `4da6948b2c6abf4fdf2b244dee8568640d404714d93d550679222a6c14e1b310`
+
+~~~~
+| EQ-070 | Sleeping pad | — | C/C/R | 1 lb 4 oz | $25–$100 | Game-reference estimate, 2026-11-25; Single-person sleeping pad |
+~~~~
+
+**PS-216** · SHA-256 `12903866c0787585a260ae51694d17de97b716d428299687a17bd73149a03a8d`
+
+~~~~
+| EQ-071 | Water filter (pump or squeeze) | safe water source; replacement elements are a supply | C/C/R | 8.2 oz complete reference kit; 3 oz filter only | $45.95–$45.99 | 2026-11-25: https://www.sawyer.com/product/squeeze-water-filter-system ; https://www.rei.com/product/103050/sawyer-squeeze-water-filter-system ; 0.1 micron hollow fiber, two pouches and cleaning accessories; squeeze reference variant |
+~~~~
+
+**PS-217** · SHA-256 `deede027892cb6530699bfcb76d210b65dc07f3b0bcad157be0f32e62a3a389b`
+
+~~~~
+| EQ-072 | Water bottle or bladder | — | C/C/R | 6 oz | $10–$35 | Game-reference estimate, 2026-11-25; Empty one-quart container |
+~~~~
+
+**PS-218** · SHA-256 `029101eed971a323dfbd2dada9dc827510a5b201c0625bb12b95710b79966a21`
+
+~~~~
+| EQ-073 | Collapsible water jug | storage | C/C/R | 1 lb | $15–$35 | Game-reference estimate, 2026-11-25; Empty collapsible five-gallon jug |
+~~~~
+
+**PS-219** · SHA-256 `23de54ccf32e0e5b79b60d568393f5f510167d65d35106ca9f15c79fbbba024c`
+
+~~~~
+| EQ-074 | Camp stove | needs fuel canisters | C/R/Ra | 12 oz | $25–$80 | Game-reference estimate, 2026-11-25; Portable camp stove without fuel |
+~~~~
+
+**PS-220** · SHA-256 `95778d4620d6d3eae514c7557eb14f999ba68a02234262c3904100d1d650ceff`
+
+~~~~
+| EQ-075 | Fuel canisters | consumable | C/R/Ra | 13 oz | $6–$12 | Game-reference estimate, 2026-11-25; Single full camp fuel canister |
+~~~~
+
+**PS-221** · SHA-256 `1d37509b7eb89fe4c83854f225754efc788ac509196f90742c55e08253323632`
+
+~~~~
+| EQ-076 | Cookset | — | C/C/R | 2 lb | $25–$80 | Game-reference estimate, 2026-11-25; Compact camp cookware |
+~~~~
+
+**PS-222** · SHA-256 `e78353c96a3530de990754fe9c04461f3ce5e16cfd6210904383d97f5a492b6b`
+
+~~~~
+| EQ-077 | Emergency food rations (pack) | food units per F20 | C/R/Ra | 2 lb | $15–$35 | Game-reference estimate, 2026-11-25; Packaged emergency ration assortment |
+~~~~
+
+**PS-223** · SHA-256 `8e59722116b0249b775dbb19748838de44d80b19314804ac66168411ad34defc`
+
+~~~~
+| EQ-078 | Canned food (case) | food units; long shelf life | C/R/Ra | 12 lb | $15–$35 | Game-reference estimate, 2026-11-25; Case of twelve standard cans |
+~~~~
+
+**PS-224** · SHA-256 `9df1dbe791689e3ba17f13142c3f48da1eee94215e1dd29010f9e974274038f6`
+
+~~~~
+| EQ-079 | Compass | Navigation | C/C/R | 2 oz | $15–$50 | Game-reference estimate, 2026-11-25; Baseplate compass |
+~~~~
+
+**PS-225** · SHA-256 `b9141c3ced19a78bc3ee3903c95d5cd219cc43d3ceaf44de76f2dc95b7f22870`
+
+~~~~
+| EQ-080 | Paper map set (regional) | Navigation | C/C/R | 8 oz | $10–$30 | Game-reference estimate, 2026-11-25; Regional printed map set |
+~~~~
+
+**PS-226** · SHA-256 `3b78f641b8f307c315f96d541519df60dd424c87d849cb5dda36daa805928d2e`
+
+~~~~
+| EQ-081 | Handheld GPS | needs batteries and signal | C/Ra/U | 8 oz | $100–$350 | Game-reference estimate, 2026-11-25; Battery-powered handheld navigation device |
+~~~~
+
+**PS-227** · SHA-256 `18248b3fe9d9a581048c9e3e57e80e6b4011c304004f4b038e6c6f4a099ebd56`
+
+~~~~
+| EQ-083 | Fire starter kit and lighter | — | C/C/R | 4 oz | $10–$25 | Game-reference estimate, 2026-11-25; Packaged fire-starting supplies |
+~~~~
+
+**PS-228** · SHA-256 `bf0900c4fb5c2347bac64dc72810420f2b1e7b30d6730988fec8d8890b0ef2b0`
+
+~~~~
+| EQ-084 | Rain jacket | weather protection | C/C/R | 12 oz | $40–$150 | Game-reference estimate, 2026-11-25; Packable rain shell |
+~~~~
+
+**PS-229** · SHA-256 `56c3c2a3c9d2fa61e59b6515ab29141934f762f2eb87dafb7cffb564b88c111e`
+
+~~~~
+| EQ-085 | Hiking boots | — | C/C/R | 3 lb | $80–$200 | Game-reference estimate, 2026-11-25; Pair of hiking boots |
+~~~~
+
+**PS-230** · SHA-256 `160210fd21705bb893cf26ea39af27900754b6b5a64cf3c8f3aae3a060bba5fd`
+
+~~~~
+| EQ-086 | Winter coat | cold protection | C/C/R | 3 lb | $80–$250 | Game-reference estimate, 2026-11-25; Insulated winter coat |
+~~~~
+
+**PS-231** · SHA-256 `7cc4272157ffefc8d8cba9d6c65c8b133707b15e480c0f62f0c5c262a9214be9`
+
+~~~~
+| EQ-087 | Wool blanket | — | C/C/R | 4 lb | $40–$100 | Game-reference estimate, 2026-11-25; Full-size wool blanket |
+~~~~
+
+**PS-232** · SHA-256 `5ec968fa14bb8e551406c41c092c7bc5da1ba65687b93f5ef5255f19d36683c1`
+
+~~~~
+| EQ-088 | Fishing kit | food source; needs time and skill | C/C/C | 1 lb | $20–$60 | Game-reference estimate, 2026-11-25; Compact fishing tackle kit |
+~~~~
+
+**PS-233** · SHA-256 `23ba8938969c7fc77481a5985a8e57e80c566f6642da29a65172839b79bc8dc1`
+
+~~~~
+| EQ-089 | Seed packet set | Agriculture; seasonal | C/R/R | 4 oz | $10–$30 | Game-reference estimate, 2026-11-25; Assorted vegetable seed packets |
+~~~~
+
+---
+
+## PT-22: Rules and Mechanics/Inventory Rules.md (original table at line 1329; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-234** · SHA-256 `d8ebee931131fff629efdda097109a5d6ffe3dcf2116a293c99da4f16834a843`
+
+~~~~
+| EQ-090 | Heavy work clothing | armor 1 against abrasion and minor impacts | C/C/R | 4 lb | $50–$120 | Game-reference estimate, 2026-11-25; Work shirt and trousers |
+~~~~
+
+**PS-235** · SHA-256 `6f25b53855b9df3d32cfc8c8b01d770bb3e30ba2e9ab2be8870a3fdd626ec9d4`
+
+~~~~
+| EQ-091 | Hi-visibility vest | — | C/C/R | 4 oz | $8–$25 | Game-reference estimate, 2026-11-25; High visibility work vest |
+~~~~
+
+**PS-236** · SHA-256 `a6c10200a7549dea2d9614ba6893dc296e66d0cf469812477c0e9b22300f1a09`
+
+~~~~
+| EQ-092 | Hard hat | armor 1 against falling debris | C/C/R | 14 oz | $15–$50 | Game-reference estimate, 2026-11-25; Industrial hard hat |
+~~~~
+
+**PS-237** · SHA-256 `9d0daefad1b56a00a9641ef491049e0a9e0132b725dc990828bd50c2e1cc0260`
+
+~~~~
+| EQ-093 | Safety glasses | — | C/C/R | 2 oz | $8–$25 | Game-reference estimate, 2026-11-25; Safety eyewear |
+~~~~
+
+**PS-238** · SHA-256 `a54e1d5b6f34bbc132cb8eccc0b6b7db1cce828dbbd91db48301f035a396a1c6`
+
+~~~~
+| EQ-095 | Protective vest | armor 2 against the harm types it covers | R/R/Ra | 8 lb | $200–$600 | Game-reference estimate, 2026-11-25; Fictional protective vest |
+~~~~
+
+**PS-239** · SHA-256 `0ab738da00954e91f8228cdddde3b482dfc104567822fbb94c326412a771f371`
+
+~~~~
+| EQ-096 | Rigid helmet | armor 1 head protection | R/R/Ra | 3 lb | $80–$250 | Game-reference estimate, 2026-11-25; Fictional rigid protective helmet |
+~~~~
+
+---
+
+## PT-23: Rules and Mechanics/Inventory Rules.md (original table at line 1343; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-240** · SHA-256 `52c53e4b9a35674788721c23a47f71fb4d76c977c7ee979833ca218093aef92a`
+
+~~~~
+| EQ-108 | Bicycle | — | C/C/C | 30 lb | $200–$600 | Game-reference estimate, 2026-11-25; General adult bicycle |
+~~~~
+
+**PS-241** · SHA-256 `22d9933cadf296bc26cb99df104f38c42fcb56286414e184570497a3ddd72f0f`
+
+~~~~
+| EQ-109 | Electric bicycle | needs charging | C/R/Ra | 55 lb | $700–$2,000 | Game-reference estimate, 2026-11-25; Adult electric bicycle |
+~~~~
+
+**PS-242** · SHA-256 `adb43500d855bee0445f482ba18e73e75826f651ca9784b5e41d70c4f6b265f3`
+
+~~~~
+| EQ-110 | Motorcycle | — | C/R/Ra | 450 lb | $3,000–$8,000 | Game-reference estimate, 2026-11-25; General used road motorcycle |
+~~~~
+
+**PS-243** · SHA-256 `bc7b87a4a9c6d15cf59cd5f7971a2260931596b780e86afc00f2d423d8a6be6b`
+
+~~~~
+| EQ-111 | Passenger car | — | C/R/Ra | 3,200 lb | $6,000–$20,000 | Game-reference estimate, 2026-11-25; Used passenger car, curb weight |
+~~~~
+
+**PS-244** · SHA-256 `7c98ed7f53a1d6c5ad8ed73747a0adf5859d34733f8b8d4083f3ef59da86cf9b`
+
+~~~~
+| EQ-112 | Pickup truck | cargo and towing | C/R/Ra | 5,000 lb | $10,000–$30,000 | Game-reference estimate, 2026-11-25; Used pickup, curb weight |
+~~~~
+
+**PS-245** · SHA-256 `96766d7bf6c640f4cf89a11910acb5b57afbd4255050c9ba83d2d90f1df48ff1`
+
+~~~~
+| EQ-113 | Cargo van | — | C/R/Ra | 5,500 lb | $10,000–$30,000 | Game-reference estimate, 2026-11-25; Used cargo van, curb weight |
+~~~~
+
+**PS-246** · SHA-256 `5ef75dc5f24e14bfebf1e0ac89f02131e893f4e6da259e1cde86396f128225f8`
+
+~~~~
+| EQ-114 | Farm tractor | needs fuel; Agriculture work | C/R/Ra | 3,500 lb | $8,000–$25,000 | Game-reference estimate, 2026-11-25; Used compact farm tractor |
+~~~~
+
+**PS-247** · SHA-256 `7cfba6b889f2988fcf2faff3f59c2236aff387a3ae0c9944c6f5155b178eeb15`
+
+~~~~
+| EQ-115 | All-terrain vehicle | — | C/R/Ra | 650 lb | $3,000–$8,000 | Game-reference estimate, 2026-11-25; General utility ATV |
+~~~~
+
+**PS-248** · SHA-256 `4a3ee02684be6914118cc60068870887e2dfb6f03bcfc5cf3f5764448f2b8cc8`
+
+~~~~
+| EQ-116 | Rowboat or canoe | — | C/C/C | 75 lb | $400–$1,200 | Game-reference estimate, 2026-11-25; Two-person canoe |
+~~~~
+
+**PS-249** · SHA-256 `e36e5cd418d06778190d26c3d41b55941c8ac4c9b3e9eb08dff9b185900f2f6f`
+
+~~~~
+| EQ-117 | Utility trailer | — | C/R/R | 750 lb | $1,000–$3,000 | Game-reference estimate, 2026-11-25; Empty utility trailer |
+~~~~
+
+**PS-250** · SHA-256 `b9f2840ea4a608ff9fc02133915a85890c49cdb47863107653e9269487842008`
+
+~~~~
+| EQ-119 | Riding horse and tack | animal care required (Animal Husbandry) | R/C/C | 1,100 lb | $1,500–$6,000 | Game-reference estimate, 2026-11-25; Horse and tack combined; animal mass not carried inventory |
+~~~~
+
+---
+
+## PT-24: Rules and Mechanics/Inventory Rules.md (original table at line 1361; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-251** · SHA-256 `97cd1c406bcdf9bac8b5260e380e4b2ccf54010c172a3a4cf551e50aef5bbd11`
+
+~~~~
+| EQ-120 | Hand tool set (garden) | — | C/C/C | 8 lb | $40–$100 | Game-reference estimate, 2026-11-25; Assorted manual garden tools |
+~~~~
+
+**PS-252** · SHA-256 `972a9892665aaceb9a172dfd6d00d317e2627972f68d8bd551cfc2663a5e76cc`
+
+~~~~
+| EQ-121 | Irrigation hose and fittings | — | C/C/C | 12 lb | $30–$80 | Game-reference estimate, 2026-11-25; 50 ft hose and fittings |
+~~~~
+
+**PS-253** · SHA-256 `f92cf1c45a303190ec1cedb1ad6fade3d05000ec4279ce2006e89b0cd0299ecc`
+
+~~~~
+| EQ-122 | Fencing kit | — | C/C/C | 60 lb | $100–$250 | Game-reference estimate, 2026-11-25; Small fencing supply bundle |
+~~~~
+
+**PS-254** · SHA-256 `4ca142e674413b20b7995d5d8ec687da259ef165fa9d0d7997da67816d074b36`
+
+~~~~
+| EQ-123 | Poultry coop kit | — | C/C/C | 100 lb | $200–$500 | Game-reference estimate, 2026-11-25; Small poultry shelter kit |
+~~~~
+
+**PS-255** · SHA-256 `6b9440ca9323bcd112241f5bc96a43975c7de5894446d729035957a3be3c5e9d`
+
+~~~~
+| EQ-124 | Livestock feed (bag) | food unit for animals | C/C/C | 50 lb | $15–$35 | Game-reference estimate, 2026-11-25; One bag of livestock feed |
+~~~~
+
+**PS-256** · SHA-256 `3a4c24a2e932fff833933e8d10557a72652ec5ec0d89d8979ffed84c99aa42de`
+
+~~~~
+| EQ-125 | Beehive kit | Animal Husbandry; seasonal | C/C/C | 35 lb | $100–$250 | Game-reference estimate, 2026-11-25; Empty starter hive equipment |
+~~~~
+
+**PS-257** · SHA-256 `11b441e917c854b02210b18de097a61dcd4d1bb1b6b453bbd2b923364b64603e`
+
+~~~~
+| EQ-126 | Food dehydrator | needs power or sun | C/R/Ra | 8 lb | $50–$150 | Game-reference estimate, 2026-11-25; Household electric dehydrator |
+~~~~
+
+**PS-258** · SHA-256 `ecfca26d154ab7a07ad34e423edd4bd1d95613bf1ce021e7cdd89f18b0bfd2e2`
+
+~~~~
+| EQ-127 | Canning and preserving kit | Food preservation; supplies consumed | C/C/C | 20 lb | $100–$250 | Game-reference estimate, 2026-11-25; Canner and starter jar set |
+~~~~
+
+**PS-259** · SHA-256 `2acf9230d151eb2886364aa9045c4f06be2a2dc8bd1a79432bb57cc8019af5b4`
+
+~~~~
+| EQ-128 | Hand grain mill | — | C/C/C | 12 lb | $70–$200 | Game-reference estimate, 2026-11-25; Manual grain mill |
+~~~~
+
+**PS-260** · SHA-256 `71de3e52811d36a8a0f9a73bdc2242e07a1c04dab053443d634d2070fa41e402`
+
+~~~~
+| EQ-129 | Fertilizer or compost supply | — | C/C/C | 40 lb | $8–$30 | Game-reference estimate, 2026-11-25; Bag of soil amendment |
+~~~~
+
+---
+
+## PT-25: Rules and Mechanics/Inventory Rules.md (original table at line 1378; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-261** · SHA-256 `e4ba56c9a75390056116d287d5e69d63dbe903cf35757d52e1fd94da9bd9b66b`
+
+~~~~
+| EQ-130 | Laptop | needs power | C/R/Ra | 4 lb | $300–$1,000 | Game-reference estimate, 2026-11-25; General laptop with charger |
+~~~~
+
+**PS-262** · SHA-256 `eee9a2fc47450616c7fc01079cd04b2774e2a98fdf90e5e1d52642ab8738cfa6`
+
+~~~~
+| EQ-131 | Tablet | needs power | C/R/Ra | 1 lb 4 oz | $150–$600 | Game-reference estimate, 2026-11-25; General tablet with charger |
+~~~~
+
+**PS-263** · SHA-256 `8e0baaf10d927aec9c82af638d5089194ddf542deaf25cd12fc8c8f26f30d8fd`
+
+~~~~
+| EQ-132 | External storage drive | — | C/R/Ra | 8 oz | $50–$120 | Game-reference estimate, 2026-11-25; Portable external storage drive |
+~~~~
+
+**PS-264** · SHA-256 `7de855f97958fdbe97d5ca644e55a6e730052277cd5336de0a011e0083c3d97f`
+
+~~~~
+| EQ-133 | Digital camera | evidence capture | C/R/Ra | 1 lb 8 oz | $200–$700 | Game-reference estimate, 2026-11-25; General digital camera with battery |
+~~~~
+
+**PS-265** · SHA-256 `87e8c9c8e56a2ed49213d09a0005b2016ed7b7dfb552655ffd7757f7dc84acbe`
+
+~~~~
+| EQ-134 | Voice recorder | — | C/R/Ra | 4 oz | $30–$100 | Game-reference estimate, 2026-11-25; Portable digital voice recorder |
+~~~~
+
+**PS-266** · SHA-256 `79a2dbc28945e6e8107199c537dd571f151464593fe96579bc5126ad133799ae`
+
+~~~~
+| EQ-137 | Magnifier and UV light | Search | C/R/Ra | 8 oz | $20–$60 | Game-reference estimate, 2026-11-25; Hand magnifier and UV inspection light |
+~~~~
+
+**PS-267** · SHA-256 `56db2839ad6e7bfb43c36d1191f91d1ab5ccf37a71f16fbb7cd909e9fbd7f044`
+
+~~~~
+| EQ-138 | Notebook and printed forms | — | C/C/C | 1 lb | $5–$20 | Game-reference estimate, 2026-11-25; Notebook and assorted forms |
+~~~~
+
+**PS-268** · SHA-256 `047690ae7dd196f3e2c8d7ca91ba4ed965d1bf885468ab1a4dea5834bb721741`
+
+~~~~
+| EQ-139 | Drone (small) | Surveillance; battery limited | R/Ra/U | 2 lb | $200–$700 | Game-reference estimate, 2026-11-25; Generic small camera drone kit |
+~~~~
+
+**PS-269** · SHA-256 `43bd4e3b5df5fe5ca0aea0d7ea86ebb22a665003d594e76cb1a3cae007f14dab`
+
+~~~~
+| EQ-140 | Printed map and evidence board kit | case management | C/C/C | 5 lb | $25–$80 | Game-reference estimate, 2026-11-25; Portable case organization supplies |
+~~~~
+
+---
+
+## PT-26: Rules and Mechanics/Inventory Rules.md (original table at line 1394; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-270** · SHA-256 `b8290975bb0575800b2f946bf5240d1311410149d2dce4ccf0cccf0dd729d6fa`
+
+~~~~
+| EQ-141 | Salt or spice supply | trade good | C/C/C | 2 lb | $5–$20 | Game-reference estimate, 2026-11-25; Packaged salt and spices |
+~~~~
+
+**PS-271** · SHA-256 `f77573e0a7e4139c9dd185ff90959737a10cbececda7fd7f630241f58e35c765`
+
+~~~~
+| EQ-142 | Tobacco or alcohol (small lot) | trade good | C/C/C | 2 lb | $15–$50 | Game-reference estimate, 2026-11-25; Abstract small trade lot |
+~~~~
+
+**PS-272** · SHA-256 `50e9a9cc604cb30aede19f732bf23dc4f3309d6c78278a4dde051d99555e9165`
+
+~~~~
+| EQ-143 | Spare parts bundle (generic) | repair supplies | C/C/C | 5 lb | $20–$100 | Game-reference estimate, 2026-11-25; Assorted general repair supplies |
+~~~~
+
+**PS-273** · SHA-256 `dff0269e2b347b3909070b9c7aa0febeeb77356cacef3c5f4a4efb058c166ae0`
+
+~~~~
+| EQ-144 | Medicine bundle (assorted) | trade good | C/R/Ra | 1 lb | $30–$100 | Game-reference estimate, 2026-11-25; Abstract assorted medical trade supplies |
+~~~~
+
+**PS-274** · SHA-256 `dc273c29c81440d1c77a0e648d27c0c7959326e57fd7a59c726a9802f2750d33`
+
+~~~~
+| EQ-145 | Fuel (small lot) | trade good | C/R/Ra | 6 lb 8 oz | $3–$6 | Game-reference estimate, 2026-11-25; One gallon of fuel with lightweight container allowance |
+~~~~
+
+**PS-275** · SHA-256 `417dda85b456ddcabad2e0da9ea07bd41fdc98df0ac351436f5fd1c4e05f73e1`
+
+~~~~
+| EQ-146 | Veterinary field kit | animal care only; no medication | C/C/C | 3 lb 12 oz | $40–$120 | Game-reference estimate, 2026-12-13 (D-P2-01); DR-17 bundle, provisional components |
+~~~~
+
+---
+
+## PT-27: Rules and Mechanics/Inventory Rules.md (original table at line 1430; equipment availability, same method)
+
+Original header and separator rows:
+
+~~~~
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date | Source line |
+|---|---|---|---|---|---|---|---|
+~~~~
+
+Slots (original row, verbatim, with SHA-256):
+
+**PS-276** · SHA-256 `30f8898b1f3c5b76a1ce5f942213263eb07d2df89f60c1e94da425f4c2199de6`
+
+~~~~
+| EQ-032 | Felling axe | harm High profile, two-handed | C/C/R | 5 lb | $35–$100 | Game-reference estimate, 2026-11-25; Full-size axe | | 79 |
+~~~~
+
+**PS-277** · SHA-256 `872f39bb80fe1d9100a5586b3236c8e1b906ed8add94aace6c639da894ab411e`
+
+~~~~
+| EQ-034 | Crowbar | harm Moderate profile | C/C/R | 3 lb | $15–$40 | Game-reference estimate, 2026-11-25; General pry bar | | 81 |
+~~~~
+
+**PS-278** · SHA-256 `754e24c8e458759bb401312b69f49e05c5d5a2514c189388b3994de09c63a7f2`
+
+~~~~
+| EQ-097 | Protective suit (chemical) | specialist hazard protection | R/R/Ra | 3 lb | $50–$200 | Game-reference estimate, 2026-11-25; Specialist protective garment | | 163 |
+~~~~
+
+**PS-279** · SHA-256 `2c45cddc634a48b2f4d4d31979e695f09afdce98ae5d4d6a3a413212f47ed2d5`
+
+~~~~
+| EQ-098 | Improvised weapon | harm Low–Moderate profile | C/C/C | 2 lb | $0–$20 | Game-reference estimate, 2026-11-25; Abstract improvised item | | 170 |
+~~~~
+
+**PS-280** · SHA-256 `f1ebe65f4baa874589aab6f249a25147692382eec62e423c12703e52ad23ddfd`
+
+~~~~
+| EQ-099 | Baton or club | harm Moderate profile, engaged | C/C/C | 2 lb | $10–$40 | Game-reference estimate, 2026-11-25; Generic fictional club | | 171 |
+~~~~
+
+**PS-281** · SHA-256 `ca9b1293f2553c4328289158391bf096c7e03f4e3776a3566a3f274916cb2b1d`
+
+~~~~
+| EQ-100 | Heavy hand weapon | harm High profile, engaged | R/C/C | 5 lb | $30–$100 | Game-reference estimate, 2026-11-25; Generic fictional heavy hand weapon | | 172 |
+~~~~
+
+**PS-282** · SHA-256 `90a397d7dd8c436f300204524a8b54a1bb1c4771453e01537f62ca315351a10a`
+
+~~~~
+| EQ-101 | Bow | harm High profile, near and far at −20 | C/C/C | 3 lb | $100–$300 | Game-reference estimate, 2026-11-25; Generic fictional bow | | 173 |
+~~~~
+
+**PS-283** · SHA-256 `9f5d13839838f21eb432e210d7948902386d461fe5ffd76a482496b8c9edf161`
+
+~~~~
+| EQ-102 | Crossbow | harm High profile, near and far at −20 | C/C/C | 7 lb | $150–$400 | Game-reference estimate, 2026-11-25; Generic fictional crossbow | | 174 |
+~~~~
+
+**PS-284** · SHA-256 `c98af426f4ef5495bc1ea046b12c045498acb19f3dc2dd7a693e819afced817a`
+
+~~~~
+| EQ-104 | Long gun (hunting) | harm Extreme profile, near and far | R/R/Ra | 8 lb | $400–$900 | Game-reference estimate, 2026-11-25; Fictional generic game category | | 176 |
+~~~~
+
+**PS-285** · SHA-256 `5d3df384b5b305493f628e72e639d851832291d9127cf77c92f1d483a763edc4`
+
+~~~~
+| EQ-118 | Hand cart or wheelbarrow | — | C/C/C | 35 lb | $60–$150 | Game-reference estimate, 2026-11-25; Empty wheelbarrow | | 196 |
+~~~~

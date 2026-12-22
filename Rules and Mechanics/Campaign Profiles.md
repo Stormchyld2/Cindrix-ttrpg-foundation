@@ -76,6 +76,54 @@ Property and Facilities, section "3. Wages used". Each slot supplies: $ per day;
 
 Property and Facilities, section "2. The three procedures". Each slot supplies: value.
 
+### PT-16
+
+Inventory Rules, equipment table beginning at original line 1208. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### PT-17
+
+Inventory Rules, equipment table beginning at original line 1227. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### PT-18
+
+Inventory Rules, equipment table beginning at original line 1244. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### PT-19
+
+Inventory Rules, equipment table beginning at original line 1256. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### PT-20
+
+Inventory Rules, equipment table beginning at original line 1281. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### PT-21
+
+Inventory Rules, equipment table beginning at original line 1300. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### PT-22
+
+Inventory Rules, equipment table beginning at original line 1329. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### PT-23
+
+Inventory Rules, equipment table beginning at original line 1343. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### PT-24
+
+Inventory Rules, equipment table beginning at original line 1361. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### PT-25
+
+Inventory Rules, equipment table beginning at original line 1378. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### PT-26
+
+Inventory Rules, equipment table beginning at original line 1394. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
+### PT-27
+
+Inventory Rules, equipment table beginning at original line 1430. Each slot supplies: availability (a three-part availability code in the source game). Other cells of the row are unchanged.
+
 ## Not converted by this document
 
 The following remain, and are reported as unresolved in the Issue Register (IS-006): era-labelled prose parameters outside tables; catalogue and setting content that carries era identifiers and is cited by other rules (for example `DZ-LOCAL`, `DZ-G`, `SL-G` records); the setting identity and era-transition provisions of the Game Foundations and World Simulation; and the currency unit BVU. Each needs an owner decision on whether it is universal, configurable or game-specific.
