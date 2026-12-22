@@ -237,7 +237,7 @@ Run by the implementing session. Not independent verification and not human play
 
 | Check | Result |
 |---|---|
-| Reversal check (every recorded transformation undone in reverse order) | 38 of 40 rules, Game Master and Characters files identical to the pre-change revision; Travel and Environment and Hazards and Animals differ only by the documented CF-034 and CF-029 edits (the CF-027 Era definition edit is also recorded) |
+| Reversal check (every recorded transformation undone in reverse order) | 37 of 40 rules, Game Master and Characters files identical to the pre-change revision; Travel and Environment, Hazards and Animals and Game Foundations differ only by the documented CF-034, CF-029 and CF-027 (Era definition) edits |
 | Profile slots | 285 of 285 rows restore exactly (section 16 method) |
 | Price cells | 131 of 131 restore exactly |
 | BVU to VU | 168 of 168 lines restore exactly |
