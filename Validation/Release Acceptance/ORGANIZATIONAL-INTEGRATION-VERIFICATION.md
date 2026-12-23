@@ -327,3 +327,6 @@ Base `ebabb3a`. Independent verification recorded: Atlas's targeted verification
 
 Evidence: [Round 5](IS-006%20Evidence/Round%205/README.md), [Desk Verification](IS-006%20Evidence/Desk%20Verification.md).
 
+## 24. Closure of IS-006 (CF-047)
+
+On the owner's instruction of 2026-12-23 ("Close is-006"), IS-006 is recorded Closed. Basis, as reported by the owner and nothing more: Atlas's targeted independent verification of `ebabb3a` confirms that the independent configuration architecture addresses the principal IS-006 deficiency; the owner confirmed the closeout report for `a234ac1`; the CF-045 and CF-046 corrections are implemented (section 23). Evidence locations: Issue Register IS-006, `Validation/Release Acceptance/IS-006 Evidence/` (Desk Verification, Rounds 2 to 5). This is an owner disposition; it does not certify human playtesting, mechanical calibration or release acceptance. The other nine findings remain Remediated, pending verification.
