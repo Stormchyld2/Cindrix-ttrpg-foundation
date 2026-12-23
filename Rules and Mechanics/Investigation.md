@@ -78,6 +78,8 @@ Retain the existing abstract security grades.
 
 The existing physical and technological task intervals remain preserved in their respective modules.
 
+> **Progress sizes (CF-051).** The extended-progress figures above are unchanged. Their mapping to the standard tracker sizes of [Universal Progress Tracking](Universal%20Progress%20Tracking.md) is an open owner decision (OQ-28). The three-step alert marker is an existing threat mechanic and is reused as danger rather than duplicated.
+
 The framework can be extended to accommodate fictional obstacles across different settings.
 
 | Barrier category | Application |

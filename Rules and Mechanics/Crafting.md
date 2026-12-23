@@ -173,6 +173,8 @@ Magical recipes may include additional requirements such as magical knowledge, r
 
 Retain the distinction between labor hours and elapsed time.
 
+> **Progress trackers (CF-051).** Labor hours, elapsed time and stages recorded under this file and [Construction](Construction.md) are the authoritative progress record; [Universal Progress Tracking](Universal%20Progress%20Tracking.md) adds no second tracker for the same work, and exceptional success there never shortens required labor hours.
+
 For example, a project requiring twelve labor hours and a minimum of six elapsed hours could be completed by two qualified workers contributing six hours each.
 
 Adding more workers cannot reduce the project below its minimum elapsed duration or exceed workshop capacity.

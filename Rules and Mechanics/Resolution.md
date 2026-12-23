@@ -111,6 +111,8 @@ All of the following existing procedures should remain universal.
 
 ### 5. Extended task resolution
 
+> **Optional universal framework (CF-051).** [Universal Progress Tracking](Universal%20Progress%20Tracking.md) is the owner-approved universal extended-task framework (sizes 4, 6, 8 and 12; advancement +1 and +2; assisted and parallel work; danger trackers). Its relationship to this section is an open owner decision (OQ-25 to OQ-28, Owner Decision Package). Until decided, this section is unchanged and authoritative wherever a game does not elect that module, and a task never uses both.
+
 This mechanic is particularly useful across different genres.
 
 | Task complexity | Default progress required |
