@@ -122,7 +122,7 @@ Carry an unresolved requirement as pending. On resumption check the outcome ID b
 | Degrees, difficulty, assistance | R01–R03, Core chapter 2 |
 | Combat round, defense, cover | [Combat](../Rules%20and%20Mechanics/Combat.md) |
 | Project ledger fields and states | [Advancement and Training](../Rules%20and%20Mechanics/Advancement%20and%20Training.md) |
-| Extended task progress, crafting and construction | [Resolution](../Rules%20and%20Mechanics/Resolution.md), [Crafting](../Rules%20and%20Mechanics/Crafting.md), [Construction](../Rules%20and%20Mechanics/Construction.md) (R02) |
+| Extended task progress, crafting and construction | [Resolution](../Rules%20and%20Mechanics/Resolution.md), [Crafting](../Rules%20and%20Mechanics/Crafting.md), [Construction](../Rules%20and%20Mechanics/Construction.md), [Universal Progress Tracking](../Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md) |
 
 ## Supplementary records and the primary sheet
 

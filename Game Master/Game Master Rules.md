@@ -238,7 +238,7 @@ Editorial guidance using F19/F19B–D, F15, F26 and existing GM-06/08/09/11. Tra
 
 **Worked outing:** Four friends plan a nature walk and a visit to a local museum. An unburdened steady 8 km road walk takes two hours and costs four stamina per traveler under F19B. A known closure is revealed without rolling. They choose an available 4 km road detour, adding one hour and two stamina each. A museum visit lasts one additional hour, so four hours elapse excluding other stops, with six travel stamina spent per traveler. Do not charge museum time as walking exertion; daily rations are assessed once under F20 where relevant. If the group instead goes home, preserve elapsed time and actual costs; no mandatory continuation.
 
-**Discovery and research:** A local history group wants to establish when a public building was renovated. Public records reveal obvious information. An optional detailed question uses F19D's R02 example: target progress 6, one hour per interval, strong +2, failure 0, exceptional +3, standard +1; total six in four hours. A closed archive is a real access constraint, not a failed skill check. An independent annual report or willing witness provides another route where essential conclusions are involved. Record source and reliability; no automatic advancement for completing research.
+**Discovery and research:** A local history group wants to establish when a public building was renovated. Public records reveal obvious information. An optional detailed question uses the extended-task framework (Universal Progress Tracking): a moderate task of size 6 with a one-hour work interval; for example standard +1, strong +1, failure 0, exceptional +2, standard +1, strong +1 completes in six hours. A closed archive is a real access constraint, not a failed skill check. An independent annual report or willing witness provides another route where essential conclusions are involved. Record source and reliability; no automatic advancement for completing research.
 
 **Recreation and competitions:** Ask what participants want from a gathering, hobby or contest. Ordinary photography, sightseeing, introductions or a friendly game may be narrated. For an uncertain contest declare judging criteria, eligibility, ties and prize before rolling. A repair competition requiring a working result cannot award qualification to two failed entrants merely because one rolled better. Use F19D's relative-only contest procedure only when the event is genuinely relative. No universal hobby score, mandatory contest rounds or automatic reputation.
 
@@ -922,7 +922,7 @@ For an ungoverned circumstance independent of ability, see [GM chance roll](../R
 
 **Reading a success.** Failure: the intent is not achieved and a declared consequence applies. Standard: the intent is achieved as stated. Strong: achieved with a small extra benefit in time, quality, subtlety or information. Exceptional: a notable extra benefit. Critical success: an outstanding result. Critical failure: the declared consequence plus a complication. These are fictional benefits. They add no numeric bonus, progress or harm beyond what an owning rule already gives. Where appropriate, these degrees guide the fictional interpretation of the result. Specific subsystem rules take precedence, and additional benefits must not duplicate effects already awarded by those rules.
 
-**Choosing the scale.** No roll for routine or impossible actions. One check (R01) for a single uncertain act. Assisted (R02) when helpers contribute. Extended (R02) for sustained work. Opposed checks for contests. Group procedures (F12C) for many participants. Organization and world procedures (F23, F24) for institutions and regions.
+**Choosing the scale.** No roll for routine or impossible actions. One check (R01) for a single uncertain act. Assisted (R02) when helpers contribute. Extended (Universal Progress Tracking) for sustained work. Opposed checks for contests. Group procedures (F12C) for many participants. Organization and world procedures (F23, F24) for institutions and regions.
 
 ## Difficulty ladder (R03)
 | Task difficulty | Target modifier |
@@ -974,23 +974,8 @@ For final target **T**, after clamp: 01 critical success; rolls **02 through flo
 | Optional push after noncritical failure | Once if plausible; announce additional risk; second failure incurs declared consequence |
 | Critical failure, irreversible action, unchanged opposed contest | No ordinary push |
 
-## Extended tasks (R02)
-| Complexity | Default progress target |
-|---|---:|
-| Simple | 3 |
-| Substantial | 6 |
-| Complex | 10 |
-
-| Result | Progress this interval |
-|---|---:|
-| Critical success | +4 |
-| Exceptional | +3 |
-| Strong | +2 |
-| Standard | +1 |
-| Failure | 0 |
-| Critical failure | 0, plus declared setback (normally −1 accumulated progress, minimum 0, **or** equivalent cost) |
-
-GM declares interval, deadline, prerequisites and costs before work. Each interval consumes time/resources. No extra roll for the same work interval. Routine work may earn +1 progress per interval without a roll.
+## Extended tasks (consolidated)
+Standard tracker sizes 4, 6, 8 and 12; failure 0, standard and strong success +1, exceptional and critical success +2, assured routine work +1 without a roll. The full procedure is in [Universal Progress Tracking](../Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md).
 
 ## Optional independent circumstance D20 (R04)
 Use only when a **separate** uncertain consequence matters and its categories are declared before rolling; it never overrides the D100 result.

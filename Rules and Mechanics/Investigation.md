@@ -71,14 +71,14 @@ Retain the existing abstract security grades.
 | Grade | Classification | Difficulty | Extended progress |
 | --- | --- | --- | --- |
 | 0 | Basic | Routine or +10 | — |
-| 1 | Standard | 0 | 3 |
+| 1 | Standard | 0 | 4 |
 | 2 | Challenging | −10 | 6 |
-| 3 | Difficult | −20 | 6 |
-| 4 | Severe | −30 | 10 |
+| 3 | Difficult | −20 | 8 |
+| 4 | Severe | −30 | 12 |
 
 The existing physical and technological task intervals remain preserved in their respective modules.
 
-> **Progress sizes (CF-051).** The extended-progress figures above are unchanged. Their mapping to the standard tracker sizes of [Universal Progress Tracking](Universal%20Progress%20Tracking.md) is an open owner decision (OQ-28). The three-step alert marker is an existing threat mechanic and is reused as danger rather than duplicated.
+> **Progress sizes (CF-052).** Grades 1 to 4 use the standard tracker sizes of [Universal Progress Tracking](Universal%20Progress%20Tracking.md): 4, 6, 8 and 12. Difficulty modifiers, work intervals, essential clue access and the three-step alert marker are unchanged. The alert marker is an existing threat mechanic and is reused as danger rather than duplicated.
 
 The framework can be extended to accommodate fictional obstacles across different settings.
 
@@ -152,7 +152,7 @@ Record ID, source, observed time, discovery time, provenance, observation/infere
 ## Procedure and modes
 Declare question and method, check feasibility, reveal obvious facts, resolve uncertain detail, advance F11 time, update evidence and hypotheses. Standard clue cards; Advanced custody and competing hypotheses; Simulation detailed fictional procedural records. Example meeting conclusion has witness, receipt and independent public record routes; losing one leaves alternatives. Case folder, suspect sheet, timeline, clue matrix and visibility controls specified. F26 owns adventure content; F36 tests solvability and pacing.
 
-**Research application:** F19D §2 uses R02 extended tasks for sustained research while retaining F15's essential clue access and truth/knowledge distinctions.
+**Research application:** F19D §2 uses Universal Progress Tracking extended tasks for sustained research while retaining F15's essential clue access and truth/knowledge distinctions.
 
 
 ---
@@ -161,9 +161,9 @@ Source: [Rules/World-Systems/F15A-Physical-Security-and-Entry.md](https://github
 
 # F15A — Physical Security and Entry
 
-Fictional tabletop reference. Companion to F15 (investigation and evidence), R02 (extended tasks), R03 (difficulty) and R04 (circumstance D20). **Status: approved abstract grade and barrier procedure (OD-21/27/29); playtest required.** This is the procedure for getting past locks, alarms, guards and walls in the game. It is an abstraction for storytelling. It describes no real lock, alarm or building system, gives no technical method, and implies nothing about real-world security.
+Fictional tabletop reference. Companion to F15 (investigation and evidence), Universal Progress Tracking (extended tasks), R03 (difficulty) and R04 (circumstance D20). **Status: approved abstract grade and barrier procedure (OD-21/27/29); playtest required.** This is the procedure for getting past locks, alarms, guards and walls in the game. It is an abstraction for storytelling. It describes no real lock, alarm or building system, gives no technical method, and implies nothing about real-world security.
 
-It adds no new die, pool or track. It uses D100 checks, the R03 ladder, R02 extended tasks and the optional R04 circumstance die.
+It adds no new die, pool or track. It uses D100 checks, the R03 ladder, Universal Progress Tracking extended tasks and the optional R04 circumstance die.
 
 **Marking.** *(P)* marks a new number or judgment call.
 
@@ -193,9 +193,9 @@ Source: [Rules/World-Systems/F15B-Technology-Intrusion.md](https://github.com/St
 
 # F15B — Technology Intrusion
 
-Fictional tabletop reference. Companion to F15A (physical security), F15 (investigation), R02 (extended tasks), R03 (difficulty), R04 (circumstance D20) and the Computing, Electronics and Communications skills. **Status: approved abstract system-grade, alert and defense procedure (OD-21/29); playtest required.** This is the procedure for getting into, reading, changing or shutting down a computer system, a radio network or an electronic control in the game. It is a storytelling abstraction. It names no real software, vulnerability or technique, contains no instructions, and implies nothing about real-world computer systems.
+Fictional tabletop reference. Companion to F15A (physical security), F15 (investigation), Universal Progress Tracking (extended tasks), R03 (difficulty), R04 (circumstance D20) and the Computing, Electronics and Communications skills. **Status: approved abstract system-grade, alert and defense procedure (OD-21/29); playtest required.** This is the procedure for getting into, reading, changing or shutting down a computer system, a radio network or an electronic control in the game. It is a storytelling abstraction. It names no real software, vulnerability or technique, contains no instructions, and implies nothing about real-world computer systems.
 
-It adds no die, pool or track beyond one three-step **alert** marker. Everything else is D100 checks, R02 extended tasks, the R03 ladder and the optional R04 die.
+It adds no die, pool or track beyond one three-step **alert** marker. Everything else is D100 checks, Universal Progress Tracking extended tasks, the R03 ladder and the optional R04 die.
 
 **Marking.** *(P)* marks a new number or judgment call.
 

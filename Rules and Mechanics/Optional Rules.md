@@ -197,7 +197,7 @@ Source authority: [R01–R06](Resolution.md), F11/F11A, F12–F12C, F13/F13A and
 |---|---|---|---|---|---|---|
 | R01/R03/R06 checks, difficulty, degrees, opposition | Guided | Compact | Core | Core | Core | Mandatory core |
 | R02 assistance, retries, combined skills | Guided | Compact | Core | Core | Core | Mandatory core |
-| R02 extended tasks | Guided when relevant | Compact progress | Core progress | Detailed intervals | Detailed resource/time ledger | Core progress; compatible records |
+| Extended tasks (Universal Progress Tracking) | Guided when relevant | Compact progress | Core progress | Detailed intervals | Detailed resource/time ledger | Core progress; compatible records |
 | R02 push | Explicit optional choice | Same | Same | Same | Same | Independent opt-in |
 | R04 circumstance D20 | Explicit optional choice | Same | Same | Same | Same | Independent opt-in |
 | R05 pressure die | Excluded | Excluded | Excluded | Excluded | Excluded | Excluded from canon |
@@ -244,7 +244,7 @@ This mapping supersedes the corresponding broad coverage rows without ratifying 
 | F15 observation, interpretation and verification | Guided | Compact | Core | Core | Core | Mandatory core |
 | F15 evidence records | Guided clue cards | Compact clue cards | Clue cards | Custody and competing hypotheses | Detailed fictional procedure | Core plus compatible detail |
 | F15 visibility and GM truth separation | Mandatory | Mandatory | Mandatory | Mandatory | Mandatory | Mandatory |
-| F15/F19D sustained research | Guided if relevant | Compact progress | R02 progress | Detailed intervals | Time/resource records | Core plus compatible detail |
+| F15/F19D sustained research | Guided if relevant | Compact progress | Extended-task progress | Detailed intervals | Time/resource records | Core plus compatible detail |
 | F15A approved task scope and authorization distinction | Guided if relevant | Compact | Core | Core | Core | Mandatory when applicable |
 | F15A detailed security grades, intervals and response proposals | P | P | P | P | P | Authorized playtest only |
 | F15B approved alert-state scope and fictional causality | Guided if relevant | Compact | Core | Core | Core | Mandatory when applicable |

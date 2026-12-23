@@ -366,7 +366,7 @@ Downtime is time in the world, not the gap between real sessions. The GM establi
 | Employment, business, household obligations | F18 income/expense and obligation records |
 | Study, practice, qualification | F10 learning ledger and F09 gates |
 | Medical care, rest | F13/F14; no guaranteed recovery from calendar passage alone |
-| Research | F15, R02, F19D |
+| Research | F15, Universal Progress Tracking, F19D |
 | Repair, maintenance, production | F17, F21 |
 | Community and personal relationships | F07A, F16/F23 |
 | Property project | F22A, F21/F22 |

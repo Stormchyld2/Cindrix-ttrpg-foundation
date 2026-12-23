@@ -493,7 +493,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Difficulty ladder | +30 to −40 modifiers, the only difficulty scale. | R03 |
 | Effective target | Final D100 target, clamped 1–99. | R01 |
 | Era | The period or setting of a campaign profile, where a campaign defines one; optional (CF-027, CF-032). The source game's three eras are in the Blackbox reference configuration. | F02.01 |
-| Extended task | Progress-based task with target 3, 6 or 10. | R02 |
+| Extended task | Progress-based task with a standard tracker of 4, 6, 8 or 12. | Universal Progress Tracking |
 | Faction | An organization with goals, resources and territory, recorded per F23. | F23 |
 | Faction standing | Integer −10 to +10 for one faction toward one named audience; bands Hostile −10 to −6, Wary −5 to −2, Neutral −1 to +1, Receptive +2 to +5, Supportive +6 to +10; moves ±1/±2/±3 on evidenced events. | F16, F23, 8.4 |
 | Governing attribute | The attribute whose half sets a skill's base. | 3.1 |

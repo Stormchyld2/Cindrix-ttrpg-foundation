@@ -111,24 +111,9 @@ All of the following existing procedures should remain universal.
 
 ### 5. Extended task resolution
 
-> **Optional universal framework (CF-051).** [Universal Progress Tracking](Universal%20Progress%20Tracking.md) is the owner-approved universal extended-task framework (sizes 4, 6, 8 and 12; advancement +1 and +2; assisted and parallel work; danger trackers). Its relationship to this section is an open owner decision (OQ-25 to OQ-28, Owner Decision Package). Until decided, this section is unchanged and authoritative wherever a game does not elect that module, and a task never uses both.
+Extended tasks are resolved by [Universal Progress Tracking](Universal%20Progress%20Tracking.md), the single authoritative extended-task framework (CF-052). Its standard tracker sizes are 4 (minor), 6 (moderate), 8 (substantial) and 12 (major). Progress by check outcome: failure 0; standard or strong success +1; exceptional or critical success +2; assured routine work +1 per completed work interval without a roll. The D100 outcome thresholds are unchanged. R02 assistance, retries, pushes and combined skills remain in this file.
 
 This mechanic is particularly useful across different genres.
-
-| Task complexity | Default progress required |
-| --- | --- |
-| Simple | 3 |
-| Substantial | 6 |
-| Complex | 10 |
-
-| Check outcome | Progress |
-| --- | --- |
-| Critical success | +4 |
-| Exceptional success | +3 |
-| Strong success | +2 |
-| Standard success | +1 |
-| Failure | 0 |
-| Critical failure | 0, plus declared setback |
 
 The same procedure can support research, engineering, magical rituals, construction, investigation and other extended activities. Individual modules determine the applicable time, resources and prerequisites.
 
@@ -184,7 +169,7 @@ Reconstructed from retained owner decisions and existing source rules; preserve 
 
 ## Owner-approved universal application — U03
 
-D100 roll-under target 1–99; natural 01/100 critical success/failure; exceptional floor(T/5), strong floor(T/2), standard remaining successes. Difficulty +30 to −40 by 10. Routine/impossible no roll. Opposed outcome then margin; helpers +5 max10; retries changed circumstances or cost; optional push declared risk. Extended targets 3/6/10, progress 4/3/2/1/0; combined lead or lowest inseparable. D20 chance, harm, initiative and tables; no Condition Rating. Distinct modifiers once.
+D100 roll-under target 1–99; natural 01/100 critical success/failure; exceptional floor(T/5), strong floor(T/2), standard remaining successes. Difficulty +30 to −40 by 10. Routine/impossible no roll. Opposed outcome then margin; helpers +5 max10; retries changed circumstances or cost; optional push declared risk. Extended tasks: Universal Progress Tracking (sizes 4/6/8/12; standard and strong +1, exceptional and critical +2); combined lead or lowest inseparable. D20 chance, harm, initiative and tables; no Condition Rating. Distinct modifiers once.
 
 Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
 
@@ -210,7 +195,7 @@ One lead rolls; up to two relevant helpers each grant +5 if able to materially c
 Retry only after changed circumstances, new information, new resources or meaningful additional time with a declared cost. No repeated identical rolls. Optional push: once per failed noncritical check, if plausible, declare extra risk and cost before rolling again at same target (or changed target only if justified); second failure incurs declared consequence, critical failure cannot be pushed. Original consequences already incurred remain; no push for instantaneous irreversible events or opposed checks unless new contest. No essential clue gated by retry.
 
 **Approved R02 clarification (2026-12-15):** Pushing a failed check never grants an additional combat action, bypasses the restrictions on opposed checks, or provides a free extended-task interval; all existing action, time, resource, and consequence requirements remain in effect.
-Extended tasks: GM defines goal, prerequisites, lead skill, interval, progress target (3 simple, 6 substantial, 10 complex as defaults), deadline and consequences before work. Each interval consumes actual time/resources. Critical success +4 progress, exceptional +3, strong +2, standard +1, failure 0, critical failure 0 and declared setback (normally lose 1 accumulated progress, minimum0, or equivalent cost, not both by default). Finish at target; no overflow benefit unless specified. Stop/resume retains progress unless deterioration justified. No additional roll for same work interval; routine work may grant 1 progress per interval without roll. Project-specific time, material and quality tables are governed by [Crafting](Crafting.md) and [Construction](Construction.md). Example target6, strong2, failure0, exceptional3, standard1 completes after four intervals. Combined skills: select lead skill when one dominates; distinct sequential prerequisites use separate checks only when each has meaningful stakes; parallel contributors use assistance; if inseparable equally essential competencies use lower effective target, one roll. Never average to bypass prerequisites.
+Extended tasks are governed by [Universal Progress Tracking](Universal%20Progress%20Tracking.md) (CF-052, consolidating R02). Retained from R02: the GM defines goal, prerequisites, lead skill, work interval, size, deadline and consequences before work; each interval consumes actual time and resources; the task finishes at its size with no overflow benefit; stop and resume retains progress unless deterioration is justified; no additional roll for the same work interval; routine work grants +1 per interval without a roll. Critical failure no longer removes progress automatically; its declared consequence and complication apply (R01) and progress is lost only where causally justified. Project-specific time, material and quality tables are governed by [Crafting](Crafting.md) and [Construction](Construction.md). Combined skills: select lead skill when one dominates; distinct sequential prerequisites use separate checks only when each has meaningful stakes; contributors to a single check use assistance (above), and contributors to an extended task use the assisted and parallel methods of Universal Progress Tracking; if inseparable equally essential competencies use lower effective target, one roll. Never average to bypass prerequisites.
 ### R03 Difficulty and modifier handling
 Add -30 severe between -20 difficult and -40 extreme. Full ladder +30 very easy,+20 easy,+10 favorable,0 standard,-10 challenging,-20 difficult,-30 severe,-40 extreme. Choose one difficulty for inherent task, add distinct situational modifiers (including applicable specialization, assistance, adaptation, attribute adjustment); do not double count. Clamp final target 1–99 only after sum. No universal extra modifier cap beyond specific limits and final clamp. The Quick Start, Casual and Standard cap on combined injury, stress and condition penalties is one such limit ([Combat](Combat.md), conditions; summarized under Stacked penalties below). Routine/impossible determined first.
 ### R04 Circumstance D20
@@ -290,7 +275,7 @@ For an ungoverned circumstance independent of ability, see [GM chance roll](#gm-
 
 **Reading a success.** Failure: the intent is not achieved and a declared consequence applies. Standard: the intent is achieved as stated. Strong: achieved with a small extra benefit in time, quality, subtlety or information. Exceptional: a notable extra benefit. Critical success: an outstanding result. Critical failure: the declared consequence plus a complication. These are fictional benefits. They add no numeric bonus, progress or harm beyond what an owning rule already gives. Where appropriate, these degrees guide the fictional interpretation of the result. Specific subsystem rules take precedence, and additional benefits must not duplicate effects already awarded by those rules.
 
-**Choosing the scale.** No roll for routine or impossible actions. One check (R01) for a single uncertain act. Assisted (R02) when helpers contribute. Extended (R02) for sustained work. Opposed checks for contests. Group procedures (F12C) for many participants. Organization and world procedures (F23, F24) for institutions and regions.
+**Choosing the scale.** No roll for routine or impossible actions. One check (R01) for a single uncertain act. Assisted (R02) when helpers contribute. Extended (Universal Progress Tracking) for sustained work. Opposed checks for contests. Group procedures (F12C) for many participants. Organization and world procedures (F23, F24) for institutions and regions.
 
 ## Difficulty ladder (R03)
 | Task difficulty | Target modifier |
@@ -342,23 +327,8 @@ For final target **T**, after clamp: 01 critical success; rolls **02 through flo
 | Optional push after noncritical failure | Once if plausible; announce additional risk; second failure incurs declared consequence |
 | Critical failure, irreversible action, unchanged opposed contest | No ordinary push |
 
-## Extended tasks (R02)
-| Complexity | Default progress target |
-|---|---:|
-| Simple | 3 |
-| Substantial | 6 |
-| Complex | 10 |
-
-| Result | Progress this interval |
-|---|---:|
-| Critical success | +4 |
-| Exceptional | +3 |
-| Strong | +2 |
-| Standard | +1 |
-| Failure | 0 |
-| Critical failure | 0, plus declared setback (normally −1 accumulated progress, minimum 0, **or** equivalent cost) |
-
-GM declares interval, deadline, prerequisites and costs before work. Each interval consumes time/resources. No extra roll for the same work interval. Routine work may earn +1 progress per interval without a roll.
+## Extended tasks (consolidated)
+Superseded by [Universal Progress Tracking](Universal%20Progress%20Tracking.md) (CF-052). Standard sizes 4, 6, 8 and 12; failure 0, standard and strong success +1, exceptional and critical success +2, assured routine work +1 without a roll. The original R02 tables are archived intact in [Resolution R02 Extended-Task Progress](../Archive/Superseded%20Material/Resolution%20R02%20Extended-Task%20Progress.md).
 
 ## Optional independent circumstance D20 (R04)
 Use only when a **separate** uncertain consequence matters and its categories are declared before rolling; it never overrides the D100 result.
@@ -376,7 +346,7 @@ R05: Psychological pressure uses existing D100/stress rules, **not** a separate 
 1. **Raw strength:** STR 65, challenging −10 → target **55**; D100 22 is **strong** (floor(55/2)=27).
 2. **Two helpers:** skill 55, two eligible helpers +10, difficult −20 → target **45**.
 3. **Difficulty only:** skill 60, severe −30 → target **30**; roll 26 is **standard** (strong threshold 15).
-4. **Extended task:** substantial target 6; strong +2, failure 0, exceptional +3, standard +1 → **6** progress in four intervals.
+4. **Extended task:** moderate size 6; results standard (+1), strong (+1), failure (0), exceptional (+2), standard (+1), strong (+1) → **6** progress in six intervals; no further completion check.
 5. **Target clamp:** raw attribute 95, very easy +30 → target **99**, not 125; natural 100 still critical failure.
 6. **Independent consequence:** repair check succeeds, optional D20 result 5 gives minor complication such as extra spare part consumed; **repair remains successful**.
 

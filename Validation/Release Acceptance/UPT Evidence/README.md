@@ -1,8 +1,8 @@
 # UPT Evidence: Universal Progress Tracking
 
-Desk verification of [Universal Progress Tracking](../../../Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md) (decision CF-051). **Self-verification by the implementing agent; not independent verification, not a playtest, not calibration.** The checks run a reference implementation of the written procedure against the Foundation's existing D100 degree rules, so they show the text is internally consistent, computable and compatible with the unchanged existing rules. They do not show that the sizes, increments or tracker lengths are balanced.
+Desk verification of [Universal Progress Tracking](../../../Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md) (decisions CF-051 and CF-052). **Self-verification by the implementing agent; not independent verification, not a playtest, not calibration.** The checks run a reference implementation of the written procedure against the Foundation's existing D100 degree rules, so they show the text is internally consistent, computable and compatible with the unchanged existing rules. They do not show that the sizes, increments or tracker lengths are balanced.
 
-Result: 30 of 30 checks pass.
+Result: 38 of 38 checks pass (rerun after the owner decisions of 2026-12-23 21:33Z; the first run of 30 checks tested the module before consolidation).
 
 | ID | Check | Result | Detail |
 |---|---|---|---|
@@ -29,19 +29,27 @@ Result: 30 of 30 checks pass.
 | U-13a | Example 1 reproduced: 2/6 then +4 = 6/6 complete | Pass |  |
 | U-13b | Example 2 reproduced: 3/8, then roofing destroyed 2 -> 1/8 | Pass |  |
 | U-13c | Example 3 reproduced: 5/8, suspension keeps 5, completes exactly at 8/8 | Pass |  |
-| C-01 | R02 text unchanged: targets 3/6/10, standard +1 ... critical +4, critical failure setback (module does not modify R02) | Pass |  |
+| C-01 | Superseded R02 extended-task numbers no longer appear in the active rules and all are preserved in the archive | Pass | checked 5 provisions |
+| C-01b | Archive integrity: SHA-256 of every archived original matches its text | Pass | 16 entries |
+| C-01c | Undo-reconstruction: reversing the recorded replacements reproduces the 8 touched files at the base revision exactly (nothing else changed) | Pass | 8 files |
+| C-01d | Retained R02 provisions present in Resolution: helpers +5 maximum two, retries, optional push, pushing clarification, combined skills lead or lowest | Pass |  |
 | C-02 | Faction progress clocks 4/6/8/12 and their rules are present and untouched | Pass |  |
 | C-03 | Crafting labor hours, elapsed time and Investigation alert marker remain | Pass |  |
 | C-04 | Module states: no tracker for ordinary tasks, no compulsory danger tracker, one representation only, no duplicate authoritative record | Pass |  |
 | C-05 | Genre neutrality: no setting names or game-specific canon | Pass |  |
-| C-06 | Open decisions OQ-25 to OQ-28 named and R02 stated as unchanged until decided | Pass |  |
+| C-06 | Module records the four owner decisions (OQ-25 to OQ-28) as resolved by CF-052 and states the consolidation; no pending-decision wording remains | Pass |  |
+| C-08 | Investigation grades 1 to 4 now 4, 6, 8, 12; difficulty modifiers 0, -10, -20, -30, grade 0 and the three-step alert marker unchanged | Pass |  |
+| C-09 | Game Foundations, Optional Rules, Game Master Rules and Resolution summaries point to the single framework | Pass |  |
+| C-10 | Resolution worked example 4 and Game Master example reproduce: standard, strong, failure, exceptional, standard, strong = 1+1+0+2+1+1 = 6 progress in six intervals | Pass |  |
+| C-11 | Investigation application (module Example 4): grade 3 size 8; 1,0,1,2 = 4/8; retained while suspended | Pass |  |
+| C-12 | Critical failure: progress unchanged and no automatic loss; only an explicit causal loss reduces it | Pass |  |
 | C-07 | Required elements present: exceptional success does not satisfy training hours; both outcomes apply on simultaneous completion; excess not transferred | Pass |  |
 
 ## Baseline reconciliation findings
 
 | Existing mechanic | Finding |
 |---|---|
-| Resolution R02 extended tasks | The existing equivalent: targets 3/6/10, progress 0 to +4 by degree, critical failure setback (normally -1 progress), routine +1 per interval, no overflow, retention on stop and resume, parallel contributors use assistance. Overlaps the new module; four differences (sizes, increments, setback, parallel). **Conflict: OQ-25 to OQ-28.** |
+| Resolution R02 extended tasks | The existing equivalent: targets 3/6/10, progress 0 to +4 by degree, critical failure setback (normally -1 progress), routine +1 per interval, no overflow, retention on stop and resume, parallel contributors use assistance. Overlaps the new module; four differences (sizes, increments, setback, parallel). **Conflict resolved by the owner (OQ-25 to OQ-28, CF-052): consolidated into the module; the superseded provisions are archived intact.** |
 | Game Foundations, Optional Rules, Investigation | Summaries and the F15A and F15B grade table (3, 6, 6, 10) restate R02. Affected if R02 is consolidated (OQ-25, OQ-28). Unchanged. |
 | Factions and Followers progress clocks | Already 4, 6, 8, 12; advance on evidenced milestones; same sizes, no conflict. Unchanged. |
 | Crafting, Construction | Labor hours, elapsed time, one D100 per stage are authoritative; no second tracker. No conflict. |
@@ -50,34 +58,25 @@ Result: 30 of 30 checks pass.
 | Psychology pressure, F22C deterioration, F24 events | Existing threat mechanics; reused as danger. No conflict. |
 | Assistance (R02, F11A Help) | Reused unchanged for assisted work. The R02 sentence that parallel contributors use assistance conflicts with the owner-approved parallel method (OQ-25). |
 
-## Expected work intervals to complete a tracker (exact, no assistance, one check per interval, no routine work)
+## Playtesting and calibration considerations: change in expected task duration
 
-These tables inform the owner decisions; they validate nothing about balance.
+Recorded as considerations only; **no corrective modifier has been introduced** (owner direction). Exact expected work intervals to complete the task, one check per interval, no assistance and no routine work. Each cell is *old R02 (targets 3, 6, 10; progress +1 to +4)* to *consolidated module (sizes 4, 6, 8, 12; +1 standard and strong, +2 exceptional and critical)*.
 
-**Provisional mapping A (standard and strong = +1; exceptional and critical = +2). Columns: size 4, 6, 8, 12.**
-
-| Target T | 4 | 6 | 8 | 12 |
-|---|---|---|---|---|
-| 30 | 11.6 | 17.1 | 22.7 | 33.8 |
-| 50 | 6.9 | 10.3 | 13.6 | 20.3 |
-| 70 | 5.0 | 7.3 | 9.7 | 14.5 |
-
-**Alternative mapping B (standard = +1; strong, exceptional, critical = +2).**
-
-| Target T | 4 | 6 | 8 | 12 |
-|---|---|---|---|---|
-| 30 | 9.6 | 14.1 | 18.5 | 27.4 |
-| 50 | 5.8 | 8.4 | 11.1 | 16.4 |
-| 70 | 4.1 | 6.0 | 7.9 | 11.7 |
-
-**Existing R02 (progress 1/2/3/4 by degree), targets 3, 6, 10 for comparison.**
-
-| Target T | 3 | 6 | 10 |
+| Investigation grade | T=30 | T=50 | T=70 |
 |---|---|---|---|
-| 30 | 6.8 | 12.6 | 20.3 |
-| 50 | 4.1 | 7.6 | 12.3 |
-| 70 | 2.9 | 5.5 | 8.8 |
+| Grade 1 (size 3 to 4) | 6.8 to 11.6 | 4.1 to 6.9 | 2.9 to 5.0 |
+| Grade 2 (size 6 to 6) | 12.6 to 17.1 | 7.6 to 10.3 | 5.5 to 7.3 |
+| Grade 3 (size 6 to 8) | 12.6 to 22.7 | 7.6 to 13.6 | 5.5 to 9.7 |
+| Grade 4 (size 10 to 12) | 20.3 to 33.8 | 12.3 to 20.3 | 8.8 to 14.5 |
+
+Size 6 alone, to isolate the increment change:
+
+| Case | T=30 | T=50 | T=70 |
+|---|---|---|---|
+| Size 6, old increments to new | 12.6 to 17.1 | 7.6 to 10.3 | 5.5 to 7.3 |
+
+Effect: tasks take longer than under R02 because strong, exceptional and critical results now add less (a strong success +1 instead of +2, exceptional +2 instead of +3, critical +2 instead of +4) and, for grades 1, 3 and 4, the sizes are larger.
 
 ## Not verified
 
-Human playtesting; calibration of sizes, increments and work intervals; practical paper usability at a table (the tracker line is a single line and judged by inspection only); interaction effects in a full campaign; independent verification.
+Human playtesting; calibration of sizes, increments and work intervals (including the longer expected durations above); practical paper usability at a table; independent verification (Atlas's targeted verification is pending and is not claimed here).
