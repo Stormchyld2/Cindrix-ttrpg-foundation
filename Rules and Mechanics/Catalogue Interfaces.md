@@ -51,7 +51,7 @@ Required fields: key, competency name, governing skill, level or complexity as t
 
 ### 3. Equipment rows
 
-Required fields, as in each Inventory Rules table: id, item, gameplay notes, availability (one code per availability context the campaign defines, in its declared order), weight, price (profile slot), source. The pricing mechanics read the price from the row; the availability field supplies the campaign's availability codes. See [Campaign Profiles](Campaign%20Profiles.md).
+Required fields, as in each Inventory Rules table: id, item, gameplay notes, availability (one code per availability context the campaign defines, in its declared order; a table header may name a subset), weight, price (profile slot), source. The pricing mechanics read the price from the row; the availability field supplies the campaign's availability codes. See [Campaign Profiles](Campaign%20Profiles.md).
 
 ### 4. Crafting recipe and output-definition records
 
