@@ -13,6 +13,28 @@ A **campaign profile** is a named, configurable set of parameter values that a c
 5. Changing a slot's value is a campaign configuration, not a change to the Foundation. Formulas and procedures in the rules stay as written.
 6. **Optional descriptive labels (CF-041).** Some rules describe a provision as applying to a profile that is "market", "disrupted-market" or "no-market" (or name the Blackbox reference profiles Core, Signal Lost and Dead Zone as examples). These are optional descriptions of economic behavior, not campaign-profile categories. A campaign need not define any of them; a profile may match one description, several or none, and a provision whose described behavior no profile has is simply unused.
 
+## Independent configuration domains (CF-044)
+
+A campaign profile (above) is a **named bundle** of choices. The Foundation's configurable parameters belong to separate **configuration domains**, and each domain is selected independently. No domain is mandatory, no domain's value is inferred from another, and no list below adds a parameter: each row names parameters that already exist in the rules.
+
+| Domain | Existing parameters it holds | Where they are used |
+|---|---|---|
+| Character creation | occupational allocation scheme (primary share and primary distribution, number and size of secondary shares, always totaling the occupational points); personal competency budget; the other creation budgets (PS-045 to PS-048) | [Character Creation](Character%20Creation.md) |
+| Training capacity | training slot base and the CDR threshold bonuses of CCDD-12 | [Advancement and Training](Advancement%20and%20Training.md), [Character Creation](Character%20Creation.md) |
+| Technology and supply | availability codes of each catalogue record, per availability context; construction method factor; equipment catalogue and recipes | [Inventory Rules](Inventory%20Rules.md) (F17D), [Construction](Construction.md), [Crafting](Crafting.md) |
+| Currency and value | currency or value unit, wages, prices, starting funds | [Economics and Trade](Economics%20and%20Trade.md), [Property and Facilities](Property%20and%20Facilities.md) |
+| Local economic condition | whether a market functions, is disrupted (F18C market state) or is run by barter, labor or custody | [Economics and Trade](Economics%20and%20Trade.md) |
+| Chronology and transitions | optional dates, regional thresholds and transitions | [Game Foundations](Game%20Foundations.md), [World Simulation](World%20Simulation.md) |
+
+Rules of use:
+
+1. **Independence.** A domain's selection is made on its own. A character's creation configuration, a construction method, an availability context and a local economic condition do not determine one another. In particular an economic condition never fixes a competency budget, a training capacity or a technology level.
+2. **Scope of a selection.** A selection may attach to a profile, a region, a market, a project, a character or a scene, as the campaign records. One setting and period may therefore contain several local economic conditions at once (functioning markets, disrupted markets and barter economies together). A single profile is always sufficient.
+3. **Availability contexts.** An availability record (F17D) holds one code for each availability context the campaign defines, in the order the campaign declares them. A campaign may define one context or any number. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
+4. **Bundling is optional.** A campaign may bundle domain selections under a profile name for convenience. The [Blackbox reference bundles](../Archive/Blackbox%20Reference/Configuration/Blackbox%20Configuration%20Bundles.md) are the source game's bundles; restoring them reproduces its approved procedures.
+5. **Constants are not configuration.** Formulas, thresholds and procedures stay as written and are not configurable. In particular: the D20 resolution procedure; the attribute derivations; the competency cost M(L) and CDR formulas; the construction hours formula (baseline hours x method factor x site factor, rounded once); the lease, rent and value formulas; the F18C state procedure. Only the parameters in the table above (and the profile-slot values of the tables below) are supplied by a campaign.
+6. Where a rule's text names an allocation scheme, budget, capacity, factor, availability context or economic condition, it means the campaign's selection in that domain. Where it names the Blackbox reference profiles (Core, Signal Lost, Dead Zone), it is stating the source game's bundle as reference data.
+
 ## Currency and economic configuration (CF-032)
 
 Currency names, currency units, economic configuration values and starting-wealth values are configurable game-specific content. In the active rules the base value unit of a profile is written **VU**; the source game's profile names it BVU (Blackbox Value Unit), which is a Blackbox-specific unit and not a Foundation requirement. A campaign defines its own currency or value unit, or several. Quantities stated in VU, in dollars or in other source-game units elsewhere in the rules are the source game's configuration values, preserved as reference data. The originals of every line that changed are in the archived [currency record](../Archive/Blackbox%20Reference/Configuration/Currency%20Unit%20BVU.md). Pricing mechanics and relationships (price from the campaign's catalogue, rounding, exchange, labor valuation as a ratio to the profile's anchor) are unchanged.

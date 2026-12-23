@@ -24,10 +24,10 @@ Additional record types handled the same way: food entries in Survival (DZ-LOCAL
 
 ## How a derived game operates without the archive
 
-- **One profile:** define one set of profile slot values and one catalogue; ignore profile transitions (CF-032).
+- **One profile:** define one set of profile slot values, one availability context and one catalogue; ignore profile transitions (CF-032).
 - **Several profiles:** define slot values per profile and, optionally, tag catalogue records by profile.
 - **Its own currency:** state prices in its own unit; rules that compute from price relationships use the relationships, not the source game's unit.
-- **Its own equipment catalogue:** supply equipment rows (key, item, notes, availability slot, weight, price slot). The universal equipment archetypes in [Inventory Rules](Inventory%20Rules.md) stay as the Foundation's generic definitions.
+- **Its own equipment catalogue:** supply equipment rows (key, item, notes, availability codes per its availability contexts, weight, price slot). The universal equipment archetypes in [Inventory Rules](Inventory%20Rules.md) stay as the Foundation's generic definitions.
 
 ## Required fields and executable procedures (CF-036 usability check)
 
@@ -51,7 +51,7 @@ Required fields: key, competency name, governing skill, level or complexity as t
 
 ### 3. Equipment rows
 
-Required fields, as in each Inventory Rules table: id, item, gameplay notes, availability (profile slot), weight, price (profile slot), source. The pricing mechanics read the price from the row; the availability slot supplies the campaign's availability code. See [Campaign Profiles](Campaign%20Profiles.md).
+Required fields, as in each Inventory Rules table: id, item, gameplay notes, availability (one code per availability context the campaign defines, in its declared order), weight, price (profile slot), source. The pricing mechanics read the price from the row; the availability field supplies the campaign's availability codes. See [Campaign Profiles](Campaign%20Profiles.md).
 
 ### 4. Crafting recipe and output-definition records
 

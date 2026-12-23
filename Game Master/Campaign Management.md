@@ -549,7 +549,7 @@ Approved direction, 2026-11-25. Seed text remains provisional.
 | Critical | ×2.00 |
 | Unavailable | No ordinary purchase |
 
-These are the approved F18C states (DR-20, 2026-12-09) and apply to the Blackbox reference Signal Lost profile only; the earlier ×2–5 and ×5–20 ranges are superseded, and ×3 or ×10 are exceptional crisis options (F18C section 2). the other reference profiles (Core, Dead Zone) use explicit local quotes (F18). Confirm stock, accepted tender, access and agreement before transactions. In Signal Lost, currency works only where accepted. In Dead Zone, barter, labor and local accounting are defaults; no universal exchange rate. Record both sides of barter.
+These are the approved F18C states (DR-20, 2026-12-09) and apply to markets in a disrupted condition only (the Blackbox reference Signal Lost profile); the earlier ×2–5 and ×5–20 ranges are superseded, and ×3 or ×10 are exceptional crisis options (F18C section 2). the other reference profiles (Core, Dead Zone) use explicit local quotes (F18). Confirm stock, accepted tender, access and agreement before transactions. In Signal Lost, currency works only where accepted. In Dead Zone, barter, labor and local accounting are defaults; no universal exchange rate. Record both sides of barter.
 
 ## Optional Means alternative (never combine with cash accounting)
 | Means tier | Label | Reference 2026 USD price tier |

@@ -1026,13 +1026,13 @@ Publication reference only. The approved November 26 progression applies. CDR gr
 | IV | 320 | 32 | 3200 | 6000 | +15 |
 | V | 640 | 64 | 6400 | 12400 | +20 |
 
-### MC-05 Learning capacity by setting (Core/Transition)
-| Setting | Personal creation PCP | Base slots | Maximum slots | Career retraining subset |
+### MC-05 Learning capacity by configuration (Blackbox reference bundles)
+| Configuration | Personal creation PCP | Base slots | Maximum slots | Career retraining subset |
 |---|---:|---:|---:|---:|
 | *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Advancement%20and%20Training.md).* | | | | |
 
 ### MC-06 Learning queue and eligibility flow (Core/GM Handbook)
-Planned → check prior level, prerequisites or scoped equivalency, access, resources, supervision → locked if unmet; otherwise ready → active when slot and time available → assessment pending after hours → completed after assessment and GM approval → award CDR and recalculate capacity. Pause/resume preserves hours. Illustrative queue: 18400 CDR, Core 3 slots; complexity-4 project III 104/160 hours (65%), complexity-2 project II 24/16 is invalid; use 12/16 (75%), complexity-3 project II 8/32 (25%). Queued projects have no credit until active. Use progress bars with numeric labels. No automatic acquisition or spending.
+Planned → check prior level, prerequisites or scoped equivalency, access, resources, supervision → locked if unmet; otherwise ready → active when slot and time available → assessment pending after hours → completed after assessment and GM approval → award CDR and recalculate capacity. Pause/resume preserves hours. Illustrative queue: 18400 CDR, 3 slots (base 2 plus 1 under the Blackbox reference Core bundle); complexity-4 project III 104/160 hours (65%), complexity-2 project II 24/16 is invalid; use 12/16 (75%), complexity-3 project II 8/32 (25%). Queued projects have no credit until active. Use progress bars with numeric labels. No automatic acquisition or spending.
 
 ### MC-07 Leadership transition example (Transition Handbook)
 | Stage | Underlying skill | Context penalty | Effective before other modifiers |

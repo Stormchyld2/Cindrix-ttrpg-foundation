@@ -6,6 +6,7 @@ Hold, intact and outside the active Foundation defaults, the source game's confi
 
 ## Intended contents
 
+- [Blackbox Configuration Bundles](Blackbox%20Configuration%20Bundles.md): the source game's bundling of the independent configuration domains (CF-044).
 - [Mount Restriction](Mount%20Restriction.md): the horses-only riding restriction.
 - [Era Profile Configuration](Era%20Profile%20Configuration.md): the original three-era values of 27 tables (285 rows), keyed by profile slot, with the restoration and equivalence method.
 
