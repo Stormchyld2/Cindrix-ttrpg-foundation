@@ -57,6 +57,7 @@ All entries below were approved by the owner on 2026-12-22. Evidence of authoriz
 | CF-045 | **Foundation-wide rounding convention (owner decision 2026-12-23, closeout after Atlas's verification of `ebabb3a`).** Retain full intermediate precision; round only the final result where a rule requires it; an exact half rounds upward to the specified increment; explicit subsystem rounding rules take precedence; display rounding never changes the actual recorded time, resources or progress. Stated in Resolution. Construction planning displays reconciled (31.25 days shown as 31.3 to one decimal; exact figure kept; archived historical material unchanged) | Implemented (Change Register CH-0017) |
 | CF-046 | **IS-006 closeout corrections (same directive).** Campaign Profiles recognizes D100 as the primary resolution mechanic while preserving the approved D20 procedures (D100 and D20 the only required dice); the desk-verification count (54 checks versus 43 listed rows) is reconciled and its counting method documented; the F18C resale fixture uses the existing condition multiplier Good 0.85 (0.75 x 60 x 0.85 = 38.25, rounded once to 38) instead of the unauthorized 0.8. Atlas's targeted independent verification of `ebabb3a`, as reported by the owner, confirms that the independent configuration architecture addresses the principal IS-006 deficiency; no further verification result is recorded here | Implemented (Change Register CH-0017) |
 | CF-047 | **Closure of IS-006 (owner instruction 2026-12-23 14:05Z: "Close is-006").** Basis as reported by the owner: Atlas's targeted independent verification of `ebabb3a` confirming the independent configuration architecture addresses the principal deficiency, and the owner's confirmation of the closeout report for `a234ac1`. Claims nothing beyond them; human playtesting, calibration and release acceptance remain outstanding; U18 stays paused until owner authorization | Recorded (Change Register CH-0018) |
+| CF-048 | **Resource depletion and availability implemented as an optional module (owner authorization 2026-12-23 14:06Z).** Adds [Resource Depletion and Availability](../Rules%20and%20Mechanics/Resource%20Depletion%20and%20Availability.md): stepped depletion (D12 to D4 to depleted, threshold parameter T, replenishment by stages from supplies acquired, shared pools by consumer units, no double charging) and hierarchical availability (five D20-selected categories, D4 to D12 secondary tables, 40 columns, initial generation, variation, transition, in-game refresh, continuity, GM record). Baseline finding: no existing equivalent procedure was removed or superseded; F17D codes, F17 stock, F18 price and F18C states stay authoritative; optional notes added to Economics and Trade, Inventory Rules, Survival and World Simulation. Classification Proposed. No numerical value is approved: OQ-13 to OQ-24 remain open in one [Owner Decision Package](../Validation/Release%20Acceptance/RDA%20Evidence/Owner%20Decision%20Package.md). Self-verified only: [RDA Evidence](../Validation/Release%20Acceptance/RDA%20Evidence/README.md). |
 
 ### Mapping of the integration plan decisions to CF entries
 
@@ -96,10 +97,22 @@ The framework's template-maintenance issues (TA-001 to TA-010, FAT-001; all clos
 
 ## Open owner questions arising from implementation
 
-OQ-1 to OQ-12 are all resolved (see below). No owner question is open; new questions arising from the remediation are recorded below if any. These are not decisions. Each needs an owner answer; none has been decided by the implementation, and the conservative reading used meanwhile is stated.
+OQ-1 to OQ-12 are all resolved (see below). **OQ-13 to OQ-24 are open** (resource depletion and availability, CF-048; see the [Owner Decision Package](../Validation/Release%20Acceptance/RDA%20Evidence/Owner%20Decision%20Package.md)); new questions arising from the remediation are recorded below if any. These are not decisions. Each needs an owner answer; none has been decided by the implementation, and the conservative reading used meanwhile is stated.
 
 | ID | Question | Conservative reading used meanwhile |
 |---|---|---|
+| OQ-13 | **Meaning of an availability percentage (CF-048).** See the Owner Decision Package. | none; the file requires the game to state one reading |
+| OQ-14 | **D20 severity boundaries and weighting (CF-048).** See the Owner Decision Package. | equal bands as illustration only |
+| OQ-15 | **Profile scope (region or settlement) (CF-048).** See the Owner Decision Package. | game names the unit; one roll per profile |
+| OQ-16 | **Final depletion threshold (CF-048).** See the Owner Decision Package. | game declares T; T=2 validated, not approved |
+| OQ-17 | **Resource-specific consumption intervals (CF-048).** See the Owner Decision Package. | game declares |
+| OQ-18 | **Replenishment conversions (CF-048).** See the Owner Decision Package. | game declares Q |
+| OQ-19 | **Shared-pool consumption scaling (CF-048).** See the Owner Decision Package. | game declares S |
+| OQ-20 | **Refresh interval defaults (CF-048).** See the Owner Decision Package. | game declares |
+| OQ-21 | **Relation of a profile to F18C states (CF-048).** See the Owner Decision Package. | independent; no duplicate penalty |
+| OQ-22 | **Transition triggers and step size (CF-048).** See the Owner Decision Package. | GM declares on a recorded cause |
+| OQ-23 | **Availability table values and resource categories (CF-048).** See the Owner Decision Package. | game authors |
+| OQ-24 | **Calibrated reference table or empty structure (CF-048).** See the Owner Decision Package. | empty structure |
 
 ### Resolved owner questions
 
