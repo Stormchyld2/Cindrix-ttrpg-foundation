@@ -296,3 +296,19 @@ Evidence: [index](IS-006%20Evidence/Round%202/README.md).
 ## 21. IS-006 round 3: NPC archetype entries and seed tables (CF-043), self-verification only
 
 Not independent verification. The 12 NPC profile adaptation entries are archived intact (hashes 12 of 12; `Game Master/NPCs.md` reconstructs exactly at the base revision, 407 of 407 lines); seed tables S-01 to S-06 were already archived and are present in the archive; universal NPC and campaign-management procedures untouched; links 0 broken outside Archive. [Evidence](IS-006%20Evidence/Round%203/NPCs%20and%20Seed%20Tables.md).
+
+## 22. IS-006 round 4: independent configuration and desk verification (CF-044), self-verification only
+
+Not independent verification, not human playtesting. Base `90717c0`.
+
+| Check | Result |
+|---|---|
+| Independent configuration | Domains documented in Campaign Profiles; creation, training capacity, method factor, availability, currency and local economic condition no longer tied to a profile name in the rules text; Blackbox bundles archived intact |
+| Availability | F17D records read per availability context (one or any number); archived Blackbox records: 131 three-code and 17 two-code cells, the latter under headers naming their contexts |
+| Desk verification | 54 of 54 executed checks pass: single-profile fantasy fixture, simultaneous functioning, disrupted and barter markets, Blackbox restoration ([Desk Verification](IS-006%20Evidence/Desk%20Verification.md)) |
+| Blackbox preservation | 416 of 416 profile slots cited by active rules have archived originals; bundles document the source game's selections |
+| Documentation | 0 broken links and 0 broken anchors outside Archive (7 anchors repaired); archived seed locator corrected to lines 847 to 852 at `f635c60` (hash verified); a second locator (lines 1089 to 1097) corrected |
+| Not shown | Human playtesting; balance; every rule recomputed; pre-existing rounding observation (31.25 vs 31.2 days) unresolved; independence of procedures written per market condition from a three-way reading is for Atlas to verify |
+
+Evidence: [Round 4 index](IS-006%20Evidence/Round%204/README.md).
+
