@@ -233,6 +233,8 @@ Run by the implementing session. This is **not** independent verification and no
 
 ## 17. IS-006 universalization (CF-031 to CF-035), self-verification only
 
+> Status note (2026-12-23): the 'Not achieved' counts in sections 15 to 18 describe those dates and are superseded by sections 19 onward; they are kept as the historical record.
+
 Run by the implementing session. Not independent verification and not human playtesting.
 
 | Check | Result |

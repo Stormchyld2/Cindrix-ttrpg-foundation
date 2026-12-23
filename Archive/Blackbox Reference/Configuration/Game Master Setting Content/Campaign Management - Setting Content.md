@@ -213,7 +213,7 @@ The normal unit of play is a **group of player characters**, not a lone contract
 
 ## Entry 3: Blackbox adventure seeds S-01 to S-06
 
-- File and lines: Game Master/Campaign Management.md, 495 to 500 (6 lines)
+- File and lines: Game Master/Campaign Management.md, 847 to 852 (6 lines) at revision `f635c60` (corrected 2026-12-23; the earlier locator 495 to 500 was a line number after earlier relocations of the same batch)
 - Controlling decision: CF-036
 - SHA-256 of the original (lines joined by LF): `316348779be7516427739976817f99bb6486179b8913a7e4f2d525db3ea7650b`
 
@@ -434,7 +434,7 @@ Not every headline is a plot hook; ordinary good news and successful governance 
 
 ## Entry 5: Blackbox era event tables
 
-- File and lines: Game Master/Campaign Management.md, 689 to 697 (9 lines)
+- File and lines: Game Master/Campaign Management.md, 1089 to 1097 (9 lines) at revision `f635c60` (corrected 2026-12-23; the earlier locator 689 to 697 was a line number after earlier relocations of the same batch)
 - Controlling decision: CF-036
 - SHA-256 of the original (lines joined by LF): `6bbf7246fb09f6c710edf637d43c2fd455024bd452dbdea9fbc2614e9aecc8a0`
 
