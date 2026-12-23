@@ -196,10 +196,10 @@ Labor hours = typical floor area x hours per square foot x complexity factor.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Shelter hut | 150 | 0.75 | 225 | 92 | 6 | 4 | 225 / 32 ≈ 7.0 | 22.5 |
 | Small dwelling | 400 | 1.00 | 800 | 328 | 7 | 6 | 800 / 48 ≈ 16.7 | 80 |
-| Family house | 1,000 | 1.00 | 2,000 | 820 | 8 | 8 | 2000 / 64 ≈ 31.2 | 200 |
+| Family house | 1,000 | 1.00 | 2,000 | 820 | 8 | 8 | 2000 / 64 ≈ 31.3 (exactly 31.25) | 200 |
 | Granary or storage | 600 | 0.75 | 900 | 369 | 7 | 6 | 900 / 48 ≈ 18.8 | 90 |
 | Barn | 2,000 | 0.75 | 3,000 | 1,230 | 8 | 8 | 3000 / 64 ≈ 46.9 | 300 |
-| Workshop | 800 | 1.25 | 2,000 | 820 | 8 | 8 | 2000 / 64 ≈ 31.2 | 200 |
+| Workshop | 800 | 1.25 | 2,000 | 820 | 8 | 8 | 2000 / 64 ≈ 31.3 (exactly 31.25) | 200 |
 | Office | 800 | 1.00 | 1,600 | 656 | 8 | 8 | 1600 / 64 ≈ 25.0 | 160 |
 | Kitchen or restaurant | 1,200 | 1.50 | 3,600 | 1,476 | 9 | 12 | 3600 / 96 ≈ 37.5 | 360 |
 | Clinic | 1,500 | 1.50 | 4,500 | 1,845 | 9 | 12 | 4500 / 96 ≈ 46.9 | 450 |
@@ -278,7 +278,7 @@ Stacking is shown without any cap: on a 1,000-hour baseline the lowest combinati
 ### 6.3b N-1: crew maximum follows the profile-read scale (author direction 2026-12-09)
 **Direction.** F22D 6.3 reads the ladder scale from the profile-adjusted hours; the elapsed-time tables had used the crew maximum of the base scale instead. They now use the crew maximum of the scale actually read. Hours, the ladder (scales 1 to 10), the worker-day rule (labor hours / (crew x 8)), curing and the profile and site factors are unchanged; no crew size or multiplier is added.
 
-**Family house at factor 0.41.** 2,000 x 0.41 = 820 hours is scale 7 (1,200 hours, 6 workers): 820 / (6 x 8) = **17.1 days**, curing 0. The earlier 12.8 days was 820 / (8 x 8), the crew of scale 8. The 0.70 factor (1,400 hours, scale 8) and the 1.00 factor (2,000 hours, scale 8) are unchanged, 21.9 and 31.2 days. All 14 figures at factor 1.00 are unchanged (the profile-read scale is the base scale); 17 of the 28 figures at factors 0.41 and 0.70 change, listed here (only these):
+**Family house at factor 0.41.** 2,000 x 0.41 = 820 hours is scale 7 (1,200 hours, 6 workers): 820 / (6 x 8) = **17.1 days**, curing 0. The earlier 12.8 days was 820 / (8 x 8), the crew of scale 8. The 0.70 factor (1,400 hours, scale 8) and the 1.00 factor (2,000 hours, scale 8) are unchanged, 21.9 and 31.3 days (31.25 exactly, shown to one decimal). All 14 figures at factor 1.00 are unchanged (the profile-read scale is the base scale); 17 of the 28 figures at factors 0.41 and 0.70 change, listed here (only these):
 
 | Facility | Profile | Profile hours | Scale | Crew at scale | Previous elapsed days (base-scale crew) | Corrected elapsed days |
 |---|---|---:|---:|---:|---:|---:|

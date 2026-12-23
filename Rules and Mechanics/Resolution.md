@@ -28,7 +28,15 @@ Retain the existing resolution mechanics without numerical changes.
 | Failure | Above the target, through 99 |
 | Critical failure | Natural 100 |
 
-Higher degrees take precedence. Existing rounding rules remain unchanged.
+Higher degrees take precedence. Existing rounding rules remain unchanged; the Foundation-wide rounding convention below applies where a rule states none.
+
+### Foundation-wide rounding convention (CF-045)
+
+1. Keep full intermediate precision through a calculation; round only the final result, and only where a rule requires a rounded figure.
+2. Round to the increment the rule specifies (whole unit, smallest currency unit, quarter unit, one decimal place for a displayed figure). An exact half rounds upward to that increment.
+3. An explicit rounding rule of a subsystem takes precedence over this convention (for example integer seconds rounded upward, whole labor hours rounded once, half-up to a whole currency unit, or the quarter-unit rule); this convention supplies the rule only where a subsystem states none.
+4. Display rounding never changes the actual recorded time, resources, hours, funds or progress. Record the exact figure; a rounded display of it is only a display.
+
 
 Universal resolution reference
 

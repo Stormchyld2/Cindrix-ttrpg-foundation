@@ -312,3 +312,18 @@ Not independent verification, not human playtesting. Base `90717c0`.
 
 Evidence: [Round 4 index](IS-006%20Evidence/Round%204/README.md).
 
+## 23. IS-006 closeout corrections (CF-045, CF-046), self-verification only
+
+Base `ebabb3a`. Independent verification recorded: Atlas's targeted verification of `ebabb3a`, as reported by the owner on 2026-12-23, confirms that the independent configuration architecture addresses the principal IS-006 deficiency. Nothing further is claimed.
+
+| Correction | Result |
+|---|---|
+| Rounding convention | Stated in Resolution (full precision, final rounding, exact halves up, subsystem rules take precedence, display never alters records) |
+| Construction displays | 31.25 days shown as 31.3 in the facility table and two statements; other displayed ratios already half-up consistent; archived material unchanged |
+| Desk check count | 54 checks = 43 computation or trace checks + 11 text-anchor checks; the first listing omitted the 11; all 54 now listed; rerun 54 of 54 pass |
+| F18C fixture | Condition Good 0.85: 0.75 x 60 x 0.85 = 38.25, rounded once to 38 |
+| Campaign Profiles | D100 primary resolution and approved D20 procedures both named |
+| Links and anchors | 0 broken outside Archive |
+
+Evidence: [Round 5](IS-006%20Evidence/Round%205/README.md), [Desk Verification](IS-006%20Evidence/Desk%20Verification.md).
+
