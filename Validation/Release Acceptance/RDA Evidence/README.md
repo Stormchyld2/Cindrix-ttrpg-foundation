@@ -2,36 +2,49 @@
 
 Desk verification of [Resource Depletion and Availability](../../../Rules%20and%20Mechanics/Resource%20Depletion%20and%20Availability.md) (decision CF-048). **Self-verification by the implementing agent; not independent verification, not a playtest, not calibration.** The checks execute a reference implementation of the written procedure (the script is not kept in the repository), so they confirm that the text is internally consistent and computable, the arithmetic is right and boundaries behave as written. They do not show that the numerical values are balanced, which is why every value remains an open owner decision.
 
-Result: 26 of 26 checks pass.
+Result: 39 of 39 checks pass (rerun after the owner decisions of 2026-12-23 14:24Z, CF-049; the first run of 26 checks tested the pre-decision draft).
 
 | ID | Check | Result | Detail |
 |---|---|---|---|
-| D-01 | Every stage and every roll value: drop exactly on 1..T, otherwise unchanged (T=2) | Pass | D4: rolls 1-2 drop to depleted; 2/4; D6: rolls 1-2 drop to D4; 2/6; D8: rolls 1-2 drop to D6; 2/8; D10: rolls 1-2 drop to D8; 2/10; D12: rolls 1-2 drop to D10; 2/12 |
-| D-02 | D4 depletion yields stage 0 (exhausted); stage 0 is never checked or lowered | Pass | D4 roll 1,2 -> 0; roll 3 stays |
-| D-03 | Probabilities 1/6,1/5,1/4,1/3,1/2 and expected checks 6,5,4,3,2; total 20 from D12 | Pass | total 20; sd 8.37 |
-| D-04 | Longevity distribution from D12 at T=2 (exact): 10% exhausted by check 11, median 19, 90% by check 31 | Pass | 10th/50th/90th percentile of lifetime = 11/19/31 checks |
-| D-05 | Monte Carlo of the written procedure agrees with the exact mean (20) | Pass | 200000 runs, mean 19.959 |
-| D-06 | Alternative thresholds for the decision package: T=1 -> 40 checks, T=3 -> 40/3 (13.33) | Pass | T=1: 40; T=2: 20; T=3: 13.33 |
-| D-07 | Shared pool checks = ceil(units/S): boundaries 0,1,S,S+1,2S,2S+2 | Pass | [(0, 4, 0), (1, 4, 1), (4, 4, 1), (5, 4, 2), (8, 4, 2), (10, 4, 3), (2, 1, 2), (3, 100, 1)] |
-| D-08 | Replenishment boundaries: just under Q, exactly Q, remainder tally, tally carried, cap at stage 5 | Pass | [((0, 9, 0, 10), (0, 9)), ((0, 10, 0, 10), (1, 0)), ((0, 10, 0, 10), (1, 0)), ((3, 15, 0, 10), (4, 5)), ((4, 25, 0, 10), (5, 0)), ((2, 5, 5, 10), (3, 0)), ((5, 100, 0, 10), (5, 0)), ((1, 0, 7, 10), (1, 7))] |
-| D-09 | Example 1: D10 roll 7 no change; roll 2 -> D8; +20 at Q=10 -> D12 | Pass |  |
-| D-10 | Example 2: 8 consumers S=4 -> 2 checks; D8 rolls 5,1 -> D6; +15 at Q=10 -> D8 tally 5 | Pass |  |
-| D-11 | Exact and reserve accounts: each expenditure charged once; zero exact count cannot be supplied by the die; reserve stage unaffected by exact use | Pass |  |
-| A-01 | Five tables with D4,D6,D8,D10,D12 have 4+6+8+10+12 = 40 columns | Pass |  |
-| A-02 | Illustrative D20 bands 1-4,5-8,9-12,13-16,17-20 partition the D20 exactly (4 results each; 20% per category) | Pass | [4, 4, 4, 4, 4] |
-| A-03 | Fixture D6 table: 6 columns x 8 resource categories; a roll of 4 selects the fourth value in every category; every row non-decreasing | Pass | {'food': 30, 'water': 45, 'medicine': 20, 'fuel': 15, 'clothing': 55, 'tools': 30, 'construction materials': 25, 'ammunition': 20} |
-| A-04 | Refresh logic: retained before the interval (day 2, 4, 6), retained mid-trip even at the interval (day 7 mid-trip), refreshed at the interval in preparation (day 7), D20 never rerolled | Pass | results [False, False, False, False, True]; later day 16 refresh again after 9 days: True |
-| A-05 | At most one routine roll per profile per preparation: second preparation at the same in-game time rolls nothing | Pass |  |
-| A-06 | Real-world session boundaries do not alter state: only in-game time and trip status are inputs; elapsed 5 < 14 -> unchanged | Pass |  |
-| A-07 | Refresh never removes held stock, never exceeds the new level by restocking, never restocks above level (Example 5: held 25, level 20 -> keep 25, restock 0; held 5, level 20 -> restock 15) | Pass |  |
-| A-08 | Transition requires a recorded cause; new category's die selects the column (D8 after a move from category 2 to 3); no D20 | Pass |  |
-| A-09 | Every result of every secondary die maps to exactly one column (40 of 40) | Pass |  |
-| A-10 | Example 4: D20=7 -> category 2 (D6); D6=4 -> column 4 percentages 30/45/20/15/30/25/20 for food,water,medicine,fuel,tools,construction,ammunition | Pass |  |
-| C-01 | Existing F18C states and price factors still present and unmodified in text (x0.75, x1.00, x1.25, x1.50, x2.00, Unavailable) | Pass |  |
-| C-02 | F17D codes C, R, Ra, U referenced and untouched (Block 4 availability outcomes present) | Pass |  |
-| C-03 | The file requires no dice beyond D100/D20 unless elected; states paper-only, no grid/hex/software | Pass |  |
-| C-04 | Genre neutrality: no setting names or game-specific canon in the rules file | Pass |  |
-| C-05 | Every unresolved decision (OQ-13..OQ-24) is named in the file and none presented as approved | Pass |  |
+| D-01 | Every stage and every roll value: drop exactly on 1-2, otherwise unchanged | Pass | D4: 2/4 drop; D6: 2/6 drop; D8: 2/8 drop; D10: 2/10 drop; D12: 2/12 drop |
+| D-02 | D4 depletion yields stage 0; D4 roll 3 or 4 leaves D4 | Pass |  |
+| D-03 | Threshold 1-2: probabilities 1/6,1/5,1/4,1/3,1/2; expected checks 6,5,4,3,2; total 20 from D12 | Pass | sd 8.37 |
+| D-04 | Exact lifetime distribution: 10% exhausted by check 11, median 19, 90% by check 31 | Pass |  |
+| D-05 | Monte Carlo of the written procedure agrees with the exact mean 20 | Pass | 200000 runs, mean 19.959 |
+| D-06 | Alternative thresholds: T=1 gives 40 expected checks, T=3 gives 40/3 | Pass |  |
+| D-07a | Carried tally, 3 units/day with S=4: checks 0,1,1,1 and tallies 3,2,1,0 (incomplete units carried, never rounded up) | Pass | [(0, 3), (1, 2), (1, 1), (1, 0)] |
+| D-07b | Boundaries: 0 units->0 checks; S-1 units->0 (tally S-1); S units->1; 2S+1->2 (tally 1); 8 units S=4 -> 2 | Pass |  |
+| D-07c | Conservation: over any run, checks x S + final tally = total units (no unit created or lost) | Pass |  |
+| D-07d | Fuel driver: passengers do not change units (car with 4 people and car with 1 each give 1 unit/day, S=1 -> 1 check) | Pass |  |
+| D-08 | Replenishment: below Q, exactly Q, remainder carried, cap reached, leftover kept as separate stock (never lost), at-cap acquisition fully preserved | Pass | 11 cases |
+| D-08b | Conservation: acquired + old remainder = Q x stages gained + new remainder + separate stock in every case | Pass |  |
+| D-09 | Example 1: D10 roll 7 no change; roll 2 -> D8; +20 (Q=10) -> D12 sep 0; +30 -> D12 with 10 separate stock | Pass |  |
+| D-10 | Example 2: tally 3/6/5 -> checks 0,1,1; D8 roll 5 unchanged, roll 1 -> D6; tally 1; forage 15 (Q=10) -> D8 remainder 5 | Pass |  |
+| D-11 | Exact + reserve accounts: each expenditure charged once; exact zero cannot be supplied by the die | Pass |  |
+| A-01 | Five tables D4,D6,D8,D10,D12 have 4+6+8+10+12 = 40 columns | Pass |  |
+| A-02 | Equal D20 bands 1-4,5-8,9-12,13-16,17-20 partition the D20 exactly (4 results, 20% each) | Pass | [4, 4, 4, 4, 4] |
+| A-03 | Reference set complete: 5 tables x 8 resource categories; 40 columns each holding 8 percentages = 320 cells | Pass | 320 cells |
+| A-04 | Every figure 0-100 and a multiple of 5 | Pass |  |
+| A-05 | Within every table and resource, columns never decrease | Pass |  |
+| A-06 | Between categories, first and last figures never decrease (a more favourable category is never worse at either end) | Pass |  |
+| A-07 | Category 2 table equals the research's illustrative D6 table exactly; fourth column = 30/45/20/15/55/30/25/20 | Pass |  |
+| A-08 | All 40 published table rows match the generated reference set (40 of 40 resource rows x 5 tables = 40 rows) | Pass | 1 file checked |
+| A-09 | Blank templates exist for all five categories | Pass |  |
+| A-10 | Available stock level = normal stock x percentage, rounded once half-up: 40x30%=12; 15x30%=4.5->5; 7x15%=1.05->1; 80x25%=20 | Pass |  |
+| A-11 | Refresh: kept before the interval; kept mid-trip even at the interval; refreshed at the interval in preparation; D20 never rerolled; seven-day fallback used | Pass | [False, False, False, False, True] |
+| A-12 | At most one routine roll per profile per refresh: a second preparation at the same in-game time rolls nothing | Pass |  |
+| A-13 | Real-world session boundaries are not inputs: only in-game time and trip status; elapsed 5 < 14 -> unchanged | Pass |  |
+| A-14 | Regional profile plus a settlement override are separate profiles, each refreshed at most once; no override -> regional profile applies | Pass |  |
+| A-15 | Stock continuity: Example 5 numbers (normal 80, 50% level 40, held 25 after buying 15; refresh to 25% level 20 -> keep 25, restock 0; refresh to 75% level 60 -> restock up to 35, never above 60) | Pass |  |
+| A-16 | Transition needs a recorded cause; ordinary = one step; exceptional larger; bounded to categories 1-5 | Pass |  |
+| A-17 | A transition without a recorded cause is rejected | Pass |  |
+| A-18 | Every result of every secondary die maps to exactly one column (40 of 40) | Pass |  |
+| C-01 | Existing F18C states and price factors unchanged in text | Pass |  |
+| C-02 | F17D access outcomes (Obtainable, Conditional, Not obtainable now) still present | Pass |  |
+| C-03 | D100/D20 only unless elected; paper only; no grid, hex or software | Pass |  |
+| C-04 | Genre neutrality: no setting names or game-specific canon in the module or the tables | Pass |  |
+| C-05 | Owner decisions recorded: stock-fraction meaning, no per-item roll, carry-forward tally, 7-day fallback, one-step transition, separate stock, settlement override all present | Pass |  |
+| C-06 | No unresolved owner decision remains in the module (no OQ-13..24 pending wording) | Pass |  |
 
 ## Depletion longevity (exact fractions, independent checks, no replenishment, start at D12)
 
@@ -45,4 +58,4 @@ At T = 2 the exact distribution of total lifetime has median 19 checks; there is
 
 ## Not verified
 
-Human playtesting; balance of any table value; interval, replenishment and scaling values; paper usability at a real table (the record is a single line per profile and the pool record a single line per pool, judged by inspection only); interaction effects in a full campaign.
+Human playtesting; balance and calibration of every numerical value (the depletion threshold, the reference table figures, intervals, restoration quantities, S); the correctness of the reference table figures as a game economy (they are provisional working defaults); paper usability at a real table (the record is a single line per profile and the pool record a single line per pool, judged by inspection only); interaction effects in a full campaign.

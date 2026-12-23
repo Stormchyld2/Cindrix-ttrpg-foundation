@@ -76,7 +76,7 @@ Water supply
 
 Baseline supply estimate: 5.0 days before the first resource is exhausted. Assumes ordinary human reference requirements and no resupply.
 
-Days of supply remain a derived value from the authoritative inventory. There is no second resource inventory. A game may track a supply it does not count exactly by stepped depletion instead ([Resource Depletion and Availability](Resource%20Depletion%20and%20Availability.md#part-1-stepped-resource-depletion), CF-048, optional and Proposed); the same supply is not also kept as a days-of-supply figure.
+Days of supply remain a derived value from the authoritative inventory. There is no second resource inventory. A game may track a supply it does not count exactly by stepped depletion instead ([Resource Depletion and Availability](Resource%20Depletion%20and%20Availability.md#part-1-stepped-resource-depletion), CF-048 and CF-049; optional, values provisional); the same supply is not also kept as a days-of-supply figure.
 
 ### 4. Hunger, thirst and deprivation
 

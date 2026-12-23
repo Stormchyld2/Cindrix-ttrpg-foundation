@@ -277,7 +277,7 @@ For example, a magical container that alters carried weight would require an exp
 
 Ordinary everyday equipment may remain grouped into kits. Items that meaningfully affect decisions are tracked individually.
 
-> **Optional abstract tracking (CF-048).** For supplies whose exact quantity a game does not need, [Resource Depletion and Availability](Resource%20Depletion%20and%20Availability.md#part-1-stepped-resource-depletion) offers stepped depletion alongside exact quantities and fixed pools. An expenditure is charged to one account only; exact counts stay authoritative for known units. Optional and Proposed.
+> **Optional abstract tracking (CF-048).** For supplies whose exact quantity a game does not need, [Resource Depletion and Availability](Resource%20Depletion%20and%20Availability.md#part-1-stepped-resource-depletion) offers stepped depletion alongside exact quantities and fixed pools. An expenditure is charged to one account only; exact counts stay authoritative for known units. Optional; structure owner-approved (CF-049), numerical values provisional and requiring playtesting.
 
 Food energy, physical mass and days of supply remain separate measurements. The existing ruling against establishing a universal mass per food ration is preserved.
 
