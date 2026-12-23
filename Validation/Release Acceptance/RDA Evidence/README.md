@@ -1,6 +1,6 @@
 # RDA Evidence: Resource Depletion and Availability
 
-Desk verification of [Resource Depletion and Availability](../../../Rules%20and%20Mechanics/Resource%20Depletion%20and%20Availability.md) (decision CF-048). **Self-verification by the implementing agent; not independent verification, not a playtest, not calibration.** The checks execute a reference implementation of the written procedure (the script is not kept in the repository), so they confirm that the text is internally consistent and computable, the arithmetic is right and boundaries behave as written. They do not show that the numerical values are balanced, which is why every value remains an open owner decision.
+Desk verification of [Resource Depletion and Availability](../../../Rules%20and%20Mechanics/Resource%20Depletion%20and%20Availability.md) (decision CF-048). **These checks are self-verification by the implementing agent; they are not independent verification, a playtest or calibration.** Atlas's targeted independent verification of `c4306a7`, as reported by the owner, is recorded in [verification section 27](../ORGANIZATIONAL-INTEGRATION-VERIFICATION.md#27-atlass-targeted-verification-of-c4306a7-cf-050). The checks execute a reference implementation of the written procedure (the script is not kept in the repository), so they confirm that the text is internally consistent and computable, the arithmetic is right and boundaries behave as written. They do not show that the numerical values are balanced, which is why every value remains an open owner decision.
 
 Result: 39 of 39 checks pass (rerun after the owner decisions of 2026-12-23 14:24Z, CF-049; the first run of 26 checks tested the pre-decision draft).
 
@@ -9,7 +9,7 @@ Result: 39 of 39 checks pass (rerun after the owner decisions of 2026-12-23 14:2
 | D-01 | Every stage and every roll value: drop exactly on 1-2, otherwise unchanged | Pass | D4: 2/4 drop; D6: 2/6 drop; D8: 2/8 drop; D10: 2/10 drop; D12: 2/12 drop |
 | D-02 | D4 depletion yields stage 0; D4 roll 3 or 4 leaves D4 | Pass |  |
 | D-03 | Threshold 1-2: probabilities 1/6,1/5,1/4,1/3,1/2; expected checks 6,5,4,3,2; total 20 from D12 | Pass | sd 8.37 |
-| D-04 | Exact lifetime distribution: 10% exhausted by check 11, median 19, 90% by check 31 | Pass |  |
+| D-04 | Exact lifetime distribution (discrete): check 11 is the first check by which at least 10% of pools are exhausted (cumulative 13.28%; 9.29% by check 10); check 19 is the first by which at least 50% are (54.64%; 49.65% by check 18); check 31 is the first by which at least 90% are (90.51%; 89.01% by check 30) | Pass |  |
 | D-05 | Monte Carlo of the written procedure agrees with the exact mean 20 | Pass | 200000 runs, mean 19.959 |
 | D-06 | Alternative thresholds: T=1 gives 40 expected checks, T=3 gives 40/3 | Pass |  |
 | D-07a | Carried tally, 3 units/day with S=4: checks 0,1,1,1 and tallies 3,2,1,0 (incomplete units carried, never rounded up) | Pass | [(0, 3), (1, 2), (1, 1), (1, 0)] |
@@ -51,10 +51,10 @@ Result: 39 of 39 checks pass (rerun after the owner decisions of 2026-12-23 14:2
 | Threshold T | Stage probabilities D12, D10, D8, D6, D4 | Expected checks per stage | Total expected | Std. deviation |
 |---|---|---|---|---|
 | 1 | 1/12, 1/10, 1/8, 1/6, 1/4 | 12, 10, 8, 6, 4 | 40 | 17.89 |
-| **2 (proposed standard, not approved)** | 1/6, 1/5, 1/4, 1/3, 1/2 | 6, 5, 4, 3, 2 | **20** | 8.37 |
+| **2 (owner-adopted threshold 1 to 2, subject to playtesting; CF-049)** | 1/6, 1/5, 1/4, 1/3, 1/2 | 6, 5, 4, 3, 2 | **20** | 8.37 |
 | 3 | 1/4, 3/10, 3/8, 1/2, 3/4 | 4, 10/3, 8/3, 2, 4/3 | 13.33 | 5.16 |
 
-At T = 2 the exact distribution of total lifetime has median 19 checks; there is a 10 percent chance the pool is exhausted by check 11 and a 10 percent chance it lasts beyond check 31. Survival from D12: after 10 checks 90.7 percent; after 20 checks 40.6 percent; after 30 checks 11.0 percent; after 40 checks 2.4 percent. These figures show the threshold's arithmetic matches the research reference (20) and the spread is wide; they do not approve it.
+At T = 2 the exact distribution of total lifetime has median 19 checks; check 11 is the discrete tenth-percentile exhaustion point (the first check by which at least 10 percent of pools are exhausted; cumulative exhaustion is about 13.28 percent by check 11 and about 9.29 percent by check 10), and about 9.5 percent of pools last beyond check 31. Survival from D12: after 10 checks 90.7 percent; after 20 checks 40.6 percent; after 30 checks 11.0 percent; after 40 checks 2.4 percent. These figures show the threshold's arithmetic matches the research reference (20) and the spread is wide; they describe the owner-adopted threshold (CF-049, subject to playtesting) and do not establish balance.
 
 ## Not verified
 

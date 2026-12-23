@@ -23,7 +23,7 @@ One consolidated package for [Resource Depletion and Availability](../../../Rule
 ## OQ-16. Final depletion threshold
 - **Existing.** None.
 - **Alternatives.** T = 1 (expected 40 checks from D12, sd 17.9), T = 2 (20, sd 8.4), T = 3 (13.3, sd 5.2). Per-stage evidence in the RDA Evidence README.
-- **Recommendation.** T = 2.
+- **Recommendation.** T = 2. (Adopted by the owner, subject to playtesting; CF-049.)
 - **Reasoning.** Gives the research's reference lifetime and keeps stage durations in a usable ratio (6 to 2 checks); T = 1 outlasts most campaigns, T = 3 depletes quickly. The spread is wide (10 percent exhausted by check 11), which suits uncertain reserves. Requires playtesting.
 
 ## OQ-17. Resource-specific consumption intervals
