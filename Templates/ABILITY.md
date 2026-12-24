@@ -42,7 +42,7 @@ Mark an inapplicable field "Inapplicable: reason" in the development record. Omi
 ### Resolution
 
 - **14. Resolution:** <!-- Routine, uncertain or impossible; skill or full effective attribute; the one governing resolution procedure for the activation. No activation check added because the effect is extraordinary. -->
-- **15. Effect:** <!-- The owning-rule procedure applied. If a penalty is imposed, state the channel: condition, or temporary attribute Modifier. A new condition needs cause, effect, duration, removal and stacking. -->
+- **15. Effect:** <!-- The owning-rule procedure applied. If a penalty is imposed, state the channel as the existing owning rules fix it (a condition stays a condition and cannot be relabelled as an attribute Modifier to evade the cap). A new condition needs cause, effect, duration, removal and stacking. -->
 - **16. Outcome variations:** <!-- Which degrees change the result; fictional benefits only unless an owning rule gives a number. -->
 - **23. Scaling:** <!-- How advancement or proficiency changes it. No automatic character-level scaling. -->
 
@@ -76,7 +76,7 @@ Answer every item or mark it inapplicable with a reason. A record that leaves on
 
 **Stacking.** The ability's own stacking behavior: <!-- Existing stacking restrictions take precedence. Silence grants no accumulation. Combinations assessed collectively. No unrestricted action generation, resource loop or duplicate application of the same benefit. -->
 
-**Resistance.** The existing procedure that decides whether the effect affects a target: <!-- Attack reaction (F12); DEX evasion for an area effect (F12B); CON exposure check (F13); WIL pressure check (F14); opposed check (Resolution R01); passive step on the Resolution R03 ladder; or none because harmless or cooperative. For a single-target non-harm effect with no existing procedure, the owning module must propose one for owner approval; the ability is not available for play until it is approved. -->
+**Resistance.** The existing procedure that decides whether the effect affects a target: <!-- Attack reaction (F12); DEX evasion for an area effect (F12B); CON exposure check (F13); WIL pressure check (F14); opposed check (Resolution R01); passive step on the Resolution R03 ladder; or none because harmless or cooperative. Harmless or cooperative effects need none. Only a non-harm effect that requires resistance and has no adequate approved procedure is unavailable: the owning module must propose one for owner approval first. -->
 
 **Harm protection.** Protection counts inside the cap of 3, only against harm: <!-- Not applicable, or the kind of harm. -->
 

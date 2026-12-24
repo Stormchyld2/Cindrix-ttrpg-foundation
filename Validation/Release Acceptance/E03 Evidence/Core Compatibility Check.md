@@ -143,6 +143,8 @@ Line numbers are at `86c9acd`. "Framework" means the E03 Part 1 design as approv
 | O2 | The Dazed condition gives "no reaction until the end of the character's next turn" (Combat line 510) | A reactive ability uses the reaction, so a Dazed character cannot use it. This follows from the framework and from the condition. Stated in the rule as an application, not a change |
 | O3 | Time and Actions line 57 already permits module exceptions "defined and balanced"; line 160 expects spellcasting and class modules to define time requirements "rather than introducing an entirely separate time system" | The framework supplies the record of an exception (D06) and approves none. Consistent |
 
+**Read with the owner's final correction 2 (CF-166).** The finding stands that the cap and a temporary attribute Modifier are different channels. The channel follows the existing owning rules, and a condition cannot be relabelled as a Modifier to avoid the cap. This note does not alter the findings above.
+
 ## 5. Items the check confirms are open, not conflicts
 
 These are the downstream requirements already recorded on approval (package section 15). They are gaps that a module fills, not contradictions of an accepted rule: no approved Stamina spending amount (BF07), no approved sustained-effect capacity (BF08, clarification 2), no approved procedure for a single-target non-harm effect (BF05, clarification 4), and the E01 link to be added when E01-M1 exists (BF06). The rule lists them as open items.

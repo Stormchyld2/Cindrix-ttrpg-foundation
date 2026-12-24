@@ -1,6 +1,6 @@
 # Cindrix TTRPG Foundation — AGENTS.md
 
-Version 1.3 — 2026-12-22. Governing instructions for Cindrix-ttrpg-foundation, the single authoritative reusable tabletop RPG development template for all Cindrix Games tabletop RPG projects. It contains the complete organizational framework (inherited from ttrpg-foundations v1.0, accepted by the owner 2026-12-13, source revision a168fa4) and the universal mechanical Foundation (in development; no version accepted). Permanent principle: **Build the foundation once. Build each game upon it.** Creating a derived game, or developing any software, requires separate owner authorization. Adapt project-specific parameters with owner approval before applying this template to a game. Version 1.2 is preserved unchanged in `Archive/Template History/ttrpg-foundations v1.0/`.
+Version 1.3 — 2026-12-22; section 11 added 2026-12-24 (CF-166). Governing instructions for Cindrix-ttrpg-foundation, the single authoritative reusable tabletop RPG development template for all Cindrix Games tabletop RPG projects. It contains the complete organizational framework (inherited from ttrpg-foundations v1.0, accepted by the owner 2026-12-13, source revision a168fa4) and the universal mechanical Foundation (in development; no version accepted). Permanent principle: **Build the foundation once. Build each game upon it.** Creating a derived game, or developing any software, requires separate owner authorization. Adapt project-specific parameters with owner approval before applying this template to a game. Version 1.2 is preserved unchanged in `Archive/Template History/ttrpg-foundations v1.0/`.
 
 ## 1. Establish the foundation before development
 - Define product, scope, genre, intended play medium, deliverables, exclusions, owner and completion criteria.
@@ -45,7 +45,7 @@ Version 1.3 — 2026-12-22. Governing instructions for Cindrix-ttrpg-foundation,
 - No administrative closure: registration, reclassification, assignment or deferral is not substantive resolution. Closure requires implementation and verification, or explicit evidence-based disposition as outside scope. An unresolved finding remains open until the underlying problem is actually resolved and verified; do not close findings through relabeling, summarization, omission or unsupported assurances. Do not repeatedly reopen completed work without substantive evidence, and do not perform repeated administrative audits instead of resolving identified problems.
 - Preserve verified checkpoints. Reopen only with documented justification.
 - Continue authorized independent work while decisions are pending; do not stop after each commit or work package.
-- Report opening findings, existing closures, new unique findings, reopened findings and reasons, ending findings, net reduction and closure evidence. Reconcile counting units and explain corrections to baselines.
+- Report opening findings, existing closures, new unique findings, reopened findings and reasons, ending findings, net reduction and closure evidence. Reconcile counting units and explain corrections to baselines. Phase 2 mechanical development reports follow the narrower reporting list of section 11.
 - Keep reports concise and actionable. Do not consume sessions producing repeated plans or oversized audit reports.
 
 ## 6. Phase completion and advancement
@@ -86,5 +86,53 @@ Maintain this file as a single, coherent set of current instructions, not an acc
 - Every derived Cindrix game inherits the organizational skeleton, the universal mechanical Foundation, the library of applicable optional modules, development governance, documentation standards, source preservation requirements, owner approval procedures, decision and change management, development registers and logs, standardized templates, mechanical verification procedures, playtesting standards, publication standards and versioning and release procedures. Each game establishes its own identity through worldbuilding, setting, species, cultures, character options, equipment, adventures and its selection or adaptation of modules.
 - Four identifiers are kept distinct: the inherited organizational framework version (v1.0), the Cindrix mechanical Foundation version (in development; none accepted), the approved ruleset revision date, and each derived game's own version. See Governance/TEMPLATE-MAINTENANCE.md.
 - GitHub template status remains disabled until the owner accepts the completed Foundation v1.0 release. Derived-game initialization is defined in Governance/PROJECT-INITIALIZATION.md.
+
+## 11. Phase 2 accelerated development directive and simplified workflow (owner-approved 2026-12-24, CF-166)
+The following is the owner's directive, recorded in full. It applies to the remaining Phase 2 mechanical development. It adds no governance framework and waives no existing requirement: sections 1 to 10 continue to govern, and where this section is narrower than section 5 on reporting, this section governs Phase 2 reports.
+
+**Objective.** Accelerate substantive completion of the remaining Phase 2 mechanical development without compromising mechanical quality, source preservation, documentation completeness, integration integrity or owner authority. The owner wants forward progress, not repeated planning, administrative remediation or circular review.
+
+**Mandatory operating requirements.**
+1. Follow this AGENTS.md, the approved mechanical architecture, development governance and the Anti-Hamster Protocol.
+2. Do not create additional governance frameworks, administrative procedures, audit systems or planning documents unless a demonstrated substantive blocker makes them necessary.
+3. Apply previously approved Foundation principles and mechanical decisions directly. Do not repeatedly return established decisions to the owner for approval.
+4. Consolidate genuinely unresolved mechanical decisions into a single decision package for each authorized development scope, with clear recommendations and consequences.
+5. Once a mechanical package is authorized, implement it completely. Continue through all authorized independent work without stopping after individual files, commits or minor development steps.
+6. Preserve all approved mechanics, source material, terminology, identifiers, numerical values, audience classifications and dependencies.
+7. Document all approved mechanics in full: complete procedures, tables, exceptions, examples, prerequisites, outcomes and applicable cross-system relationships. Summaries must not replace authoritative mechanical content.
+8. Update applicable existing registers, indexes, development records and cross-references during implementation. Do not create competing documentation systems.
+9. Perform targeted dependency and compatibility checks. Do not repeat broad audits of accepted mechanics unless new evidence identifies a substantive problem.
+10. Verify each completed package for substantive completeness, consistency, paper executability and cross-system integration. Successful automated tests or commits alone do not establish completion.
+11. Submit completed packages for independent verification. Correct identified deficiencies through targeted remediation rather than restarting the entire development cycle.
+12. Preserve all existing owner approval and phase acceptance gates. This directive does not independently authorize unresolved mechanics, override approved decisions or waive required verification.
+13. Where compatible packages share dependencies, propose consolidated implementation and verification to reduce duplicated work.
+14. Place unrelated ideas, optional improvements and nonblocking research in the existing parking lot ([Development Parking Lot](Development/Development%20Parking%20Lot.md)).
+
+**Reporting requirements.** Report only: completed substantive work; decisions genuinely requiring owner approval; mechanical conflicts or blockers; verification results and supporting evidence; repository commits; remaining work; and the next authorized action. Do not repeatedly restate established principles, produce unnecessary readiness assessments or ask for permission to continue work already authorized.
+
+**Completion standard.** A package is complete when its approved mechanical content is fully implemented, documented, committed, integrated, verified and accepted under the existing governance requirements. The objective is to finish the Foundation, not continually refine the process for finishing the Foundation.
+
+**Simplified development workflow (governs the remaining Phase 2 development).**
+1. **Discuss:** identify genuinely unresolved mechanical decisions, present recommendations and discuss them with the owner.
+2. **Approve:** obtain owner approval of the decisions and implementation scope.
+3. **Implement:** implement the entire approved scope, document everything in full, update existing registers and commit to main.
+4. **Verify:** perform one consolidated verification of substantive completeness, accuracy and integration. Correct actual deficiencies through targeted remediation.
+5. **Continue:** satisfy the existing acceptance gate and proceed to the next authorized development assignment.
+
+**Binding operational clarifications.**
+- Owner approval authorizes implementation, complete documentation, applicable register updates and commits unless the owner expressly restricts the authorization.
+- Do not request separate approval to document an already approved decision.
+- Previously approved mechanics, numerical values and principles do not require repeated approval.
+- Routine implementation decisions concerning identifiers, file placement, formatting, cross-references and register maintenance are delegated within established repository standards.
+- New mechanical rules, numerical values, mechanical exceptions and changes to approved mechanics require owner approval.
+- Do not stop for individual files, intermediate commits, minor editorial corrections or routine implementation decisions.
+- Consolidate compatible development assignments where the approved dependency sequence permits.
+- Do not create multiple audits, readiness assessments or redundant administrative verification stages.
+- Do not expand acceptance criteria without substantive justification.
+- Distinguish substantive mechanical deficiencies from nonblocking editorial improvements.
+- Human playtesting, numerical calibration and paper-play usability remain scheduled validation activities.
+- Maintain existing owner authority, independent verification and acceptance requirements.
+
+**Operating principle: one approval cycle, one implementation cycle, one consolidated verification.**
 
 Guiding principle: Build it right. Build it to last. Finish the game, not the process for building the game. Build the foundation once. Build each game upon it.

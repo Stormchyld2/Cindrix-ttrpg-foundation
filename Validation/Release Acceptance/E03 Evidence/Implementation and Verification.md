@@ -74,7 +74,7 @@ Each result is the implementing agent's desk verification by a scripted text che
 |---|---|---|---|
 | AC01 | 25 fields unchanged; inapplicable fields can be marked | Pass | Rule 4.1; template; 25 numbered fields in order, none added |
 | AC02 | Five types are labels that combine and add no action, die or resource | Pass | Rule 4.3 |
-| AC03 | Development record and table reference carry the same content | Pass | Rule 4.4 |
+| AC03 | Development record and table reference carry the same content | Pass | Rule 4.4; complete 25-field illustrative record and matching table reference at 16.1A (correction 1) |
 | AC04 | Module off: no ability field, roll, resource track or reference | Pass | Rule 2; Optional Rules E03-ABIL "When off" |
 | AC05 | Nonmagical talents-only game plays with the module on | Pass | Rule 16.1 D; 16.4 |
 | AC06 | Uncertain use: one governing procedure; routine and impossible need no roll (clarified reading) | Pass | Rule 5 |
@@ -158,3 +158,26 @@ All were pushed to `main` (`86c9acd..199a4ba` before this section), as the owner
 - Against `86c9acd`, 24 files differ (3 new rule, template and evidence files plus the archive entry, and edits to indexes, registers and pointers). The five owning rule files named above have no diff.
 
 This is the implementing agent's read-back. It is not independent verification.
+
+## 11. Final corrections and accelerated directive (CF-166, owner directive 2026-12-24 22:49Z)
+
+Atlas independently verified E03 Part 1 at `33cbbb5` (framework, six clarifications, 25 fields, five classifications, check sequencing, ten archived originals and hashes: pass) and accepted J1 to J7 subject to four corrections. Disposition:
+
+| # | Correction | Disposition | Where |
+|---|---|---|---|
+| 1 | AC03: one complete non-normative record with all 25 fields and its table reference | Done. The existing interposing guard (example A) is written out with all 25 fields, inapplicable fields marked, and a matching table reference. No new ability, rule or number | Rule 16.1A |
+| 2 | J2: penalty channels | Done. The channel follows the existing owning rules; a condition cannot be relabelled as an attribute Modifier to evade the cap; Resolution R03 modifiers and the preset cap configurations and feasibility rules are preserved. Rule 4.2 Effect row and template field 15 aligned | Rule 9.4, 4.2; template |
+| 3 | J3: availability and resistance | Done. Only a non-harm effect that requires resistance and has no adequate approved procedure is unavailable; harmless, cooperative and existing-procedure effects are valid; the sustained-ability capacity and compatibility requirement is retained unchanged. Scenario table, open item 3, module row and template aligned | Rule 10.3, 16.4, open items; Optional Rules row E03-ABIL; template |
+| 4 | Source preservation: Mechanical Index baseline paragraph | Done. Archived verbatim with SHA-256 as entry 11 (the archive now holds eleven entries); archive README count updated | Archive entry 11 |
+
+**Compatibility check note.** Observation O1 in the Core Compatibility Check is preserved as written. It is read with correction 2: the finding that the cap and a temporary Modifier are different channels stands, and no condition may be moved between them by renaming.
+
+**Accelerated directive.** The full directive (objective, fourteen operating requirements, reporting requirements, completion standard, five-step workflow, binding clarifications and operating principle) is recorded in [AGENTS.md section 11](../../../AGENTS.md), in the existing file, with one cross-reference added to section 5 reporting. The approval is recorded in CF-166 and the Development Register; no new document was created.
+
+**Reconciliation against the Phase 2 plan.** No genuine conflict. Points checked: separate package authorization (Plan section 9) is preserved by directive requirement 12, and the owner's express restrictions on E01 and E03 Part 2 are such restrictions; consolidation of compatible packages (requirement 13) is subject to the approved dependency sequence, under which E01 still follows E03 Part 1 acceptance (CF-163); targeted checks (requirement 9) match Planning Decision 5; the single decision package per scope (requirement 4) matches the existing package practice.
+
+**Verification.** Scripted checks rerun with new checks for corrections 1 to 4 and AGENTS.md section 11; fresh-clone read-back recorded below. Self-verification only.
+
+### Commits and read-back (CF-166)
+
+Filled in after the commit.

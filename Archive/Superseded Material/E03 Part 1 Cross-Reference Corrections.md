@@ -9,6 +9,7 @@ Provenance: repository `Stormchyld2/Cindrix-ttrpg-foundation`, revision `86c9acd
 - Controlling decision: E03-D17 (CF-143 to CF-161); owner directive 2026-12-24 20:48Z
 - Original approval status: as recorded in the file
 - Reason: Row E01-E10 split for E03 Part 1 only (E03-D02, E03-D17); the Part 1 framework becomes the Elective row E03-ABIL
+- Note: the replacement row below is shown as amended on 2026-12-24 by the owner's final correction 3 (CF-166), which narrowed the non-harm resistance wording in the new E03-ABIL row. The original row (hash above) is unchanged
 - Replacement authority: the same file, and Rules and Mechanics/Abilities and Talents.md
 - SHA-256 of the original: `667eb0a8ebd6462a4ddd0310d54953284b0a630dd544dee70b6a159c48d0f827`
 
@@ -21,7 +22,7 @@ Original text (verbatim):
 Active replacement (verbatim):
 
 ~~~~~~
-| E03-ABIL | Universal ability framework (E03 Part 1) | Elective | [Abilities and Talents, Part 1](Abilities%20and%20Talents.md) | Approved decisions (E03-D01 to D18; CF-143 to CF-161); **calibration and playtest outstanding** | Off | All six | F11 action budget; Resolution | Supplies no ability, number, die, pool, cooldown or action category. No action exception is approved. A record that sustains an effect states its capacity before it is available. A non-harm effect with no existing resistance procedure waits for an owner-approved one. Protection counts inside the cap of 3 | None of its own: each ability uses the one governing procedure of its owning rule | An ability entry on the character record, only when it matters | No ability field, roll, resource track or reference material; ordinary skills, competencies and standard actions apply unchanged. Disabling suspends future scheduled effects and continues no benefit; re-enabling restores no expired effect |
+| E03-ABIL | Universal ability framework (E03 Part 1) | Elective | [Abilities and Talents, Part 1](Abilities%20and%20Talents.md) | Approved decisions (E03-D01 to D18; CF-143 to CF-161); **calibration and playtest outstanding** | Off | All six | F11 action budget; Resolution | Supplies no ability, number, die, pool, cooldown or action category. No action exception is approved. A record that sustains an effect states its capacity before it is available. A non-harm effect that requires resistance and has no adequate approved procedure is unavailable until the owner approves one. Protection counts inside the cap of 3 | None of its own: each ability uses the one governing procedure of its owning rule | An ability entry on the character record, only when it matters | No ability field, roll, resource track or reference material; ordinary skills, competencies and standard actions apply unchanged. Disabling suspends future scheduled effects and continues no benefit; re-enabling restores no expired effect |
 | E01-E10 | Species, classes, talents, traits, advantages and disadvantages (E03 Part 2), magic, rituals, divine and psychic abilities, summoning, alchemy and curses, creature creation. The universal ability framework (E03 Part 1) is the row E03-ABIL above | Undeveloped | None (E01 to E10, and E03 Part 2) | **No rule exists** | Not available | None | Owner authorization and development | No preset or matrix row implies it exists | None | None | **No approved procedure** |
 ~~~~~~
 
@@ -203,4 +204,24 @@ Active replacement (verbatim):
 
 ~~~~~~
 An enchantment system could use skills and competencies for eligibility, inventory for materials, D100 for resolution, UPT for extended work not already measured, existing assistance for collaborators, applicable supernatural resource rules once developed and approved, independent danger tracking when warranted, and item properties for outputs. The derived game supplies enchantment effects, lore, materials and approved balancing values. No assumption that extraordinary ability modules already exist. Any such ability is specified as a record under the universal ability framework ([Abilities and Talents](../Rules%20and%20Mechanics/Abilities%20and%20Talents.md), E03 Part 1; [Ability template](../Templates/ABILITY.md)), which defines how an ability is written, gated, activated, sustained, countered and recorded and supplies no ability, number or domain mechanic. Similarly, a settlement project uses existing construction labor and project gates, not a second progress record for the same work.
+~~~~~~
+
+## Entry 11: Development/MECHANICAL-INDEX.md, baseline paragraph of the integration directory (owner correction 4)
+
+- Controlling decision: E03-D17 (CF-143 to CF-161); owner final correction 4 (2026-12-24, CF-166); this paragraph was amended during implementation (the clause naming MI-036) and was not archived with the first ten entries
+- Original approval status: as recorded in the file
+- Reason: clause added stating that MI-036 was added with E03 Part 1; no rule or number changed
+- Replacement authority: the same file
+- SHA-256 of the original: `96ada31a67ab11c2ad1c26b8f262b170cea9ae4ec4dd3e866fc3671b285e72f5`
+
+Original text (verbatim):
+
+~~~~~~
+Baseline: 2026-12-24, main `1700a67`. Existing MI identifiers retained; MI-028–035 are new navigation identifiers, not new rule IDs. This is a subsystem-level initial index, not a complete individual-rule inventory. Complexity ratings below are preliminary editorial workload assessments, not gameplay values or approved classifications of individual rules. Low/moderate/high describe player, GM and integration burden independently; variable means configuration-dependent; — means not assessed/not applicable. These ratings are separate from F28's six play presets. Core/optional classification is explicit only where established: MI-002 core resolution, MI-028 binding Foundation principles, MI-026 optional, MI-027 single authoritative extended-task procedure when applicable. Other subsystem classifications remain to be reconciled at rule level; derived-game applicability stays Unassessed until owner-approved project definition. No row promotes proposed or provisional material. See [Integration Guide](Foundation%20Integration%20Guide.md).
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+Baseline: 2026-12-24, main `1700a67`. Existing MI identifiers retained; MI-028–035 are new navigation identifiers (MI-036 was added with E03 Part 1 on 2026-12-24), not new rule IDs. This is a subsystem-level initial index, not a complete individual-rule inventory. Complexity ratings below are preliminary editorial workload assessments, not gameplay values or approved classifications of individual rules. Low/moderate/high describe player, GM and integration burden independently; variable means configuration-dependent; — means not assessed/not applicable. These ratings are separate from F28's six play presets. Core/optional classification is explicit only where established: MI-002 core resolution, MI-028 binding Foundation principles, MI-026 optional, MI-027 single authoritative extended-task procedure when applicable. Other subsystem classifications remain to be reconciled at rule level; derived-game applicability stays Unassessed until owner-approved project definition. No row promotes proposed or provisional material. See [Integration Guide](Foundation%20Integration%20Guide.md).
 ~~~~~~

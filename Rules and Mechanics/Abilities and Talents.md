@@ -102,7 +102,7 @@ Where the content applies, these statements go **inside** the fields named. They
 | Resource cost | The actual owner of the resource (operator or asset), the consumption boundary and the existing tracking method. Charged once (section 7) |
 | Target, Range, Area of effect | Existing abstract bands only: engaged, near, far, out of reach; Contained, Wide, Massive. No grid |
 | Resolution | Routine, uncertain or impossible; the skill or the full effective attribute (Resolution R01); active opposition or a passive step on the Resolution R03 ladder; the **one governing resolution procedure** for the activation (section 5) |
-| Effect | The owning-rule procedure applied: harm profile and D20 harm (F12), area effect (F12B), exposure (F13), stress event (F14), a condition from F12B or a new condition defined with all five elements (section 9.3), a temporary Modifier (Attributes), recovery (F13), an item state (F17). **Which penalty channel is used** when the effect imposes a penalty: a condition, or a temporary attribute Modifier (section 9.4) |
+| Effect | The owning-rule procedure applied: harm profile and D20 harm (F12), area effect (F12B), exposure (F13), stress event (F14), a condition from F12B or a new condition defined with all five elements (section 9.3), a temporary Modifier (Attributes), recovery (F13), an item state (F17). **Which penalty channel is used** when the effect imposes a penalty, as the existing owning rules determine it (section 9.4) |
 | Outcome variations | Which degrees change the result. Fictional benefits only, unless the owning rule gives a number |
 | Duration | Instantaneous; until the end of a stated turn; a number of rounds; declared elapsed time; or until a defined event. No new unit (section 8) |
 | Maintenance | Who, what attention, what action, what resource, what interval; and, where the ability sustains an effect, its **capacity and compatibility** (section 8.4) |
@@ -241,9 +241,17 @@ There is **no blanket stacking rule** (RD-005). Every ability answers these eigh
 
 A condition not in the existing list is defined by the ability's module with cause, effect, duration, removal requirement and stacking behavior (Combat section 7), and is not a duplicate of an existing condition merely because a setting introduces a new cause. Supernatural conditions that genuinely restrict a character's capabilities carry explicit resistance, duration and removal ([Psychology section 8](Psychology.md#8-persistent-psychological-conditions)), and do not duplicate penalties already applied for the same impairment (Psychology section 7).
 
-### 9.4 Penalty channels
+### 9.4 Penalty channels (corrected by the owner's final correction 2)
 
-When an ability imposes a penalty, **the record states which channel it uses**, because the existing rules treat them separately. As a **condition** it takes part in the injury, stress and condition combination and, where in force, the −30 cap. As a **temporary attribute Modifier** it follows Attributes (counted once, temporary effects change only the Modifier, never Base) and is not one of the capped three. Neither channel may be used to apply the same impairment twice, and the combination is assessed collectively (section 9.2). This statement changes no rule and no number; it records what the compatibility check found ([Core Compatibility Check](../Validation/Release%20Acceptance/E03%20Evidence/Core%20Compatibility%20Check.md), observation O1).
+When an ability imposes a penalty, **the record states which channel it uses**, and **the channel follows the existing owning rules; the ability does not choose it.**
+
+- **A condition is a condition however it is named.** A state that [F12B](Combat.md#1-conditions) defines as a condition, and a new condition defined under section 9.3, takes part in the injury, stress and condition combination and, where in force, the cap. **A condition cannot be relabelled as a temporary attribute Modifier, or described as anything else, to evade the applicable penalty cap.**
+- **A temporary attribute Modifier** is only a net temporary numerical adjustment that [Attributes](Attributes.md) explicitly authorizes for that attribute. It is counted once, changes only the Modifier and never Base, and follows the governing stacking restrictions. It is not a way to deliver a condition's penalty.
+- **Existing configuration is preserved unchanged:** the order and cap of stacked penalties in [Resolution GM-01](Resolution.md#stacked-penalties-order-and-cap-quick-start-casual-and-standard) (cap in Quick Start, Casual and Standard; none in Advanced and Simulation; Custom per U21-D07), and the raw feasibility test, are not changed by any ability.
+- **Authorized difficulty and situational modifiers are preserved.** An ability's effect on a check's target that the owning rules treat as a distinct situational modifier is applied once under [Resolution R03](Resolution.md#r03-difficulty-and-modifier-handling), outside the cap as Resolution R03 and GM-01 already provide; it is neither a condition nor a Modifier by relabelling.
+- Neither channel may apply the same impairment twice, and the combination is assessed collectively (section 9.2).
+
+This statement changes no rule and no number. It records what the compatibility check found ([Core Compatibility Check](../Validation/Release%20Acceptance/E03%20Evidence/Core%20Compatibility%20Check.md), observation O1) and the owner's correction.
 
 ## 10. Resistance, immunity, vulnerability and protection (E03-D11, RD-014, E01-D10)
 
@@ -265,9 +273,13 @@ When an ability imposes a penalty, **the record states which channel it uses**, 
 | A passive difficulty on the Resolution R03 ladder | A passive resistance step (RD-014 item 5) | [Resolution R03](Resolution.md#r03-difficulty-and-modifier-handling) |
 | None | The effect is harmless or cooperative | |
 
-### 10.3 When no existing procedure fits
+### 10.3 When no adequate approved procedure exists (corrected by the owner's final correction 3)
 
-A single-target effect that is not an attack, an area effect, an exposure or a pressure event (for example an effect that imposes an impairment on one target without an attack roll) has **no approved resistance procedure** (finding BF05). **The owning module must propose an explicit procedure for owner approval before introducing that effect. The framework forbids silent invention.** A broadly reusable procedure, once approved, is added to this section as an **approved extension** rather than duplicated across downstream modules. Part 1 approves none. Until one is approved, such an effect is **not available for play**. "No mind control" ([Social Interaction](Social%20Interaction.md)) stays: any mental or information effect brings its own limits (E04 and E07).
+**Most non-harm effects are unaffected.** An effect that is harmless or cooperative needs no resistance. An effect whose resistance an existing procedure resolves adequately (the list in section 10.2, including an opposed check or a passive step on the Resolution R03 ladder) is valid and uses that procedure. Nothing here excludes such an effect.
+
+**The restriction applies to one case only:** a non-harm effect that **requires resistance** (it can be opposed, avoided or shrugged off, and the outcome depends on that) and for which **no adequate approved resistance procedure exists**, for example an effect that imposes an impairment on one target without an attack roll and that none of the existing procedures can resolve (finding BF05). **Such an effect is unavailable for play. The owning module must propose an explicit procedure for owner approval before introducing it. The framework forbids silent invention.** A broadly reusable procedure, once approved, is added to this section as an **approved extension** rather than duplicated across downstream modules. Part 1 approves none. "No mind control" ([Social Interaction](Social%20Interaction.md)) stays: any mental or information effect brings its own limits (E04 and E07).
+
+**Sustained abilities are separate and unchanged:** a sustained ability must define its maintenance capacity and compatibility before it is available for play (section 8.4), whether or not it needs resistance.
 
 ### 10.4 Protection, immunity and vulnerability (E01-D10)
 
@@ -395,6 +407,56 @@ Illustrations only. **Not approved abilities, not game content, and not rules.**
 
 *Shows:* a game with no magic uses the same record and unlock rules, with the module on and everything else off (section 2).
 
+### 16.1A Complete illustrative record and its table reference (non-normative; owner correction 1)
+
+This is the existing illustrative ability A (interposing guard) written out in full: **all twenty-five fields**, then the matching table reference. It is **not an approved ability, not a rule and not game content**. It adds no mechanic and no numerical value; "[game value]" marks what a game would supply. A field that does not apply is marked so, as the development record requires.
+
+**Development record**
+
+| # | Field | Entry |
+|---:|---|---|
+| 1 | Ability ID | [game-supplied identifier, F27 convention] |
+| 2 | Name | Interposing guard |
+| 3 | Category | Combat maneuver (a label only) |
+| 4 | Description | The user steps into the way of an incoming attack to shield themself or someone within reach |
+| 5 | Prerequisites | A stated skill or competency level [game value]; awareness of the attack. Gates 1 to 4 of section 12.1 must be met |
+| 6 | Acquisition | An existing creation, advancement or unlock route [game value]. No separate budget |
+| 7 | Activation | Reactive |
+| 8 | Trigger | An attack the user is aware of, against the user or a character within reach. The effect falls before the attack is resolved |
+| 9 | Action cost | The reaction. If the user has already used it this round, the ability cannot be used. No action exception |
+| 10 | Resource cost | Inapplicable: the reaction is the only cost, recorded under Action cost |
+| 11 | Target | The user, or one character within reach |
+| 12 | Range | Engaged |
+| 13 | Area of effect | Inapplicable: single target |
+| 14 | Resolution | Uncertain. The one governing procedure is a D100 on the stated skill (Resolution R01), at the Resolution R03 difficulty the GM sets. The attack itself is resolved afterwards by its own owning procedure |
+| 15 | Effect | On success, protection of [game value] against the named kind of harm for that one attack, counted inside the cap of 3. Harm and its D20 roll are applied by F12. No condition and no attribute Modifier is imposed, so no penalty channel arises |
+| 16 | Outcome variations | Standard or better: the protection applies. Strong or better: a small fictional benefit only. Failure: no protection and the attack resolves normally. Critical failure: the declared consequence and complication of Resolution R01 |
+| 17 | Duration | The one attack |
+| 18 | Maintenance | Inapplicable: not sustained, so no capacity statement is needed |
+| 19 | Termination | The attack is resolved. A new use needs the reaction again |
+| 20 | Recovery | Inapplicable: no cooldown; the reaction renews at the normal round boundary |
+| 21 | Restrictions | Unavailable when the reaction is spent, when the user cannot react (for example Dazed) or is unaware of the attack. Protects only against the named kind of harm. Immunity: none |
+| 22 | Interactions | **Same effect twice:** does not stack. **Different abilities with similar effects:** protection from every source counts inside the cap of 3; silence grants no accumulation. **Reactivation:** not applicable within one attack. **Interruptible:** no. **Incapacitation:** an incapacitated user cannot react, so it cannot start. **Counteracted:** no. **Same target repeatedly:** each new attack needs a new use and the reaction. **Existing conditions and resources:** a condition that removes the reaction blocks it; no resource is used. **Resistance:** not applicable (defensive); the attack's own procedure applies. **Stacking behavior:** as stated above. **Counteraction:** none |
+| 23 | Scaling | Inapplicable: none stated; no automatic scaling |
+| 24 | Dependencies | F11 section 4 (reaction); Combat section 1 (attack and defense) and section 5 (protection, cap of 3); Resolution R01, R03 and R06; F12B (conditions that remove the reaction) |
+| 25 | Examples | Inapplicable: the record is itself the illustration |
+
+**Table reference (the same ability, play-time form)**
+
+| Item | Entry |
+|---|---|
+| Name | Interposing guard |
+| Activation | Reactive |
+| Cost | Your reaction for the round |
+| Target and range | You, or one character within reach (engaged) |
+| Resolution | One D100 on the stated skill |
+| Effect | Protection of [game value] against the named harm for that one attack |
+| Duration | The one attack |
+| Applicable restrictions | Not if your reaction is spent, you cannot react or you are unaware of the attack |
+| Qualification needed to resolve it | The protection counts inside the cap of 3 with armor and any other protection, and only against the named kind of harm; it does not stack with itself |
+
+*Shows:* every field of the development record is either answered or marked inapplicable, and the table reference carries what play needs plus the qualification, with no content that the record lacks.
+
 ### 16.2 Two further examples
 
 **E. Corrosive spit (extraordinary creature).** Active; uses the creature's main action. An ordinary attack check against the target's defense; on a hit the harm profile applies as for any attack, and a stated condition rider follows F12B (cause, effect, duration, removal; the same condition never stacks with itself). Armor counts only if it protects against that harm kind. A creature immune to the effect is immune only under an approved profile (E01-D10). *Shows:* a creature-sized record using existing attack and condition rules and no new dice.
@@ -425,7 +487,8 @@ Illustrations only. **Not approved abilities, not game content, and not rules.**
 | Maintainer incapacitated | The record's stated termination or suspension applies |
 | A condition with no existing name | The module defines cause, effect, duration, removal and stacking |
 | Sustaining record with no capacity statement | Incomplete; not available for play |
-| Single-target non-harm effect, no approved procedure | Not available for play until an owner-approved procedure exists |
+| Non-harm effect that requires resistance, no adequate approved procedure | Unavailable for play until an owner-approved procedure exists |
+| Harmless or cooperative effect, or one an existing procedure resolves | Valid; uses that procedure or none |
 | Item-borne ability, item destroyed | Item rules handle the item; whether the ability exists apart from it is stated in Prerequisites |
 
 ---
@@ -444,7 +507,7 @@ Recorded on approval (package section 15); **not resolved by Part 1** and not to
 |---|---|---|
 | 1 | **Stamina expenditure.** No approved Stamina spending amount exists. A module may make an ability cost Stamina only in amounts it brings and the owner approves (section 7) | The first domain module that needs one (expected E04) |
 | 2 | **Sustained-effect capacity.** Each domain module states maintenance, capacity and compatibility before its abilities are available; playtesting must test them (section 8.4) | Each domain module; E04-M1 first |
-| 3 | **Non-harm resistance procedures.** A single-target effect that is not an attack, area effect, exposure or pressure event has no approved procedure. The owning module proposes one for owner approval; a broadly reusable one is added to section 10 by approved extension | Each owning module (E07-M1 for mental effects); owner approval |
+| 3 | **Non-harm resistance procedures.** A non-harm effect that requires resistance and has no adequate approved procedure is unavailable until the owning module proposes one and the owner approves it; a broadly reusable one is added to section 10 by approved extension | Each owning module (E07-M1 for mental effects); owner approval |
 | 4 | **Stacking definitions and combination review.** Each ability defines its stacking; combinations are reviewed collectively; calibration and playtesting remain mandatory (sections 9 and 13) | Each domain module; E17-M2 final check |
 | 5 | **Module continuity wording.** The continuity rule in Optional Rules is cited, not changed (section 15) | Done in Part 1; stands |
 | 6 | **Fifteen-topic core compatibility check.** Performed before any rule was written: no genuine conflict ([record](../Validation/Release%20Acceptance/E03%20Evidence/Core%20Compatibility%20Check.md)) | Done; awaits Atlas's independent verification |
