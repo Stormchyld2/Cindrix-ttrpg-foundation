@@ -58,8 +58,8 @@ Script checks run on the repository files after writing, comparing them against 
 - Self-verification only. Atlas has not verified Wave 0.
 - No research, calibration, playtesting or verification requirement is closed. FEX-35 to FEX-40 remain open.
 - Wave 1 has not started.
-- Link and byte-for-byte read-back results are recorded in the commit read-back section below.
+- Link and byte-for-byte read-back results are recorded in the Read-back section below.
 
 ## Read-back
 
-(Appended after the fresh-clone read-back of the committed files.)
+Fresh clone of `main` at `151b505` (content commit `17783ac`, registers commit `151b505`): the eleven changed files are byte-identical to the files checked before the commit (SHA-256 compared); no other file changed relative to `77e17f1`; no broken relative link in any changed file; all 18 coverage checks above were re-run on the clone and pass. This is self-verification only.
