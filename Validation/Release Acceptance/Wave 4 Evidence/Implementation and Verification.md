@@ -42,4 +42,4 @@ Working tree at the commit named in section 6. Scripted checks (Wave 4 script, 1
 
 ## 6. Read-back
 
-Recorded after the commit and fresh-clone read-back (section appended below).
+Content commit `4746e2e4b3ac9cfddef4568037fece229bceef7d` on main (pushed). Fresh clone of main at that revision: Wave 4 script 141 of 141 pass; relative-link check zero broken; earlier script 190 of 194 with the four stale pre-Wave 4 assertions listed in section 5 as the only failures. This read-back is self-verification, not independent verification.
