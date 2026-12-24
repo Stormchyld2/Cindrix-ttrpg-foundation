@@ -142,7 +142,7 @@ The Foundation defines no settlement size categories. A settlement's scale is it
 
 ## Available labor (U18-03)
 
-A **labor-day** is eight active hours of one eligible worker. At each review the GM establishes the labor available until the next one, by either or both of:
+A **labor-day** is eight active hours of one eligible worker. At each scheduled review the GM establishes the labor available for the interval until the next one, by either or both of:
 
 - **Recorded workers:** the actual available time of named or listed workers.
 - **A declared labor pool:** one number of labor-days for workers who are not listed.
@@ -150,11 +150,13 @@ A **labor-day** is eight active hours of one eligible worker. At each review the
 Then:
 
 1. **Everything draws on the same labor.** Projects, facility staffing, upkeep, farming and other work each take their labor once. A listed worker is not also inside the pool number, and time already reserved elsewhere (for example a household's own work under [Agriculture](Agriculture.md)) is not available again.
-2. **It is time, not stock.** Labor-days not used before the next review are gone.
+2. **It is time, not stock.** Labor-days still unused when their interval ends are gone. Completed work and accumulated project progress are kept. An extra review prompted by an event does not end the interval: continue with what is left, changed only for workers who actually arrived, left or became unavailable.
 3. **It is not qualification.** A pool never satisfies a competency, supervision, crew maximum, tool or workspace requirement. Where a job needs a qualified worker, establish that one exists.
 4. **When labor runs short,** work beyond it waits, or a facility runs at the capacity its remaining staff support. Nothing further happens automatically.
 
 **Population and labor.** The Foundation supplies no conversion from population to labor. A campaign may configure one, such as a fraction of the population counted as available workers. The GM records the conversion, what it covers and its interval before using it. It is that campaign's value, not a Foundation default. It only produces the pool number; the four rules above still apply.
+
+**Changing the interval.** Available labor depends on who can work and how much in-game time passes, never on how often reviews are held. Declare each interval's labor for its actual length: workers who supply 60 labor-days in four weeks supply 30 in two weeks and 120 in eight. Never declare labor for the same stretch of time twice.
 
 Keep a labor number only where labor is a real constraint. Otherwise skip it.
 
@@ -173,9 +175,9 @@ Keep a labor number only where labor is a real constraint. Otherwise skip it.
 
 Never add, average or convert these into one number. Use only the records the campaign keeps.
 
-**Review interval.** The campaign or the GM chooses how often a settlement is reviewed. Any interval is allowed, settlements may differ, and a major event may prompt a review at any time. Write the interval on the settlement sheet. A change of interval applies from the next review onward.
+**Review interval.** The campaign or the GM chooses how often a settlement is reviewed, to suit the campaign's requirements, and measures the interval in in-game elapsed time (F11). Faction and property review intervals are chosen the same way and may differ. Any interval is allowed, settlements may differ, and a major event may prompt a review at any time. Write the interval on the settlement sheet. A change of interval applies from the next scheduled review onward and does not change the labor available for time already declared.
 
-**At a review:** post arrivals, departures and other events since the last review; update the services in use; apply the morale triggers; set the labor available; then check projects and due events. Each event is counted at one review only, however often reviews happen. If nothing meaningful changed, there is nothing to record. A review does not itself advance a project, complete a work interval or bring forward annual maintenance. The morale trigger for an essential service at 2 or lower reads the current state, so a lasting shortage can count at each review; with a short interval morale falls faster. Choose the interval with that in mind.
+**At a review:** post arrivals, departures and other events since the last review; update the services in use; apply the morale triggers; set the labor available if a new interval begins; then check projects and due events. Each event is counted at one review only, however often reviews happen. If nothing meaningful changed, there is nothing to record. A review does not itself advance a project, complete a work interval or bring forward annual maintenance. The morale trigger for an essential service at 2 or lower reads the current state, so a lasting shortage can count at each review; with a short interval morale falls faster. Choose the interval with that in mind.
 
 **Continuity.** The settlement keeps its identity, records and history through a change of leader, name or controlling faction. Abandonment and disputed ownership follow [U17-22](Property%20and%20Facilities.md#u17-22--abandonment-and-disputed-ownership).
 

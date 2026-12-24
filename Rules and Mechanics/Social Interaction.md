@@ -236,7 +236,7 @@ Record NPC goals, boundaries, relationship, trust, obligations, affiliation, con
 ## State and authority
 Attitude scale hostile/wary/neutral/receptive/supportive, backed for factions by a numeric standing (below) and for individuals by the same bands when the GM wants a number. The scale is a record, not a modifier ladder. Change only with evidenced events and GM adjudication; no automatic shift per successful roll. Reputation scoped to audience, location and topic, with source and date; rumors distinguished from verified deeds. Authority records issuer, scope, validity, restrictions; expertise survives loss of office. Obligations record parties, terms, due date, fulfillment/dispute. No universal morality score or automatic career grant.
 ## Standing (numeric)
-Standing is an integer from **−10 to +10** held by a faction (or NPC) toward one named audience, starting at **0**.
+Standing is an integer from **−10 to +10** held by one party (a faction, an NPC, or a settlement or other community) toward one named audience, starting at **0**. It is directional: it records the holder's attitude only. The audience's attitude toward the holder is a separate entry that need not match.
 
 | Band | Standing | Meaning |
 |---|---|---|
@@ -246,7 +246,7 @@ Standing is an integer from **−10 to +10** held by a faction (or NPC) toward o
 | Receptive | +2 to +5 | Willing to help at modest cost |
 | Supportive | +6 to +10 | Will take risks or spend resources for the audience |
 
-**Moving it.** Only an evidenced event moves standing, with GM adjudication: **±1 minor, ±2 significant, ±3 major**, clamped to −10/+10. No automatic shift per successful roll; one event moves it once. Use the F23 minor/significant/major tiers so a clock and a standing change line up.
+**Moving it.** Only an evidenced event moves standing, with GM adjudication: **±1 minor, ±2 significant, ±3 major**, clamped to −10/+10. No automatic shift per successful roll; one event moves it once. Move the entry of the party whose attitude the event gave reason to change, toward the party it holds responsible. Never move the opposite entry automatically. Use the F23 minor/significant/major tiers so a clock and a standing change line up.
 **Scope.** Each entry names audience, place or topic, source, date and whether it is verified or rumor. The same faction may hold different standings toward different audiences, places or topics. A number with no audience is invalid.
 **Use.** A band is a GM cue, not a script: it never forces hostility, cooperation or a roll outcome, and it adds no modifier by default. Optional: Supportive or Hostile may justify one R03 step (+10 or −10) as the single distinct situational modifier on a social check; never stack more.
 **Not a score of worth.** Standing is not morality, not global fame and not a replacement for obligations (F18), authority or contextual reputation records.

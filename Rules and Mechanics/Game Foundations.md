@@ -495,7 +495,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Era | The period or setting of a campaign profile, where a campaign defines one; optional (CF-027, CF-032). The source game's three eras are in the Blackbox reference configuration. | F02.01 |
 | Extended task | Progress-based task with a standard tracker of 4, 6, 8 or 12. | Universal Progress Tracking |
 | Faction | An organization with goals, resources and territory, recorded per F23. | F23 |
-| Faction standing | Integer −10 to +10 for one faction toward one named audience; bands Hostile −10 to −6, Wary −5 to −2, Neutral −1 to +1, Receptive +2 to +5, Supportive +6 to +10; moves ±1/±2/±3 on evidenced events. | F16, F23, 8.4 |
+| Faction standing | Integer −10 to +10 for one party's attitude toward one named audience (directional; the reverse attitude is a separate entry); bands Hostile −10 to −6, Wary −5 to −2, Neutral −1 to +1, Receptive +2 to +5, Supportive +6 to +10; moves ±1/±2/±3 on evidenced events. | F16, F23, 8.4 |
 | Governing attribute | The attribute whose half sets a skill's base. | 3.1 |
 | GM | The player who adjudicates the world. | F03 |
 | Health (HP) | floor((STR+CON)/10), min 1; 0 means incapacitated. | 3.4, 4.3 |
@@ -505,7 +505,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Surprise (round 1) | Surprised participants lose main action, movement and reaction in round 1 only. | 4.1A |
 | Influence | What a faction can bring about in one matter and place, read from its assets, access, authority and relationships. Not a number. | F23, U18-05 |
 | Injury severity | Minor 1, moderate 2–3, severe 4–6, critical 7+ post-protection loss. | 4.3 |
-| Labor-day; labor pool | Eight active hours of one eligible worker; one declared number of labor-days for unlisted workers until the next review. No Foundation conversion from population. | F22, U18-03 |
+| Labor-day; labor pool | Eight active hours of one eligible worker; one declared number of labor-days for unlisted workers for one review interval. No Foundation conversion from population. | F22, U18-03 |
 | Language modality | Expressive, receptive, reading, writing, each 0–5 (standard mechanic). | F07B |
 | Means | Optional 0–6 simplified wealth rating. | 7.2 |
 | Movement index | floor((STR+DEX+CON)/3). | 3.4 |

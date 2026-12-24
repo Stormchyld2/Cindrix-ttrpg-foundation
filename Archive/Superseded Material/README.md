@@ -11,6 +11,7 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 - [Resolution R02 Extended-Task Progress](Resolution%20R02%20Extended-Task%20Progress.md): the R02 extended-task targets, progress tables and dependent restatements superseded by owner decisions OQ-25 to OQ-28 (CF-052, 2026-12-23), archived intact with SHA-256 and the active replacement (22 entries: 16 from the consolidation and 6 closeout corrections found by Atlas's review).
 - [Hireling Wage References](Hireling%20Wage%20References.md): two Blackbox profile-specific wage and payment references in the F23A hireling cost rules, replaced under CF-055 (2026-12-24) by wording that uses the configurable economic framework, archived intact with SHA-256 and the active replacement (2 entries).
 - [U18 Settlements Factions and Followers](U18%20Settlements%20Factions%20and%20Followers.md): the 45 lines changed when owner decisions U18-01 to U18-08 were implemented (CF-056, 2026-12-24), archived intact with SHA-256 and the active replacement.
+- [U18 Closeout Corrections](U18%20Closeout%20Corrections.md): the 32 lines changed by the U18 targeted closeout (CF-057, 2026-12-24), archived intact with SHA-256 and the active replacement.
 
 ## Subject ownership
 

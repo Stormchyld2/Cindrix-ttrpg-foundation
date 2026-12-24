@@ -1,5 +1,7 @@
 # U18 Implementation and Verification
 
+> **Record of the CF-056 implementation, kept as written.** The later closeout (CF-057) decided readings 1, 2 and 5 in section 2, corrected the direction of standing and approved and completed the provision named in section 7. See [Closeout Corrections](Closeout%20Corrections.md).
+
 Implementation of owner decisions U18-01 to U18-08 (CF-056, 2026-12-24) on baseline `63df9f22c7e7fd3ed5ade6035ef2db63eeea7851`, which was current main when work began.
 
 | Kind of verification | Status |
