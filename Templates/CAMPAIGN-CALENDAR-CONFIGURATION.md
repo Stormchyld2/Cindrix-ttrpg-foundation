@@ -21,7 +21,7 @@ Controlling standard: [Time and Actions, Universal Calendar Standard](../Rules%2
 | Days in a calendar week, and weekday names in order | (write "none" if there are no weeks) |
 | Months in order, with the length of each | (list them; lengths may differ) |
 | Ordinary year length, in local days | (the months plus any days outside them) |
-| **Anchor:** one instant written both ways | (this calendar's date and hour = campaign clock day and hour) |
+| **Anchor:** one instant written both ways | (this calendar's date and local time = campaign clock day and hour; it need not be the start of a day) |
 
 | Month | Name | Local days |
 |---|---|---|
@@ -74,16 +74,26 @@ Controlling standard: [Time and Actions, Universal Calendar Standard](../Rules%2
 
 ## How to use it at the table
 
+The anchor may be at any time of day. Count local times in ordinary hours since the local day began. If an instant lies before the anchor, its elapsed hours are negative.
+
 **From elapsed time to a date.**
-1. Take the hours that have passed since the anchor.
-2. Divide by the local day length. Whole results are local days that have passed; what is left over is the local hour.
-3. Count that many days forward from the anchor date through the months, stopping in any day outside a month, and through any leap day.
+1. Take the hours from the anchor to the instant, and add the anchor's local time.
+2. Turn the total into whole local days and a remainder, using the local day length. If the total is below zero, add whole local days until it is zero or more. Each day added is one day to count back.
+3. The remainder is the local time. It is always less than one local day.
+4. From the anchor date, count that many local days forward or back. Count every day in its place, including leap days and days outside a month. Before the first day of a month comes the last day of whatever precedes it, and before the first day of a year comes the last day of the year before.
 
-**From a date to elapsed time.** Count the local days between the anchor and the date in the same way, multiply by the local day length, then add the hours.
+**From a date to elapsed time.**
+1. Count the local days from the anchor date to the date, in the same way. Days before the anchor are negative.
+2. Multiply by the local day length, add the local time of the instant, and take away the anchor's local time.
+3. The result is the hours since the anchor. Add it to the campaign clock reading at the anchor.
 
-Keep the elapsed figure exact. Only the date shown may be rounded. If a calendar's local day is 24 hours, simply count days.
+**Example.** Local days last 30 hours. The anchor is the 10th at hour 20.
+- *25 hours later:* 20 + 25 = 45, which is one local day and 15 hours. It is the 11th at hour 15.
+- *50 hours earlier:* 20 − 50 = −30. Adding one local day gives 0. It is the 9th at hour 0. To check: one day back is −30, plus 0, minus 20, which is −50 hours.
 
-**At a change of year or month,** every elapsed day has exactly one date in each calendar. A day outside the months is still a day: people eat, heal, work and travel in it.
+Keep the elapsed figure exact. Only the date shown may be rounded. If local days last 24 hours and only whole days matter, simply count days.
+
+**Every instant has exactly one date and time in each calendar.** A mechanical day need not match one local date. It can run across two or more when local days are shorter or begin at another moment, and one long local day can hold parts of several mechanical days. Whatever the dates say, food, healing, work and travel follow the clock, in days outside the months as in any other.
 
 ## Continuity, sources and disclosure
 

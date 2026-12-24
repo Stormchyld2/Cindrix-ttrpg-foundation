@@ -2,6 +2,8 @@
 
 This is a supplement to U19. It records what the owner approved and authorized on 2026-12-24 (15:06Z): the GM time authority rule (CF-062), the Universal Calendar Standard (CF-063), the mechanical week (CF-064) and the Blackbox consecutive-duration interpretation (CF-065). The original U19 evidence is kept as written in [Implementation and Verification](Implementation%20and%20Verification.md). CF-064 and CF-065 settle the two interpretations left open in its section 3, points 5 and 6.
 
+> **Corrected after Atlas's review (CF-066).** The template's conversion steps left out the anchor's time of day. The checks in section 7 used only anchors at the start of a day, so they did not show it. The steps are corrected, and examples 1 to 7, 9 and 10 now state the calendar they use. See [Atlas Review and Targeted Corrections](Atlas%20Review%20and%20Targeted%20Corrections.md).
+
 | Kind of assurance | Status |
 |---|---|
 | Implementation of the supplement | Performed |
@@ -62,6 +64,8 @@ Checked with six deliberately different calendars: Gregorian; ten months of 32 d
 
 These are illustrations. They define no setting and add no rule. Numbers described as "the campaign's" are invented for the example.
 
+Unless an example says otherwise, local days last 24 hours and begin at midnight, and the anchor is the first day of the first month of year 1 at 00:00, which is clock hour 0.
+
 ### Example 1: unequal months
 
 A concrete slab must wait 28 days.
@@ -69,7 +73,7 @@ A concrete slab must wait 28 days.
 
 - **Owning rule:** Construction, waiting and curing; F11.
 - **Elapsed time:** 28 mechanical days.
-- **Calendar:** Gregorian-style. Poured at noon on 20 February in an ordinary year, it is ready at noon on 20 March. In a leap year it is ready at noon on 19 March. Poured on 20 January, it is ready on 17 February.
+- **Calendar:** Gregorian-style: months of 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30 and 31 days, with a 29th of February every fourth year. Year 1 is ordinary and year 4 is a leap year. In year 1, noon on 20 February is clock hour 1,212 and the slab is ready at hour 1,884. Poured at noon on 20 February in an ordinary year, it is ready at noon on 20 March. In a leap year it is ready at noon on 19 March. Poured on 20 January, it is ready on 17 February.
 - **Activity needed:** None while it waits. Labor is counted separately.
 - **Outcome:** The same wait each time. Only the date differs.
 - **GM record:** One line: "Slab ready, 20 March, noon."
@@ -80,7 +84,7 @@ A character makes an attribute checkpoint on the 5th of Month 3.
 
 - **Owning rule:** Advancement, attribute checkpoint: at most once per in-world month and at least 30 days apart.
 - **Elapsed time:** 30 mechanical days.
-- **Calendar:** The year has 320 days, or 40 local weeks. Thirty days after the 5th of Month 3 is the 3rd of Month 4.
+- **Calendar:** Ten months of 32 days and weeks of eight days, with no day outside them. The year has 320 days, or 40 local weeks. The 5th of Month 3 begins 68 days after the anchor. Thirty days later is day 98, the 3rd of Month 4.
 - **Activity needed:** The usual evidence for the checkpoint.
 - **Outcome:** The next checkpoint is possible from the 3rd of Month 4. It is a new month and 30 days have passed. The eight-day week plays no part.
 - **GM record:** The date of the last checkpoint.
@@ -91,7 +95,7 @@ Four travellers cross a land where the sun rises every 30 hours. They set out at
 
 - **Owning rule:** Survival, daily food and water; F11.
 - **Elapsed time:** 5 × 30 = 150 hours, which is six mechanical days and 6 hours.
-- **Calendar:** Day 1 to the start of day 6, as the locals count.
+- **Calendar:** Local days of 30 hours. They leave on the 1st at hour 0, which is clock hour 0, and arrive on the 6th at hour 0. The first month has 21 local days, so no month ends on the way.
 - **Activity needed:** None beyond travel under its own rules.
 - **Outcome:** Six daily steps are due, so 24 food and 24 water are used. The odd 6 hours count toward the seventh. Counting local days would have charged only 20 of each.
 - **GM record:** "Clock +150 h; food −24, water −24."
@@ -102,20 +106,28 @@ A debt falls due 400 days after the campaign began.
 
 - **Owning rule:** F24, one event is one line; F11.
 - **Elapsed time:** 400 mechanical days (9,600 hours), all four calendars being anchored to the same first day.
-- **Calendar:** Port officials write 5 February, year 2. Hill farmers write the 17th of Month 3, year 2 (ten months of 32 days). The temple writes the 8th of its second month, year 2 (thirteen months of 28 and a year day). Islanders with 30-hour days write the 10th of their sixth month, year 2.
+- **Calendar:** Every calendar has its own first day of year 1, at hour 0, at clock hour 0.
+
+  | Who | Calendar | Year 1 | The debt falls due |
+  |---|---|---|---|
+  | Port officials | The calendar of example 1 | 365 days | 5 February, year 2 |
+  | Hill farmers | Ten months of 32 days | 320 days | 17th of Month 3, year 2 |
+  | The temple | Thirteen months of 28 days, then one year day | 365 days | 8th of Month 2, year 2 |
+  | Islanders | Local days of 30 hours; eight months of 21, 22, 23, 24, 25, 26, 27 and 28 local days | 196 local days | 10th of Month 6, year 2 |
+
 - **Activity needed:** Payment, under the debt's own terms.
 - **Outcome:** One debt, due once. Paying it at the port settles it on the island as well.
 - **GM record:** One line, in whichever calendar the GM prefers.
 
 ### Example 5: a sickness and a market
 
-An outbreak begins on the same day that a new eight-day market cycle starts. Nobody acts against the sickness.
+An outbreak begins at the opening of a market day. A market is held on the first day of every eight-day local week. Nobody acts against the sickness.
 
 - **Owning rule:** Disease Profiles, outbreak clock; the market follows the local calendar (F24).
 - **Elapsed time:** 42 mechanical days.
-- **Calendar:** Eight-day local weeks, with a market on the last day of each.
+- **Calendar:** Eight-day local weeks. The outbreak begins on day 1 of a week at 00:00, which is counted here as hour 0.
 - **Activity needed:** None. A week with meaningful effort would advance containment instead.
-- **Outcome:** The outbreak advances after 7, 14, 21, 28, 35 and 42 days, and the sixth step brings the crisis. The market opens after 8, 16, 24, 32 and 40 days: five times. Neither moves the other.
+- **Outcome:** The outbreak advances after 7, 14, 21, 28, 35 and 42 days, and the sixth step brings the crisis. The next markets open after 8, 16, 24, 32 and 40 days: five more. Neither moves the other.
 - **GM record:** Two lines, each with its next date.
 
 ### Example 6: days outside the months
@@ -124,7 +136,7 @@ The local year has twelve months of 30 days, then a five-day festival that belon
 
 - **Owning rule:** F11; Survival for food and water.
 - **Elapsed time:** Nine mechanical days in an ordinary year: two to the 30th, five festival days, then two more. Ten in a leap year.
-- **Calendar:** The festival days have their own names. Each is one ordinary elapsed day.
+- **Calendar:** An ordinary year has 365 days and year 4 has 366; the festival closes the year. Each festival day has its own name and is one ordinary elapsed day. From year 3 to year 4 the watch runs from day 1,087.5 to day 1,096.5 after the anchor. From year 4 to year 5 it runs from day 1,452.5 to day 1,462.5.
 - **Activity needed:** The watch, as agreed.
 - **Outcome:** The guards use 18 food and 18 water, or 20 of each in a leap year. No day is lost because it lies outside a month, and none is counted twice.
 - **GM record:** "Relief due 2 Month 1"; the supply change.
@@ -135,7 +147,7 @@ An instructor's course lasts seven days and calls for four active hours each day
 
 - **Owning rule:** Advancement and Training, for credit and hours; F11, for the days.
 - **Elapsed time:** Seven mechanical days.
-- **Calendar:** Where a week has three days, the course takes two local weeks and one day. Where a week has twelve, it ends on the seventh day of the same week.
+- **Calendar:** The course starts at 00:00 on the first day of a local week. Where a week has three days, the course takes two local weeks and one day. Where a week has twelve, it ends on the seventh day of the same week.
 - **Activity needed:** 28 active hours, the instructor and any resources.
 - **Outcome:** Identical in both lands. A student who misses two days has 20 hours credited, and the course is not complete when the seventh day ends.
 - **GM record:** Hours credited: 28, or 20 of 28.
@@ -157,7 +169,7 @@ Three characters stay in a village for 14 days. The GM resolves it in one conver
 
 - **Owning rule:** GM authority over time advancement; then each matter's own rule.
 - **Elapsed time:** 14 mechanical days.
-- **Calendar:** The rent date falls once in this period.
+- **Calendar:** Months of 30 days, with rent due on the 1st. The stay runs from the 25th at 00:00 to the 9th of the next month at 00:00, so the rent date falls once.
 - **Activity needed:** Each activity's own requirements. No character can spend the same hour twice.
 - **Outcome:** Food and water fall by 42 each. Asha practices a general skill for four nonroutine hours on ten days: 40 hours, one mark. Bram meant to do the same but had only 25 hours free: 25 hours carried forward, no mark. Corin has a Recovery Rating of 45 and eats and rests properly on all 14 days: up to 14 HP returns, and any injury penalty also waits for its own rest period. Rent is paid once. The world list is read once, in date order.
 - **GM record:** One supply change, "Asha 1 mark", "Bram 25/40", Corin's HP, "rent paid", and the new date.
@@ -168,7 +180,7 @@ Four characters begin a ten-day stay at midnight. One works eight hours a day, f
 
 - **Owning rule:** F11, stop at an event that can change a decision; F24.
 - **Elapsed time:** Four days and 18 hours (114 hours), not ten days.
-- **Calendar:** Any.
+- **Calendar:** The stay begins on local day 1 at 00:00, counted here as hour 0. The rider arrives on day 5 at 18:00.
 - **Activity needed:** The hours really worked.
 - **Outcome:** Four daily steps are complete: 16 food and 16 water. The project has 5 × 8 = 40 of its 60 hours. The players now choose. If they stay the remaining five days and 6 hours, the clock continues from here. The other six daily steps are applied then, for 40 of each in all, the same as an unbroken stay.
 - **GM record:** The new date and hour, "project 40/60", the rider marked done.

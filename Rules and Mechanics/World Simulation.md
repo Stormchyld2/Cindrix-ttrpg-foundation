@@ -87,7 +87,7 @@ There is no fixed order of priority between nature, factions and people.
 |---|---|
 | Settlement morale and review | Once for each scheduled review date that passed ([Construction](Construction.md#settlement-condition-and-review-u18-04)) |
 | Projects | By the work intervals that actually passed ([Universal Progress Tracking](Universal%20Progress%20Tracking.md)) |
-| Availability | One refresh, however long the absence ([Resource Depletion and Availability](Resource%20Depletion%20and%20Availability.md#25-refresh-and-continuity)) |
+| Availability | At most one routine refresh for each profile, however long the absence, made in preparation or on arrival, and only if the profile's refresh interval has elapsed since its last refresh. Otherwise nothing is refreshed. Never during a continuing shopping trip ([Refresh and continuity](Resource%20Depletion%20and%20Availability.md#25-refresh-and-continuity)). Direct stock changes and lasting causes follow [their own rules](Resource%20Depletion%20and%20Availability.md#26-stock-events-and-transitions) |
 | Income, lifestyle and debts | Each month, or other accounting interval the game uses, that came due ([Economics and Trade](Economics%20and%20Trade.md)) |
 | Outbreaks | Each mechanical week, seven elapsed days ([Disease Profiles](../Game%20Master/Disease%20Profiles.md)) |
 

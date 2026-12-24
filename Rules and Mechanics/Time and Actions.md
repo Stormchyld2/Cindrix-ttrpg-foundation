@@ -279,7 +279,9 @@ One authoritative elapsed in-game clock per campaign, shown through one or more 
 | Local calendar date | The setting's calendar | "The 5th of Harvest" |
 | Calendar-based recurring event | The setting's calendar | A market every local week; a festival; a weekly town council |
 | Campaign accounting period | The owning rule and the campaign's calendar: month, season or year, with any recorded proportional conversion | Monthly income and lifestyle; yearly maintenance |
-| Configured review interval | The interval the campaign chose, stated in elapsed time or by its calendar | Settlement, faction and property reviews; an availability refresh |
+| Configured review interval | The interval the campaign chose, stated in elapsed time or by its calendar | Settlement, faction and property reviews |
+
+An availability refresh is not one of these reviews. Its interval is elapsed time only, and no calendar date or session boundary brings it about. [Resource Depletion and Availability](Resource%20Depletion%20and%20Availability.md#25-refresh-and-continuity) governs it.
 
 If it is unclear which kind a fictional event is, ask what drives it. People keeping an appointment follow a calendar. Bodies, materials and work follow the clock.
 

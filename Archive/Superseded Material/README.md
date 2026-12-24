@@ -14,6 +14,7 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 - [U18 Closeout Corrections](U18%20Closeout%20Corrections.md): the 32 lines changed by the U18 targeted closeout (CF-057, 2026-12-24), archived intact with SHA-256 and the active replacement.
 - [U19 Persistent World Simulation and Events](U19%20Persistent%20World%20Simulation%20and%20Events.md): the passages changed when owner decisions U19-01 to U19-12 were implemented (CF-061, 2026-12-24), archived intact with approval status, SHA-256 and the active replacement.
 - [U19 Calendar and Time Supplement](U19%20Calendar%20and%20Time%20Supplement.md): the lines changed when the GM time authority rule, the Universal Calendar Standard and the related interpretations were implemented (CF-062 to CF-065, 2026-12-24), archived intact in the same way.
+- [U19 Targeted Corrections](U19%20Targeted%20Corrections.md): the lines replaced when the owner's corrections after Atlas's review were made (CF-066, 2026-12-24), archived intact in the same way.
 
 ## Subject ownership
 
