@@ -1,5 +1,11 @@
 # Game Master Rules
 
+## GM authority over time advancement (owner-approved 2026-12-24)
+
+The Game Master determines the pace of gameplay and authorizes advancement of the single in-game clock. The GM may accelerate, summarize or omit narration of elapsed time, but this does not shorten or extend established mechanical durations. Apply each activity's existing requirements, resource consumption, recovery, training credit, scheduled events and deadlines at their applicable elapsed-time boundaries, once; pause when an event can change decisions. Elapsed time alone does not satisfy active work, study or other prerequisites. Real-world playing time does not advance the game clock automatically. Setting-specific calendars express the same elapsed time; any explicitly authorized campaign conversion or mechanical exception remains governed by its owning rule. Track only the time units and records needed for play.
+
+**Publication requirement:** Include this distinction as an explicit rule in every derived game's Gamemaster Manual, with the authoritative [F11 shared clock and resolution procedure](../Rules%20and%20Mechanics/Time%20and%20Actions.md#1-shared-clock). Example: the GM summarizes seven mechanical days in one sentence; a seven-day training activity earns credit only if its existing training requirements are met, and a six-hour repair still requires six qualifying in-game hours. No extra clock or bookkeeping is required.
+
 ## U16 — Recovered complete crafting authority
 
 Use [Crafting](../Rules%20and%20Mechanics/Crafting.md) for the full owner-approved U16 project framework, all seventeen discipline identifiers, workmanship and fixed threshold reference, recipe record requirements, labor/elapsed distinctions, repair, maintenance, salvage, production chains, commercial activity and complexity configurations. The [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md#7-equipment-quality) U16-09 correction governs workmanship terminology. Existing GM project desk procedures, source classifications, declared consequences, eligibility, and playtest requirements remain unchanged; no new numerical mechanics or guaranteed demand, profit, output, or magical/technological capability is introduced. Theater of the Mind and paper tabletop independence remain mandatory.
