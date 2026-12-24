@@ -175,6 +175,34 @@ Recovered GM-02 and GM-15 material: opponent durability guidance goes to E17, su
 
 **Limits:** No mechanical change. Atlas verified the archived text but did not recompute all 118 SHA-256 checksums; Claude's 41 scripted checks remain self-verification. Human playtesting, numerical calibration and paper-play usability remain outstanding. Acceptance of U20 is not full Foundation release acceptance. U21 dependencies are preserved; U21 and the E-series are not authorized.
 
+## U21 — Optional rules and complexity presets: owner approval (2026-12-24, CF-079 to CF-096)
+
+The owner approved all seventeen U21 decisions, alternative A for each with Atlas's refinements, and authorized complete implementation (directive of 2026-12-24 16:52Z, project message `cmsg_013GfAGbJNecXdRpkYR5XX4yYK9tKuDR4wkNngV8ewftVw`; reviewed baseline `65730d2f9a3f14afee24973a51f93d49657cec2d`).
+
+| Decision | Approved | Register |
+|---|---|---|
+| U21-D01 | A: **Stale approval statuses corrected.** Labels in Optional Rules and the owning files follow the owner decisions that already governed them. Proposed values stay Proposed. Animal travel (F19A) and undeveloped mounted combat (E12) are separate subjects. D100 and D20 are the only universally required dice; elected modules may need more | CF-079 |
+| U21-D02 | A: **Regional Map Exploration is an approved optional working procedure.** Settles the difference between OD-29 and CF-025. No hex or square grids, grid movement, tactical positioning or mandatory maps | CF-080 |
+| U21-D03 | A: **F19C and F19C.1 are conditional core procedures in all six presets.** Used when a hazard arises; no campaign must include hazards | CF-081 |
+| U21-D04 | A: **The F20A illness case procedure is used when an illness is established in play.** No routine illness rolls. The epidemic clock is separately optional and off by default | CF-082 |
+| U21-D05 | A: **Resource depletion and resource availability are each off by default and electable in any preset, without making a campaign Custom.** The stage and tally are the only record of a depletion pool; loaded ammunition and reserve are separate. Ordinary weekly restock applies only where no availability profile governs. All 320 reference values unchanged | CF-083 |
+| U21-D06 | A: **What makes a campaign Custom.** "An independently selectable module does not change the campaign's complexity preset. A selection that overrides a preset-defined mechanical procedure, or is explicitly restricted to Custom, makes the configuration Custom." | CF-084 |
+| U21-D07 | A: **Custom penalty cap.** Custom uses the −30 combined cap unless the campaign records "no penalty cap". Only those two treatments exist. The raw −40 feasibility test is unchanged | CF-085 |
+| U21-D08 | A: **Approved rule differences between presets are named**, and detail that is on by default is distinguished from detail that is only offered | CF-086 |
+| U21-D09 | A: **Tone activates nothing.** No tone, preset or lethality setting switches on anomalies, the circumstance die or any other module | CF-087 |
+| U21-D10 | A: **Everyday actions.** Help, basic Take cover, Use item, Operate or interact, and joining combat are approved working procedures, playtest required. Aim, the dedicated Hide action, the special surprise procedure, Hunker down, Delay and Ready remain Proposed and unused. **Returned for review:** returning to an encounter in the same round, where the original text could be read as a second turn; F11 section 4 controls meanwhile | CF-088 |
+| U21-D11 | A: **F18C status split.** Approved: the five price states with Unavailable, their factors, market-state reconciliation and the adjustable 75% merchant rate, only in a market the GM declares disrupted. Proposed: purchase and rationing limits, ×3 and ×10 crisis factors, state-change thresholds and anti-exploit rules | CF-089 |
+| U21-D12 | A: **Whole-day to fractional shortage conversion.** B = max(0, D − 0.25 × R), food and water separately, after the current whole-day review. No refund, retroactive charge or second credit. Playtest required | CF-090 |
+| U21-D13 | A: **One module configuration table** states every module's approval, default, needs, limits, dice, record and result when off. The matrices describe presets and approve nothing. Undeveloped subjects are listed as having no rule | CF-091 |
+| U21-D14 | A: **Source-game configuration removed from active Optional Rules** and archived intact. The human-only statement is removed without adding species mechanics | CF-092 |
+| U21-D15 | A: **The twelve source-game anomalies are relocated whole**, with their rulings, identifiers, checksums, GM-only classification and approval history. The universal F25 framework stays active. Completes the U21 part of CF-073 | CF-093 |
+| U21-D16 | A: **The Bell That Rings Alone** is included as a complete, noncanonical example dossier using established rules only | CF-094 |
+| U21-D17 | A: **One campaign configuration record,** kept in the campaign agreement, the GM-16 settings block or another existing record. GM-14 confirms and does not record. No Session Zero, GM-16 or worksheet is compulsory. GM-18 unchanged | CF-095 |
+
+**Status:** implemented in `699988ffb4c31d3717b0dfe9255716cfc5f74dd2` and self-verified ([report](../Validation/Release%20Acceptance/U21%20Evidence/Implementation%20and%20Verification.md)), awaiting Atlas's independent verification and formal owner acceptance. Not closed.
+
+**Limits:** The approval ratifies no Proposed value and no research recommendation. One joining case in F11 4.4 is returned for review. Human playtesting, numerical calibration and paper-play usability remain outstanding. E01 to E18, Phase 4, the recovered GM material and v1.0 certification are not authorized.
+
 ## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
 
 Jay approved the entire 33-decision U17 proposal in the current conversation with the explicit instruction: **“i approve and implement completely no summaries”**. The decision is to adopt the universal, modular Foundation system, preserve approved mechanics, reference figures, detailed source records and explicitly provisional/optional classifications, make method and setting profiles configurable, and correct conflicting references. This is a new owner-approved package after the supplied transcript's U16 boundary, not a claim that U17 was recovered from that older transcript. The complete binding rules (not summaries) are inserted directly in the owning documents. This index identifies all 33 full entries, with their formulas, tables, procedures, examples, constraints and prior decisions retained in those files. It is not a replacement for the owning rules.
@@ -646,7 +674,7 @@ Retain human reference one food and one water ration daily; 2,000 kcal food conv
 
 ## Remaining work
 
-**Current update (2026-12-24):** U01–U19 are approved and documented (U18 under CF-056, U19 under CF-061 to CF-066, formally accepted under CF-067). U20 is approved and implemented under CF-068 to CF-076 and formally accepted under CF-077. U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
+**Current update (2026-12-24):** U01–U19 are approved and documented (U18 under CF-056, U19 under CF-061 to CF-066, formally accepted under CF-067). U20 is approved and implemented under CF-068 to CF-076 and formally accepted under CF-077. U21 is approved and implemented under CF-079 to CF-096, awaiting independent verification and formal acceptance. E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
 
 U16–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
 
