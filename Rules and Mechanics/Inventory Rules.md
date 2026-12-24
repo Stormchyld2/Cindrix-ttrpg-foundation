@@ -112,7 +112,7 @@ Retain the existing Strength-based carrying capacity and Athletics adjustment.
 
 The Athletics bonus remains capped at 20%. Competencies do not provide an additional stacking bonus.
 
-Individual species may establish explicitly defined physiological carrying adjustments.
+Individual species may establish explicitly defined physiological carrying adjustments. A profile may state one only where STR does not already account for it, and size alone changes nothing ([Species and Physiology section 11](Species%20and%20Physiology.md#11-size-e01-d12)).
 
 ### 5. Encumbrance
 

@@ -49,7 +49,7 @@ The distinction between Foundation and individual game content needs to be expli
 | Skill mechanics | Applicable skill catalogue |
 | Competency mechanics | Specific learnable competencies |
 | Class framework | Named classes and subclasses |
-| Species framework | Playable species |
+| Species framework ([Species and Physiology](Species%20and%20Physiology.md)) | Playable species |
 | Spellcasting mechanics | Spells and magical traditions |
 | Combat mechanics | Weapons and armor catalogue |
 | Economic mechanics | Currency and prices |

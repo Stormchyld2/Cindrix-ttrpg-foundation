@@ -285,7 +285,7 @@ This statement changes no rule and no number. It records what the compatibility 
 
 Protection from harm is the single procedure approved in E01-D10: a **rating of 0 to 3 for a named kind of harm**, counted **inside the cap of 3** together with armor and any other protection, counting only against the kind of harm it protects against; **vulnerability raises the harm profile one step**; and **exceptional immunity** exists only through a specifically approved module or profile, with no unrestricted stacking, additional numerical value or duplicate resistance system. Protection from any ability counts inside the cap of 3. Combat section 5 requires future modules to define how additional protection interacts with the cap; magical barriers, natural armor and technological shields never stack without it.
 
-**Sequencing note (BF06).** E01-D10 is an approved decision; the E01 rule file does not yet exist. This section cites the decision and the existing cap now. The link to the E01 rule file is added when E01-M1 exists. Until then the decision text governs.
+**Link to the E01 rule file (BF06 closed).** The E01 rule file now exists: [Species and Physiology section 9](Species%20and%20Physiology.md#9-natural-armor-resistance-immunity-and-vulnerability-e01-d10-owner-clarification) states natural protection, vulnerability and immunity as one rule. Innate abilities of a species are written in this framework: [Species and Physiology section 7](Species%20and%20Physiology.md#7-innate-abilities-e01-d08-owner-clarification).
 
 ## 11. Counteracting, suppression and dispelling (E03-D12, RD-014)
 
@@ -511,7 +511,7 @@ Recorded on approval (package section 15); **not resolved by Part 1** and not to
 | 4 | **Stacking definitions and combination review.** Each ability defines its stacking; combinations are reviewed collectively; calibration and playtesting remain mandatory (sections 9 and 13) | Each domain module; E17-M2 final check |
 | 5 | **Module continuity wording.** The continuity rule in Optional Rules is cited, not changed (section 15) | Done in Part 1; stands |
 | 6 | **Fifteen-topic core compatibility check.** Performed before any rule was written: no genuine conflict ([record](../Validation/Release%20Acceptance/E03%20Evidence/Core%20Compatibility%20Check.md)) | Done; awaits Atlas's independent verification |
-| 7 | **E01 link.** E01-D10 and Combat section 5 are cited now; the link to the E01 rule file is added when E01-M1 exists (section 10.4) | E01-M1 |
+| 7 | **E01 link.** Done: section 10.4 now links the E01 rule file (E01 implemented and self-verified 2026-12-24) | Done |
 | 8 | **Action exceptions, trait wording, calibration and playtesting** remain with the downstream packages and the closing calibration and playtest work (FEX-40) | E03-M2, domain modules |
 
 ---

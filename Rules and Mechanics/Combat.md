@@ -156,7 +156,7 @@ Retain the existing defensive reaction and armor framework.
 
 The existing armor rating remains 0–3, with applicable stacked armor capped at 3.
 
-However, future modules must explicitly define how additional protection interacts with this cap. We should not automatically allow magical barriers, natural armor and technological shields to stack without limits. *(Pointer: [Abilities and Talents, section 10](Abilities%20and%20Talents.md) states how an ability's protection counts inside the cap. No protection rule is changed.)*
+However, future modules must explicitly define how additional protection interacts with this cap. We should not automatically allow magical barriers, natural armor and technological shields to stack without limits. *(Pointer: [Abilities and Talents, section 10](Abilities%20and%20Talents.md) states how an ability's protection counts inside the cap. No protection rule is changed.) *(Natural armor, resistance, immunity and vulnerability are defined once in [Species and Physiology section 9](Species%20and%20Physiology.md#9-natural-armor-resistance-immunity-and-vulnerability-e01-d10-owner-clarification): a rating of 0 to 3 for a named kind of harm inside this cap of 3, vulnerability raising the harm profile one step, and immunity only where the exposure cannot affect the being or through a specifically approved module or profile. Natural attacks and limbs: section 10 of that file. Combat is not otherwise changed.)**
 
 ### 6. Harm types
 

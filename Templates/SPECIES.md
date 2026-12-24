@@ -1,6 +1,6 @@
 # Species Template
 
-Controlling standard: [Worldbuilding Standards](../Governance/WORLDBUILDING-STANDARDS.md). Follow [AGENTS.md](../AGENTS.md). Replace prompts with subject-specific content; mark inapplicable sections with rationale. Do not treat a populated template as verified work. This template defines what information to develop, not the creative content; it introduces no mechanics.
+Controlling standard: [Worldbuilding Standards](../Governance/WORLDBUILDING-STANDARDS.md). Follow [AGENTS.md](../AGENTS.md). Replace prompts with subject-specific content; mark inapplicable sections with rationale. Do not treat a populated template as verified work. This template defines what information to develop, not the creative content; it introduces no mechanics. A game's mechanical species profile is a separate record written under [Species and Physiology](../Rules%20and%20Mechanics/Species%20and%20Physiology.md); this template stays lore only (CF-017).
 
 - Record ID:
 - Owner / authority:

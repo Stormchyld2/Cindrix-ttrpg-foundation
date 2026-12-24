@@ -169,7 +169,7 @@ Changes to earlier creation decisions must trigger revalidation of affected sele
 
 My recommendation is to approve all thirteen decisions.
 
-The eighteen-stage sequence is a proposed expansion, not an existing approved rule. Detailed species and class grant mechanics will be developed during Phase 2, including how their benefits interact with existing creation budgets. Those interactions are not yet mechanically validated.
+The eighteen-stage outline is the owner-approved sequence of package U04 (U04-06, optional species, ancestry, culture and origin modules; see the Owner Approval Register). The species stage is now defined in [Species and Physiology](Species%20and%20Physiology.md) (E01-D17): the species change is applied to Base after the primary award and before any age trade, and nothing is cut off. Detailed class grant mechanics remain to be developed in E02. Interactions between species benefits and the creation budgets are self-verified only; calibration and playtesting are outstanding.
 
 
 > **Earlier repository material retained:** The following previously committed recovery summaries and original migrated rules are preserved without deletion. The detailed recovered provisions above supply the approved universalization scope. Existing approved detailed mechanics, later owner rulings and status qualifications continue to govern; where wording conflicts, retain both sources and refer to the [recovery reconciliation notes](../Development/Phase%201%20Source%20Recovery.md) rather than inventing a resolution.
@@ -182,7 +182,7 @@ The eighteen-stage sequence is a proposed expansion, not an existing approved ru
 |---|---|
 | 1 Campaign configuration | Rules version, active modules, limits |
 | 2 Concept | Character identity and intended role |
-| 3 Species | Optional approved physiological profile |
+| 3 Species | Optional approved physiological profile ([Species and Physiology](Species%20and%20Physiology.md); one profile; species change applied after the primary award, before any age trade) |
 | 4 Culture/origin | Optional background context |
 | 5 Pathway | Class, occupation, classless or hybrid |
 | 6 Attributes | Recorded generation method and primary award |
@@ -248,6 +248,8 @@ All character creation mechanics must conform to the established foundation rule
 | 12 | 7.1.13 | Starting resources | Equipment, possessions and available resources |
 | 13 | 7.1.14 | Character validation | Validated character record |
 | 14 | 7.1.16 | Character finalization | Playable character sheet |
+
+**Species (E01-D17).** When the species module is on, the species is chosen after the concept (stage 02) and before the primary background; it is a dependency of stage 04, and its zero-sum attribute change is applied inside stage 04 after the primary award and before any age trade, then limits are rechecked ([Species and Physiology section 5](Species%20and%20Physiology.md#5-attributes-e01-d05-e01-d06)). It adds no stage number. Changing species rechecks everything that depends on it (stage 13 validation, section 7.1.15). Species grants no skill, competency or language (E01-D07).
 
 **Numbering note.** Stages 01–14 are the fourteen creation steps; sections 7.1.3–7.1.16 describe them (stages 10 and 11 are both described in 7.1.11). Sections 7.1.1, 7.1.2, 7.1.15 (dependency management) and 7.1.17 (acceptance criteria) are not stages. Always cite a stage as "stage NN" and a section as "7.1.N"; for example, validation is stage 13 and section 7.1.14.
 
@@ -461,7 +463,7 @@ The finalized character record must contain:
 
 **Where creation checks are recorded (author decision 2026-12-13).** Ruleset version, creation validation results and authorized exceptions belong on a supplementary character creation worksheet, not the primary sheet. Use the [Character Creation Worksheet](../Characters/Character%20Creation%20Worksheet.md).
 
-**Ruleset version (author decision D-P3-01, 2026-12-14).** The ruleset version is the authoritative rules revision date in YYYY-MM-DD format. **Current rules revision date: 2026-12-20.** (Date of the last owner-approved mechanical rules change: the U17 construction, agriculture and property implementation, Cindrix commit `7fbe156`, 2026-12-20; calibration pending F36. The previous entry, 2026-12-18, recorded the OD-30 universal synchronization and was stale after the U01 to U17 approvals of 2026-12-20; corrected under IS-010. The organizational integration of 2026-12-22 and the remediation edits that restore or reclassify existing text are not mechanical revisions and do not change this date.) Update this date whenever an approved rules change is made.
+**Ruleset version (author decision D-P3-01, 2026-12-14).** The ruleset version is the authoritative rules revision date in YYYY-MM-DD format. **Current rules revision date: 2026-12-24.** (Date of the last owner-approved mechanical rules change: the E01 species, ancestry and physiology implementation, 2026-12-24 (CF-168). The approved rules changes of 2026-12-24 before it (U18 to U21 and E03 Part 1) had not updated this date, finding F13; the previous recorded date, 2026-12-20, was the U17 construction, agriculture and property implementation, Cindrix commit `7fbe156`; calibration pending F36. The previous entry, 2026-12-18, recorded the OD-30 universal synchronization and was stale after the U01 to U17 approvals of 2026-12-20; corrected under IS-010. The organizational integration of 2026-12-22 and the remediation edits that restore or reclassify existing text are not mechanical revisions and do not change this date.) Update this date whenever an approved rules change is made.
 
 Finalization establishes the character's starting mechanical state. Subsequent development must follow the established advancement system.
 
@@ -728,6 +730,8 @@ The trade is the same size in both directions, so no band is worth more. Moving 
 
 **Status.** Jason chose to make this standard rather than a Session Zero option. The numbers (5 points, the band edges, the 25 cap) are still subject to playtest (F36). Record starting age and the trade taken on the character sheet.
 
+**Other lifespans (E01-D15, D16).** When the species module is on, a species profile matches its own ages to these four bands and states when a member is an adult; the human ages above remain the reference. A species with no match uses the 30 to 49 band, which has no trade. The trade, the 25-point exception and the 350 total are unchanged. The aging review in 2.3 stays Proposed and is not extended to other species ([Species and Physiology section 14](Species%20and%20Physiology.md#14-life-stages-and-age-e01-d15-e01-d16)).
+
 ## 3. Death, retirement and the successor
 
 OD-32 approves §§3.2–3.4 as existing working continuity rules; F36 calibration required. No change to age, other identity prompts, creation budgets or mortality defaults. The original pending status remains applicable to other Proposed sections.
@@ -788,7 +792,7 @@ Source: [Rules/Characters/F07B-Languages.md](https://github.com/Stormchyld2/Blac
 
 **Calibration status (author decision D4, 2026-12-13):** ratings, ceilings, hours and assessment are mechanically complete. The numbers are provisional and playtest required.
 
-**Status (author decisions, 2026-12-13).** Language capability is a **standard character mechanic**, not an optional module, in Core, Signal Lost and Dead Zone. The design below is approved as direction. The **numerical calibration (ceilings and learning hours) stays provisional and requires playtest.** This section is the tabletop authority. Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §3.3 and §5.7; the source marks §3.3 as a delegated working default. The author's four-rating decision supersedes the source's combined spoken and receptive rating. Human characters only; F07 creation and the F10 shared learning ledger remain in force.
+**Status (author decisions, 2026-12-13).** Language capability is a **standard character mechanic**, not an optional module, in Core, Signal Lost and Dead Zone. The design below is approved as direction. The **numerical calibration (ceilings and learning hours) stays provisional and requires playtest.** This section is the tabletop authority. Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §3.3 and §5.7; the source marks §3.3 as a delegated working default. The author's four-rating decision supersedes the source's combined spoken and receptive rating. Human characters are the reference for this section: a species profile grants no language and imposes no language penalty (E01-D07), and a being with no speech is a Body line in its profile, not a language rule ([Species and Physiology section 6](Species%20and%20Physiology.md#6-no-skills-competencies-or-languages-e01-d07)); F07 creation and the F10 shared learning ledger remain in force.
 
 ### Record what you can communicate
 

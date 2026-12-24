@@ -242,7 +242,7 @@ The Foundation should accommodate different physiological requirements without r
 
 These provisions will be particularly important when developing Avendria's species.
 
-No specific species bonuses, immunities or requirements are established by this package.
+No specific species bonuses, immunities or requirements are established by this package. *(Pointer: the procedure for a species profile to declare a modified or not applicable need is [Species and Physiology section 8](Species%20and%20Physiology.md#8-physiological-needs-e01-d09-owner-clarification). It supplies no bonus, immunity or requirement of its own.)*
 
 ### 12. Survival complexity configurations
 
@@ -363,7 +363,7 @@ Retain usable, degraded and contaminated resource distinctions. Sanitation failu
 Closing stock = opening stock + received resources + completed production − consumption − losses − outgoing transfers. Production requires actual inputs, labor, time, facilities and environmental conditions. Detailed agriculture, livestock and construction belong to U17.
 
 ### Species-specific survival
-Species profiles specify nutrition (type/quantity), hydration (water or alternative), respiration (breathable environments), temperature tolerance, rest/sleep/recovery, disease susceptibility/resistance, habitat compatibility and supernatural sustenance. No species bonuses, immunities or requirements are established here.
+Species profiles specify nutrition (type/quantity), hydration (water or alternative), respiration (breathable environments), temperature tolerance, rest/sleep/recovery, disease susceptibility/resistance, habitat compatibility and supernatural sustenance. No species bonuses, immunities or requirements are established here. The procedure for a profile to declare a need normal, modified or not applicable is [Species and Physiology section 8](Species%20and%20Physiology.md#8-physiological-needs-e01-d09-owner-clarification); the Foundation still establishes no species bonus, immunity or requirement.
 
 <a id="complexity-quick-start-and-casual-descriptions-remain-proposed"></a>
 ### Complexity

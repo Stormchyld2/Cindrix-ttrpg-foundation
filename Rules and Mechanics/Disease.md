@@ -38,7 +38,7 @@ Every applicable disease or affliction should have a standardized record.
 | --- | --- |
 | Identifier and name | Catalogue reference |
 | Classification | Biological, toxic, supernatural or technological |
-| Susceptibility | Affected species or entities |
+| Susceptibility | Affected species or entities (a species profile names what can and cannot affect it: [Species and Physiology section 8](Species%20and%20Physiology.md#8-physiological-needs-e01-d09-owner-clarification)) |
 | Exposure route | How the affliction is acquired |
 | Resistance | Governing attribute and difficulty |
 | Incubation | Delay before effects begin |

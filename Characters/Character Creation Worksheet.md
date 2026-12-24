@@ -27,6 +27,7 @@ Method (mark one): ☐ Point allocation ☐ Standard Array ☐ Random generation
 | Point allocation only: spent | | | | | | | | 135 + reclaimed |
 | Generated score (every method) | | | | | | | | 345 |
 | Primary occupation award | | | | | | | | 5 |
+| Species change (only if the species module is on; sums to 0) | | | | | | | | 0 net |
 | Age trade (0–5 points) | | | | | | | | 0 net |
 | Final Base | | | | | | | | 350 |
 
@@ -44,6 +45,14 @@ Random generation:
 | Fixed | — | — | 45 | | — | — |
 
 Starting age ______ · ☐ Native primary award applied once
+
+### 2A. Species (only if the species module is on)
+
+Species profile ID ______ · Ancestry (optional) ______ · Starting-age band ______ (adult at ______)
+
+Write only the lines that differ from the reference, each with the rule it changes ([Species and Physiology](../Rules%20and%20Mechanics/Species%20and%20Physiology.md)): creation limits ______ · body, movement, senses ______ · needs (normal, modified, not applicable) ______ · protection and natural attack ______ · innate abilities (ability record IDs) ______
+
+Validate: the change sums to zero, every score is inside the creation limits and the profile limits after the change and after the age trade, no skill, competency or language is granted.
 
 ## 3. Occupation and skills
 

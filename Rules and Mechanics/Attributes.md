@@ -88,6 +88,8 @@ Magical and supernatural attribute adjustments.
 
 Cybernetic and technological augmentation.
 
+**Implemented for species (E01).** Species attribute changes (sum zero, applied after the primary award and before any age trade), tighter creation limits and the lowered ceiling, and other life stages are defined in [Species and Physiology sections 5 and 14](Species%20and%20Physiology.md). Exceptional ceilings above 100 and size-based scaling of attributes remain with E10; movement, carrying and size follow the same file (sections 11 and 12). Magical, cybernetic and technological adjustments remain with their own packages.
+
 Temporary transformation effects.
 
 The Foundation retains the standard formulas. Individual games explicitly define any exceptions and their interaction with those formulas.

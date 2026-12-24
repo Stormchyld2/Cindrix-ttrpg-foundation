@@ -24,7 +24,7 @@ Species mechanics (traits, modifiers) are not yet developed; they wait for their
 
 ## Relationships with other directories
 
-- [Mechanical Index](../../Development/MECHANICAL-INDEX.md): tracks species mechanics as outstanding.
+- [Mechanical Index](../../Development/MECHANICAL-INDEX.md): indexes the species mechanics (MI-037). The rules a game uses to turn a species record into a mechanical profile are in [Species and Physiology](../../Rules%20and%20Mechanics/Species%20and%20Physiology.md); this directory stays lore only (CF-017).
 
 ## Development scope
 

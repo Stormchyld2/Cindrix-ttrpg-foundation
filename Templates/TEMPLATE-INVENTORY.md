@@ -46,7 +46,7 @@ Approval and verification status: the imported templates were accepted with fram
 | Worldbuilding | Covered | SETTING-OR-REGION; Worldbuilding Standards | — |
 | Mechanical development | Covered | MECHANICAL-SUBSYSTEM; INDIVIDUAL-RULE | — |
 | Species | Newly completed | SPECIES | — |
-| Species mechanical profiles | **Outstanding** (mechanically dependent) | — | E01 Species, ancestry and physiology |
+| Species mechanical profiles | **Rules and blank profile written** in [Species and Physiology](../Rules%20and%20Mechanics/Species%20and%20Physiology.md) section 18 (E01, self-verified 2026-12-24); a printable template waits for Phase 4 | — | E01 Species, ancestry and physiology |
 | Cultures | Newly completed | CULTURE | — |
 | Classes and subclasses | **Outstanding** (mechanically dependent) | — | E02 Classes, subclasses and specializations |
 | Religions | Newly completed | RELIGION-OR-DIVINE-TRADITION | — |

@@ -113,7 +113,7 @@ Additional movement types will be supported through applicable modules.
 | Teleportation | Supernatural abilities |
 | Zero-gravity movement | Advanced technology |
 
-Species-specific movement capabilities can supplement or override the baseline when explicitly defined.
+Species-specific movement capabilities can supplement or override the baseline when explicitly defined. The approved way to define them is in [Species and Physiology section 12](Species%20and%20Physiology.md#12-natural-movement-and-special-senses-e01-d13-owner-clarification): the baseline allowance is the default, a species profile declares each movement mode with its conditions and, where the game's owner approves one, an exception for that mode, walking, swimming and flying are not assumed to share a rate, no separate movement engine exists, and no mode adds an action.
 
 ### 5. Standard action library
 

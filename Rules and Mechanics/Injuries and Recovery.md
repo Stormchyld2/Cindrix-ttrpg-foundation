@@ -46,7 +46,7 @@ Recovery rating
 
 Existing baseline formulas, before any future species-specific exceptions.
 
-Individual species and creature modules may establish explicitly defined physiological exceptions for larger creatures, unusual anatomy, constructs, undead and supernatural entities.
+Individual species and creature modules may establish explicitly defined physiological exceptions for larger creatures, unusual anatomy, constructs, undead and supernatural entities. The approved procedure is [Species and Physiology section 8](Species%20and%20Physiology.md#8-physiological-needs-e01-d09-owner-clarification): a need is normal, modified or not applicable, recovery thresholds and rates stay the same, and no being recovers more than the human reference in the same interval.
 
 ### 2. Injury severity
 
@@ -171,7 +171,7 @@ Stamina depletion does not automatically cause HP loss.
 
 Psychological stress remains a separate system.
 
-Future species modules can establish different sleep requirements, metabolic needs and recovery characteristics.
+Future species modules can establish different sleep requirements, metabolic needs and recovery characteristics. [Species and Physiology section 8](Species%20and%20Physiology.md#8-physiological-needs-e01-d09-owner-clarification) now defines how a profile names another form of eight-hour rest (it counts exactly as sleep) or no sleep requirement. It changes no recovery rate.
 
 ### 9. Lingering injuries and permanent consequences
 

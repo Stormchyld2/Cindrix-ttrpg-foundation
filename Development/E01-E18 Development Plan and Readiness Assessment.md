@@ -76,7 +76,7 @@ The repository defines FEX-41 (RD-030) and nothing from FEX-01 to FEX-40. The ow
 
 | Package | Direction | Procedure | Numbers | Readiness | Must follow |
 |---|---|---|---|---|---|
-| E01 Species, ancestry, physiology | Yes | Partial | Human only | Partly specified | Decisions 1 to 5 (approved); E01 follows E03 Part 1 acceptance (E01-M1 and E01-M2 after E03-M1) |
+| E01 Species, ancestry, physiology | Yes | Partial | Human only | Partly specified | Decisions 1 to 5 (approved); E01 follows E03 Part 1 acceptance (E01-M1 and E01-M2 after E03-M1); **implemented and self-verified 2026-12-24 (CF-168), awaiting independent verification** |
 | E02 Classes, subclasses, specializations | Yes | Partial | None | Partly specified | E03 framework |
 | E03 Talents, traits, advantages, disadvantages | Yes | Strong for abilities, none for disadvantages | One creation advantage | Strong | Decisions 1 to 5 |
 | E04 Magic and spellcasting | Yes | Strong | None | Strong | E03 framework |
