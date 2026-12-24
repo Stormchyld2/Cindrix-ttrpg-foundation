@@ -3021,3 +3021,70 @@ Phase 4 should produce the reference catalogue, core inserts, selected optional 
 ### Deliverables and verification
 
 Phase 4 should apply these requirements to character sheets, pregenerated characters, GM inserts, ability cards, asset records, worksheets and quick-start references. Record usability findings and correct layout defects without altering authoritative mechanics. Specific fonts, sizes, final layouts and accessibility conformance claims require design and user testing.
+
+## RD-030 — FEX-41 — Religion, Belief Systems and Religious Institutions
+
+**Status:** Owner-approved expansion scope, 2026-12-24. Deferred mechanical development; not an additional SRD research topic. Owner response: "do it".
+
+### Scope and governing decision
+
+Create a dedicated modular Religion and Belief Systems ruleset, not an entirely new mechanical engine. Religion may exist independently of magic, and magic independently of religion. Religious authority does not automatically confer supernatural power; divine power does not automatically confer religious authority. Player beliefs and character agency remain protected. Mechanical tracking is required only when it serves a meaningful gameplay purpose.
+
+Three independently configurable layers:
+1. Belief and religious practice: doctrine, worship, ceremonies, traditions and personal beliefs.
+2. Religious institutions: organizations, hierarchy, authority, property, membership and obligations.
+3. Supernatural and divine systems: optional deities, granted abilities, miracles, supernatural intervention and divine restrictions.
+
+### Required coverage
+
+| Component | Required scope |
+| --- | --- |
+| Belief systems | Monotheistic, polytheistic, animistic, philosophical and other traditions, including nonbelief. |
+| Deities and pantheons | Optional divine entities, domains, relationships and influence. |
+| Religious institutions | Temples, churches, orders, sects and independent congregations. |
+| Religious hierarchy | Clergy, leadership, ranks, responsibilities and authority. |
+| Doctrine and tenets | Beliefs, teachings, obligations and prohibitions. |
+| Worship and devotion | Prayer, observances, offerings and devotional practices. |
+| Religious ceremonies | Initiation, marriage, funerals, blessings and consecration. |
+| Sacred locations | Temples, shrines, pilgrimage destinations and sanctuaries. |
+| Religious affiliation | Membership, conversion, departure and multiple affiliations. |
+| Religious standing | Recognition, trust, institutional privileges and responsibilities. |
+| Divine intervention | Optional supernatural intervention under explicitly defined conditions. |
+| Divine abilities | Access to granted powers through extraordinary ability architecture. |
+| Oaths and vows | Voluntary commitments, restrictions and consequences. |
+| Religious calendars | Holy days, festivals and recurring observances using the calendar standard. |
+| Religious conflict | Schisms, competing doctrines, institutional disputes and persecution. |
+| Sacred objects | Relics, ceremonial equipment and optionally enchanted artifacts. |
+| Religious knowledge | Theology, religious history, doctrine and ceremonial competencies. |
+
+### Five required ruleset sections
+
+**1. Belief and affiliation.** Establish how characters adopt, maintain, change or abandon religious affiliations. Support organized religion, personal spirituality, multiple affiliations and nonbelief. Belief itself should not require a dice roll.
+
+**2. Religious institutions.** Define religious organizations, membership, hierarchy, authority, responsibilities, advancement and institutional privileges. Extend existing faction and follower mechanics rather than duplicate them. Religious standing uses existing relationship and faction mechanics; institutional rank is distinct from learned competence and supernatural ability.
+
+**3. Religious practices and obligations.** Cover worship, ceremonies, pilgrimage, sacred observances, vows, prohibitions and religious duties. Routine worship requires no mechanical tracking. Checks or progress trackers are used only when meaningful uncertainty or consequential extended work exists. Religious knowledge uses existing skills and competencies; ceremonies use routine actions, skill checks or extended tasks as appropriate. Oaths, vows and obligations have defined requirements and consequences.
+
+**4. Divine relationships and supernatural access.** Optional for settings where supernatural religious power exists. Define acquisition of divine abilities, continuing eligibility, religious or supernatural restrictions, loss/suspension/restoration of granted abilities, divine intervention, and divine favor only if explicitly enabled. Distinguish religious devotion from actual supernatural capability. A deeply religious character need not possess divine powers, and a character possessing divine powers need not belong to an organized religion. Divine spellcasting uses extraordinary ability and magic modules. Religious corruption or supernatural influence uses applicable optional supernatural modules.
+
+**5. Religious consequences.** Define how religious decisions can produce institutional, social, personal or supernatural consequences. These arise from established doctrine, obligations, relationships and setting rules, not an arbitrary universal morality system. Sacred objects and relics use existing equipment and enchantment mechanics.
+
+### Resource and progression decisions
+
+| Potential mechanic | Approved design direction |
+| --- | --- |
+| Faith attribute | Do not introduce. |
+| Universal morality score | Do not introduce. |
+| Devotion points | Optional game-specific mechanic only, subject to approval. |
+| Divine favor | Optional configurable mechanic, subject to approval. |
+| Religious reputation | Reuse faction and relationship rules. |
+| Divine casting resources | Reuse extraordinary ability architecture. |
+| Religious advancement | Reuse training, qualifications and institutional progression. |
+
+### Integration and authority
+
+F23A/factions and followers own institutional and service relationships; existing social interaction owns uncertain requests and disputes; F11 calendar owns observances and elapsed time; F24 owns scheduled world events; R54 and FEX-09 own collaborative rituals; R51/R52/R59 and FEX-05–11 own ability contracts, balance and access; R38/FEX-34 own significant relationships and obligations; UPT owns applicable extended projects; F17/F21 and enchantment own objects and their creation. The existing Worldbuilding/Religion and Divine Powers directory and Templates/RELIGION-OR-DIVINE-TRADITION.md remain lore-only. The future approved mechanical ruleset belongs in Rules and Mechanics. Cross-reference rather than duplicate.
+
+### Applicability and acceptance
+
+A nonmagical game may use layers 1 and 2 without supernatural checks or resources. A fantasy game may use all three. Blackbox and Avendria examples are illustrative, not changes to either game's canon. Test no-religion and nonmagical profiles, affiliation changes, institutional authority versus ability access, ordinary worship, consequential ceremonies, voluntary obligations, calendar observances, loss/restoration of access, and absence of duplicate resource or reputation tracking. Specific divine intervention, favor, numerical thresholds, grants and exceptional consequences require separate design approval and calibration. No authoritative gameplay rules, new resource pool, or setting canon are introduced by this planning decision.
