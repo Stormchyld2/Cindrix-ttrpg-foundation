@@ -164,22 +164,36 @@ Thresholds, rates and formulas **stay the same.** A profile changes the **declar
 |---|---|---|---|
 | Food and water | [Survival, food, water and supply](Survival.md): one food ration and one water ration per person-day; days of supply by aggregate daily demand | State a different daily amount or substance (or an alternative such as fuel or recharging). The shortage rules run on the **declared amount** | No shortage is counted for that need |
 | Breathing | [Survival](Survival.md); suffocation and drowning exposures | Name what the being can breathe | Suffocation and drowning exposures do not arise where the being can breathe or needs no air. A hazard that harms in another way (heat, a toxin) is unaffected |
-| Rest | [Injuries and Recovery, stamina](Injuries%20and%20Recovery.md#stamina-and-fatigue); [Psychology](Psychology.md): eligible quiet hour, adequate eight-hour sleep | Name another form of eight-hour rest (inactivity, a maintenance cycle, a recharge). It counts **exactly as adequate eight-hour sleep** (section 8.3) | The being has no sleep requirement. It recovers only through eligible quiet hours at the existing hourly amounts (section 8.3) |
+| Rest | [Injuries and Recovery, stamina](Injuries%20and%20Recovery.md#stamina-and-fatigue); [Psychology](Psychology.md): eligible quiet hour, adequate eight-hour sleep | Name another form of eight-hour rest (inactivity, a maintenance cycle, a recharge). That period uses **the existing adequate-sleep amounts** and never also the hourly amounts for the same hours (section 8.3). Quiet hours stay available | The being has no sleep requirement. Eligible quiet hours at the existing hourly amounts remain available (section 8.3) |
 | Temperature | [Travel and Environment](Travel%20and%20Environment.md); [Survival](Survival.md) | Name the conditions the being tolerates | No exposure check for those conditions |
 | Habitat | [Survival](Survival.md) | Name the compatible environments | The being is compatible everywhere the rules otherwise allow |
 | Disease and poison | [Disease](Disease.md) catalogue field **Susceptibility** | Name what can and cannot affect the being, using the Susceptibility field | The being cannot be affected by the named exposure (an immunity, which section 9.4 governs) |
 | Healing and care | [Injuries and Recovery, recovery](Injuries%20and%20Recovery.md#recovery) | Name what rest and care mean for the being and which **existing skill** gives care (a synthetic being may use a repair skill) | n/a. Care always means something. State it |
 | Supernatural sustenance | [Survival](Survival.md) | An explicit requirement the owning module defines | n/a |
 
-### 8.3 No unintended recovery advantage (finding F05)
+### 8.3 No unintended recovery advantage (finding F05; IJ-01 as clarified by the owner)
 
-**Alternative rest counts as sleep.** Under the existing rule, an adequate eight-hour sleep restores remaining stamina and removes 20 stress **instead of** the hourly amounts for the same hours. A being whose profile names another form of eight-hour rest resolves that period **exactly as adequate eight-hour sleep**: the same stamina, the same 20 stress, the same eligibility, and never the hourly amounts as well for the same hours.
+**The existing discrepancy, stated once.** Under the existing rules the same eight eligible hours recover differently depending on which procedure applies: **eight eligible quiet hours remove 40 stress** (5 per hour, [Psychology](Psychology.md)), while **adequate eight-hour sleep removes 20 stress** *instead of* the hourly amounts for those same hours, and restores remaining stamina instead of the hourly stamina amount ([Injuries and Recovery](Injuries%20and%20Recovery.md#stamina-and-fatigue)). This file **does not change either amount, does not make one procedure replace the other and does not resolve the difference by adding or removing recovery.** The difference is an existing property of the human rules and belongs to the calibration of F14 (open item 3). What this section fixes is that **a species never gets both for the same hours.**
 
-**Not applicable rest has no extra recovery.** A being with no sleep requirement recovers through **eligible quiet hours** at the existing hourly amounts (5 stress, and the stamina amount of the existing rule), under the **same eligibility** (safe, no ongoing acute threat). It never receives sleep amounts **and** hourly amounts for the same hours.
+**An equivalent eight-hour recovery period uses the adequate-sleep amounts.** A being whose profile names another form of eight-hour rest (a maintenance cycle, a recharge, inactivity; section 8.1) resolves **that period** with the **existing adequate-sleep amounts**: remaining stamina restored and 20 stress removed, under the same eligibility as sleep. It **does not accumulate the hourly amounts for that same period.** No biological sleep requirement is imposed on a nonbiological being: the period is a game-defined alternative, and a profile may declare rest not applicable.
 
-**The no-advantage test (every profile).** For any interval, the stamina, stress and Health a being recovers must not exceed what the **human reference** would recover in the same interval under the same conditions (hours, safety, eligibility, care). A profile that fails the test is rewritten. Faster healing, shorter rest and any change to a recovery amount need **calibrated numbers the Foundation does not supply**; they are ability records under section 7 and need individual owner approval. The existing rules for deprivation (a being that does need food, water or rest and goes without) are unchanged.
+**Ordinary quiet-hour recovery remains available.** Any being, including one with no sleep requirement and one with an equivalent period, can use **eligible quiet hours at the existing hourly amounts** under the existing eligibility (safe, no ongoing acute threat), exactly as a human who stays awake does. Each hour is resolved by **one** procedure only: the period amounts or the hourly amounts, never both for the same hours. A being with rest not applicable and no named period recovers by quiet hours only.
 
-*Implementation judgment IJ-01 (for Atlas):* the no-advantage test states the clarification "prevent unintended recovery advantages" as one checkable condition and adds no number. The owner may replace it.
+**Approved abilities are not prohibited.** Regeneration, shortened rest and accelerated recovery remain possible **only as expressly owner-approved ability records under E03** (section 7). The Foundation supplies none and no number for them. The prohibition here concerns **unintended physiological recovery advantages that a profile line would otherwise create by omission**, not approved abilities. No new number, track, pool or record is introduced.
+
+**The test, applied to every profile.** For the same eight hours under the same conditions, the stamina and stress a being recovers equal what **one existing procedure** gives the human reference (the sleep amounts or the hourly amounts), and the interval is never resolved twice. Faster healing, a shorter period or any change to a recovery amount is an ability under section 7 and needs its own approval.
+
+**Worked comparison (arithmetic of existing amounts only; the starting values are arbitrary).** One safe, eligible eight-hour interval. Starting stress 60. Stamina maximum 50 (hourly amount max(1, floor(50 / 4)) = 12), starting stamina 10.
+
+| Case | Procedure used for the eight hours | Stress after | Stamina after |
+|---|---|---|---|
+| A. Human sleeps | Adequate sleep: 20 stress, remaining stamina | 40 | 50 |
+| B. Human stays awake in eight quiet hours | Hourly: 8 × 5 = 40 stress; stamina hourly, capped | 20 | 50 |
+| C. A being with an equivalent recovery period (recharge) uses it | The same sleep amounts as A | 40 | 50 |
+| D. A being with rest not applicable, no period, takes eight quiet hours | The same hourly amounts as B | 20 | 50 |
+| E. **Rejected:** the period amounts and the hourly amounts for the same hours | 20 + 40 = 60 stress removed | would be 0 | 50 |
+
+C equals A and D equals B, so no case exceeds what the human reference gets from one existing procedure. Case E is the duplicate award this section forbids. Whether a human should prefer B to A is an existing calibration question, not changed here.
 
 **"Not applicable" is a real advantage** and is weighed under section 7.3.
 
@@ -362,7 +376,7 @@ These show how lines are filled and **are not species, are not approved, and con
 3. Total protection from any mix of natural and worn armor never exceeds 3.
 4. A vulnerability to fire raises a fire harm profile one step, up to Extreme, once.
 5. Extra limbs, movement modes and innate abilities give no extra action.
-6. A being with rest not applicable recovers no more than the human reference in the same interval. Alternative rest recovers exactly as sleep.
+6. An equivalent eight-hour recovery period uses the adequate-sleep amounts and never also the hourly amounts for the same hours. Eligible quiet hours stay available. A being recovers no more than one existing procedure gives the human reference for the same hours (section 8.3, cases A to E).
 7. A being that needs no air is not harmed by a lack of air and is still harmed by heat.
 8. A species grants no skill, competency or language.
 9. A mixed character has one profile.
@@ -377,7 +391,7 @@ These show how lines are filled and **are not species, are not approved, and con
 |---|---|---|
 | 1 | **Attribute scaling above 100** and creature durability beyond Health 20 | E10 (FEX-04) |
 | 2 | **Harm-type names** remain Proposed; barriers, shields and any wider list | E04, E14, E16 |
-| 3 | **Calibration and playtesting** of all profile values, the no-advantage test (IJ-01), and the zero-sum change in practice | Closing calibration and playtest work (FEX-40) |
+| 3 | **Calibration and playtesting** of all profile values, the no-advantage test (IJ-01), the existing relationship between eight quiet hours (40 stress) and adequate sleep (20 stress) under F14, and the zero-sum change in practice | Closing calibration and playtest work (FEX-40) |
 | 4 | **Printable species template and sheet fields** | Phase 4, after E01 to E18 |
 | 5 | **Aging review** (F07A 2.3) | Separate decision under RD-031 section 7 |
 | 6 | **Culture records** have no E package | RD-031 area 2 (supplementary track) |

@@ -26,7 +26,7 @@ E01-M1 (profile core, D01 to D07, D09 to D18) and E01-M2 (innate abilities, D08)
 | [Character Creation](../../../Rules%20and%20Mechanics/Character%20Creation.md) | F11 sentence corrected; species stage row and dependency note; other lifespans note under F07A 2.4; F13 revision date; F07B "Human characters only" wording |
 | [Attributes](../../../Rules%20and%20Mechanics/Attributes.md), [Time and Actions](../../../Rules%20and%20Mechanics/Time%20and%20Actions.md), [Combat](../../../Rules%20and%20Mechanics/Combat.md), [Injuries and Recovery](../../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Survival](../../../Rules%20and%20Mechanics/Survival.md), [Inventory Rules](../../../Rules%20and%20Mechanics/Inventory%20Rules.md), [Disease](../../../Rules%20and%20Mechanics/Disease.md), [Psychology](../../../Rules%20and%20Mechanics/Psychology.md), [Game Foundations](../../../Rules%20and%20Mechanics/Game%20Foundations.md) | One pointer or operative sentence each. No existing rule text or number changed |
 | [Character Creation Worksheet](../../../Characters/Character%20Creation%20Worksheet.md) | One optional row (species change, sums to 0) and block 2A. No sheet page added |
-| [Mechanical Index](../../MECHANICAL-INDEX.md), [Rules README](../../../Rules%20and%20Mechanics/README.md), Species and Cultures README, SPECIES template, TEMPLATE-INVENTORY | MI-037 added; pointers; F12 corrected; lore-only status kept (CF-017) |
+| [Mechanical Index](../../../Development/MECHANICAL-INDEX.md), [Rules README](../../../Rules%20and%20Mechanics/README.md), Species and Cultures README, SPECIES template, TEMPLATE-INVENTORY | MI-037 added; pointers; F12 corrected; lore-only status kept (CF-017) |
 | [Archive entry](../../../Archive/Superseded%20Material/E01%20Cross-Reference%20Corrections.md) | 12 replaced passages archived verbatim with SHA-256 before any other check |
 | Registers | Decision CF-168, Change CH-0051, Log DL-0063, Master CM-0039, Canon CAN-058, Development Register, Roadmap, E01-E18 plan, E01 package status |
 
@@ -77,7 +77,7 @@ E01-M1 (profile core, D01 to D07, D09 to D18) and E01-M2 (innate abilities, D08)
 | 4 Three methods end at 350 inside the limits with a sample change and age trade; breach rejected | Pass | Section 17; checks A1 to A7 |
 | 5 Total protection never exceeds 3; one resistance procedure; immunity only as approved | Pass | Section 9; scenario 3 |
 | 6 No extra action from limbs, modes or traits; per-mode rates; no movement engine | Pass | Sections 10 and 12 |
-| 7 "Not applicable" and modified needs work without faster recovery | Pass | Section 8.3; illustration B |
+| 7 "Not applicable" and modified needs work without faster recovery | Pass | Section 8.3 with the worked comparison (cases A to E, CF-169); illustration B |
 | 8 Mixed ancestry never combines profiles | Pass | Section 13 |
 | 9 Age bands and aging review unchanged | Pass | Section 14; Character Creation edits are additions only |
 | 10 No ancestry-based social or behavioral penalty | Pass | Section 3 |
@@ -96,7 +96,7 @@ Compatibility was checked against the targeted rules only, as the directive requ
 
 | ID | Judgment | Why |
 |---|---|---|
-| IJ-01 | The "no-advantage test": a being never recovers more than the human reference in the same interval. Alternative rest resolves exactly as sleep; no sleep requirement means eligible quiet hours only | States the clarification "prevent unintended recovery advantages" as one checkable condition; adds no number. The owner may replace it |
+| IJ-01 | The "no-advantage test", **accepted in principle and clarified by the owner (CF-169)**: an equivalent eight-hour recovery period uses the existing adequate-sleep amounts and never also the hourly amounts for the same hours; eligible quiet hours stay available; the 40-versus-20 difference is stated as existing and unchanged; approved regeneration, shortened rest and accelerated recovery stay possible as E03 abilities. IJ-02 to IJ-08 accepted | Adds no number, track or bookkeeping. See section 10 |
 | IJ-02 | The species choice is a **dependency of stage 04**, adding no stage number to the fourteen-stage F07.1 | The outline's stage 3 is a different numbering; no renumbering of an accepted sequence |
 | IJ-03 | Module id **E01-SPEC**; row E01-E10 kept for the other packages | Mirrors the E03-ABIL precedent |
 | IJ-04 | An innate ability's Category label is **Species**; the profile line is headed "Innate abilities"; "innate trait" (D03) is kept as the approved term for the same thing | Avoids the F07A "trait" meaning (finding F09) |
@@ -112,3 +112,15 @@ Independent verification by Atlas; the owner's acceptance; calibration of any va
 ## 9. Read-back
 
 Implementation commit `a2d01b0564394b03d049db876d93a35b220a0b6f` (on `3e7cf3b`, which added only a Phase 4 research note). A fresh clone of `main` at that commit was read back: the rule file, the archive entry and this record are byte-identical to the working tree, and the 49 scripted checks pass on the clone (all eighteen decisions and four clarifications cited, arithmetic, archive hashes against `9edf2c0`). This read-back is self-verification, not independent verification.
+
+## 10. Targeted correction after Atlas's review at `8e8153d` (CF-169, owner message 2026-12-24 23:05Z)
+
+Atlas's independent review passed the framework subject to one correction; IJ-02 to IJ-08 are accepted and IJ-01 is accepted in principle. Corrected, with no new number, track, currency or record:
+
+| Item | Change |
+|---|---|
+| [Species and Physiology section 8.3](../../../Rules%20and%20Mechanics/Species%20and%20Physiology.md#83-no-unintended-recovery-advantage-finding-f05-ij-01-as-clarified-by-the-owner) | Rewritten: the existing 40-versus-20 difference is stated once and left unchanged; an equivalent recovery period uses the adequate-sleep amounts and never accumulates hourly recovery for the same hours; quiet-hour recovery stays available; no biological sleep requirement on nonbiological beings; approved regeneration, shortened rest and accelerated recovery stay possible only as owner-approved E03 abilities; one worked comparison (cases A to E) |
+| Section 8.2 rest row, scenario test 6, open item 3 | Aligned |
+| [Psychology](../../../Rules%20and%20Mechanics/Psychology.md) and [Injuries and Recovery](../../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md) | The three E01 pointers (Psychology recovery, Injuries sleep note, Injuries stamina paragraph) aligned to the same wording |
+
+Checks (implementing agent): the worked comparison recomputed by script (A 40 and 50; B 20 and 50; C equals A; D equals B; E would remove 60 and is rejected); the 49 earlier checks rerun and pass; link and anchor check of the changed files. Self-verification only.
