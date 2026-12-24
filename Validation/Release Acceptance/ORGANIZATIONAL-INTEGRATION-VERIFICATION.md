@@ -396,3 +396,7 @@ Report supplied by the owner on 2026-12-24 (14:10Z) and recorded in full in the 
 ## 36. Formal owner acceptance of U18 (CF-059)
 
 On 2026-12-24 (14:13Z) the owner formally accepted U18 as mechanically complete within its approved scope. The owner also reported Atlas's additional confirmation of the dissolution order where no successor exists: (1) ownership; (2) valid agreement; (3) competent authority; (4) disputed status until legitimately resolved. Documentation only; no mechanical change and no audit repeated. Human playtesting, numerical calibration and paper-play usability requirements remain outstanding. Mechanical acceptance is not full Foundation release acceptance. U19 has not been started.
+
+## 37. U19 baseline reconciliation and decision package (CF-060)
+
+Self-verification by the implementing agent, not independent verification, human playtesting or calibration. The owner authorized U19 reconciliation, analysis and a decision package on 2026-12-24 (14:29Z). Work began from main `1c99e22`; the mechanics are unchanged from the stated baseline `52a5185`. The baseline findings, five-question audit and paper trials are in the [U19 Evidence](U19%20Evidence/README.md), and the twelve open decisions in the [Owner Decision Package](U19%20Evidence/Owner%20Decision%20Package.md). No rule file changed and no decision is implemented. U19 is not complete.
