@@ -45,7 +45,36 @@ The owner approved eight decisions from the [U18 Owner Decision Package](../Vali
 
 **Owner's clarifications, all applied:** (1) F23A confirmed as an owner-approved working procedure, its existing numerical values preserved as approved working defaults requiring playtesting and calibration, contradictory classifications reconciled throughout the active documentation, and no optional module activated automatically in unrelated campaigns; (2) the faction-to-faction standing already in F23 preserved and consolidated, not duplicated; (3) faction influence accounts for actual assets, access, authority and relationships, and standing represents relationships, not a universal measure of faction power; (4) faction projects may use Universal Progress Tracking and existing evidenced milestones, the same accomplishment never awards progress twice, and existing prerequisites, costs, labor commitments and time requirements are preserved; (5) labor crews do not consume individual helper command capacity merely because they are employed, individual scene participation rules are preserved and duplicate labor contributions are prohibited; (6) minimal bookkeeping, genre neutrality, optional complexity and theater-of-the-mind operation are retained.
 
-**Limits:** This approval does not calibrate or playtest any value, does not approve NPC archetype numbers or the F23 splits and mergers paragraph (still Proposed under D-P2-07), and does not authorize U19. Implementation was self-verified only.
+**Limits:** This approval does not calibrate or playtest any value, does not approve NPC archetype numbers, and does not authorize U19. Implementation was self-verified only. The F23 splits and mergers paragraph was outside this approval and was approved later the same day (closeout, below).
+
+### U18 closeout — additional approvals and required corrections (owner directive 2026-12-24 14:03Z, CF-057)
+
+The owner approved four further provisions. All eight decisions above stand unchanged.
+
+| # | Approved provision | Owning rule | Status |
+|---|---|---|---|
+| 1 | Settlement, faction and property review intervals are configurable according to campaign requirements and in-game elapsed time. | [Settlement condition and review](../Rules%20and%20Mechanics/Construction.md#settlement-condition-and-review-u18-04) | Owner approved |
+| 2 | Each evidenced faction project milestone contributes one progress step, provided the same accomplishment has not already received progress through another procedure. | [Faction projects](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#faction-projects-u18-07) | Owner approved |
+| 3 | Unused labor capacity expires at the applicable review boundary. Completed work and accumulated project progress are retained. Changing review intervals must not artificially alter available labor. | [Available labor](../Rules%20and%20Mechanics/Construction.md#available-labor-u18-03) | Owner approved |
+| 4 | The existing F23 splits, mergers and disputed-assets procedure is approved, subject to the continuity clarification below. | [Succession, splits, mergers and dissolution](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#succession-splits-mergers-and-dissolution) | Owner approved; playtest required |
+
+Required corrections, as directed:
+
+**Faction standing.** Reconcile the governing standing procedure with the Ferry Guild worked example. Standing is directional. Each party's attitude toward another is independently recorded. Standing changes apply to the correct relationship and audience according to the evidenced event. No reciprocal standing change is automatic and no other relationship scale is created.
+
+**Organizational continuity.** Complete the existing succession, split, merger and dissolution provisions:
+
+- Preserve asset ownership, custody, obligations, unfinished projects and historical records.
+- Where no successor exists, establish the disposition of assets, obligations and projects through applicable ownership, agreement and authority procedures.
+- Unresolved claims remain disputed until resolved.
+- Dissolution does not automatically extinguish debts or duplicate assets.
+- Preserve existing GM-only information boundaries.
+- Record each transfer and consequence once.
+- Do not introduce a separate insolvency, inheritance or organizational simulation subsystem.
+
+**Classification.** The Proposed label on the now approved F23 provision is reconciled throughout the applicable documentation.
+
+**Limits:** No new numerical mechanic, calibration or playtest result. U19 is not authorized. Human playtesting, calibration and paper-play usability requirements remain outstanding. The entire U18 package is not represented as independently verified; Atlas's remaining targeted verification follows ([evidence](../Validation/Release%20Acceptance/U18%20Evidence/Closeout%20Corrections.md)).
 
 ## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
 
