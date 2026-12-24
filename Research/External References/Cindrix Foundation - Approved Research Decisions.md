@@ -1332,3 +1332,204 @@ Provide reasonable opportunities to recognize danger through observation, knowle
 All seven approved directions are a coordinated package. Reconcile authoritative GM-05, F12C, F14, R05, combat, injury, pursuit, assistance, follower, faction, positioning and progress procedures before scheduled implementation; identify existing equivalents and genuine gaps, preserve approved rules, avoid duplicate mechanics, and return unresolved mechanical conflicts or numerical decisions to the owner. Maintain the Mechanical Index and applicable integration documentation when implementation is authorized. Paper-first, genre-neutral, Theater of the Mind, D100/D20 primacy and minimal bookkeeping remain binding. No new numerical thresholds, mandatory trackers, software, grid or independent resolution engines are approved here. No authoritative implementation, independent mechanical verification or human playtesting is claimed. Phase 4 toolkit additions remain deferred.
 
 **Next discussion:** R51 standardized ability specifications, followed by R71–R72 environmental hazards.
+
+---
+
+## RD-005 — Standardized Ability Specification (R51)
+
+**Owner decision date:** 2026-12-24. **Status:** Approved — awaiting scheduled implementation. Documentation and design standard only; no authorization to create new abilities or change authoritative mechanics. Full original discussion follows. The two visual cards are represented as Markdown, retaining their visible wording.
+
+## R51 — Standardized Ability Specification
+
+Jay, this is another opportunity to improve the Foundation without adding unnecessary gameplay complexity.
+
+I've reviewed the existing Individual Rule template, Skill or Competency template, and Template Inventory. We already have general standards for documenting mechanics, but a dedicated template for spells and abilities remains outstanding under Phase 4.
+
+I think we should establish the design standard now, so that when we develop magic, psychic abilities, talents and other specialized mechanics, they all follow the same structure.
+
+### 1. Universal ability architecture
+
+An ability should be completely understandable and mechanically executable without the GM having to guess how it works.
+
+The same documentation standard should accommodate:
+
+| Ability category | Illustrative example |
+|---|---|
+| Combat maneuver | Defensive interception |
+| Talent or perk | Specialized resource conservation |
+| Occupational ability | Emergency equipment repair |
+| Magical spell | Protective barrier |
+| Psychic ability | Telepathic communication |
+| Species ability | Natural resistance |
+| Technological ability | Electronic countermeasures |
+| Equipment ability | Activated protective device |
+| Supernatural ability | Transformation |
+| Ritual | Consecration |
+
+These categories are illustrative. They do not establish new mechanics or abilities.
+
+The Foundation defines **how abilities are specified**, while individual games and applicable Foundation modules define what those abilities actually do.
+
+### 2. Standardized ability record
+
+I recommend the following universal documentation fields.
+
+| Field | Purpose |
+|---|---|
+| Ability ID | Stable, unique reference |
+| Name | Name of the ability |
+| Category | Type of ability |
+| Description | What the ability represents |
+| Prerequisites | Required skills, competencies, training, traits or other qualifications |
+| Acquisition | How the ability is obtained or learned |
+| Activation | How and when the ability is initiated |
+| Trigger | Circumstances that permit activation |
+| Action cost | Required actions under existing time and action rules |
+| Resource cost | Applicable resources consumed or committed |
+| Target | Who or what can be affected |
+| Range | Applicable distance or positioning restrictions |
+| Area of effect | Extent of the effect, if applicable |
+| Resolution | Required checks and applicable modifiers |
+| Effect | What happens when the ability is used |
+| Outcome variations | Applicable success, failure and other resolution outcomes |
+| Duration | How long the effect remains active |
+| Maintenance | Requirements for sustaining the effect |
+| Termination | Circumstances that end the effect |
+| Recovery | Requirements before the ability can be used again |
+| Restrictions | Limitations, immunities and exceptions |
+| Interactions | How the ability interacts with other mechanics and abilities |
+| Scaling | How applicable advancement or proficiency changes its capabilities |
+| Dependencies | References to existing authoritative mechanics |
+| Examples | Illustrations where clarification is beneficial |
+
+Not every ability requires every field. Inapplicable fields can be omitted from player-facing documentation and identified as inapplicable in development records.
+
+### 3. Distinguishing ability activation
+
+I suggest standardizing five descriptive activation classifications.
+
+| Classification | Description |
+|---|---|
+| Passive | Functions continuously while its applicable requirements are satisfied. |
+| Active | Deliberately initiated by the character. |
+| Reactive | Initiated in response to a qualifying event. |
+| Triggered | Occurs automatically when specified conditions are satisfied. |
+| Sustained | Requires continued maintenance after activation. |
+
+An ability may combine classifications. For example, an actively initiated protective spell may also be sustained.
+
+These classifications do not grant additional actions, establish a new action economy or independently determine resource costs.
+
+### 4. Full development records versus table reference
+
+This is where I want to reinforce our minimal-bookkeeping principle.
+
+We should distinguish between two presentations of the **same authoritative ability**, not create two versions of the mechanic.
+
+**Development record**
+
+Complete specification
+
+- Prerequisites
+- Acquisition
+- Activation and triggers
+- Costs and resolution
+- Effects and outcomes
+- Duration and termination
+- Restrictions and interactions
+- Dependencies
+- Balancing considerations
+
+**Table reference**
+
+Information needed during play
+
+- Ability name
+- Activation
+- Cost
+- Target and range
+- Resolution
+- Effect
+- Duration
+- Applicable restrictions
+
+The complete development record remains authoritative. A character sheet, ability card or GM reference sheet presents the information needed during play without requiring players to carry the entire development specification.
+
+Any qualification necessary to resolve the ability correctly must remain accessible.
+
+### 5. Ability interaction and stacking
+
+This is potentially one of the most valuable parts of the standard.
+
+Every ability should identify applicable interaction boundaries:
+
+- Can multiple instances of the same effect coexist?
+- Can different abilities producing similar effects coexist?
+- Does reactivation refresh, replace or extend an existing effect?
+- Can the ability be interrupted?
+- Does incapacitation terminate it?
+- Can it be dispelled, disabled or otherwise counteracted?
+- Can it affect the same target repeatedly?
+- Does it interact with existing conditions or resource restrictions?
+
+We should use existing Foundation interaction rules wherever applicable. Where they do not resolve an interaction, the ability's designer must specify it.
+
+I would **not** introduce a blanket stacking rule at this point. Different mechanics may require different treatment, and imposing one universal answer prematurely could create balancing problems.
+
+### 6. Integration with existing mechanics
+
+Abilities should reuse our established Foundation systems.
+
+| Ability requirement | Existing system to utilize |
+|---|---|
+| Character qualification | Skills and competencies |
+| Success or failure | D100 resolution |
+| Activation time | Time and Actions |
+| Extended activation | Universal Progress Tracking |
+| Developing instability or danger | Independent danger tracking |
+| Resource expenditure | Applicable resource management |
+| Injuries and conditions | Injuries and Recovery |
+| Psychological effects | Psychology |
+| Target positioning | Existing abstract positioning |
+| Ability development | Advancement and Training |
+
+Game-specific modules provide the actual effects, numerical values and additional procedures where necessary.
+
+The ability specification standard must not create competing versions of these systems.
+
+### 7. Recommended decisions
+
+| Question | My recommendation |
+|---|---|
+| One universal ability specification standard? | Yes. |
+| Applicable across all genres? | Yes. |
+| Mandatory fields for irrelevant information? | No. |
+| Standardized activation classifications? | Yes. |
+| Separate ability resolution system? | No. |
+| Complete authoritative development records? | Yes. |
+| Compact table-facing references? | Yes. |
+| Explicit interaction and termination rules? | Yes, where applicable. |
+| Universal cooldown or recharge mechanic? | No. |
+| Mandatory additional player bookkeeping? | No. |
+| Game-specific ability mechanics? | Yes, within established integration boundaries. |
+| Dedicated printable ability cards? | Optional, deferred to Phase 4. |
+
+## My recommendation
+
+Approve this as a **universal design and documentation standard**, rather than a new gameplay subsystem.
+
+When we reach the E-series development packages, particularly magic, talents, psychic abilities and supernatural powers, we will already have an agreed structure for developing them consistently.
+
+The existing templates and governing mechanics will need reconciliation before the standard is implemented. This proposal does not authorize new abilities, balancing values or mechanical changes.
+
+**The governing principle: standardize how abilities are defined, not what abilities are capable of doing.**
+
+What do you think of this approach?
+
+**Owner approval (verbatim):** i do like this approuch
+
+### Separate implementation notes
+
+Read-only baseline inspected during R51 discussion: [Comparative SRD Research.md](Comparative%20SRD%20Research.md), [Individual Rule template](../../Templates/INDIVIDUAL-RULE.md), [Skill or Competency template](../../Templates/SKILL-OR-COMPETENCY.md), and [Template Inventory](../../Templates/TEMPLATE-INVENTORY.md). The inventory identifies spells and abilities as outstanding and mechanically dependent on E03–E09. Reconcile the approved documentation standard with those packages and existing templates when scheduled; preserve existing mechanics and their approval status. No new E-series implementation, mechanical values, template changes or authoritative rule changes are authorized by this research entry. Printable ability cards remain optional and deferred to Phase 4. Documentation approval is not implementation, independent verification or human playtesting.
+
+**Next discussion:** R71–R72 — environmental hazards.
