@@ -2739,3 +2739,124 @@ An investigator may have made a routine copy of a document they previously posse
 ### Verification and boundaries
 
 Test a disabled profile, plausible routine preparation, uncertain preparation, contradictory inventory, elapsed-time overlap, unavailable knowledge, previously failed action, already resolved harm, social consent, scarcity, and duplicate expenditure. Reconcile with F07, F11, F17, F24, F26, GM-16, RDA and UPT before implementation. No new currency, numerical limit or universal flashback subsystem is approved.
+
+## RD-018 — R40 — Genre-specific Availability
+
+**Disposition:** Adopt profile-controlled availability; FEX-01 dependency. Design direction approved under owner delegation; implementation deferred.
+
+### Design specification
+
+1. The Foundation is the universal master; a game selects applicable modules and catalogue entries through an approved profile. Excluding a module does not delete its Foundation source or require a separate rules engine.
+2. Distinguish module enablement, catalogue inclusion, character eligibility, fictional access and current stock. A technology can exist in a setting without being available to a particular character or settlement. RDA governs actual scarcity, not whether a technology exists.
+3. Each profile identifies Foundation version, enabled modules, dependencies, applicable skills and competencies, species, occupations, abilities, equipment and technology catalogues, approved configuration values and exceptions. Reuse existing stable identifiers and profile interfaces; do not create a competing registry.
+4. Dependencies must resolve before a module is enabled. If an included ability requires an excluded skill, resource or module, explicitly provide an approved alternative or exclude the ability. Never silently grant competence or substitute an unrelated mechanic.
+5. Disabled modules impose no mandatory fields, rolls, resource tracking or reference materials on players. Preserve existing core attribute and resolution architecture.
+6. Character creation and advancement validate against the applicable profile and actual prerequisites. An unavailable entry cannot be acquired merely because it exists in the master catalogue.
+7. Profile changes during a campaign preserve actual character history, earned qualifications, possessions and ongoing effects. Distinguish retained knowledge from present feasibility. No second creation budget, automatic loss of earned competence or free adaptation.
+8. Game-specific additions use the Integration Guide reuse hierarchy and stable references. Universal changes require owner approval; game-specific content remains outside the authoritative universal catalogue unless deliberately adopted.
+9. Record approved profile version and changes once. Player-facing references expose applicable options, not the entire master catalogue.
+
+### Examples and verification
+
+A contemporary nonmagical game excludes spellcasting and mana fields. A fantasy game includes magical abilities but excludes modern electronics. A disrupted modern setting may retain knowledge of advanced technology while restricting stock and operating supplies. These examples do not establish new setting canon.
+
+Verify disabled-module isolation, missing dependencies, excluded acquisition, retained qualifications after transitions, catalogue identifiers, stock versus existence, profile versioning and printable sheet selection. FEX-01 owns implementation; no new catalogue entries or profile values approved here.
+
+## RD-019 — R59 — Ability Access and Restrictions
+
+**Disposition:** Adopt explicit eligibility and activation gates using R51; FEX-05 dependency.
+
+### Design specification
+
+1. Distinguish existence in the game profile, eligibility to acquire, actual acquisition, permission to activate and feasibility of the intended effect. Meeting one gate does not satisfy the others.
+2. Each ability identifies its acquisition route, required skills or competencies, training, species or physiology, equipment, affiliation, permission or other applicable prerequisites. Unused fields are marked inapplicable in development records, omitted from compact player references.
+3. Use existing character creation and advancement budgets, grant validation and training procedures. A class, species, occupation or affiliation provides only explicitly authorized grants; no implied competence.
+4. Distinguish permanent acquisition prerequisites from continuing activation requirements. Losing access to a required tool may prevent use without deleting learned knowledge. A revoked grant or conditional power follows its explicit termination contract.
+5. Activation validates awareness, action availability, resources, target, range, environmental conditions and other restrictions before resolution. Impossible actions do not become possible through a roll.
+6. Specify whether a restriction applies to acquisition, activation, maintenance, target eligibility or effect operation. Do not duplicate the same limitation at several stages unless distinct consequences are justified.
+7. Shared prerequisites and defaults may be referenced from the owning module. Exceptions must identify the rule overridden, scope, precedence and duration.
+8. Cross-module access does not imply interchangeable resources, automatic cross-training, stacking or permission to ignore another module's limitations. R52 contextual balance and R42 action economy govern.
+9. Preserve actual character state when eligibility changes. Temporary inability to activate is not automatic loss of an acquired ability. Recovery of access does not refund resources or reset duration.
+10. Record acquisition and ongoing restrictions once on the character or relevant asset record. No separate universal eligibility score, permission currency or mandatory tracker.
+
+### Examples and verification
+
+A learned spell may require training to acquire and a focus to activate; losing the focus does not erase the training. A cybernetic ability may require compatible installed equipment and operating power. A species capability may be inherent without conferring every related learned skill.
+
+Verify unauthorized grants, lost prerequisites, disabled modules, temporary restrictions, restored access, resource insufficiency, cross-module stacking and duplicate acquisition. Specific prerequisites, costs and grants remain for FEX-05 and applicable game approval.
+
+## RD-020 — R54 — Collaborative Rituals
+
+**Disposition:** Adopt a shared ritual contract using F11, UPT, existing assistance and R51; FEX-09 dependency.
+
+### Design specification
+
+1. A ritual is an effect with defined preparation, performance and completion requirements. It may be solitary or collaborative. Rituals are optional and do not automatically accompany every magical paradigm.
+2. Specify purpose, permitted effect, lead practitioner requirements, assistant eligibility, participant roles, location, materials, tools, preparation, duration, intervals, costs, resolution, interruption, completion and consequences.
+3. The lead practitioner owns the primary resolution unless the ritual explicitly requires distinct qualified tasks. Ordinary assistance uses existing R02 limits and eligibility; additional participants do not automatically provide cumulative bonuses.
+4. Independent parallel work is permitted only when the ritual contains genuinely divisible tasks and sufficient resources and capacity. Use UPT's shared progress rules where applicable; no double contribution for one interval or participant.
+5. Fixed required preparation, labor, materials, mandatory checks and qualifications remain mandatory. A progress tracker cannot bypass minimum elapsed time or substitute for required inputs.
+6. Simple rituals use one ordinary resolution or routine completion where appropriate. Extended uncertain work uses existing UPT sizes, intervals and progress awards. Add a separate danger tracker only when a genuinely independent developing threat warrants one.
+7. Reserve and consume resources at explicitly defined boundaries. Distinguish reusable tools, committed materials, consumed components and ongoing upkeep. Failed or interrupted work does not automatically refund or consume every resource; use the ritual contract and actual events.
+8. F11 governs elapsed time and exclusive activity. Participants cannot receive simultaneous credit for incompatible work. Record actual attendance and meaningful contributions only when required.
+9. Specify consequences of missing participants, loss of lead, environmental change, interruption and failed checks. Suspend or terminate according to the contract; preserve eligible completed work unless an established cause removes it.
+10. Replacement practitioners must meet requirements and be able to continue the established work. No automatic restart, free completion or transfer of competence.
+11. Completion occurs when all specified prerequisites and work are satisfied. UPT completion does not require an additional generic success roll; a distinct final check is permitted only if the approved ritual explicitly establishes a separate consequential task.
+12. Apply the resulting effect once, using R51 duration, maintenance and termination. Do not award duplicate training or advancement credit.
+13. Balance total participant effort, time, resources, effect magnitude, reliability and counterplay under R52. No mandatory ritual dice, ritual currency or universal backlash table.
+
+### Examples and verification
+
+A prepared ward may require one qualified lead and materials; eligible helpers assist under R02. A large ceremony may involve independent preparation tasks followed by a fixed performance interval. A threatened ceremony may use an independent danger tracker if opposition develops while work proceeds. None establishes an actual spell or numerical cost.
+
+Verify solo and group work, helper limits, parallel tasks, required time, missing materials, interruption, replacement lead, resource accounting, completion and independent danger. Specific ritual designs and any specialized participation exceptions require FEX-09 approval.
+
+## RD-021 — R58 — Maintenance and Interruption
+
+**Disposition:** Adopt explicit effect lifecycle and existing time/action/resource interfaces; FEX-11 dependency.
+
+### Design specification
+
+1. Distinguish preparation, activation, effect onset, active duration, maintenance, suspension, termination and recovery. An ability need not use every stage.
+2. Specify whether an effect is instantaneous, persists independently, requires continuous maintenance or operates until a defined event. These are descriptive contracts, not new action categories.
+3. Define maintenance actor, required attention, action cost, resources, interval, range, equipment and other continuing prerequisites. A persistent effect does not automatically require maintenance.
+4. F11 owns elapsed time and event boundaries; R42 owns action allowances. Maintenance cannot grant free actions or overlap incompatible exclusive activities.
+5. Charge upkeep once at its defined boundary. Do not charge the same resource both as activation and maintenance unless both are explicitly distinct costs. No universal concentration pool or maintenance roll.
+6. Define interruption triggers and whether they suspend operation, end maintenance, terminate the effect or prevent completion. Injury or distraction does not automatically interrupt every ability; use its explicit requirements and existing conditions.
+7. When a maintenance check is genuinely required, use existing D100 resolution and applicable consequences. Routine maintenance does not require repetitive checks merely because time passes.
+8. Suspended effects retain their recorded state and original expiry unless the contract explicitly pauses duration. Resumption must satisfy prerequisites and costs. No automatic reset or extension.
+9. Specify effects of incapacitation, unconsciousness, loss of equipment, range separation, resource depletion, counteraction and voluntary cessation where relevant.
+10. Multiple sustained effects require explicit compatibility and capacity rules; do not assume unlimited simultaneous maintenance or introduce a universal numerical limit without approval.
+11. Termination removes only the continuing effect and its authorized modifiers. Completed harm, expenditure, obligations and independent consequences persist. Recovery or cooldown is distinct and must be specified if applicable.
+12. Record start, expiry, next meaningful upkeep and current state only when needed. Reference the existing campaign clock or encounter round; no duplicate countdown for the same effect.
+
+### Examples and verification
+
+An instantaneous effect has no upkeep. A powered field may persist while its device has power. A sustained spell may end when its practitioner cannot meet a defined requirement. Suppression under R55 does not automatically undo prior consequences.
+
+Verify activation versus upkeep, missed boundaries, concurrent effects, interruption, resumption, expiry, counteraction, incapacitation and duplicate charges. FEX-11 must approve any new maintenance limits, numerical costs or specialized concentration rules.
+
+## RD-022 — R62 — Operator versus Equipment Resources
+
+**Disposition:** Adopt distinct resource ownership and causal consumption; FEX-18–24 dependency.
+
+### Design specification
+
+1. Distinguish operator resources (personal endurance, stress or approved ability resources) from equipment resources (fuel, ammunition, charges, power, consumables and operating capacity).
+2. A device may require both operator capability and its own operating resources. A successful operator check does not supply missing fuel or charges; a fully powered device does not confer training.
+3. Each operating procedure identifies the actual resource owner, consumption trigger, quantity or approved abstract check, replenishment method and depletion consequence.
+4. Use F17 inventory and RDA exact, fixed or abstract tracking as appropriate. Known quantities remain authoritative; no duplicate depletion check for the same consumption.
+5. Shared power or fuel is recorded once at the supplying asset. Multiple devices draw from that source under its actual capacity and approved consumption rules; do not create duplicate copies of the reserve.
+6. Multiple operators do not multiply device consumption unless their actual use causes additional consumption. One operator using several devices pays only distinct applicable personal costs.
+7. Separate resource depletion from equipment condition, compatibility, maintenance and damage. A depleted device is not automatically broken; a damaged device is not automatically empty.
+8. Distinguish device operating capacity from operator action capacity. Automation, assistance and remote operation require explicit procedures; no free extra actions or automatic skill substitution.
+9. Replenishment, repair, replacement and transfer use existing inventory and crafting/repair procedures. Resource conversion or recharge requires a defined source and cost; no self-sustaining loops or automatic refill on transfer.
+10. Record ownership, current quantity or die stage, condition and relevant dependencies on the actual asset or character record. No universal technology resource pool.
+11. Define consequences when one prerequisite fails while others remain available. An operator may remain capable while equipment is disabled; a functioning autonomous device may continue only under its approved autonomy contract.
+12. Evaluate combined operator and device contributions under R52 and action exceptions under R42.
+
+### Examples and verification
+
+A vehicle consumes its own fuel while its driver uses the applicable operation skill. A powered prosthesis may require compatible installation and a charge reserve distinct from personal Stamina. A shared generator supplies several devices from one actual reserve. These are interface examples, not new equipment rules.
+
+Verify empty device, exhausted operator, shared reserve, multiple operators, transfers, recharge, damage without depletion, depletion without damage, automation and duplicate costs. FEX-18–24 own device-specific values and exceptions.
