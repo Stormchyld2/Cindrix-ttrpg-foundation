@@ -2407,3 +2407,78 @@ We would gain flexibility without introducing a level-based progression system.
 ### Implementation boundary
 
 F07/F07.1/F07.2, existing skills, competency prerequisites, advancement and profile validation remain authoritative. The four names are illustrative, not mandatory presets. No new budgets or grants approved.
+
+## RD-011 — R42 — Action Timing and Reactions
+
+**Disposition:** Owner-approved controlled action economy exceptions; implementation reconciliation and balance verification pending.
+
+This decision is particularly important before we develop magic, extraordinary abilities, cybernetics and other modules that may interact with combat timing.
+
+### Existing Foundation mechanics
+
+I've checked F11 Time and Actions and F12 Combat. Our current action economy establishes:
+
+| Action | Allowance per round |
+| --- | --- |
+| Main action | 1 |
+| Movement allowance | 1 |
+| Reaction | 1 |
+| Incidental activity | Limited by feasibility |
+| Round duration | 6 seconds |
+
+A main action can become a second movement allowance, but cannot become an additional reaction. Unused actions cannot be banked.
+
+We also have provisional advanced rules for Ready and Delay, so there is no need to reinvent those procedures.
+
+### Available approaches
+
+| Option | Design approach |
+| --- | --- |
+| A — Strict universal action economy | Every ability and module must operate within the existing action allowances without exception. |
+| B — Controlled action economy exceptions | Preserve the universal action economy while allowing explicitly approved, narrowly defined exceptions. |
+| C — Expanded action economy | Introduce additional action categories, bonus actions and more extensive reaction opportunities. |
+
+**My recommendation is B — Controlled action economy exceptions.**
+
+The existing action economy is straightforward enough for paper play. However, future modules may legitimately need to represent extraordinary speed, supernatural reflexes, protective abilities or technological enhancements.
+
+We should accommodate those possibilities without expanding the action economy for everyone.
+
+### Recommended governing rules
+
+- F11 remains the authoritative owner of action timing and allowances.
+- Existing action budgets remain the universal default.
+- Every ability specifies its activation timing and action cost using the R51 ability specification standard.
+- Additional actions or reactions require explicit mechanical approval.
+- Reactive abilities must define their qualifying trigger.
+- Triggered effects do not automatically grant additional actions.
+- Interruptions must establish when they occur relative to the triggering event.
+- Incidental activities cannot circumvent ordinary action costs.
+- Reactions cannot recursively generate unlimited reactions.
+- Sustained effects must specify their maintenance requirements.
+- Action economy exceptions must define their restrictions, interactions and duration.
+- No additional universal action categories, mandatory trackers or dice.
+- Theater of the mind remains the standard.
+- Existing Ready and Delay procedures retain their current provisional status.
+- Exceptions require balance verification before adoption.
+
+### Illustrative applications
+
+These examples are not proposed abilities or approved mechanics.
+
+| Ability | Potential integration |
+| --- | --- |
+| Magical shield | Uses the existing reaction allowance. |
+| Sustained spell | Specifies maintenance requirements. |
+| Enhanced reflexes | May introduce a narrowly restricted reaction exception. |
+| Supernatural speed | May modify movement or provide an explicitly limited action exception. |
+| Protective guardian | Responds to a defined trigger using an authorized reaction. |
+| Automatic protective field | Resolves a defined triggered effect without granting another action. |
+
+This gives us considerable design flexibility while protecting one of the most important foundations of combat balance.
+
+**Owner response:** b
+
+### Implementation boundary
+
+No new action allowance, ability, reaction trigger or numerical exception is approved. F11/F12 and R51 remain the integration authorities. Preserve provisional status of Ready and Delay.
