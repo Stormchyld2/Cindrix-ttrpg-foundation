@@ -1,6 +1,6 @@
 # Cindrix TTRPG Foundation — AGENTS.md
 
-Version 1.3 — 2026-12-22; section 11 added 2026-12-24 (CF-166). Governing instructions for Cindrix-ttrpg-foundation, the single authoritative reusable tabletop RPG development template for all Cindrix Games tabletop RPG projects. It contains the complete organizational framework (inherited from ttrpg-foundations v1.0, accepted by the owner 2026-12-13, source revision a168fa4) and the universal mechanical Foundation (in development; no version accepted). Permanent principle: **Build the foundation once. Build each game upon it.** Creating a derived game, or developing any software, requires separate owner authorization. Adapt project-specific parameters with owner approval before applying this template to a game. Version 1.2 is preserved unchanged in `Archive/Template History/ttrpg-foundations v1.0/`.
+Version 1.3 — 2026-12-22; section 11 added 2026-12-24 (CF-166), extended 2026-12-24 (CF-171). Governing instructions for Cindrix-ttrpg-foundation, the single authoritative reusable tabletop RPG development template for all Cindrix Games tabletop RPG projects. It contains the complete organizational framework (inherited from ttrpg-foundations v1.0, accepted by the owner 2026-12-13, source revision a168fa4) and the universal mechanical Foundation (in development; no version accepted). Permanent principle: **Build the foundation once. Build each game upon it.** Creating a derived game, or developing any software, requires separate owner authorization. Adapt project-specific parameters with owner approval before applying this template to a game. Version 1.2 is preserved unchanged in `Archive/Template History/ttrpg-foundations v1.0/`.
 
 ## 1. Establish the foundation before development
 - Define product, scope, genre, intended play medium, deliverables, exclusions, owner and completion criteria.
@@ -132,6 +132,18 @@ The following is the owner's directive, recorded in full. It applies to the rema
 - Distinguish substantive mechanical deficiencies from nonblocking editorial improvements.
 - Human playtesting, numerical calibration and paper-play usability remain scheduled validation activities.
 - Maintain existing owner authority, independent verification and acceptance requirements.
+
+**Further acceleration (owner-approved 2026-12-24 23:12Z, CF-171).** The owner extended this directive with the following requirements. They narrow no earlier requirement and waive no gate.
+1. Consolidate genuinely unresolved mechanical decisions across compatible development packages into a single owner approval cycle.
+2. Apply previously approved mechanics directly without requesting approval again.
+3. Complete authorized packages continuously in dependency order.
+4. Consolidate implementation reports, independent verification and acceptance wherever dependencies permit.
+5. Stop only for genuine unresolved mechanical decisions, mandatory dependency gates or substantive blockers.
+6. Preserve complete authoritative documentation, source material, integration integrity and existing owner authority.
+7. Prepare subsequent decision packages while authorized implementation is underway, without modifying mechanics prematurely.
+8. Do not create additional administrative frameworks, readiness assessments or redundant audits.
+
+The objective is substantive completion of Phase 2, not individual package administration. The approved dependency sequence and every owner approval and acceptance gate continue to apply: a consolidated cycle may include only packages whose dependencies are accepted.
 
 **Operating principle: one approval cycle, one implementation cycle, one consolidated verification.**
 
