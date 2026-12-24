@@ -376,3 +376,135 @@ essential clues accessible, extended R02.
 ~~~~~~
 
 ---
+
+# Additional entries (closeout corrections under CF-052)
+
+Found by Atlas's independent review of `d17c6c2` (reported by the owner, 2026-12-24) and archived intact. Provenance: verbatim text at Cindrix revision `d17c6c29dd49b753ebef0df712dca683caaaf405` (the revision immediately before this correction), with file and line locator at that revision, SHA-256 of the original text and the active replacement. The two specialized investigation procedures (the complex-objective target and the defender trace targets) are explicitly approved specialized procedures: their **values are preserved unchanged** and only their wording is clarified.
+
+---
+
+## Entry 17 — Rules and Mechanics/Resolution.md, line 165 (substring)
+
+- Controlling decision: CF-052 (closeout, CF-053)
+- Superseded content: superseded summary of targets 3/6/10 and progress 4/3/2/1/0 (Atlas review, closeout)
+- SHA-256 of the original: `5b455ab9acd04f17ce40416f7fc713aa4ff6b726059cc1f977396a91152432c2`
+- Active replacement (verbatim):
+
+~~~~~~
+Extended tasks: Universal Progress Tracking (sizes 4/6/8/12; standard and strong +1, exceptional and critical +2, failure and critical failure 0; a critical failure keeps its declared consequence and removes no progress automatically).
+~~~~~~
+
+Original text (verbatim):
+
+~~~~~~
+Extended checks use targets3/6/10 and progress4/3/2/1/0 for critical/exceptional/strong/standard/failure, critical failure declared setback.
+~~~~~~
+
+---
+
+## Entry 18 — Rules and Mechanics/Investigation.md, line 133 (substring)
+
+- Controlling decision: CF-052 (closeout, CF-053)
+- Superseded content: summary of the superseded grade targets
+- SHA-256 of the original: `4adf9b3776468075b0271e7ed2a9291c6006c141624ce00263005553cc6273aa`
+- Active replacement (verbatim):
+
+~~~~~~
+targets4/6/8/12 grades1–4
+~~~~~~
+
+Original text (verbatim):
+
+~~~~~~
+targets3/6/6/10 grades1–4
+~~~~~~
+
+---
+
+## Entry 19 — Rules and Mechanics/Investigation.md, line 178 (substring)
+
+- Controlling decision: CF-052 (closeout, CF-053)
+- Superseded content: reference to R02 extended progress
+- SHA-256 of the original: `f426499e2f4db1b65bd8365856051e3bf6060fb64d4ceaf01ba770ceefd38bfb`
+- Active replacement (verbatim):
+
+~~~~~~
+a sustained grade task uses the extended-task framework (Universal Progress Tracking: size, interval and earned progress)
+~~~~~~
+
+Original text (verbatim):
+
+~~~~~~
+a sustained grade task uses R02 extended progress (target, interval and earned progress)
+~~~~~~
+
+---
+
+## Entry 20 — Rules and Mechanics/Investigation.md, lines 180-186 (physical and system grade table)
+
+- Controlling decision: CF-052 (closeout, CF-053)
+- Superseded content: physical and system progress 3, 6, 6, 10
+- SHA-256 of the original: `86b9156b53fc28aaee0da11e654667ea9c9839bfcd5122c04d40e89c8c68cae9`
+- Active replacement (verbatim):
+
+~~~~~~
+| Abstract grade | Physical difficulty | Progress | Interval | System difficulty | Progress | Interval |
+|---:|---|---:|---|---|---:|---|
+| 0 | Routine or favorable +10 | — | — | Routine or favorable +10 | — | — |
+| 1 | Standard 0 | 4 | 1 min | Standard 0 | 4 | 10 min |
+| 2 | Challenging −10 | 6 | 1 min | Challenging −10 | 6 | 10 min |
+| 3 | Difficult −20 | 8 | 5 min | Difficult −20 | 8 | 30 min |
+| 4 | Severe −30 | 12 | 10 min | Severe −30 | 12 | 1 hr |
+~~~~~~
+
+Original text (verbatim):
+
+~~~~~~
+| Abstract grade | Physical difficulty | Progress | Interval | System difficulty | Progress | Interval |
+|---:|---|---:|---|---|---:|---|
+| 0 | Routine or favorable +10 | — | — | Routine or favorable +10 | — | — |
+| 1 | Standard 0 | 3 | 1 min | Standard 0 | 3 | 10 min |
+| 2 | Challenging −10 | 6 | 1 min | Challenging −10 | 6 | 10 min |
+| 3 | Difficult −20 | 6 | 5 min | Difficult −20 | 6 | 30 min |
+| 4 | Severe −30 | 10 | 10 min | Severe −30 | 10 | 1 hr |
+~~~~~~
+
+---
+
+## Entry 21 — Rules and Mechanics/Investigation.md, line 188 (substring)
+
+- Controlling decision: CF-052 (closeout, CF-053)
+- Superseded content: specialized complex-objective rule expressed by the superseded grade targets
+- SHA-256 of the original: `c17cd29dcd2ea00d21151043d1c434a4cc78cf8e452b31742145ea1ce4196fe9`
+- Active replacement (verbatim):
+
+~~~~~~
+simple objective check or complex objective at the specialized target of 2, 3, 3 or 5 for grades 1 to 4 (half the grade's former figure rounded up; preserved unchanged and not recalibrated to the standard sizes),
+~~~~~~
+
+Original text (verbatim):
+
+~~~~~~
+simple objective check or complex objective at half grade target rounded up,
+~~~~~~
+
+---
+
+## Entry 22 — Rules and Mechanics/Investigation.md, line 188 (substring)
+
+- Controlling decision: CF-052 (closeout, CF-053)
+- Superseded content: wording of the specialized defender targets
+- SHA-256 of the original: `4ef1b8b422e5abace66ac7248bb693b0deb22000d3d70767ec2a10adcc560078`
+- Active replacement (verbatim):
+
+~~~~~~
+trace progress 3 at grades 1–2 or 6 at grades 3–4 (specialized defender targets, unchanged and not standard tracker sizes),
+~~~~~~
+
+Original text (verbatim):
+
+~~~~~~
+trace progress 3 at grades 1–2 or 6 at grades 3–4,
+~~~~~~
+
+---

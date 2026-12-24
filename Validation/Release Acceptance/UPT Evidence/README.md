@@ -2,12 +2,12 @@
 
 Desk verification of [Universal Progress Tracking](../../../Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md) (decisions CF-051 and CF-052). **Self-verification by the implementing agent; not independent verification, not a playtest, not calibration.** The checks run a reference implementation of the written procedure against the Foundation's existing D100 degree rules, so they show the text is internally consistent, computable and compatible with the unchanged existing rules. They do not show that the sizes, increments or tracker lengths are balanced.
 
-Result: 38 of 38 checks pass (rerun after the owner decisions of 2026-12-23 21:33Z; the first run of 30 checks tested the module before consolidation).
+Result: 41 of 41 checks pass (third run, after Atlas's review of `d17c6c2` and the CF-053 corrections; the earlier runs were 30 before the owner decisions of 2026-12-23 21:33Z and 38 after them).
 
 | ID | Check | Result | Detail |
 |---|---|---|---|
 | U-01 | Standard sizes are exactly 4, 6, 8 and 12; sizes 3, 5, 7, 10 are not standard trackers | Pass |  |
-| U-02 | Numerical and segmented records are interchangeable: all progress values 0..size for all four sizes convert both ways without loss (4+6+8+12 sizes, 7+9+11+15 = 42 states) | Pass |  |
+| U-02 | Numerical and segmented records are interchangeable: all progress values 0..size for all four sizes convert both ways without loss (5+7+9+13 = 34 states including zero) | Pass | 34 states |
 | U-03a | Advancement over all 99 targets x 100 rolls: failure and critical failure 0; standard and strong +1; exceptional and critical +2 (no new threshold used) | Pass |  |
 | U-03b | Degree probabilities from the rules sum to 1 for every target; critical success and critical failure are 1% each (matches Resolution's published table formulas) | Pass |  |
 | U-03c | Computed degree distribution equals Resolution's published formula (exceptional, strong, standard, failure) for every target 1..99 | Pass |  |
@@ -30,8 +30,8 @@ Result: 38 of 38 checks pass (rerun after the owner decisions of 2026-12-23 21:3
 | U-13b | Example 2 reproduced: 3/8, then roofing destroyed 2 -> 1/8 | Pass |  |
 | U-13c | Example 3 reproduced: 5/8, suspension keeps 5, completes exactly at 8/8 | Pass |  |
 | C-01 | Superseded R02 extended-task numbers no longer appear in the active rules and all are preserved in the archive | Pass | checked 5 provisions |
-| C-01b | Archive integrity: SHA-256 of every archived original matches its text | Pass | 16 entries |
-| C-01c | Undo-reconstruction: reversing the recorded replacements reproduces the 8 touched files at the base revision exactly (nothing else changed) | Pass | 8 files |
+| C-01b | Archive integrity: SHA-256 of every archived original matches its text | Pass | 22 entries |
+| C-01c | Undo-reconstruction: reversing the recorded replacements reproduces the 8 touched files at the pre-consolidation revision exactly, including the closeout entries (nothing else changed) | Pass | 8 files, 6 closeout entries |
 | C-01d | Retained R02 provisions present in Resolution: helpers +5 maximum two, retries, optional push, pushing clarification, combined skills lead or lowest | Pass |  |
 | C-02 | Faction progress clocks 4/6/8/12 and their rules are present and untouched | Pass |  |
 | C-03 | Crafting labor hours, elapsed time and Investigation alert marker remain | Pass |  |
@@ -42,6 +42,9 @@ Result: 38 of 38 checks pass (rerun after the owner decisions of 2026-12-23 21:3
 | C-09 | Game Foundations, Optional Rules, Game Master Rules and Resolution summaries point to the single framework | Pass |  |
 | C-10 | Resolution worked example 4 and Game Master example reproduce: standard, strong, failure, exceptional, standard, strong = 1+1+0+2+1+1 = 6 progress in six intervals | Pass |  |
 | C-11 | Investigation application (module Example 4): grade 3 size 8; 1,0,1,2 = 4/8; retained while suspended | Pass |  |
+| C-13 | Whole-tree scan of every active file (outside Archive, Research, Validation and the registers' history) finds none of 14 stale extended-task phrasings | Pass | [] |
+| C-14 | Investigation summary and both grade tables (the F15 table and the physical and system table) show 4, 6, 8, 12; intervals and difficulties unchanged | Pass |  |
+| C-15 | Specialized investigation targets preserved unchanged and labelled: complex objective 2, 3, 3, 5 (half the former figure rounded up: ceil(3/2), ceil(6/2), ceil(6/2), ceil(10/2)); defender trace 3 and 6 | Pass |  |
 | C-12 | Critical failure: progress unchanged and no automatic loss; only an explicit causal loss reduces it | Pass |  |
 | C-07 | Required elements present: exceptional success does not satisfy training hours; both outcomes apply on simultaneous completion; excess not transferred | Pass |  |
 
@@ -57,6 +60,15 @@ Result: 38 of 38 checks pass (rerun after the owner decisions of 2026-12-23 21:3
 | Investigation F15A alert marker (three steps) | Existing threat mechanic; preserved and reused instead of a danger tracker. |
 | Psychology pressure, F22C deterioration, F24 events | Existing threat mechanics; reused as danger. No conflict. |
 | Assistance (R02, F11A Help) | Reused unchanged for assisted work. The R02 sentence that parallel contributors use assistance conflicts with the owner-approved parallel method (OQ-25). |
+
+## Corrections after Atlas's independent review (CF-053)
+
+Atlas's review of `d17c6c2` (reported by the owner, 2026-12-24) confirmed the approved progress framework, the success mapping, the failure consequences, the cooperation procedures and all 16 archived original passages, and found residual stale wording and one counting error in this evidence. All are corrected:
+
+- **U-02 count.** The four tracker sizes have **34** progress states including zero (5 + 7 + 9 + 13: each size contributes size + 1). The earlier text said 42, an arithmetic error (it added 3 to each size). The check now asserts 34.
+- **Stale statements in the active rules** (not found by the earlier checks, which scanned only some files and some phrasings): the Investigation summary (targets3/6/6/10), the physical and system grade table (progress 3, 6, 6, 10), the R02 reference in the abstract security checks, one "R02 extended progress" label in Optional Rules, and the Resolution summary line (targets3/6/10, progress4/3/2/1/0). All now state the standard sizes; the superseded wording is archived as entries 17 to 22 with SHA-256. Check C-13 now scans **every active file** for 14 stale phrasings, and C-14 and C-15 check the grade tables and the preserved specialized targets.
+- **Earlier claim withdrawn.** The statement in verification section 29 that no superseded figure remained in the active rules was not accurate when written; it is corrected there.
+- **Specialized investigation targets.** The complex-objective rule was written as "half grade target rounded up". It is now stated with its approved values (2, 3, 3, 5 for grades 1 to 4) so it is **not** silently recalibrated to the new grade sizes (which would give 2, 3, 4, 6); the defender trace targets (3 and 6) are likewise unchanged. They are labelled as specialized targets, not standard tracker sizes. Whether they should scale with the new sizes is noted for the owner and is not decided here.
 
 ## Playtesting and calibration considerations: change in expected task duration
 

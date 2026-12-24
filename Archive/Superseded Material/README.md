@@ -8,7 +8,7 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 
 - Intact superseded text, each item with the authority that superseded it, the replacement reference and its original location.
 - [Blackbox Superseded Passages](Blackbox%20Superseded%20Passages.md): the superseded blocks and parentheticals relocated intact from the active rules under owner decision CF-026 (2026-12-22), each with its original file and lines, SHA-256 and the active replacement. Superseded statements that are themselves operative qualifications remain in the active files.
-- [Resolution R02 Extended-Task Progress](Resolution%20R02%20Extended-Task%20Progress.md): the R02 extended-task targets, progress tables and dependent restatements superseded by owner decisions OQ-25 to OQ-28 (CF-052, 2026-12-23), archived intact with SHA-256 and the active replacement.
+- [Resolution R02 Extended-Task Progress](Resolution%20R02%20Extended-Task%20Progress.md): the R02 extended-task targets, progress tables and dependent restatements superseded by owner decisions OQ-25 to OQ-28 (CF-052, 2026-12-23), archived intact with SHA-256 and the active replacement (22 entries: 16 from the consolidation and 6 closeout corrections found by Atlas's review).
 
 ## Subject ownership
 
