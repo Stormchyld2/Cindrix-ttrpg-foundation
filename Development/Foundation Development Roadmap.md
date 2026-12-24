@@ -933,3 +933,7 @@ The owner formally accepted E03 Part 1 (E03-M1, universal ability framework) at 
 ### E01 implemented — 2026-12-24 (22:54Z release)
 
 The owner released E01 after formally accepting E03 Part 1 (CF-167). All eighteen decisions and four binding clarifications are written in `Rules and Mechanics/Species and Physiology.md` (elective module E01-SPEC, off by default, all six presets), integrated into the affected rule files, the creation worksheet and the Mechanical Index, with the editorial findings F11 to F13 corrected and replaced passages archived first (CF-168). Targeted compatibility checks found no genuine conflict. **Self-verified only: Atlas's independent verification, the owner's formal acceptance, calibration and human playtesting are outstanding.** E03 Part 2 and all other E packages are not started. See the [evidence record](../Validation/Release%20Acceptance/E01%20Evidence/Implementation%20and%20Verification.md).
+
+### E01 accepted — 2026-12-24 (23:10Z)
+
+The owner formally accepted E01 (Species, Ancestry and Physiology), including both internal milestones, at commit `5d0b182` after Atlas's successful independent verification (CF-170). Wave 2 for E01 is complete. The owner directs E03 Part 2 next, starting with one consolidated decision package; it is a separate assignment and is not started by this entry. Calibration, human playtesting and paper-play usability remain outstanding.

@@ -1,6 +1,6 @@
 # E01 Implementation and Verification
 
-**Evidence record | 2026-12-24 | Status: E01 (species, ancestry and physiology) is implemented and self-verified. It awaits Atlas's independent verification and the owner's formal acceptance. It is NOT accepted and NOT closed.**
+**Evidence record | 2026-12-24 | Status: E01 (species, ancestry and physiology) is implemented, independently verified by Atlas and formally accepted by the owner at `5d0b182` (CF-170). Sections 1 to 10 are the implementation-time record and are retained unchanged; see section 11.**
 
 All checks in this record were made by the implementing agent. **None is independent verification, calibration or human playtesting.** Do not read this record as any of those.
 
@@ -124,3 +124,7 @@ Atlas's independent review passed the framework subject to one correction; IJ-02
 | [Psychology](../../../Rules%20and%20Mechanics/Psychology.md) and [Injuries and Recovery](../../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md) | The three E01 pointers (Psychology recovery, Injuries sleep note, Injuries stamina paragraph) aligned to the same wording |
 
 Checks (implementing agent): the worked comparison recomputed by script (A 40 and 50; B 20 and 50; C equals A; D equals B; E would remove 60 and is rejected); the scripted checks extended to 55 (the changed 8.3 phrases, the worked comparison, and every earlier check) and all pass; link and anchor check of the changed files (one wrong link in this record was found and fixed). Correction commit `81e89ce2bd94c66b64d6e7de68cfe44a693ef03f`; a fresh clone of `main` at that commit was read back: the three changed rule files are byte-identical to the working tree and the 55 checks pass on the clone. Self-verification only, not independent verification.
+
+## 11. Acceptance (CF-170)
+
+Atlas independently verified E01 (pass; one targeted correction applied under CF-169). The owner formally accepted E01, including both internal milestones, at commit `5d0b182` on 2026-12-24 (23:10Z). No rule text changed after acceptance; this entry and the registers (CF-170, CH-0053, DL-0065, CM-0041) are the only changes.
