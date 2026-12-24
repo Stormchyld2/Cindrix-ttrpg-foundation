@@ -89,6 +89,36 @@ Atlas additionally confirms, as reported by the owner, the existing [dissolution
 
 No mechanical changes are required. Human playtesting, numerical calibration and paper-play usability requirements remain outstanding. Mechanical acceptance is not full Foundation release acceptance. U18 is not reopened, and U19 is not authorized.
 
+## U19 — Persistent World Simulation and Events (owner approval 2026-12-24, CF-061)
+
+The owner approved the recommended alternative A for all twelve decisions of the [U19 Owner Decision Package](../Validation/Release%20Acceptance/U19%20Evidence/Owner%20Decision%20Package.md) on 2026-12-24 (14:37Z) and directed: "Implement the complete approved alternatives, not merely the summaries above." The complete provisions are in the owning documents; this index does not replace them.
+
+| Decision | Approved answer | Owning rule | Status |
+|---|---|---|---|
+| U19-01 | A: approve F24 as a working procedure | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#limits) | Owner approved; playtest required; 0–6 words provisional |
+| U19-02 | A: one concise world list | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#the-world-list-u19-02) | Owner approved |
+| U19-03 | A: three event timing types and four states | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#when-events-come-due-and-their-states-u19-03) | Owner approved |
+| U19-04 | A: resolve competing events using existing mechanics | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#events-that-fall-together-or-compete-u19-04) | Owner approved, with the clarification on ties |
+| U19-05 | A: consolidate bookkeeping while preserving outcomes | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#long-travel-downtime-and-absence-u19-05) | Owner approved, with the clarification on morale and intervals |
+| U19-06 | A: descriptive lasting-condition records | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#lasting-conditions-u19-06) | Owner approved |
+| U19-07 | A: optional, campaign-defined regional indicators | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#optional-regional-indicators-u19-07) | Owner approved |
+| U19-08 | A: campaign-defined transition conditions | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#optional-campaign-transitions-u19-08) | Owner approved |
+| U19-09 | A: archive setting-specific event tables | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#prompts-for-ideas-u19-09) | Owner approved |
+| U19-10 | A: reuse F23 procedures for independent NPC activity | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#people-acting-on-their-own-u19-10) | Owner approved |
+| U19-11 | A: fictionally plausible communication and disclosure | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#who-learns-and-when-u19-11) | Owner approved |
+| U19-12 | A: one authoritative clock with configurable calendars | [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#one-clock-many-calendars-u19-12) | Owner approved |
+
+**Approved implementation clarifications (owner's text):**
+
+1. *F24 classification.* Classify F24, including its Limits paragraph, as an owner-approved working procedure. Preserve provisional numerical classifications and outstanding playtesting requirements.
+2. *Long absences and settlement morale.* Consolidated resolution must produce the same outcomes as resolving applicable events individually. Morale reaching zero does not automatically cause rebellion, abandonment, violence or settlement collapse. Such consequences require established causes and their applicable governing procedures. Review intervals must not be changed retroactively to avoid unfavorable outcomes. Preserve U18's labor, settlement, faction and review procedures.
+3. *Competing events.* Use existing canonical opposed D100 resolution, including applicable tie procedures. Do not introduce a conflicting U19-specific tie rule. Do not repeat checks for uncertainty already resolved by another procedure. Resolve genuine conflicts between simultaneous outcomes only where established facts do not settle them.
+4. *Regional indicators.* Regional indicators remain optional in every preset. Campaigns define their own indicators. Preserve the existing twelve modern indicators as a clearly labelled optional example. Do not introduce automatic indicator cascades or new numerical defaults. Descriptive lasting conditions remain the lightweight default.
+5. *Campaign transitions and source preservation.* Preserve the complete Blackbox-specific transition thresholds, chronology, indicator dependencies, one-way progression and approval provenance in the archived Blackbox configuration. Verify that relocation does not invalidate or modify approved Blackbox mechanics. Do not modify the separate Blackbox Protocol repository. Foundation transitions remain optional, campaign-defined and subject to GM adjudication. Preserve character, asset, obligation, project and historical continuity.
+6. *Calendars and time.* Maintain one authoritative campaign clock. Regional dates and local times are presentations of that clock, not independent clocks. Establish any proportional calendar conversions during campaign configuration. Apply conversions consistently and prospectively. Never retroactively alter completed work, consumed resources or accrued obligations. Preserve the existing 24-hour elapsed-time day and approved attribute checkpoint minimum.
+
+**Limits:** Formal acceptance of U19 is not given; it follows independent verification. Implementation was self-verified only ([report](../Validation/Release%20Acceptance/U19%20Evidence/Implementation%20and%20Verification.md)). No value was calibrated or playtested. U20, U21 and E-series development are not authorized.
+
 ## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
 
 Jay approved the entire 33-decision U17 proposal in the current conversation with the explicit instruction: **“i approve and implement completely no summaries”**. The decision is to adopt the universal, modular Foundation system, preserve approved mechanics, reference figures, detailed source records and explicitly provisional/optional classifications, make method and setting profiles configurable, and correct conflicting references. This is a new owner-approved package after the supplied transcript's U16 boundary, not a claim that U17 was recovered from that older transcript. The complete binding rules (not summaries) are inserted directly in the owning documents. This index identifies all 33 full entries, with their formulas, tables, procedures, examples, constraints and prior decisions retained in those files. It is not a replacement for the owning rules.
@@ -560,7 +590,7 @@ Retain human reference one food and one water ration daily; 2,000 kcal food conv
 
 ## Remaining work
 
-**Current update (2026-12-24):** U01–U18 are approved and documented (U18 under CF-056); U19–U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
+**Current update (2026-12-24):** U01–U19 are approved and documented (U18 under CF-056, U19 under CF-061; U19 not yet independently verified or formally accepted); U20, U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
 
 U16–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
 
