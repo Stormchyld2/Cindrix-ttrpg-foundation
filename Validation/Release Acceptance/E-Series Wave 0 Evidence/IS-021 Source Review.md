@@ -42,3 +42,7 @@ Targeted source review under the owner's directive of 2026-12-24 19:07Z. Scope: 
 ## Limits
 
 No mechanic, formula or number was changed. No Blackbox repository file was touched. This is self-verification by the author of the change.
+
+## Owner ruling (2026-12-24 19:25Z)
+
+The owner reaffirmed DR-05 and DR-10 strictly within their original approval boundaries (CF-138), retained FEX-37 and FEX-38 as scheduled closing work (CF-140) and retained IS-011 as nonblocking (CF-139). The "present-day confirmation" listed above is therefore given, limited to those boundaries. The wider Proposed property rules are unchanged.
