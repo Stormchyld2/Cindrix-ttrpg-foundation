@@ -248,6 +248,10 @@ One authoritative in-world calendar and elapsed clock per campaign. Record epoch
 
 **Calendars (U19-12).** Rules that say month, season or year use the campaign calendar, and the elapsed-time day stays 86400 seconds. Local dates and hours are displays of the one clock. A campaign with materially longer or shorter months or years may record one forward-only proportional conversion when it configures its calendar; see [World Simulation](World%20Simulation.md#one-clock-many-calendars-u19-12).
 
+### GM authority over time advancement (owner-approved 2026-12-24)
+
+The Game Master determines the pace of gameplay and authorizes advancement of the single in-game clock. The GM may accelerate, summarize or omit narration of elapsed time, but this does not shorten or extend established mechanical durations. Apply each activity's existing requirements, resource consumption, recovery, training credit, scheduled events and deadlines at their applicable elapsed-time boundaries, once; pause when an event can change decisions. Elapsed time alone does not satisfy active work, study or other prerequisites. Real-world playing time does not advance the game clock automatically. Setting-specific calendars express the same elapsed time; any explicitly authorized campaign conversion or mechanical exception remains governed by its owning rule. Track only the time units and records needed for play.
+
 ## 2. Scales and transitions
 Scene: seconds/minutes or declared duration. Encounter: six-second rounds. Travel: actual elapsed minutes/hours/days, F19 owns speed and exertion. Downtime: hours/days, F10 owns learning credit. Projects: days/weeks/months, F21/F22 own production. World: seasons/years, F24 owns scheduled changes. Switching scale preserves clock, unfinished actions, resources and deadlines. No rounding each short interval into a whole hour. One hour=3600 seconds, day=86400 seconds for elapsed-time accounting; calendar representation can vary by setting.
 
