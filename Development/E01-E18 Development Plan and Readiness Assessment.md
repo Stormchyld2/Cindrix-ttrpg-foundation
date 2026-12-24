@@ -107,7 +107,7 @@ Each package below covers the ten points in the assignment brief. "Owner decisio
 | Research | RD-031 area 7 (aging and life stages); RD-016 item 13 names physiology, size and resistance interfaces; FEX-02 and 03 in full, FEX-04 for size, FEX-17 for the single resistance rule |
 | Reusable mechanics | F06 formulas; F07 stages 3 and 7; F07A age trade; F13 health; F17 load; F20 needs; F12 armor; area-effect profile steps |
 | Missing | Mechanical species profile; size categories and their effects; harm resistance, immunity and vulnerability; natural armor and attacks; non-walking movement; senses; lifespan mapping; mixed ancestry; non-living physiology |
-| Dependencies | E01-M1 needs no other E package. Innate abilities (E01-M2) need the E03 ability framework (E03-M1) and must be written in its format. Supplies E08, E10, E11, E12 and E15 |
+| Dependencies | E01-M1 needs no other E package. Innate abilities (E01-M2) need the E03 ability framework (E03-M1) and must be written in its format: E01 says which abilities a species has, E03 says how they work, and there is no separate species ability subsystem (E01-D08, owner clarification). Supplies E08, E10, E11, E12 and E15 |
 | Configuration | Which species exist, their profiles, whether ancestry matters, playable life stages |
 | Procedures | Player: choose species at stage 3, apply the profile, revalidate. GM: author a profile, check its budget, handle needs only when they matter |
 | Examples and tests | Human reference reproduces today's results exactly; a small, a large, a non-breathing and a non-aging species; a no-species game; species change of age bands. Culture is never derived from species (RD-031 area 2) |
@@ -633,7 +633,7 @@ None is a reason to reopen a U package. Each is handled when the named package i
 |---|---|---|---|---|---|---|
 | 1 | Package scope is a title only (gap) | Roadmap Phase 2; W-E01 to W-E18 | Adopt section 4 as the scope of each package | Existing ids | All | This plan |
 | 2 | Shared ability rules have no owner (gap) | RD-005, 011, 012, 014, 019, 021 | Write one framework as the first part of E03 | F11, F10, R01 to R06 | E03 | Decision 3 |
-| 3 | Harm types have no resistance rule; armor limits do not cover barriers, natural armor or shields (deferred) | Combat §§5 and 6; U08-06, 08, 18 | Total protection stays capped at 3. Resistance is natural armor against named harm, inside that cap. Vulnerability raises the harm profile one step. Immunity only where the exposure cannot affect the being | The armor rule; the profile step already used for area effects | E01, in F12; shields in E16, barriers in E04 and E14 | E01-D10 |
+| 3 | Harm types have no resistance rule; armor limits do not cover barriers, natural armor or shields (deferred) | Combat §§5 and 6; U08-06, 08, 18 | Total protection stays capped at 3. Resistance is natural armor against named harm, inside that cap. Vulnerability raises the harm profile one step. Immunity only where the exposure cannot affect the being, or through a specifically approved module or profile (E01-D10 clarification, no stacking) | The armor rule; the profile step already used for area effects | E01, in F12; shields in E16, barriers in E04 and E14 | E01-D10 |
 | 4 | Nothing larger or tougher than about 20 HP can be expressed (deferred) | GM-05A; Attributes §4; F13 | See the calculation below | F06 formula | E10 | Decision 7 |
 | 5 | Species benefits have no cost (deferred) | Character Creation §7; U02-06 | Attribute changes sum to zero; innate traits have no price and are reviewed as a whole package | F07A total-neutral trade | E01 | E01-D05 and D08 |
 | 6 | Class and occupation grants can overlap (deferred) | Occupations L48; Skills, U05-18 | Class takes a share of the existing 100 background points | 80/20 and 60/20/20 splits | E02 | Decision 10 |
@@ -666,7 +666,7 @@ Today's toughest possible creature therefore lasts about two rounds without armo
 
 ## 8. Deliverable F: Owner decision register
 
-Option A is the recommendation in every case. Decisions 1 to 5 were approved together, option A each. Decisions 6 to 18 are settled inside the named packages, **except that Decisions 6, 8 and 9 are answered in the E01 decision package (E01-D01 to D18, delivered 24 December 2026, not yet approved or recorded here) and Decision 7 waits for E10.** They keep a number here so that other packages can refer to them. No question is asked twice.
+Option A is the recommendation in every case. Decisions 1 to 5 were approved together, option A each. Decisions 6 to 18 are settled inside the named packages, **except that Decisions 6, 8 and 9 are answered in the E01 decision package (E01-D01 to D18, approved with Option A each on 24 December 2026 and recorded as CF-117 to CF-135; see the [E01 package](E01-Baseline-Review-and-Owner-Decision-Package.md)) and Decision 7 waits for E10.** They keep a number here so that other packages can refer to them. No question is asked twice.
 
 ### Needed before development starts
 

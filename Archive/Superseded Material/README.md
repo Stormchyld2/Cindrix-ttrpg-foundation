@@ -19,6 +19,7 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 - [U21 Optional Rules and Complexity Presets](U21%20Optional%20Rules%20and%20Complexity%20Presets.md): superseded or reclassified wording (Part A, 114 entries) and duplicated material (Part B, 3 entries) from the implementation of U21-D01 to U21-D17 (CF-079 to CF-096, 2026-12-24), archived intact in the same way.
 - [U21 Combat Timing Correction](U21%20Combat%20Timing%20Correction.md): the joining and returning wording and its status lines (6 entries) replaced under CF-097 and CF-098, archived intact in the same way.
 - [U21 Final Editorial Reconciliation](U21%20Final%20Editorial%20Reconciliation.md): stale Time and Actions summary wording (3 entries) corrected under CF-101, archived intact in the same way.
+- [Wave 0 F22C and F22F Label Reconciliation](Wave%200%20F22C%20and%20F22F%20Label%20Reconciliation.md): three classification labels (F22C status paragraph, Game Foundations rows for F22C and F22F) corrected under CF-137, archived intact in the same way.
 
 ## Subject ownership
 

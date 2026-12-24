@@ -767,10 +767,10 @@ Identifiers are unique. **F18B** is purchase financing ([Economics and Trade](Ec
 | F22 | Construction and settlements | Approved | [Construction](Construction.md) |
 | F22A | Property and headquarters | Approved scope | [Property and Facilities](Property%20and%20Facilities.md) |
 | F22B | Property acquisition and operating costs (lease formula withdrawn) | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
-| F22C | Maintenance and deterioration (annual interval approved) | Proposed backlog procedure | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22C | Maintenance and deterioration (annual interval approved) | Backlog model approved (DR-05, 2026-12-08); household maintenance (section 5) Proposed; 50% completion threshold Provisional | [Property and Facilities](Property%20and%20Facilities.md) |
 | F22D | Construction scale extension, crew, profile, infrastructure (scales approved) | Proposed section 6 | [Construction](Construction.md) |
 | F22E | Ownership and claims (bases approved) | Proposed ladder details | [Property and Facilities](Property%20and%20Facilities.md) |
-| F22F | Facility service capacity | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22F | Facility service capacity | Proposed (framework approved, DR-10, 2026-12-09; all values Proposed) | [Property and Facilities](Property%20and%20Facilities.md) |
 | F22G | Property valuation and rental reference | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
 | F22H | Construction materials, trade units, equipment | Proposed | [Construction](Construction.md) |
 

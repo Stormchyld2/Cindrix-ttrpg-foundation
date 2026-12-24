@@ -60,6 +60,34 @@ Script checks run on the repository files after writing, comparing them against 
 - Wave 1 has not started.
 - Link and byte-for-byte read-back results are recorded in the Read-back section below.
 
+## Addendum: Wave 0 final remediation and E01 decisions (2026-12-24, CH-0043)
+
+Recorded under the owner's directive of 2026-12-24 19:07Z. Documentation only. Wave 0 acceptance and E03 Part 1 still gate E01 implementation.
+
+| Item | Location |
+|---|---|
+| E01 package, E01-D01 to D18 (Option A each) with the four clarifications, thirteen findings, fourteen criteria | [E01 package](../../../Development/E01-Baseline-Review-and-Owner-Decision-Package.md); Decision Register CF-117 to CF-135 |
+| IS-011 nonblocking | CF-136; [Issue Register](../../../Development/ISSUE-REGISTER.md) |
+| IS-021 targeted source review and label reconciliation | [IS-021 Source Review](IS-021%20Source%20Review.md); CF-137; [archive](../../../Archive/Superseded%20Material/Wave%200%20F22C%20and%20F22F%20Label%20Reconciliation.md) |
+
+| Check | Result | Detail |
+|---|---|---|
+| Package: E01-D01 to D18 each present once, in order | PASS | 18 decisions |
+| Package: thirteen findings F01 to F13 | PASS |  |
+| Package: fourteen acceptance criteria 1 to 14 | PASS |  |
+| Package: every non-empty line of the original package is preserved verbatim (criteria 2, 5, 6, 7 extended in place) | PASS | 318 lines; missing 0 |
+| Clarification D08 present in package decision | PASS |  |
+| Clarification D09 present in package decision | PASS |  |
+| Clarification D10 present in package decision | PASS |  |
+| Clarification D13 present in package decision | PASS |  |
+| Decision Register: CF-117 to CF-134 record E01-D01 to D18, Option A each | PASS | 18 rows |
+| Decision Register: each row carries the decision text (options A, B, C, rationale) | PASS |  |
+| Decision Register: CF-135 (findings, criteria, gating), CF-136 (IS-011), CF-137 (IS-021) | PASS |  |
+| Gating stated: E01 implementation gated by Wave 0 acceptance and E03 Part 1 | PASS |  |
+| No em-dashes in new decision rows | PASS |  |
+
+The 18 earlier coverage checks above were re-run after these changes and still pass. Self-verification only; independent Atlas verification and owner acceptance of Wave 0 are pending.
+
 ## Read-back
 
 Fresh clone of `main` at `151b505` (content commit `17783ac`, registers commit `151b505`): the eleven changed files are byte-identical to the files checked before the commit (SHA-256 compared); no other file changed relative to `77e17f1`; no broken relative link in any changed file; all 18 coverage checks above were re-run on the clone and pass. This is self-verification only.
