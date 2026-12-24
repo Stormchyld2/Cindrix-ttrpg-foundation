@@ -904,5 +904,9 @@ These six are separate, and one never implies another.
 | Policy on numbers (Decision 4) | Mounted values, mass combat, threat words, durability guidance (Decisions 15 to 18) |
 | Audit method (Decision 5) | All individual numbers, as Provisional |
 
+### Implementation status of E03-M1 — 2026-12-24 (CF-165)
+
+E03-M1 (E03 Part 1, the universal ability framework) is **implemented and self-verified**, awaiting Atlas's independent verification and owner acceptance: `Rules and Mechanics/Abilities and Talents.md` (Part 1) and `Templates/ABILITY.md`, after the fifteen-topic core compatibility check (no genuine conflict). The proposed file name in the E03 assessment above was used. Wave 1 is otherwise not extended: E03-M2, E01-M1, E01-M2 and every other milestone are not started and each needs its own authorization. This note changes no milestone dependency, wave or decision. Evidence: [E03 Evidence](../Validation/Release%20Acceptance/E03%20Evidence/Implementation%20and%20Verification.md).
+
 **What this record does and does not do:** it sets the scope, order and tests for E01 to E18 and the supplementary areas. It approves no number, marks no research as implemented, reopens no U package and does not certify v1.0. Implementation starts only when the owner authorizes a package.
 

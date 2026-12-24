@@ -921,3 +921,7 @@ Recorded under the owner's Phase 2 Wave 0 documentation assignment (CF-105 to CF
 ### Wave 0 closed — 2026-12-24 (20:46Z)
 
 Atlas's final targeted independent verification at `9b44fa2` is recorded (31 E milestones, ten waves, no cycle, four corrections pass), and the owner formally closed Wave 0 under CF-142 (CF-164). Wave 1 begins with E03-M1 alone, and E01-M1 follows E03 Part 1 acceptance. **Wave 1 has not started. E03 and E01 are not implemented and each needs a separate owner authorization.** No mechanic or number is approved and no Foundation v1.0 claim is made.
+
+### E03 Part 1 implemented — 2026-12-24 (20:48Z directive)
+
+The owner authorized Wave 1 and E03 Part 1 (E03-M1) implementation (CF-165). The fifteen-topic core compatibility check was performed first and found no genuine conflict with an accepted rule. The universal ability framework is written in `Rules and Mechanics/Abilities and Talents.md` (Part 1) with `Templates/ABILITY.md`, as the elective module E03-ABIL (off by default). It defines no ability, number, die, pool, cooldown or action allowance. **E03 Part 1 is implemented and self-verified, awaiting Atlas's independent verification and the owner's formal acceptance. It is not accepted.** E03 Part 2, E01 and every other E package are not started; E01 follows E03 Part 1 acceptance (CF-163). Evidence: [E03 Evidence](../Validation/Release%20Acceptance/E03%20Evidence/Implementation%20and%20Verification.md).
