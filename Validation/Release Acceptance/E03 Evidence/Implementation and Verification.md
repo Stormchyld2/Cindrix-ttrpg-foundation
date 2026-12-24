@@ -180,4 +180,6 @@ Atlas independently verified E03 Part 1 at `33cbbb5` (framework, six clarificati
 
 ### Commits and read-back (CF-166)
 
-Filled in after the commit.
+Commit `43deade5b41722fe7d6051bbc1e8ff225fb77496` (corrections, AGENTS.md section 11, registers CF-166, CH-0049, DL-0061, CM-0037), pushed to `main` (`33cbbb5..43deade`). The commit that adds this paragraph records the read-back only.
+
+**Fresh-clone read-back at `43deade`:** the scripted check passes **71 of 71** (the earlier 64 plus checks for corrections 1 to 4 and for AGENTS.md section 11: 14 requirements, 5 workflow steps, operating principle, CF-166 in both registers); all **11** archive originals are verbatim lines of `86c9acd` with matching SHA-256; Time and Actions, Resolution, F13, F14, Attributes and Combat have no diff against `33cbbb5`. Self-verification only, not independent verification.
