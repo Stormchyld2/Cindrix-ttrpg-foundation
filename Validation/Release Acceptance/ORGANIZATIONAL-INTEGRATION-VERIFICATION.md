@@ -436,3 +436,7 @@ Self-verification by the implementing agent, not independent verification or hum
 ## 46. U21 independent verification and final reconciliation (CF-101, CF-102)
 
 As reported by the owner, Atlas completed targeted independent verification of U21 at `3c76dd44a9bcce7af6e87c25de99e188a5b3525b`: 139 of 139 archived passages match. The one stale summary Atlas found, and two repetitions of it, are corrected in `f9767418cb0d24a5db4fb22f58934c2545398b0d`; that correction is self-verified only. Results and limits are in [Final Reconciliation and Independent Verification](U21%20Evidence/Final%20Reconciliation%20and%20Independent%20Verification.md). Atlas's read-back and formal owner acceptance are outstanding. U21 is not closed.
+
+## 47. U21 formal owner acceptance (CF-103, CF-104)
+
+The owner formally accepted U21 in its entirety and closed it on 2026-12-24 (17:26Z), after Atlas's independent verification at `b2c1fa5c3c609b8e1f40a8aa9c3a737debf8d53a`: 142 of 142 archived passages match, and no blocker remains identified within the reviewed scope. Atlas did not recompute every SHA-256 checksum, rerun every scripted or desk check, or audit links across the repository. Details are in [Final Independent Verification and Formal Owner Acceptance](U21%20Evidence/Formal%20Owner%20Acceptance.md). The U-series development packages are complete, 21 of 21. Human playtesting, numerical calibration and paper-play usability are outstanding. This is not Foundation release acceptance: E01 to E18 are outstanding, Phase 4 is deferred, and v1.0 is not certified.

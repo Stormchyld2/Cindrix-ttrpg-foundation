@@ -40,5 +40,5 @@ None of the following has been satisfied. Passing the organizational checks abov
 - **Actual human playtesting**, with documented resolution or owner-approved disposition of material findings. Desk verification is not a substitute. No human playtest has been performed or recorded.
 - Mechanical calibration and balancing.
 - Template cleanliness: Blackbox-specific setting material is not active default content in derived games (CF-011, IS-006).
-- Completion of outstanding mechanical development (U18 to U21, E01 to E18) and the standardized templates ([Template Inventory](../Templates/TEMPLATE-INVENTORY.md)), and resolution or owner-approved disposition of the open findings in the [Issue Register](../Development/ISSUE-REGISTER.md).
+- Completion of outstanding mechanical development (E01 to E18; U-series packages completed 2026-12-24, CF-104) and the standardized templates ([Template Inventory](../Templates/TEMPLATE-INVENTORY.md)), and resolution or owner-approved disposition of the open findings in the [Issue Register](../Development/ISSUE-REGISTER.md).
 - Owner's explicit acceptance. GitHub template status is enabled only after acceptance.

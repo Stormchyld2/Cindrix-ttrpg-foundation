@@ -1,5 +1,7 @@
 # U21 Combat Timing Correction
 
+> **U21 was formally accepted by the owner and closed on 2026-12-24 (CF-103), after Atlas's independent verification at `b2c1fa5`.** See [Final Independent Verification and Formal Owner Acceptance](Formal%20Owner%20Acceptance.md). Statements below that verification or acceptance is pending describe the position before that.
+
 > **Later the same day:** Atlas completed independent verification at `3c76dd4` and confirmed both readings in section 4 (CF-102). See [Final Reconciliation and Independent Verification](Final%20Reconciliation%20and%20Independent%20Verification.md). The text below records the position before that.
 
 ## 1. Status

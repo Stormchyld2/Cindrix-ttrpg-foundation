@@ -1,5 +1,7 @@
 # U21 Implementation and Verification
 
+> **U21 was formally accepted by the owner and closed on 2026-12-24 (CF-103), after Atlas's independent verification at `b2c1fa5`.** See [Final Independent Verification and Formal Owner Acceptance](Formal%20Owner%20Acceptance.md). Statements below that verification or acceptance is pending describe the position before that.
+
 > **Later the same day:** the joining conflict described in sections 2, 3, 5 and 13 was resolved by the owner (CF-097, CF-098), and the thirteen judgments and the shortage conversion were accepted (CF-099, CF-100). See [Combat Timing Correction](Combat%20Timing%20Correction.md). Atlas has since completed independent verification at `3c76dd4` (CF-102); see [Final Reconciliation and Independent Verification](Final%20Reconciliation%20and%20Independent%20Verification.md). The text below records the position before that.
 
 ## 1. Status
