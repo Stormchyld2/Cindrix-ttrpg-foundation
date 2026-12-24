@@ -2860,3 +2860,164 @@ Verify activation versus upkeep, missed boundaries, concurrent effects, interrup
 A vehicle consumes its own fuel while its driver uses the applicable operation skill. A powered prosthesis may require compatible installation and a charge reserve distinct from personal Stamina. A shared generator supplies several devices from one actual reserve. These are interface examples, not new equipment rules.
 
 Verify empty device, exhausted operator, shared reserve, multiple operators, transfers, recharge, damage without depletion, depletion without damage, automation and duplicate costs. FEX-18–24 own device-specific values and exceptions.
+
+## RD-023 — R38 — Relationships and Obligations
+
+**Disposition:** Adopt distinct descriptive relationship dimensions and existing social resolution; FEX-34 dependency.
+
+### Design specification
+
+1. Preserve existing character identity, affiliations, relationships, faction standing and obligations. A personal relationship is not identical to faction reputation or legal authority.
+2. A significant connection may record identity, nature of relationship, strength or closeness, allegiance, actual capabilities and access, responsibilities, outstanding obligations and relevant history. Record only dimensions that matter in play.
+3. Closeness does not guarantee loyalty, loyalty does not guarantee competence, and usefulness does not establish affection. Authority and willingness are distinct. No universal relationship bonus or numerical relationship score is introduced.
+4. Distinguish mutual agreements, unilateral expectations, legal duties, employment, debts, favors and coercive constraints. Record the actual terms and relevant consequences, not merely a generic obligation label.
+5. A connection grants only established access, assistance or permission. Resolve uncertain requests through existing social procedures, considering motivation, willingness, capacity, authority, evidence, leverage and alternatives. Routine agreements need no roll; impossible requests remain impossible.
+6. No automatic success, free resources or compelled service through a relationship label. Existing hireling compensation, faction rules, ownership and actual availability remain controlling.
+7. Change relationships and obligations when meaningful events justify it: fulfilled promises, betrayal, assistance, changed interests, loss, negotiation or other established causes. No compulsory weekly relationship checks or automatic deterioration.
+8. Record reciprocal or shared obligations once with references from affected characters where useful. Separate personal and faction consequences; do not double count one event as duplicate modifiers.
+9. Respect player agency and agreed campaign boundaries. A social relationship does not authorize overriding a player character's decisions.
+10. Significant connections may be established at creation or developed through play under approved game procedures. No new creation budget, free contact grant or mandatory relationship quota.
+11. Use compact narrative records for minor connections and fuller records only for consequential persistent relationships. Existing NPC record tiers apply where relevant.
+
+### Examples and verification
+
+A trusted friend may lack the resources to help. A paid specialist may provide reliable service without personal affection. A faction officer may have authority but refuse a request outside their remit. A fulfilled debt ends that obligation without automatically changing every other relationship.
+
+Verify personal versus faction standing, willingness versus capacity, reciprocal obligations, changed allegiance, compensation, unavailable resources, duplicate benefits and player agency. FEX-34 owns any numerical ratings, creation grants or specialized connection procedures.
+
+## RD-024 — R67 — Transport and Mount Records
+
+**Disposition:** Adopt modular asset records extending F17/F19/F19E and applicable combat, animal and repair rules; FEX-25–30 dependencies.
+
+### Design specification
+
+1. Use one authoritative record for each significant vehicle, vessel, mount or transport asset. Interchangeable minor assets may use a group record where actual condition, capacity and exceptions remain traceable.
+2. Common record fields: identity, category, ownership/access, location, operating environment, movement capability, carrying capacity, operating requirements, personnel or rider requirements, applicable skills, condition, resources, maintenance, relevant equipment and restrictions. Include only applicable fields.
+3. Movement and journey procedures remain owned by F19/F19E and F11. Record actual elapsed time, route segments and relevant stops; do not require per-distance checks when no meaningful uncertainty exists.
+4. Distinguish asset movement capability from operator competence and current environment. A capable vehicle cannot traverse an incompatible environment merely because its operator succeeds.
+5. Capacity distinguishes passengers, cargo, crew, supplies and any applicable load restrictions. Actual shared capacity is recorded once. Do not count the same cargo as both carried and stored in a second inventory.
+6. Operating requirements identify fuel, power, feed, water, tools, personnel or other relevant inputs. R62 governs resource ownership and RDA governs appropriate tracking. No mandatory fuel-like resource for every mount or transport.
+7. Condition, damage, functional failures, exhaustion and maintenance use applicable existing procedures. A living mount uses approved physiology and animal care rules; a machine uses applicable equipment/repair rules. Do not impose one identical Health or repair model on both.
+8. Specify operating roles, control transfer and required crew. Multiple personnel do not automatically grant extra vehicle actions. Existing F11/F12/F19E procedures control; specialized crew or large-vessel action exceptions require approval.
+9. Record environmental limitations, protection, exposure and emergency procedures appropriate to the asset. Underwater, aerial, extraterrestrial and supernatural travel require their designated approved modules.
+10. Equipment and passengers retain their own state. Damage to an asset does not automatically duplicate harm to occupants; resolve applicable existing collision, exposure and consequence procedures.
+11. A transport record may reference installed components, shared reserves and crew records rather than reproducing them. Maintenance and repair record actual work once.
+12. Use compact mount/vehicle cards for ordinary assets and expanded records for complex vessels only when their operational requirements justify them. Theater of the mind remains standard.
+
+### Examples and verification
+
+A riding animal records rider, load, relevant condition and care needs. A ground vehicle records operator requirements, fuel and Hull where applicable. A large vessel may require distinct crew stations and shared operating reserves. These are record examples, not new movement, damage or crew mechanics.
+
+Verify ownership transfer, capacity, shared cargo, missing operator, exhausted mount, depleted vehicle, damaged components, environmental incompatibility, crew changes and continuity across journeys. FEX-25–30 own specialized values and procedures.
+
+## RD-025 — R50 — Combat Reference Aids
+
+**Disposition:** Adopt compact configurable combat references; Phase 4/R86 dependency.
+
+### Design specification
+
+1. Combat references are derived from authoritative F11/F12/F13 and applicable selected modules. They are not independent rules sources.
+2. Provide a concise encounter sequence covering stakes and awareness, initiative, action allowances, movement, attack/defense, harm, conditions, recovery/stabilization and encounter termination. Preserve current approved versus provisional distinctions.
+3. Include ordinary D100 outcome and opposed-check reminders, relevant D20 harm procedure, armor handling, modifier order and applicable restrictions. Do not omit critical exceptions that alter outcomes.
+4. Present theater-of-the-mind positioning, engagement, range, cover and feasible movement without mandatory maps, grids or miniature measurements.
+5. Separate frequently used combat procedures from specialized equipment, vehicles, extraordinary abilities and optional advanced rules. Include specialized sheets only when selected.
+6. Provide condition references with actual effect, trigger, duration, termination and stacking rules; do not reduce conditions to names or incomplete penalties.
+7. Include meaningful nonlethal outcomes, withdrawal, surrender, morale and stabilization references where applicable. Do not imply combat ends only with death.
+8. Use one encounter record for initiative and spent actions/reactions when needed; avoid duplicating character Health, equipment and condition records.
+9. Player references omit GM-only material; GM references may include threat, NPC and complication procedures. Distinguish illustrative examples from authoritative rules.
+10. Every reference identifies source/version and relevant profile. Update derived references when owning mechanics change; stale aids must not silently override current rules.
+
+### Deliverables and verification
+
+Phase 4 should provide a compact player combat sheet, GM encounter reference, condition reference and optional specialized inserts, with layout determined through actual table use. Test an ordinary attack, opposed defense, no reaction, ties, cover, injury, incapacitation, withdrawal and optional rules against authoritative examples. No new combat mechanics or final layouts approved here.
+
+## RD-026 — R81 — Progressive Onboarding
+
+**Disposition:** Adopt staged learning and introductory play; Phase 4 publication dependency.
+
+### Design specification
+
+1. Introduce only the rules needed for the current activity, while preserving the complete authoritative rules for reference. Learning order does not change mechanical outcomes.
+2. Begin with character intent, feasible actions, routine/impossible/uncertain tasks, D100 resolution and relevant character-sheet fields. Introduce D20 procedures when their actual use arises.
+3. Follow with core time/action procedures, cooperation, consequences, resources, recovery and other frequently encountered mechanics. Add selected genre modules when relevant.
+4. Provide a quick-start route using validated pregenerated characters and an introductory scenario. Offer full creation separately; do not require mastery of the complete catalogue before first play.
+5. Teach through worked examples showing declaration, applicable rule, dice, result and recorded consequence. Include failure, partial success where applicable, routine action and impossible action; do not teach only favorable outcomes.
+6. Introduce extended tasks, scarcity, detailed downtime and specialized abilities progressively. Do not impose optional complexity on a group that has not selected it.
+7. Provide GM guidance on explaining choices and foreseeable risks without revealing GM-only information or prescribing player decisions.
+8. Use consistent terminology, sheet labels and source references across quick-start, player handbook, GM manual and aids. Simplified explanations must not invent simplified mechanics.
+9. Clearly distinguish an omitted rule from a disabled optional module. If a quick-start uses a deliberately restricted profile, identify it and explain how full play differs.
+10. Validate pregenerated characters, example outcomes and introductory scenarios against current approved rules. No special unapproved beginner bonuses, automatic success or alternative advancement.
+
+### Deliverables and verification
+
+Phase 4 should establish a staged learning outline, quick-start reference, validated pregenerated characters, introductory scenario guidance and worked examples. Test whether new players can identify relevant sheet fields, resolve ordinary tasks, understand consequences and use selected modules without excessive rule searches. Human onboarding tests remain required.
+
+## RD-027 — R84 — Point-of-use Information
+
+**Disposition:** Adopt source-linked information at the place of use; Phase 4 dependency.
+
+### Design specification
+
+1. Place frequently needed values, procedures and reminders on the relevant character sheet, asset card, worksheet or reference insert. Do not force repeated searches through unrelated chapters.
+2. Distinguish authoritative state from derived display. Record current resources, conditions, progress and ownership once; other aids reference them rather than create independent editable copies.
+3. Include precomputed stable derived values where useful, with the owning formula and update trigger available. Temporary modifiers remain distinguishable from permanent values.
+4. Present actionable rule summaries with prerequisites, cost, resolution, outcome and necessary restrictions. Do not omit a qualification merely to fit a card.
+5. Organize information by table activity: character action, combat, travel, resource use, recovery, project work, NPC preparation or campaign administration.
+6. Use stable names and identifiers, descriptive headings and direct source locators. Avoid cryptic IDs without titles.
+7. Frequently used rules receive compact references; rare or complex procedures receive clear pointers to fuller instructions. Do not reproduce entire chapters on every aid.
+8. Select content according to campaign profile and user role. Disabled modules and GM-only material do not appear on ordinary player aids.
+9. Provide enough writing space for actual state and meaningful exceptions. Use existing UPT, RDA and campaign records rather than additional trackers for the same state.
+10. Maintain a version relationship between derived aids and owning rules. Correct affected aids when mechanics change; preserve superseded versions for traceability.
+
+### Examples and verification
+
+A character sheet may display effective attributes and applicable skill values. A resource card may show its current die and depletion trigger. A project worksheet may show remaining work and prerequisites without duplicating training credit. An ability card may show action cost and duration while referencing its full contract.
+
+Test retrieval time, source accuracy, state ownership, changes to derived values, optional-module filtering and paper usability. No new mechanical fields are approved merely because they would fit a reference sheet.
+
+## RD-028 — R86 — Gamemaster Reference Toolkit
+
+**Disposition:** Adopt configurable printable GM reference toolkit; retain Phase 4 parking-lot placement.
+
+### Purpose and design specification
+
+1. Provide a reusable collection of printable GM screen inserts and standalone reference sheets. The GM chooses what to display in a screen and what to keep as loose paper.
+2. Preserve the owner's existing Master's Tome three-panel screen requirement: panels approximately 11.5 by 10 inches, accepting 8.5 by 11 inch inserts. Design for actual insert dimensions and verify fit/orientation against the physical screen before final publication. Do not assume panel exterior dimensions equal printable area.
+3. Support a common core reference set and optional profile-specific inserts. No fixed requirement that every GM use the same three panels or all available sheets.
+4. Candidate core content includes D100 resolution, action timing, combat, conditions, harm/recovery, UPT, NPC adjudication, social resolution and common time procedures. Prioritize actual frequency of use rather than attempting to fit every rule on the screen.
+5. Candidate optional content includes resource depletion/availability, travel/exposure, hazards, factions, settlement/world events, rituals, extraordinary abilities and specialized transport. Include only applicable approved modules.
+6. Provide standalone worksheets for encounter preparation, NPCs, independent progress/danger, regional availability, campaign events and other actual records where justified. Reuse existing templates and record ownership.
+7. Distinguish reference-only inserts from writable trackers. A screen insert should not require the GM to duplicate persistent campaign state.
+8. Use source-linked, versioned content derived from authoritative mechanics. Preserve approval classifications and GM-only material; no player-facing leakage.
+9. Allow game-specific branding and catalogue substitutions without changing universal procedures. Paper-first output is mandatory; any future generator or companion software is a separate optional project, not a prerequisite for using the toolkit.
+10. Provide print-ready page layouts and editable master sources during Phase 4. Evaluate letter-size fit, margins, orientation, legibility and practical handling; consider A4 variants if needed without changing mechanical content.
+11. Keep artwork optional and separate from functional reference space. The GM may use outward-facing art and inward-facing references according to their screen.
+12. Maintain a manifest of insert title, purpose, applicable modules, owning rules, version, page size and intended use. This is a development catalogue, not additional GM bookkeeping.
+
+### Deliverables and verification
+
+Phase 4 should produce the reference catalogue, core inserts, selected optional inserts, standalone sheets and print instructions. Verify actual physical fit, print at intended scale, legibility under ordinary lighting, rule accuracy, profile filtering and retrieval during a session. The exact final insert selection, visual design and any software implementation remain deferred. No printable files are created by this research decision.
+
+## RD-029 — R87 — Accessible Paper Aids
+
+**Disposition:** Adopt practical accessibility and print usability standards; Phase 4 dependency.
+
+### Design specification
+
+1. Paper aids must be usable without software, internet access, color printing or mandatory digital interaction. Optional digital versions may supplement but not replace paper play.
+2. Use legible typography, adequate contrast, clear hierarchy, consistent terminology and sufficient writing space. Do not rely on color alone to communicate state, severity, eligibility or outcome.
+3. Prefer descriptive labels and explicit units. Distinguish permanent, temporary and current values; make resource, condition and progress fields unambiguous.
+4. Group related information and keep frequent actions near their relevant values. Avoid dense decorative layouts that obscure functional content.
+5. Use checkboxes, segmented trackers or numerical fields where appropriate; offer equivalent representations only when they serve different accessibility needs, not simultaneous duplicate records.
+6. Preserve actual mechanical qualifications and source references. Accessibility does not justify changing probabilities, action costs or other rules without approval.
+7. Support selected module layouts and omit irrelevant fields where practical. A nonmagical character should not need to navigate compulsory spellcasting sections.
+8. Provide print-friendly monochrome treatment and test actual grayscale output. Avoid heavy backgrounds, excessive ink use and artwork behind writing areas.
+9. Ensure common marks can be made with pencil and erased or updated. Provide sufficient room for handwriting and meaningful exceptions; do not assume tiny digital text entry.
+10. Consider larger-print or expanded-reference variants where needed. Such variants retain identical mechanics and state ownership.
+11. Use standard page sizes and practical margins, with explicit printing instructions when scale matters. Verify screen inserts against actual hardware under R86.
+12. Provide clear page titles, version identifiers and page order for multipage sheets. Separate GM-only and player-facing materials.
+13. Test with actual users and physical prints, including readability, handwriting space, navigation, contrast, photocopying and repeated use. Do not claim universal accessibility compliance without evidence.
+
+### Deliverables and verification
+
+Phase 4 should apply these requirements to character sheets, pregenerated characters, GM inserts, ability cards, asset records, worksheets and quick-start references. Record usability findings and correct layout defects without altering authoritative mechanics. Specific fonts, sizes, final layouts and accessibility conformance claims require design and user testing.
