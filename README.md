@@ -9,7 +9,7 @@ Cindrix-ttrpg-foundation is the single authoritative reusable tabletop RPG devel
 | Identifier | Value |
 |---|---|
 | Inherited organizational framework | v1.0, accepted by the owner 2026-12-13 (ttrpg-foundations baseline 9956584f3edf44a69e1d4964a5da7f4d3d4674f5; source revision a168fa4 imported). [Source manifest](Archive/Template%20History/ttrpg-foundations%20v1.0/SOURCE-MANIFEST.md) |
-| Cindrix mechanical Foundation | In development. No version has been accepted. Packages U01 to U21 are owner-approved and documented (U18, U19 and U20 formally accepted as packages; U21 awaiting independent verification and acceptance); E01 to E18 are outstanding. Verification and human playtesting are pending |
+| Cindrix mechanical Foundation | In development. No version has been accepted. Packages U01 to U21 are owner-approved and documented (U18, U19 and U20 formally accepted as packages; U21 independently verified, awaiting final read-back and formal acceptance); E01 to E18 are outstanding. Verification and human playtesting are pending |
 | Approved ruleset revision date | Recorded in the owning rule documents |
 | GitHub template status | Disabled until the owner accepts the completed Foundation v1.0 release |
 

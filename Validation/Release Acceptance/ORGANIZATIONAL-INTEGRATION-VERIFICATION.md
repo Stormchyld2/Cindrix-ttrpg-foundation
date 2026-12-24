@@ -432,3 +432,7 @@ Self-verification by the implementing agent, not independent verification, human
 ## 45. U21 combat timing correction (CF-097 to CF-100)
 
 Self-verification by the implementing agent, not independent verification or human playtesting. The owner resolved the joining case returned in section 44 (2026-12-24, 17:12Z). It is implemented in `0294f8f073c59f4e8a19d80f8eb723f6030f8cfa`. The replaced wording is archived and matches its source; sixteen worked examples respect the action economy. Details are in [Combat Timing Correction](U21%20Evidence/Combat%20Timing%20Correction.md). U21 still awaits Atlas's independent verification and formal owner acceptance.
+
+## 46. U21 independent verification and final reconciliation (CF-101, CF-102)
+
+As reported by the owner, Atlas completed targeted independent verification of U21 at `3c76dd44a9bcce7af6e87c25de99e188a5b3525b`: 139 of 139 archived passages match. The one stale summary Atlas found, and two repetitions of it, are corrected in `f9767418cb0d24a5db4fb22f58934c2545398b0d`; that correction is self-verified only. Results and limits are in [Final Reconciliation and Independent Verification](U21%20Evidence/Final%20Reconciliation%20and%20Independent%20Verification.md). Atlas's read-back and formal owner acceptance are outstanding. U21 is not closed.
