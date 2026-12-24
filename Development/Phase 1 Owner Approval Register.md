@@ -28,6 +28,25 @@ Approved by the owner on 2026-12-22 (organizational integration directive). **Th
 | CF-020 | Repository visibility: remains public during development; reconsidered before final Foundation release acceptance; no change authorized (owner's remediation directive, 2026-12-22). Approves no mechanical rule | Approved | [Decision Register](DECISION-REGISTER.md) |
 | CF-021 | Mechanical remediation and universalization authorized (R1 to R3 and the acceptance clarifications); no new mechanical systems, U18, E-series, v1.0 certification or template activation (owner's remediation directive, 2026-12-22). Approves no mechanical rule or value | Approved | [Decision Register](DECISION-REGISTER.md) |
 
+## U18 — Settlements, Factions and Followers (owner approval 2026-12-24)
+
+The owner approved eight decisions from the [U18 Owner Decision Package](../Validation/Release%20Acceptance/U18%20Evidence/Owner%20Decision%20Package.md) on 2026-12-24 (CF-056). The complete provisions are in the owning documents; this index does not replace them.
+
+| Decision | Approved answer | Owning rule | Status |
+|---|---|---|---|
+| U18-01 | A, replacing the recommended B: F23A is an owner-approved working procedure; its numbers are approved working defaults requiring playtesting and calibration | [F23A](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#f23a--followers-allies-and-hirelings) | Owner approved; playtest and calibration required |
+| U18-02 | A: no settlement scale categories; scale is the declared population and a GM label | [Settlement scale](../Rules%20and%20Mechanics/Construction.md#settlement-scale-u18-02) | Owner approved |
+| U18-03 | A: recorded workers and a GM-declared labor pool, with no Foundation conversion from population; a campaign may configure one | [Available labor](../Rules%20and%20Mechanics/Construction.md#available-labor-u18-03) | Owner approved |
+| U18-04 | a1 and b1: no new condition score; the review interval is a campaign or GM choice, with event-triggered reviews kept | [Settlement condition and review](../Rules%20and%20Mechanics/Construction.md#settlement-condition-and-review-u18-04) | Owner approved |
+| U18-05 | A: territory is what the faction actually holds; no influence number | [Territory and influence](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#territory-and-influence-u18-05) | Owner approved |
+| U18-06 | A: a faction may hold standing toward another faction on the existing scale; a helper's loyalty to a character and to a faction are separate entries | [Standing](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#standing) | Owner approved |
+| U18-07 | A: evidenced milestones remain valid, and uncertain or routine project work may use Universal Progress Tracking | [Faction projects](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#faction-projects-u18-07) | Owner approved |
+| U18-08 | A: helpers are individuals run in scenes; a work crew is labor and does not count toward the command limit unless the individual joins a scene | [Helpers and work crews](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#2a-helpers-and-work-crews-u18-08) | Owner approved |
+
+**Owner's clarifications, all applied:** (1) F23A confirmed as an owner-approved working procedure, its existing numerical values preserved as approved working defaults requiring playtesting and calibration, contradictory classifications reconciled throughout the active documentation, and no optional module activated automatically in unrelated campaigns; (2) the faction-to-faction standing already in F23 preserved and consolidated, not duplicated; (3) faction influence accounts for actual assets, access, authority and relationships, and standing represents relationships, not a universal measure of faction power; (4) faction projects may use Universal Progress Tracking and existing evidenced milestones, the same accomplishment never awards progress twice, and existing prerequisites, costs, labor commitments and time requirements are preserved; (5) labor crews do not consume individual helper command capacity merely because they are employed, individual scene participation rules are preserved and duplicate labor contributions are prohibited; (6) minimal bookkeeping, genre neutrality, optional complexity and theater-of-the-mind operation are retained.
+
+**Limits:** This approval does not calibrate or playtest any value, does not approve NPC archetype numbers or the F23 splits and mergers paragraph (still Proposed under D-P2-07), and does not authorize U19. Implementation was self-verified only.
+
 ## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
 
 Jay approved the entire 33-decision U17 proposal in the current conversation with the explicit instruction: **“i approve and implement completely no summaries”**. The decision is to adopt the universal, modular Foundation system, preserve approved mechanics, reference figures, detailed source records and explicitly provisional/optional classifications, make method and setting profiles configurable, and correct conflicting references. This is a new owner-approved package after the supplied transcript's U16 boundary, not a claim that U17 was recovered from that older transcript. The complete binding rules (not summaries) are inserted directly in the owning documents. This index identifies all 33 full entries, with their formulas, tables, procedures, examples, constraints and prior decisions retained in those files. It is not a replacement for the owning rules.
@@ -499,7 +518,7 @@ Retain human reference one food and one water ration daily; 2,000 kcal food conv
 
 ## Remaining work
 
-**Current update (2026-12-20):** U01–U17 are approved and documented; U18–U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
+**Current update (2026-12-24):** U01–U18 are approved and documented (U18 under CF-056); U19–U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
 
 U16–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
 
