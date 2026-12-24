@@ -88,6 +88,37 @@ Recorded under the owner's directive of 2026-12-24 19:07Z. Documentation only. W
 
 The 18 earlier coverage checks above were re-run after these changes and still pass. Self-verification only; independent Atlas verification and owner acceptance of Wave 0 are pending.
 
+## Addendum: E03 Part 1 decision documentation (2026-12-24, CH-0045)
+
+Recorded under the owner's directive of 2026-12-24 19:40Z. Documentation only. No E03 or E01 mechanic was implemented, the implementation-stage fifteen-topic core compatibility check was not run, and Wave 0 stays open pending Atlas's independent verification (CF-142).
+
+| Item | Location |
+|---|---|
+| E03 Part 1 package, E03-D01 to D18 (Option A each), six binding clarifications, seventeen findings, twenty-six criteria plus five supplementary criteria | [E03 package](../../../Development/E03-Part-1-Baseline-Review-and-Owner-Decision-Package.md); Decision Register CF-143 to CF-161 |
+
+| Check | Result | Detail |
+|---|---|---|
+| Package: E03-D01 to D18 each present once, in order | PASS |  |
+| Package: seventeen findings BF01 to BF17 | PASS |  |
+| Package: twenty-six original criteria AC01 to AC26 preserved | PASS |  |
+| Package: supplementary criteria AC27 to AC31 | PASS |  |
+| Package: every non-empty line of the original is preserved verbatim (affected lines extended in place) | PASS | 722 source lines; missing 0 |
+| Clarification for D05 recorded in package decision | PASS |  |
+| Clarification for D09 recorded in package decision | PASS |  |
+| Clarification for D10 recorded in package decision | PASS |  |
+| Clarification for D11 recorded in package decision | PASS |  |
+| Clarification for D16 recorded in package decision | PASS |  |
+| Clarification for D18 recorded in package decision | PASS |  |
+| Decision Register: CF-143 to CF-160 record E03-D01 to D18, Option A each, with options A, B and C | PASS | 18 rows |
+| Decision Register: six clarification rows state precedence | PASS |  |
+| Decision Register: CF-161 findings, criteria, downstream, gating | PASS |  |
+| Downstream requirements section: Stamina, sustained capacity, non-harm resistance | PASS |  |
+| Gating: Wave 0 open, no implementation, check not performed | PASS |  |
+| No em-dashes in new decision rows | PASS |  |
+
+Self-verification only; independent Atlas verification is pending.
+
+
 ## Read-back
 
 Fresh clone of `main` at `151b505` (content commit `17783ac`, registers commit `151b505`): the eleven changed files are byte-identical to the files checked before the commit (SHA-256 compared); no other file changed relative to `77e17f1`; no broken relative link in any changed file; all 18 coverage checks above were re-run on the clone and pass. This is self-verification only.
