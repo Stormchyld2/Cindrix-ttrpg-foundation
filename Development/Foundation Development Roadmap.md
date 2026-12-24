@@ -937,3 +937,7 @@ The owner released E01 after formally accepting E03 Part 1 (CF-167). All eightee
 ### E01 accepted — 2026-12-24 (23:10Z)
 
 The owner formally accepted E01 (Species, Ancestry and Physiology), including both internal milestones, at commit `5d0b182` after Atlas's successful independent verification (CF-170). Wave 2 for E01 is complete. The owner directs E03 Part 2 next, starting with one consolidated decision package; it is a separate assignment and is not started by this entry. Calibration, human playtesting and paper-play usability remain outstanding.
+
+### Waves 2 and 3 implemented — 2026-12-24 (23:20Z authorization)
+
+The owner approved Option A for all 22 consolidated decisions with nine binding clarifications and authorized E03-M2, E02-M1, E04-M1, E10-M1 and E16-M1 (CF-172 to CF-194). All five were implemented in dependency order and self-verified. They await Atlas's consolidated independent verification and the owner's acceptance. On acceptance, every authorized Wave 4 package whose dependencies are satisfied is released; no separate Wave 3 closure audit is required.
