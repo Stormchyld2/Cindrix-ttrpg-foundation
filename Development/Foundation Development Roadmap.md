@@ -907,3 +907,9 @@ Recorded under the owner's Phase 2 Wave 0 documentation assignment (CF-105 to CF
 - DR-05 and DR-10 are reaffirmed strictly within their original approval boundaries (CF-138). IS-011 stays nonblocking (CF-139). FEX-37 and FEX-38 stay scheduled closing work (CF-140).
 - The E01 decision documentation (all eighteen decisions, four clarifications) is formally accepted (CF-141). E01 and E03 are not implemented.
 - Wave 0 closure is authorized only after Atlas's independent verification (CF-142). **That verification has not been supplied, so Wave 0 is open.** Wave 1 has not started.
+
+### E03 Part 1 decisions — 2026-12-24 (19:40Z directive)
+
+- E03-D01 to E03-D18 are approved, Option A each, with six binding clarifications: one governing resolution procedure per activation (D05); no universal sustained-effect limit, with capacity established before availability (D09); stacking requirements and no new universal modifier cap (D10); resistance checks distinguished from harm protection (D11); module continuity without continuing benefits (D16); the complete fifteen-topic compatibility check before new rules are written (D18). Recorded as CF-143 to CF-161 ([E03 package](E03-Part-1-Baseline-Review-and-Owner-Decision-Package.md)).
+- Outstanding downstream requirements: Stamina expenditure, sustained-effect capacity, non-harm resistance procedures, stacking definitions, the E01 link and action exceptions.
+- **E03 Part 1, Part 2 and E01 are not implemented, the core compatibility check has not been performed, and Wave 0 stays open pending Atlas's independent verification.** Wave 1 has not started.
