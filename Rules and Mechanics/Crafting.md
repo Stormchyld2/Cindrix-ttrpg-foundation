@@ -179,6 +179,8 @@ For example, a project requiring twelve labor hours and a minimum of six elapsed
 
 Adding more workers cannot reduce the project below its minimum elapsed duration or exceed workshop capacity.
 
+Labor hours and elapsed minimums are mechanical time ([F11](Time%20and%20Actions.md#universal-calendar-standard-u19)). The pace of narration and the local calendar change neither, and work split over several periods adds up without repeating materials or checks.
+
 Example: 12 labor hours, 6-hour minimum
 
 | Workers | Elapsed time |

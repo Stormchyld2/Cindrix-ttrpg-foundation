@@ -479,6 +479,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Attribute | One of STR, CON, DEX, INT, PER, WIL, PRE; creation Base total 350 (345 by [one of three methods](Attributes.md) + five primary), each 15 + award through 80. | 1.1 |
 | Occupational attribute points | Full [primary O-ID row](Occupational%20Attribute%20Development.md) at native creation only. Secondary contribution zero. | F07/F08 |
 | Base | Permanent attribute including primary points and earned advancement. | F07 |
+| Calendar (campaign) | A setting's way of writing dates. A campaign may have any number, of any shape. It never changes a mechanical duration. | F11, U19 |
 | Modifier (attribute) | Net authorized temporary adjustment after stacking limits. Situational check penalties stay separate unless explicitly authorized. | F07 |
 | Effective attribute | Base + Modifier, calculated for direct checks and attribute inputs to derived statistics below. | F07, R01 |
 | *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Game%20Foundations.md).* | | |
@@ -510,10 +511,13 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Language modality | Expressive, receptive, reading, writing, each 0–5 (standard mechanic). | F07B |
 | Lasting condition | A drought, siege or similar state recorded as one unrated line on the world list. It acts only through the rules that own its effects. | F24, U19-06 |
 | Means | Optional 0–6 simplified wealth rating. | 7.2 |
+| Mechanical day; mechanical week | 24 elapsed hours; seven mechanical days (168 hours), whatever the local calendar. | F11, U19 |
+| Mechanical time | Time that passes in the game world, counted on the one campaign clock. Independent of calendars and of real playing time. | F11, U19 |
 | Movement index | floor((STR+DEX+CON)/3). | 3.4 |
 | Native / transitional character | Created in a profile vs. moved between profiles. | F02.02, 5.4 |
 | Pressure event | A distinct fictional stress event, intensity low 5, moderate 10, high 20. | 4.4 |
 | Push | Once-per-failed-check reroll with declared extra risk. | R02 |
+| Qualifying time | Hours that meet an activity's own requirements. Elapsed time alone does not qualify. | F10, F11, F21 |
 | Recovery index | floor((2×CON+WIL)/3). | 3.4 |
 | Resilience | floor((WIL+CON)/2), a pressure reference. | 3.4 |
 | Round | Six seconds. | 4.1 |

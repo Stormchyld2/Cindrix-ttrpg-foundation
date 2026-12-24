@@ -6,6 +6,19 @@ The Game Master determines the pace of gameplay and authorizes advancement of th
 
 **Publication requirement:** Include this distinction as an explicit rule in every derived game's Gamemaster Manual, with the authoritative [F11 shared clock and resolution procedure](../Rules%20and%20Mechanics/Time%20and%20Actions.md#1-shared-clock). Example: the GM summarizes seven mechanical days in one sentence; a seven-day training activity earns credit only if its existing training requirements are met, and a six-hour repair still requires six qualifying in-game hours. No extra clock or bookkeeping is required.
 
+The required rule is the paragraph that opens this section, with the short statement at the head of the [Universal Calendar Standard](../Rules%20and%20Mechanics/Time%20and%20Actions.md#universal-calendar-standard-u19): *mechanical time is universal, calendar time is setting-specific, and real-world playing time is independent of both.* It is listed as required content in [Publication Standards](../Governance/PUBLICATION-STANDARDS.md#required-gamemaster-manual-content) and checked in the [Publication Readiness Report](../Templates/PUBLICATION-READINESS-REPORT.md).
+
+### Examples of advancing time
+
+These explain the rule; they add none.
+
+1. **Seven days in a sentence.** "A quiet week goes by." Seven mechanical days pass. Kesh was studying with a teacher and put in the hours the training rules ask for, so those hours are credited. Bram meant to study but stood watch each night instead. The same week earns Bram nothing toward training.
+2. **Six hours in thirty seconds.** The players say they will mend the pump, and half a minute later the GM says it is done. The clock moves six hours, and the mender has spent six qualifying hours, the parts and any check the repair calls for. If the raiders are due in four hours, they arrive with the pump still in pieces and two hours of work left.
+3. **Two weeks of downtime.** The clock moves 14 days. Food and water are used for 14 days, the injured recover as their eligible rest allows, projects gain the hours really worked, rent falls due once if its date is passed, and the world list is read once in date order.
+4. **An interruption.** The group plans to rest for ten days. On the fourth, a messenger brings an offer that expires at nightfall. The GM stops there: four days have passed, four days of supplies are gone, and the players decide what to do. The other six days have not happened yet.
+
+Local dates may be given in any [calendar the campaign uses](../Templates/CAMPAIGN-CALENDAR-CONFIGURATION.md). They change what the day is called, not how long anything takes.
+
 ## U16 — Recovered complete crafting authority
 
 Use [Crafting](../Rules%20and%20Mechanics/Crafting.md) for the full owner-approved U16 project framework, all seventeen discipline identifiers, workmanship and fixed threshold reference, recipe record requirements, labor/elapsed distinctions, repair, maintenance, salvage, production chains, commercial activity and complexity configurations. The [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md#7-equipment-quality) U16-09 correction governs workmanship terminology. Existing GM project desk procedures, source classifications, declared consequences, eligibility, and playtest requirements remain unchanged; no new numerical mechanics or guaranteed demand, profit, output, or magical/technological capability is introduced. Theater of the Mind and paper tabletop independence remain mandatory.

@@ -413,6 +413,7 @@ A credential records what an institution or community recognizes. It never adds 
 - Meet the stated competency and evidence requirements. Training toward them is an ordinary training project; the credential itself uses no training slot and earns no hours.
 - Apply, and pay the stated cost in the current profile's money, goods or service. Record the payment once.
 - Let the stated time pass on the campaign calendar. Waiting time is not training time. A required supervised period is served as actual time.
+- Training days, weeks and hours are mechanical time ([F11](Time%20and%20Actions.md#universal-calendar-standard-u19)). A shorter or longer local week changes neither the time nor the qualifying hours required.
 - The issuer reviews the evidence. The GM records **granted**, **refused** with the missing item, or **pending**. Only a genuinely uncertain review calls for a roll.
 - After a refusal the character may apply again once the missing item is supplied. The GM states whether a new fee applies before the new application.
 

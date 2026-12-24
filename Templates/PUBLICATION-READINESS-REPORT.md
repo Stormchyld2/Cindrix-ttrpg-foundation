@@ -16,6 +16,12 @@ Controlling standard: [Publication Standards](../Governance/PUBLICATION-STANDARD
 
 <!-- Provide applicable details or link to authoritative evidence. -->
 
+## Required Gamemaster Manual content
+
+- GM authority over time advancement stated as an explicit rule ([Publication Standards](../Governance/PUBLICATION-STANDARDS.md#required-gamemaster-manual-content)). Manual section and page:
+- Worked example included. Section and page:
+- If this publication is not a Gamemaster Manual, name the one that carries the rule:
+
 ## Audience and rights checks
 
 <!-- Provide applicable details or link to authoritative evidence. -->

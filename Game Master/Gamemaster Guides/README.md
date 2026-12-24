@@ -7,6 +7,7 @@ Own guides that teach a derived game's GM procedures, pacing and adjudication.
 ## Intended contents
 
 - GM guidance for a derived game. The Foundation's existing GM mechanical files sit in the parent directory.
+- Required rule: [GM authority over time advancement](../Game%20Master%20Rules.md#gm-authority-over-time-advancement-owner-approved-2026-12-24), under [Publication Standards](../../Governance/PUBLICATION-STANDARDS.md#required-gamemaster-manual-content).
 
 ## Subject ownership
 

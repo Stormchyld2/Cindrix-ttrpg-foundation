@@ -42,14 +42,31 @@ The source game's complete configuration for moving a region or campaign from on
 | Cascading change | Direction only (F02.07 to F02.10, foundation authorization 2026-11-24) |
 | Optional and replaceable in the Foundation | CF-032 (2026-12-22) |
 | Relocation | U19-08, CF-061 (2026-12-24) |
+| Same indicators for the whole duration | Owner-approved interpretation, 2026-12-24 (CF-065); not part of the original approvals |
 
 Earlier records: [F28 Reconciliation Record](../Source%20Recovery/Archive/Migration%20History/F28%20Reconciliation%20Record.md) (the F24 thresholds row and point 9) and [Migration Register](../Source%20Recovery/Archive/Migration%20History/Migration%20Register.md) (D6; the boundary checks for days 13 and 14, 6 and 7, 364 and 365). The original three-profile wording of the forward-only order is in [Game Foundations wording edits](Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Wording%20Edits.md).
 
 ## 3. Adopting it unchanged
 
-Under the active procedure, the campaign states: "We use the twelve indicators with their four essentials; our conditions are the table above; our transitions cannot be reversed." Consecutive days are counted by noting the date a condition began to hold and striking it if the condition stops, which gives the same day of eligibility as a daily tally. Everything else (GM decision, regional differences, continuity of characters and assets) is already the active rule.
+Under the active procedure, the campaign states: "We use the twelve indicators with their four essentials; our conditions are the table above; our transitions cannot be reversed." Consecutive days are counted for each indicator: note the date it fell to the limit and strike the date if it recovers above it. Everything else (GM decision, regional differences, continuity of characters and assets) is already the active rule.
 
-The original wording does not say whether the *same* four or eight indicators must stay at or below the limit for the whole period, or whether any four or eight are enough each day. That question was open before the move and is left as it was.
+### Owner-approved interpretation: consecutive durations
+
+*Owner-approved interpretation of 2026-12-24 (CF-065), separate from the original approvals above and from the source passages below, which are unchanged. It applies to this Blackbox configuration only and is not a Foundation rule.*
+
+The original wording does not say whether the same indicators must stay at or below the limit for the whole period. The owner has decided that **they must**. The same qualifying indicators remain at or below the limit throughout the entire required consecutive duration. This applies to all three tests:
+
+| Test | What must be true |
+|---|---|
+| Signal Lost, first test | The same four indicators, each at 3 or lower for the full fourteen consecutive days |
+| Signal Lost, second test | The same two essential indicators, each at 2 or lower for the full seven consecutive days |
+| Dead Zone | The same eight indicators, each at 2 or lower for the full 365 consecutive days, and no outside restoration expected |
+
+- An indicator that recovers above the limit resets its own duration. The others keep theirs.
+- A replacement must complete a full duration of its own.
+- Indicators that take turns cannot add up to the duration between them. The test is met only on a day when the required number have each completed it.
+
+No limit, number of indicators, duration, dependency or other condition is changed. Meeting a test still makes a region eligible only; the GM decides.
 
 ## 4. Original passages (verbatim)
 

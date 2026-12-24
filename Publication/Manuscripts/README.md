@@ -7,6 +7,7 @@ Own manuscripts of a derived game's publication products.
 ## Intended contents
 
 - Draft and approved manuscripts.
+- A Gamemaster Manual manuscript must contain the rules listed under [Required Gamemaster Manual content](../../Governance/PUBLICATION-STANDARDS.md#required-gamemaster-manual-content).
 
 ## Subject ownership
 

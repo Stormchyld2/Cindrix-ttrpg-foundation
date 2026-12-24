@@ -27,6 +27,10 @@ Added under decisions CF-010 and CF-017 (independent of unfinished mechanics):
 - [SPECIES](SPECIES.md) (narrative and worldbuilding information only; no mechanics)
 - [KINGDOMS-AND-NATIONS](KINGDOMS-AND-NATIONS.md) (genre-neutral; any political system)
 
+Added under decision CF-063 (Universal Calendar Standard):
+
+- [CAMPAIGN-CALENDAR-CONFIGURATION](CAMPAIGN-CALENDAR-CONFIGURATION.md) (any number of calendars of any shape; no mechanics)
+
 The [Template Inventory](TEMPLATE-INVENTORY.md) records every template, which Foundation Roadmap Phase 4 template types they cover, which remain outstanding and what each outstanding template depends on. **The standardized-template requirement is not fulfilled by the sixteen imported templates;** see the inventory.
 
 ## Directory guide

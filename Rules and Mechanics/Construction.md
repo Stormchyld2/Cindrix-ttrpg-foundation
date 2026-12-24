@@ -80,6 +80,8 @@ An active worker-day is eight hours. With a constant eligible crew, workdays = f
 
 Add applicable waiting or curing once to elapsed time; never include it in labor hours, pay it as labor, or reduce it because the crew is larger. Use waiting only when the chosen construction or repair method requires it. For example, a 2,000-hour family house at eight eligible workers requires 31.25 workdays before any waiting. At ×0.41 it requires 820 hours, scale 7, at most six workers, or 17.083 workdays with six. A 2,000-hour masonry workshop at eight workers requires 31.25 workdays plus seven calendar waiting days. These are planning references; use actual schedules.
 
+**Which days?** Waiting and curing days are elapsed mechanical days of 24 hours ([F11](Time%20and%20Actions.md#universal-calendar-standard-u19)). "Calendar waiting" here means time that passes without labor. It does not follow a setting's own day or week.
+
 ### U17-05 — Construction checks and failure
 
 Use the F21 project contract and standard F22D §7 procedure: declare property permission/access, output and scope, dependencies, applicable scale, competency, supervisor, labor, workers, required material quantities, tools, workspace, waiting, difficulty, check stages, failure consequences, inspection and handover before starting. Missing eligibility or mandatory stock blocks affected work. Use D100 canonical resolution once per meaningful declared completion uncertainty or stage, not per hour or worker. A small repair (scales 1–3) normally has one check; ordinary construction (scales 4–7) normally has one check. Appropriate smaller projects may declare stages where F21 permits them; scale 8 and above must use stages:

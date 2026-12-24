@@ -244,13 +244,58 @@ Source: [Rules/Combat-and-Health/F11-Time-and-Action-Economy.md](https://github.
 This file is the tabletop authority. Historical sources, not compared line by line: DESIGN-NOTES F02, F11, Section 3 derived movement, Section 4 encounter/recovery, CCDD-12 and F10. This is a delegated working rules reference. Section 4 initiative, surprise, delay/ready and joiner rules were added 2026-11-29 under Jason's direction. **Jason ruled on 2026-12-01 that initiative is a rolled D20 plus the Initiative modifier, and that the roll sets the turn order for play: rolled initiative is canon.** The surprise, delay/ready and joiner rules and the numerical values remain provisional until playtested (F36).
 
 ## 1. Shared clock
-One authoritative in-world calendar and elapsed clock per campaign. Record epoch/date, current instant, elapsed duration, event history and scheduled events. Use calendar and elapsed blocks. Calendar months follow campaign calendar, not fixed 30-day substitutes; F10 separately requires at least30 days for attribute development. Real-world discussion, session gaps do not advance fiction automatically. GM authorizes advancement, players declare actions. Historical corrections are audited, not ordinary backward time travel.
+One authoritative elapsed in-game clock per campaign, shown through one or more calendars. Record epoch/date, current instant, elapsed duration, event history and scheduled events. Use calendar and elapsed blocks. Calendar months follow campaign calendar, not fixed 30-day substitutes; F10 separately requires at least30 days for attribute development. Real-world discussion, session gaps do not advance fiction automatically. GM authorizes advancement, players declare actions. Historical corrections are audited, not ordinary backward time travel.
 
 **Calendars (U19-12).** Rules that say month, season or year use the campaign calendar, and the elapsed-time day stays 86400 seconds. Local dates and hours are displays of the one clock. A campaign with materially longer or shorter months or years may record one forward-only proportional conversion when it configures its calendar; see [World Simulation](World%20Simulation.md#one-clock-many-calendars-u19-12).
+
+### Universal Calendar Standard (U19)
+
+*Owner-approved, 2026-12-24 (CF-063, CF-064).* **Mechanical time is universal. Calendar time is setting-specific. Real-world playing time is independent of both.**
+
+**Mechanical time** is the time that passes inside the game world, counted on the campaign's one authoritative elapsed-time clock. No calendar, region, character or subsystem has a mechanical clock of its own.
+
+| Unit | Standard |
+|---|---|
+| Second | The base unit of elapsed time |
+| Combat round | 6 seconds |
+| Minute | 60 seconds |
+| Hour | 60 minutes |
+| Mechanical day | 24 hours |
+| Mechanical week | 7 mechanical days (168 hours) |
+
+- **Use the unit the rule uses.** A six-hour activity stays six hours and a seven-day activity stays seven mechanical days. Nothing has to be turned into seconds or hours; the table is there for the times when a conversion is needed.
+- **In a rule, a day or a week is a mechanical day or week** unless the rule itself says otherwise. How many days a setting's own week has makes no difference.
+- **Time is not the whole requirement.** Qualifying hours, active labor, instruction, study, practice, rest, equipment, materials and other prerequisites must still be met.
+- **Exceptions.** Approved exceptions in the owning rules stand. Any other change to a mechanical duration must be explicit, documented and authorized by the campaign. It is never inferred from a calendar.
+
+**Calendars** are ways of writing the date. A campaign may have any number of them, of any shape: any length of day, week, month or year, unequal months, leap days, days outside months or weeks, regional seasons and several cultural calendars at once. Each describes the same instant in its own way. Record one with the [Campaign Calendar Configuration](../Templates/CAMPAIGN-CALENDAR-CONFIGURATION.md); an everyday calendar needs only its first part.
+
+**Which kind of time is it?**
+
+| Kind | Follows | Examples |
+|---|---|---|
+| Elapsed mechanical duration | The clock | A weekly outbreak step (7 mechanical days); curing and waiting days; daily food and water (each 24 elapsed hours); the 30-day minimum between attribute checkpoints |
+| Qualifying activity duration | The hours actually spent, under the owning rule | Six hours of repair; 40 active practice hours; an eight-hour sleep |
+| Local calendar date | The setting's calendar | "The 5th of Harvest" |
+| Calendar-based recurring event | The setting's calendar | A market every local week; a festival; a weekly town council |
+| Campaign accounting period | The owning rule and the campaign's calendar: month, season or year, with any recorded proportional conversion | Monthly income and lifestyle; yearly maintenance |
+| Configured review interval | The interval the campaign chose, stated in elapsed time or by its calendar | Settlement, faction and property reviews; an availability refresh |
+
+If it is unclear which kind a fictional event is, ask what drives it. People keeping an appointment follow a calendar. Bodies, materials and work follow the clock.
 
 ### GM authority over time advancement (owner-approved 2026-12-24)
 
 The Game Master determines the pace of gameplay and authorizes advancement of the single in-game clock. The GM may accelerate, summarize or omit narration of elapsed time, but this does not shorten or extend established mechanical durations. Apply each activity's existing requirements, resource consumption, recovery, training credit, scheduled events and deadlines at their applicable elapsed-time boundaries, once; pause when an event can change decisions. Elapsed time alone does not satisfy active work, study or other prerequisites. Real-world playing time does not advance the game clock automatically. Setting-specific calendars express the same elapsed time; any explicitly authorized campaign conversion or mechanical exception remains governed by its owning rule. Track only the time units and records needed for play.
+
+**In practice** (CF-062):
+
+- Advance by whatever suits the scene: seconds, minutes, hours, days, weeks or longer. One sentence may cover any amount of time.
+- Crafting, construction, training, recovery, obligations and every other running matter continue under their own rules.
+- A long stretch may be settled together when the outcome is the same as settling its parts ([Long travel, downtime and absence](World%20Simulation.md#long-travel-downtime-and-absence-u19-05)).
+- Nobody has to narrate or write down each hour or day.
+- A calendar never changes a mechanical duration ([Universal Calendar Standard](#universal-calendar-standard-u19)).
+
+Worked examples are in [Game Master Rules](../Game%20Master/Game%20Master%20Rules.md#examples-of-advancing-time).
 
 ## 2. Scales and transitions
 Scene: seconds/minutes or declared duration. Encounter: six-second rounds. Travel: actual elapsed minutes/hours/days, F19 owns speed and exertion. Downtime: hours/days, F10 owns learning credit. Projects: days/weeks/months, F21/F22 own production. World: seasons/years, F24 owns scheduled changes. Switching scale preserves clock, unfinished actions, resources and deadlines. No rounding each short interval into a whole hour. One hour=3600 seconds, day=86400 seconds for elapsed-time accounting; calendar representation can vary by setting.

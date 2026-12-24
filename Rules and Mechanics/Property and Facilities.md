@@ -245,7 +245,7 @@ Proposed and awaiting approval: the backlog and recovery procedure (section 4), 
 - Annual requirement R = **10% of the facility's construction labor hours per maintenance year.** It is labor only. It is fixed by the construction hours and does not grow with backlog.
 - **Seasonal distribution** is allowed: the owner may schedule the hours in any pattern across the year, for example four equal seasons. The seasonal hours must sum to R. Distribution never multiplies the requirement.
 - **Annual assessment:** at the end of each maintenance year compare the hours done with R.
-- Hours come from labor capacity (40 hours per full-time worker per week) and are never counted twice.
+- Hours come from labor capacity (40 hours per full-time worker per mechanical week) and are never counted twice.
 
 ## 3. Deterioration thresholds (approved)
 | Completed this year | Result |

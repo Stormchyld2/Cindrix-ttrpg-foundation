@@ -32,6 +32,7 @@ Controlling standard: [Worldbuilding Standards](../Governance/WORLDBUILDING-STAN
 - For a settlement: its current condition in a sentence, not a score, and the review interval the game uses ([Settlement condition and review](../Rules%20and%20Mechanics/Construction.md#settlement-condition-and-review-u18-04)).
 - Lasting conditions in the region (what, where, since when, what would end it), and regional indicators only if the campaign selected them ([World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#lasting-conditions-u19-06)).
 - Local calendar or hours, as displays of the one campaign clock ([One clock, many calendars](../Rules%20and%20Mechanics/World%20Simulation.md#one-clock-many-calendars-u19-12)).
+- Each calendar in use is recorded once with the [Campaign Calendar Configuration](CAMPAIGN-CALENDAR-CONFIGURATION.md) and linked here.
 
 <!-- Provide applicable details or link to authoritative evidence. -->
 

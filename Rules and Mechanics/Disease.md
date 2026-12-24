@@ -160,7 +160,7 @@ Illness, contagion and death are sensitive subjects. Session Zero ([worksheet](G
 2. Recovery progress ends an illness early at half the interval count rounded up.
 3. +10 to resistance with eligible rest and supplies; −10 when exerting or without water.
 4. The five effect types and their sizes, reusing F13 injury penalties.
-5. Epidemic clocks: 6 segments each, one per week.
+5. Epidemic clocks: 6 segments each, one per mechanical week ([F11](Time%20and%20Actions.md#universal-calendar-standard-u19)).
 6. D-05 and D-09 are optional by table agreement.
 
 ## 8. Acceptance

@@ -1,5 +1,7 @@
 # U19 Implementation and Verification
 
+> **Supplement.** The text below is the original U19 evidence, kept as written. The two interpretations it lists as unresolved (section 3, points 5 and 6) were decided by the owner later on 2026-12-24 (CF-064, CF-065). See [Calendar and Time Advancement Supplement](Calendar%20and%20Time%20Advancement%20Supplement.md).
+
 Implementation of owner decisions U19-01 to U19-12 (CF-061, 2026-12-24), all alternative A, with the owner's seven groups of clarifications. The owner named `c50f690` as the baseline. Main had moved two commits further, to `f2f46405c6a9b8e10ead8d42041ad9940d2a62c1`. Both are the owner's own changes to `.github/README.md` and `.github/CONFIGURATION.md`. No rule, Game Master, template or register file differs between the two, so work began from `f2f4640`. A third owner commit, `af4c6ab`, arrived during the work and was merged unchanged. It adds the NPC and encounter design package (R43–R49) to the approved research decisions, "awaiting scheduled reconciliation and implementation". It alters no rule and nothing from it is implemented here. Line numbers below refer to it.
 
 | Kind of assurance | Status |

@@ -89,7 +89,7 @@ There is no fixed order of priority between nature, factions and people.
 | Projects | By the work intervals that actually passed ([Universal Progress Tracking](Universal%20Progress%20Tracking.md)) |
 | Availability | One refresh, however long the absence ([Resource Depletion and Availability](Resource%20Depletion%20and%20Availability.md#25-refresh-and-continuity)) |
 | Income, lifestyle and debts | Each month, or other accounting interval the game uses, that came due ([Economics and Trade](Economics%20and%20Trade.md)) |
-| Outbreaks | Each week ([Disease Profiles](../Game%20Master/Disease%20Profiles.md)) |
+| Outbreaks | Each mechanical week, seven elapsed days ([Disease Profiles](../Game%20Master/Disease%20Profiles.md)) |
 
 - Roll only where a result is uncertain and matters.
 - Stop and return to the players only for something their characters could notice and might act on.
@@ -126,6 +126,8 @@ An NPC who is not acting for a faction uses the same steps as a [faction's indep
 ## One clock, many calendars (U19-12)
 
 - The campaign has one authoritative clock (F11). Regional dates and local hours are ways of displaying it, never clocks of their own. Regions may have their own **event lists** as parts of the one world list.
+- Mechanical days and weeks are 24 hours and seven such days, whatever the local calendar ([Universal Calendar Standard](Time%20and%20Actions.md#universal-calendar-standard-u19)). A repeating line may follow either the clock ("every seven days") or a local calendar ("every market day"); write which when they differ.
+- A campaign may use any number of calendars. Each is recorded with the [Campaign Calendar Configuration](../Templates/CAMPAIGN-CALENDAR-CONFIGURATION.md). One event at one instant is one line, however many dates it has.
 - Rules that say month, season or year use the campaign's calendar, and amounts stay as printed.
 - A campaign whose months or years are materially longer or shorter may record **one proportional conversion when it configures its calendar**, and then applies it to every amount it covers. The Foundation supplies no number. A conversion works forward only: it never alters completed work, consumed resources or obligations already accrued.
 - Daily needs follow 24 elapsed hours, whatever the local sunrise. The 30-day minimum for attribute checkpoints stays (F10).

@@ -2,7 +2,7 @@
 
 Complete inventory of standardized development templates (Foundation Development Roadmap, Phase 4; decision CF-010). It identifies imported templates, newly completed templates, outstanding templates, governing dependencies and approval and verification status.
 
-**The complete standardized template requirement is NOT fulfilled.** Twenty-one templates exist (sixteen imported, five newly completed). Of the 24 template types listed in Roadmap Phase 4, 8 remain outstanding or only partially covered because they depend on unfinished mechanical packages. The Roadmap's Phase 4 requirement stays open until their governing mechanics are completed and approved.
+**The complete standardized template requirement is NOT fulfilled.** Twenty-two templates exist (sixteen imported, six newly completed). Of the 24 template types listed in Roadmap Phase 4, 8 remain outstanding or only partially covered because they depend on unfinished mechanical packages. The Roadmap's Phase 4 requirement stays open until their governing mechanics are completed and approved.
 
 Approval and verification status: the imported templates were accepted with framework v1.0 as part of the framework's own acceptance (a desk-based acceptance; no game was developed from them). None has been exercised in a Cindrix game, and no independent verification of any template within Cindrix has been performed.
 
@@ -16,8 +16,8 @@ Approval and verification status: the imported templates were accepted with fram
 | [SKILL-OR-COMPETENCY](SKILL-OR-COMPETENCY.md) | Skills and competencies | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 | [CHARACTER-CREATION](CHARACTER-CREATION.md) | Character creation | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 | [EQUIPMENT-CATEGORY](EQUIPMENT-CATEGORY.md) | Equipment and items; weapons and armor (non-statistical record) | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
-| [SETTING-OR-REGION](SETTING-OR-REGION.md) | Worldbuilding; geography; settlements; locations | Imported with framework v1.0; U18 prompts added 2026-12-24 (CF-056), so no longer identical to the source. The original is unchanged in Archive/Template History | U18 (Construction F22; Factions and Followers) | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
-| [HISTORICAL-EVENT](HISTORICAL-EVENT.md) | Historical events | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
+| [SETTING-OR-REGION](SETTING-OR-REGION.md) | Worldbuilding; geography; settlements; locations | Imported with framework v1.0; U18 and U19 prompts added 2026-12-24 (CF-056, CF-061, CF-063), so no longer identical to the source. The original is unchanged in Archive/Template History | U18 (Construction F22; Factions and Followers); U19 (World Simulation; Time and Actions) | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
+| [HISTORICAL-EVENT](HISTORICAL-EVENT.md) | Historical events | Imported with framework v1.0; one U19 prompt added 2026-12-24 (CF-061), so no longer identical to the source. The original is unchanged in Archive/Template History | U19 (World Simulation) | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 | [ORGANIZATION-OR-FACTION](ORGANIZATION-OR-FACTION.md) | Factions; kingdoms and nations (interim) | Imported with framework v1.0; U18 prompts added 2026-12-24 (CF-056), so no longer identical to the source. The original is unchanged in Archive/Template History | U18 (Construction F22; Factions and Followers) | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 | [NPC-OR-CREATURE](NPC-OR-CREATURE.md) | Creatures and adversaries; significant characters; NPC statistics (partial) | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 | [ADVENTURE-OR-SCENARIO](ADVENTURE-OR-SCENARIO.md) | Adventures (not a Roadmap Phase 4 type) | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
@@ -25,9 +25,9 @@ Approval and verification status: the imported templates were accepted with fram
 | [AUDIT-REPORT](AUDIT-REPORT.md) | Governance record | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 | [PLAYTEST-REPORT](PLAYTEST-REPORT.md) | Governance record | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007; TF-019); not exercised in a Cindrix game |
 | [PHASE-CLOSURE-REPORT](PHASE-CLOSURE-REPORT.md) | Governance record | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
-| [PUBLICATION-READINESS-REPORT](PUBLICATION-READINESS-REPORT.md) | Governance record | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
+| [PUBLICATION-READINESS-REPORT](PUBLICATION-READINESS-REPORT.md) | Governance record | Imported with framework v1.0; required Gamemaster Manual check added 2026-12-24 (CF-062), so no longer identical to the source. The original is unchanged in Archive/Template History | Publication Standards | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 
-## Newly completed templates (5)
+## Newly completed templates (6)
 
 | Template | Roadmap Phase 4 type | Status | Governing dependencies | Approval and verification |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Approval and verification status: the imported templates were accepted with fram
 | [RELIGION-OR-DIVINE-TRADITION](RELIGION-OR-DIVINE-TRADITION.md) | Religions | Created under CF-010 | None: lore only; mechanical dependencies are references | Scope authorized by CF-010; wording awaits owner review; structurally self-verified only |
 | [SPECIES](SPECIES.md) | Species | Created under CF-017 | None: narrative and worldbuilding only; no attributes, modifiers, abilities or balancing values. Species mechanics remain E01 | Scope authorized by CF-017; wording awaits owner review; structurally self-verified only |
 | [KINGDOMS-AND-NATIONS](KINGDOMS-AND-NATIONS.md) | Kingdoms and nations | Created under CF-017 | None: lore only; genre-neutral, any political system | Scope authorized by CF-017; wording awaits owner review; structurally self-verified only |
+| [CAMPAIGN-CALENDAR-CONFIGURATION](CAMPAIGN-CALENDAR-CONFIGURATION.md) | None (not a listed Phase 4 type) | Created under CF-063 | Time and Actions F11; World Simulation F24 | Scope authorized by CF-063; wording awaits owner review; exercised on paper with the U19 calendar examples; self-verified only |
 
 ## Roadmap Phase 4 coverage (24 types)
 
