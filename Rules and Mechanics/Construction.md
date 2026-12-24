@@ -135,6 +135,50 @@ This file is the tabletop authority for this subject (historical source: DESIGN-
 
 ## Settlement record
 Stable ID, location/map, population, leadership, housing, water, sanitation, food, energy, healthcare, workshops, storage, education, trade, labor, morale and infrastructure. Separate installed capacity, operational capacity, demand and actual service. Ownership/access and stock reference F17/F20. No prescribed political system.
+
+## Settlement scale (U18-02)
+
+The Foundation defines no settlement size categories. A settlement's scale is its declared population, plus any label the GM finds useful ("hamlet", "station", "ward"). The label has no mechanical effect. Capacity comes from facilities, staff and inputs. Population matters only where a rule already reads it, such as water, sanitation and food demand at population ÷ 10 service units a day.
+
+## Available labor (U18-03)
+
+A **labor-day** is eight active hours of one eligible worker. At each review the GM establishes the labor available until the next one, by either or both of:
+
+- **Recorded workers:** the actual available time of named or listed workers.
+- **A declared labor pool:** one number of labor-days for workers who are not listed.
+
+Then:
+
+1. **Everything draws on the same labor.** Projects, facility staffing, upkeep, farming and other work each take their labor once. A listed worker is not also inside the pool number, and time already reserved elsewhere (for example a household's own work under [Agriculture](Agriculture.md)) is not available again.
+2. **It is time, not stock.** Labor-days not used before the next review are gone.
+3. **It is not qualification.** A pool never satisfies a competency, supervision, crew maximum, tool or workspace requirement. Where a job needs a qualified worker, establish that one exists.
+4. **When labor runs short,** work beyond it waits, or a facility runs at the capacity its remaining staff support. Nothing further happens automatically.
+
+**Population and labor.** The Foundation supplies no conversion from population to labor. A campaign may configure one, such as a fraction of the population counted as available workers. The GM records the conversion, what it covers and its interval before using it. It is that campaign's value, not a Foundation default. It only produces the pool number; the four rules above still apply.
+
+Keep a labor number only where labor is a real constraint. Otherwise skip it.
+
+**Example.** At Stillwater's four-week review the GM declares a pool of 60 labor-days and lists one named engineer with 20 of her own. The mill's staffing takes 25 from the pool and a new cistern takes 30, leaving 5. The cistern's qualified lead is the engineer, whose 20 days are counted separately. A proposed 15-day fence repair does not fit; the players choose to delay it. The 5 spare days do not carry into the next interval.
+
+## Settlement condition and review (U18-04)
+
+**There is no overall condition score.** Read a settlement's condition from the records it already has, and say it in a sentence:
+
+| Question | Existing record |
+|---|---|
+| Are needs being met? | Service ratings 0 to 6, or the simple utility states ([Property and Facilities](Property%20and%20Facilities.md#u17-29--detailed-facility-capacity)) |
+| How are people taking it? | Morale 0 to 6 ([Optional Rules, F28.6](Optional%20Rules.md#invariants-and-approved-calibration)) |
+| Can goods be had? | Market state (F18C) and, where used, the [availability profile](Resource%20Depletion%20and%20Availability.md) |
+| What is wrong or pending? | F24 events, facility condition and backlog, open projects and disputes |
+
+Never add, average or convert these into one number. Use only the records the campaign keeps.
+
+**Review interval.** The campaign or the GM chooses how often a settlement is reviewed. Any interval is allowed, settlements may differ, and a major event may prompt a review at any time. Write the interval on the settlement sheet. A change of interval applies from the next review onward.
+
+**At a review:** post arrivals, departures and other events since the last review; update the services in use; apply the morale triggers; set the labor available; then check projects and due events. Each event is counted at one review only, however often reviews happen. If nothing meaningful changed, there is nothing to record. A review does not itself advance a project, complete a work interval or bring forward annual maintenance. The morale trigger for an essential service at 2 or lower reads the current state, so a lasting shortage can count at each review; with a short interval morale falls faster. Choose the interval with that in mind.
+
+**Continuity.** The settlement keeps its identity, records and history through a change of leader, name or controlling faction. Abandonment and disputed ownership follow [U17-22](Property%20and%20Facilities.md#u17-22--abandonment-and-disputed-ownership).
+
 ## Construction and operations
 **Named facilities.** For a named facility (the 14 mapped in F22D), the hours, crew, scale and stages come from [Construction](#1-extension-of-the-approved-ladder) (F22D) (author decision DR-09, 2026-12-09); the generic size classes in the restated §7.4 rule apply only where F22D has no mapping.
 Use F21 project contract with land/access, dependencies, labor, materials, tools, elapsed minimum, inspection and handover. Completed construction creates facility record, not automatic service. Operational capacity=min(installed capacity, staffing-supported capacity, input-supported capacity) in consistent service units; unavailable prerequisite can reduce to0. Demand shortfall=max(0,demand−delivered), delivered=min(demand,operational capacity). Declare staffing and upkeep per interval; no double-booked workers or stock. Maintenance/repair uses F21. Population changes through recorded arrivals, departures and other fictional events; no negative population, no automatic demographic rates.
@@ -149,7 +193,7 @@ The user-approved numbers stated in this file govern (historical source: DESIGN-
 F21 governs project requirements, labor and completion. F22 records the resulting facility and assesses its operating service separately; a completed facility keeps its identity during disruption and is configured separately for operation. F17 and F20 govern materials and supplies. Never book a worker twice across a project and a facility, or charge upkeep twice. F11 governs time, F13 harm, F16 authority, F18 trade and F23 factions. A service shortfall is recorded; it does not by itself cause casualties, damage, population change, morale penalties, faction consequences or political control. F23 may use a recorded facility service without debiting facility resources again. F22A applies these capacity and project records to individual and shared premises.
 
 ## Current calibration pointer (2026-11-30 reconciliation)
-[Property and Facilities](Property%20and%20Facilities.md) contains the owner-approved working service-unit, service-rating, labor, upkeep, morale and review defaults. Use them where applicable rather than assuming generic unit conversion or upkeep is absent. These are fictional abstractions, playtest required; specialized facility inputs, detailed yields and scenario-specific service data remain production work. No changes to the numerical defaults. A service shortfall alone does not automatically create casualties, hostility or population change; apply the recorded review rules and actual fictional events.
+[Property and Facilities](Property%20and%20Facilities.md) contains the owner-approved working service-unit, service-rating, labor and upkeep defaults; the morale triggers are in [Optional Rules, F28.6](Optional%20Rules.md#invariants-and-approved-calibration) and the review interval is chosen by the campaign or GM (U18-04, above). Use them where applicable rather than assuming generic unit conversion or upkeep is absent. These are fictional abstractions, playtest required; specialized facility inputs, detailed yields and scenario-specific service data remain production work. No changes to the numerical defaults. A service shortfall alone does not automatically create casualties, hostility or population change; apply the recorded review rules and actual fictional events.
 
 ## Maintenance interval pointer (2026-12-07)
 Routine maintenance is annual, 10% of construction labor hours, labor only, with the backlog and recovery procedure of Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md. DESIGN-NOTES 8.4 was amended to match by author decision.

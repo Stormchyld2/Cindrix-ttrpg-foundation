@@ -6,21 +6,63 @@ Source: [Rules/World-Systems/F23-Factions-and-Organizations.md](https://github.c
 
 # F23 Factions and Organizations
 
-This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F23, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F23, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative. The provisions marked U18-05 to U18-08 are owner-approved (CF-056, 2026-12-24); playtest required.
 
 ## Faction record
 Stable ID, purpose, leadership, membership, assets, territory, influence, relationships, objectives, projects, known/hidden information and history. F16 owns individual reputation/authority; F17 assets; F22 facilities; F24 event queue. No single global score: faction strength is read from ledgers, and attitude is recorded as **standing** toward a named audience (below).
 ## Standing
 Each faction records an integer standing of **−10 to +10** toward each relevant audience (the party, a character, a settlement or another faction), starting at 0. Bands, movement (±1 minor, ±2 significant, ±3 major on an evidenced event) and scoping follow F16 Standing, which owns the scale. F23 adds:
-- **Faction-to-faction standing** uses the same scale and is GM-only unless observable.
+- **Faction-to-faction standing (U18-06).** A faction records its standing toward another faction on this same scale and by these same event rules. There is no second relationship scale. Each faction keeps its own entry, so the two entries need not match. One event moves each entry it affects once, by what it meant to that side. The entry is GM-only unless observable. Record only the relationships the campaign actually uses.
+- **Helpers with two loyalties (U18-06).** A helper may hold separate standings toward a character and toward a faction, each with its own scope. Neither number is worked out from the other. One event may move both, once each. When the loyalties conflict, the GM judges what the helper does from both standings, the helper's goals and any agreement in force. There is no loyalty roll or formula.
+- **Standing is a relationship, not power (U18-05).** The number says how one side regards the other. It does not say how strong, rich or influential a faction is; see [Territory and influence](#territory-and-influence-u18-05).
 - **Link to clocks.** A completed clock that visibly helps or harms an audience is an evidenced event for that audience's standing, at the tier the clock used (4 minor, 6 significant, 8 and 12 major). Standing never advances or completes a clock and never replaces its prerequisites.
 - **Bands are cues.** Hostile does not compel violence; a service deficit never turns into automatic hostility; no mandatory hostile faction.
 - **Records.** Faction record gains a standing list: audience, standing, scope, source, date, event ID, public or GM-only. Hidden standing stays GM-only until observable effects are disclosed.
 ## Independent actions
-GM selects plausible objective, verifies resources/access, declares action, time, cost and uncertainty, schedules through F24, resolves existing checks where meaningful, applies consequences once. Delegated optional progress clock: positive integer target steps set before project, advance only on evidenced milestones, cap at target; completion requires actual prerequisites, not clock alone. No universal faction turn duration; review at meaningful campaign intervals. Concurrent factions share world clock, not player action budgets. Hidden intent remains GM-only; observable effects may be disclosed.
-> **Universal tracker sizes (CF-051).** These project targets (4, 6, 8, 12) are the same standard sizes as [Universal Progress Tracking](Universal%20Progress%20Tracking.md). Faction project clocks keep the rules in this section and their standing consequences unchanged; they are not a second system.
+GM selects plausible objective, verifies resources/access, declares action, time, cost and uncertainty, schedules through F24, resolves existing checks where meaningful, applies consequences once. Optional progress clock: positive integer target steps set before project, advance as stated in [Faction projects](#faction-projects-u18-07), cap at target; completion requires actual prerequisites, not clock alone. No universal faction turn duration; the campaign or GM chooses the review interval, and a major event may also prompt a review (U18-04). Concurrent factions share world clock, not player action budgets. Hidden intent remains GM-only; observable effects may be disclosed.
+> **Universal tracker sizes (CF-051).** These project targets (4, 6, 8, 12) are the same standard sizes as [Universal Progress Tracking](Universal%20Progress%20Tracking.md). A faction project uses one tracker, and its clock and its Universal Progress Tracking tracker are the same thing, not two systems. Its standing consequences are unchanged. [Faction projects](#faction-projects-u18-07) states how it advances.
 
 **Project reference (the restated §8.4 rule, F16 and Optional Rules).** The named targets are 4 steps for a minor project, 6 significant, 8 major and 12 regional. A regional project uses the major standing tier. For another positive target, such as five, the step count alone supplies no standing tier. Use F16 judgment on the evidenced benefit or harm to each audience. Record the event once on the shared F24 timeline. Do not count a check, project completion and an era change as separate awards for the same effect. Retain the existing record through a transition.
+
+## Territory and influence (U18-05)
+
+**Territory** is a list of the named places, facilities and access the faction actually holds. For each entry write what is held, on what basis (ownership, custody, lease, grant, occupation or agreement; F22E) and who disputes it. A claim the faction cannot exercise is written as a claim, not as territory. When the faction loses the place or the access, strike the entry. There is no control score, and no map, grid or hex procedure.
+
+**Influence** is not a number. Read it for one matter in one place from four existing records:
+
+| Record | Ask | Owner |
+|---|---|---|
+| **Assets** | What money, stock, facilities, people and labor can it commit here? | F17, F18, F22 |
+| **Access** | Which places, people, routes and information can it actually reach? | Territory list, F16 |
+| **Authority** | Whose decisions can it make or stop, under what scope, validity and restrictions? | F16 |
+| **Relationships** | How do the people concerned regard it, and what is owed either way? | Standing, F16; obligations, F18 |
+
+1. State what the faction wants, where, and from whom.
+2. Decide which of the four that goal needs, and check only those records. One does not stand in for another: money is not authority, authority is not stock, and goodwill is neither.
+3. If the faction has what the goal needs and nothing meaningful is in doubt, it succeeds in the actual time and at the actual cost. If something required is missing, the goal is out of reach until the faction obtains it, which may become its next objective. If the result is truly uncertain, use the ordinary check or a [faction project](#faction-projects-u18-07).
+
+**Example.** The Bridge Wardens are hated in Lowmarket (Lowmarket regards them at −7), but they hold the only bridge and a valid charter to close it. On who crosses the river their influence is decisive. The Lantern Circle is loved there (+8) but holds no stores and no office. It can fill a hall with volunteers; it cannot order the granary opened. Neither faction has a rating.
+
+## Faction projects (U18-07)
+
+A project's optional tracker advances by evidenced milestones, by [Universal Progress Tracking](Universal%20Progress%20Tracking.md), or by both. Keep **one tracker per project**. This section covers faction projects only; legal clocks (F16A) and outbreak clocks ([Disease](Disease.md)) keep their own rules.
+
+**Before work**, state the goal and completion conditions, the target, the prerequisites, the costs, the labor committed and the work interval. Name the lead if checks will be made, and the declared threat if a danger tracker is used.
+
+| What happened | Progress |
+|---|---|
+| An evidenced milestone that has not already been credited | 1 step |
+| A work interval with an uncertain result: the lead makes one D100 check | failure 0, ordinary success +1, exceptional success +2 |
+| A work interval of assured routine work: qualified, supplied, nothing meaningful in doubt | +1, no roll |
+
+- **Credit each accomplishment once.** Work credited by a check or a routine interval is not credited again as a milestone, and a milestone already marked is not credited again by a later check. If an interval's own work achieves a milestone, record the interval's result only. Milestone steps are for accomplishments no interval has credited, such as a charter granted by the council or a shipment an ally delivers. Beside each mark, write a word or two on what earned it.
+- **The real requirements stay.** An interval counts only if its time passed, its costs were paid, its labor was actually committed and its prerequisites held. Exceptional success never shortens required hours or replaces a cost.
+- **Do not track the same work twice.** Where labor hours, stages or training hours already measure the work (F21, F22D, F10), that record is the progress. Finishing it may count as one milestone of a larger faction project, once.
+- **Opposition.** A rival's interference is that rival's own action or project on the F24 timeline. If it is instead a steadily growing threat to this project, use a declared danger tracker. Do not use both for the same interference. Progress is lost only where the interference actually undoes work.
+- **Off-screen work.** Roll only where the result is uncertain and matters; otherwise the GM decides. A review is not progress. At a review, resolve the work intervals that actually passed.
+- **Completion.** The project completes when the target is reached **and** every prerequisite holds. A full tracker with a missing prerequisite waits. No further check is made, and spare progress is lost. Apply the standing consequences of the project once, at the tier above. Standing never advances a project.
+
+**Example.** The Ferry Guild wants to reopen the river crossing (target 6, one-week intervals). It needs the council's charter, two boats and a paid crew of four. Week 1: the lead's check is an ordinary success, +1 (1/6). Week 2: exceptional, +2 (3/6). That week's work also finished the landing stage, but the check already credited it, so there is no milestone step. Between intervals the council grants the charter, which no interval had credited: 1 step (4/6). Week 3: a failure, 0 (4/6); the wages are still spent. Week 4: routine hauling, +1 (5/6). Week 5: ordinary, +1 (6/6). The second boat has not arrived, so the crossing stays shut until it does. Then the project completes, and Lowmarket's standing toward the Guild moves once, by +2 for a significant project that helped it.
 
 ## Change and continuity
 Cooperation, disputes, succession, split, merger, dissolution and rebuilding record provenance and complete each asset transfer in one step; no duplicated membership/stock. Membership may overlap when fiction permits, but labor hours cannot. Standard goals/attitudes; Advanced projects/resources/clocks; Simulation internal divisions and regional competition. Example two communities negotiate shared service capacity without compulsory conflict. Faction sheet, relationship map and event tracker.
@@ -41,7 +83,7 @@ Source: [Rules/World-Systems/F23A-Followers-Allies-and-Hirelings.md](https://git
 
 # F23A — Followers, Allies and Hirelings
 
-Fictional tabletop reference. Companion to F23 (factions), F16 (standing and obligations), F18 (economics), F11 (action economy) and the NPC archetypes ([NPC archetypes](../Game%20Master/NPCs.md#gm-05--npc-quick-build-and-archetype-reference)). **Status: Owner-approved working procedure (OD-29, 2026-12-18), playtest required.** §§1–8 are ratified as written subject to the clarifications below; the earlier (P) markers are historical for the F23A scope only. This does not approve NPC archetype numerical defaults, full faction simulations or other Proposed rules. It covers the non-player characters who work with a party: who they are, what they do in a scene, what they cost, and how their loyalty is recorded. It adds no new die or track; loyalty is F16 standing.
+Fictional tabletop reference. Companion to F23 (factions), F16 (standing and obligations), F18 (economics), F11 (action economy) and the NPC archetypes ([NPC archetypes](../Game%20Master/NPCs.md#gm-05--npc-quick-build-and-archetype-reference)). **Status: Owner-approved working procedure (OD-29, 2026-12-18; confirmed by the owner as U18-01, 2026-12-24, CF-056), playtest required.** §§1–8 are ratified as written subject to the clarifications below. Every number here (command limit, price ratios, hazard surcharge, provisions, starting standings and thresholds) is an **approved working default that still requires playtesting and calibration**; the earlier (P) markers have been removed. Use F23A when helpers are part of play. Its approval does not switch on this or any other optional module in a campaign that does not use it. This does not approve NPC archetype numerical defaults, full faction simulations or other Proposed rules. It covers the non-player characters who work with a party: who they are, what they do in a scene, what they cost, and how their loyalty is recorded. It adds no new die or track; loyalty is F16 standing.
 
 **Current clarifications (OD-29).** The following govern §§1–8: use effective PRE for the command limit, counted per character at the current encounter boundary; direction does not take another NPC's independent turn or compel an action. A helper may refuse infeasible or outside-scope requests; no stacking or sharing of command limits to direct the same helper simultaneously. Use actual agreed job duration and comparable recorded earnings for equivalent work in the same timeframe; multiply by tier, then hazard ×1.5 once when applicable. If neither the hirer nor an established comparable/reference wage supports a figure, the parties must agree and record a quote before work, or no hire occurs; do not fabricate a universal conversion. Record payment, provision allocation and custody once, with terms, dates and termination; no debt or stock duplication. Provisions are fictional game units charged only once when due. Initial standing is for a new applicable relationship only, never a reset of existing standing. The +4 threshold permits an independently willing follower's commitment, not automatic recruitment. At −6 or lower the helper seeks to leave at the next feasible opportunity; no teleportation, mind control, or automatic hostility. Use established full NPC records or GM-approved builds under common rules; provisional archetype numbers retain their status. All numerical working defaults require F36.
 
@@ -62,11 +104,31 @@ A helper is always a full NPC: seven attributes, the usual derived statistics, g
 
 - **Initiative and actions.** A helper takes its own turn in the order, with its own main action, movement and reaction (F11). A helper is never a free extra action for the player.
 - **Direction.** The player may give a helper an instruction as incidental speech (a sentence). The helper carries it out as they see fit; the GM decides how a stressed or frightened helper behaves, and the helper's player-facing answer is the GM's.
-- **Command limit** *(P)*. A character can actively direct **max(1, floor(PRE / 25))** helpers at a time in an encounter (PRE 50 gives 2). Others act on their own as the GM runs them.
+- **Command limit.** A character can actively direct **max(1, floor(PRE / 25))** helpers at a time in an encounter (PRE 50 gives 2). Others act on their own as the GM runs them. Employing people does not use this limit (section 2a).
 - **Assistance.** A helper who helps with a check uses F11A Help and counts toward the R02 cap (+5 each, +10 total).
 - **Harm.** Helpers take harm and are stabilized as any NPC (F13). Their loss, if close to a character, is a distinct pressure event (F14A), usually moderate.
 
-## 3. Cost *(P)*
+## 2a. Helpers and work crews (U18-08)
+
+A **helper** is an individual played in scenes. A **work crew** is people hired or assigned to do a job, counted by their labor.
+
+| | Helper | Work crew |
+|---|---|---|
+| Record | An NPC with standing toward the character | Workers, qualified lead, labor-hours and agreed pay, on the project or facility record |
+| Rules | F23A | F21, F22D, [Agriculture](Agriculture.md), F22 staffing, or [Universal Progress Tracking](Universal%20Progress%20Tracking.md) |
+| Command limit | Counts while a character is actively directing them in an encounter | Does not count |
+
+- **Employment uses no command capacity**, however many people are employed.
+- **A crew member who joins a scene is an individual in it.** They follow section 2: their own turn, normal harm, and the command limit if a character actively directs them.
+- **One hour, one contribution.** Time in a scene or on another job is not credited to the project. In one work interval a person is the lead, an R02 helper or a parallel worker, never two of these. A helper who joins the crew contributes labor like anyone else and is not available elsewhere for that time.
+- **Project limits still apply:** competency, supervision, crew maximum, workspace, tools and parallel capacity. A large crew gives no bonus to a check beyond the two eligible R02 helpers.
+- **One hire, one payment.** Do not pay the same time as both a helper's fee and a crew wage.
+
+This adds no group unit and no mass-combat rule.
+
+**Example.** Mara (PRE 50, command limit 2) employs eight builders and travels with two guards. In an ambush at the site she directs both guards; the eight builders use none of her limit. One builder, Tolly, picks up a hammer and fights. He takes his own turn and the GM runs him, because Mara is already directing two. The hour Tolly spends in the fight is not credited to the building; the hours the other seven keep working are.
+
+## 3. Cost
 
 F18A now supplies approved monthly income and lifestyle guidance, not a universal daily wage table. Costs are therefore stated as **ratios to what the hirer's own character would earn for the same time**, so they follow whatever calibration is adopted.
 
@@ -76,9 +138,9 @@ F18A now supplies approved monthly income and lifestyle guidance, not a universa
 | Competent | **1×** | Technicians, guides, guards |
 | Expert | **2×** | Specialists, advisers, couriers with trusted routes |
 
-Add **Hazard**: dangerous work (an armed guard, a ride through bad territory) costs **+50%** *(P)*. Pay may be cash, goods, supply lots, labor or any other consideration that the campaign's economy supports, recorded once as an F18 obligation and valued at the quotes agreed under [Economics and Trade](Economics%20and%20Trade.md). Hirelings also need **provisions** (one food and one water ration unit per day, F20), which the hirer supplies.
+Add **Hazard**: dangerous work (an armed guard, a ride through bad territory) costs **+50%**. Pay may be cash, goods, supply lots, labor or any other consideration that the campaign's economy supports, recorded once as an F18 obligation and valued at the quotes agreed under [Economics and Trade](Economics%20and%20Trade.md). Hirelings also need **provisions** (one food and one water ration unit per day, F20), which the hirer supplies.
 
-**No earning to compare (Proposed 2026-12-13, retained under D-P2-07; playtest required).** If the hirer has no recorded earning for equivalent work, use the daily wage of a comparable worker in that place (a recorded wage for that position first; otherwise the daily wage for the competency level that the campaign's profile supplies, in the profile's own currency or value unit, from the wage slot described in [Property and Facilities](Property%20and%20Facilities.md#3-wages-used) and [Campaign Profiles](Campaign%20Profiles.md#pt-14)). Where neither a recorded wage nor a profile-supplied wage exists, the parties agree and record a quote before work, or no hire occurs, as the OD-29 clarification above already provides.
+**No earning to compare (approved working procedure, U18-01; playtest required).** If the hirer has no recorded earning for equivalent work, use the daily wage of a comparable worker in that place (a recorded wage for that position first; otherwise the daily wage for the competency level that the campaign's profile supplies, in the profile's own currency or value unit, from the wage slot described in [Property and Facilities](Property%20and%20Facilities.md#3-wages-used) and [Campaign Profiles](Campaign%20Profiles.md#pt-14)). Where neither a recorded wage nor a profile-supplied wage exists, the parties agree and record a quote before work, or no hire occurs, as the OD-29 clarification above already provides.
 
 A helper is **never** purchased outright. People are not property, and a follower's cost is the care and risk the character takes on, not a price.
 
@@ -86,7 +148,7 @@ A helper is **never** purchased outright. People are not property, and a followe
 
 A helper's attitude toward a character is an F16 **standing** (−10 to +10) with a stated scope. It starts at **+1** for a hireling on a fair contract, at **+3** for an ally who shares the goal, at **+4** for a new follower, and at **0** for a contact. Standing changes only by evidenced events: ±1 minor, ±2 significant, ±3 major, exactly as F16 says. There is no morale roll (F12) and no automatic check.
 
-| Standing | What the helper will do *(P)* |
+| Standing | What the helper will do |
 |---|---|
 | +6 to +10 | Takes real risk or spends their own resources for the character |
 | +2 to +5 | Does the job and covers ordinary risk |
@@ -94,7 +156,7 @@ A helper's attitude toward a character is an F16 **standing** (−10 to +10) wit
 | −5 to −2 | Refuses risky tasks, withholds effort, may quit at a natural break |
 | −10 to −6 | Leaves, informs on or acts against the character if the fiction offers a way |
 
-These are cues for the GM, not scripts; the helper still has their own goals and judgment.
+These are cues for the GM, not scripts; the helper still has their own goals and judgment. Loyalty to a faction is a separate entry ([Standing](#standing), U18-06).
 
 **What moves standing.** Keeping promises, paying on time, sharing danger fairly and treating the helper with respect raise it. Breaking a contract, leaving them to danger, using them for something outside the agreement and abandoning them lower it. A helper who is badly used leaves; one who is well treated may bring the character trouble out of loyalty.
 
@@ -112,6 +174,7 @@ These are cues for the GM, not scripts; the helper still has their own goals and
 |---|---|
 | How many can I direct in a fight? | max(1, floor(PRE / 25)) |
 | Do helpers get free actions? | No; they act on their own turns |
+| Does my work crew use up that limit? | No. Only individuals you actively direct in the scene count (section 2a) |
 | What do they cost? | 0.5×, 1× or 2× your daily earning for the job; +50% if dangerous |
 | How do I know they will stay? | Their F16 standing; −6 or lower and they leave |
 | Do they level up? | They use the normal NPC rules; no separate advancement |
@@ -130,4 +193,4 @@ These are cues for the GM, not scripts; the helper still has their own goals and
 
 Not playtested; F36 must test whether helpers crowd the table or make parties safer than the design intends.
 
-**Publication reference:** GM Handbook Block 4 includes a worked helper example; proposed ratios, limits and standing thresholds unchanged.
+**Publication reference:** GM Handbook Block 4 includes a worked helper example; ratios, limits and standing thresholds unchanged (approved working defaults, U18-01).

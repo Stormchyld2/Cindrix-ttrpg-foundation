@@ -18,6 +18,9 @@ Controlling standard: [Worldbuilding Standards](../Governance/WORLDBUILDING-STAN
 
 ## Population and cultures
 
+- For a settlement: the declared population and, if useful, a descriptive scale label. The label has no mechanical effect ([Settlement scale](../Rules%20and%20Mechanics/Construction.md#settlement-scale-u18-02)).
+- If the game configures a population-to-labor conversion, record it in the campaign profile and link to it here. The Foundation supplies none ([Available labor](../Rules%20and%20Mechanics/Construction.md#available-labor-u18-03)).
+
 <!-- Provide applicable details or link to authoritative evidence. -->
 
 ## Institutions
@@ -25,6 +28,8 @@ Controlling standard: [Worldbuilding Standards](../Governance/WORLDBUILDING-STAN
 <!-- Provide applicable details or link to authoritative evidence. -->
 
 ## Continuity
+
+- For a settlement: its current condition in a sentence, not a score, and the review interval the game uses ([Settlement condition and review](../Rules%20and%20Mechanics/Construction.md#settlement-condition-and-review-u18-04)).
 
 <!-- Provide applicable details or link to authoritative evidence. -->
 

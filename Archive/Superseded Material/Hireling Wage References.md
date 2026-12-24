@@ -1,6 +1,6 @@
 # Hireling Wage References (superseded)
 
-Two Blackbox-specific wage and payment references in the F23A hireling cost rules, replaced under the owner's U18 authorization of 2026-12-24 (CF-055) by wording that uses the configurable economic framework. They have **no active authority**. No ratio, hazard surcharge, tier, standing value or procedure changed; no replacement value was invented. Active text: [Factions and Followers](../../Rules%20and%20Mechanics/Factions%20and%20Followers.md#3-cost-p).
+Two Blackbox-specific wage and payment references in the F23A hireling cost rules, replaced under the owner's U18 authorization of 2026-12-24 (CF-055) by wording that uses the configurable economic framework. They have **no active authority**. No ratio, hazard surcharge, tier, standing value or procedure changed; no replacement value was invented. Active text: [Factions and Followers](../../Rules%20and%20Mechanics/Factions%20and%20Followers.md#3-cost).
 
 Provenance: each entry is the verbatim paragraph at Cindrix revision `db279eed3d1689ef100ee8a838073c8e323eb060`, with its file and line, the SHA-256 of the original (UTF-8, exactly as shown between the fences, without the trailing newline) and the active replacement.
 

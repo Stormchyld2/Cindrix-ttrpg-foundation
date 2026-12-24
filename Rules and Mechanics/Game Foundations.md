@@ -503,7 +503,9 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Indicator | One of twelve 0–6 world-state ratings. | F02.07, 8.1 |
 | Initiative | floor((DEX+PER)/2) stat. Encounter initiative score = D20 + IM, IM=floor((Initiative−50)/10). | 3.4, 4.1A |
 | Surprise (round 1) | Surprised participants lose main action, movement and reaction in round 1 only. | 4.1A |
+| Influence | What a faction can bring about in one matter and place, read from its assets, access, authority and relationships. Not a number. | F23, U18-05 |
 | Injury severity | Minor 1, moderate 2–3, severe 4–6, critical 7+ post-protection loss. | 4.3 |
+| Labor-day; labor pool | Eight active hours of one eligible worker; one declared number of labor-days for unlisted workers until the next review. No Foundation conversion from population. | F22, U18-03 |
 | Language modality | Expressive, receptive, reading, writing, each 0–5 (standard mechanic). | F07B |
 | Means | Optional 0–6 simplified wealth rating. | 7.2 |
 | Movement index | floor((STR+DEX+CON)/3). | 3.4 |
@@ -519,7 +521,9 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Stamina | floor((CON+WIL)/2), spendable physical reserve. | 3.4 |
 | Stress | 0–100 pressure record, separate from HP and stamina. | 4.4 |
 | *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Game%20Foundations.md).* | | |
+| Territory (faction) | The named places, facilities and access a faction actually holds. | F23, U18-05 |
 | Unstable | Zero-HP state with three deterioration boxes. | 4.3 |
+| Work crew | People hired or assigned to a job and counted by labor, not as F23A helpers. | F23A, U18-08 |
 | Zero Day | The contemporary starter adventure. | F26 |
 
 ## Part 2 — Rules index and owning book
@@ -667,7 +671,7 @@ Source definitions, not new mechanics. (P) denotes Proposed source rules; approv
 | Exposure interval (P) | Declared consequential hazard interval | F19C, F13 |
 | Potency / Incubation / Contagion (P) | Fictional illness exposure and progression | F20A (Disease) |
 | Unwell / Ill / Weakened / Sleepless (P) | Proposed illness conditions | F20A (Disease) |
-| Contact / Ally / Hireling / Follower (P) | Helper relationships and obligations | F23A |
+| Contact / Ally / Hireling / Follower | Helper relationships and obligations | F23A |
 | Resolve / Team Resolve (P) | Optional resource only; no Core hero pool | F28A |
 | Tone / Lethality dial | Approved campaign settings, playtest required | F28B |
 | Preparation checklist / Desk reference (P) | First-session and resolution aids | GM-14, GM-01 |

@@ -437,7 +437,7 @@ Source: [Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md](https
 
 Status: **Approved setting and design intent (2026-12-09, DR-26 Option A); no value changed.** The intent is the approved setting. The calculations below are an analysis of the existing reference values; they are **not** proof that those values are balanced, and findings RF-21, RF-23, RF-24 and RF-78 remain recorded observations (RF-22 is closed by D-P4-03 below; RF-75 to RF-77 by the household procedure; RF-70 is closed as an accepted design decision, below). Scope: the Blackbox reference Dead Zone profile only; the wages of the reference Core and Signal Lost profiles are in dollars and are not covered.
 
-**Crew provisions (RF-78).** Construction crew cost figures count wages only. Where a table uses the Proposed [helper rules](Factions%20and%20Followers.md#3-cost-p) for crew members, their food and water are a separate stock cost the hirer supplies, not part of the wage figure. No value changes.
+**Crew provisions (RF-78).** Construction crew cost figures count wages only. Where a table engages crew members individually as hirelings under the [helper rules](Factions%20and%20Followers.md#3-cost) (approved working procedure, U18-01), their food and water are a separate stock cost the hirer supplies, not part of the wage figure. No value changes.
 
 **Later ruling.** The analysis below predates the [household food production procedure](Agriculture.md#f20d-household-food-production-procedure-blackbox-reference-dead-zone), which closed RF-75 (tenant sizing), RF-76 (availability of paid work) and RF-77 (land access). Where the analysis calls those open, that procedure governs. The other affordability findings remain as recorded.
 
@@ -502,7 +502,7 @@ Status: **Proposed (P), not canonical; not approved for play (DR-26 follow-up, 2
 Wage employment alone does not support a household at the reference values (F20B): one level 1 earner, paid for at most 159.6 days (RF-86, 2026-12-09), covers 16.4% of the grain of a household of four . B1 adds food to hired work; B2 counts a household's own production. They are alternatives and can be combined.
 
 ## 2. Proposal B1: in-kind compensation
-**Reusable mechanics.** F23A already says a hirer supplies one food and one water ration unit a day to a hireling, and that pay in a low-market profile such as the reference Dead Zone is usually goods or supply lots. F18 obligations record the hire. The F20 ration and the 1 VU anchor give the valuation.
+**Reusable mechanics.** F23A already says a hirer supplies one food and one water ration unit a day to a hireling, and that pay may be cash, goods, supply lots, labor or other agreed consideration. F18 obligations record the hire. The F20 ration and the 1 VU anchor give the valuation.
 
 **Questions and what the data shows.**
 - **Included or added.** If the ration is **included** in the existing wage, a level 1 worker's pay is unchanged in value: 319.2 VU becomes about 159.6 cash plus 159.6 rations (the earlier 532, 266 and 266 assumed 266 paid days). Nothing is gained. If it is **added**, total pay is 478.8 VU at the anchor.

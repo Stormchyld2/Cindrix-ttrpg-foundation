@@ -11,6 +11,7 @@ Hold, intact and outside the active Foundation defaults, the source game's confi
 - [Era Profile Configuration](Era%20Profile%20Configuration.md): the original three-era values of 27 tables (285 rows), keyed by profile slot, with the restoration and equivalence method.
 
 - [Map Notation Wording](Map%20Notation%20Wording.md): original regional-exploration wording replaced by CF-034.
+- [Review Cadence Configuration](Review%20Cadence%20Configuration.md): the source game's settlement, faction and property review intervals (U18-04, CF-056).
 - [Era Definition Wording](Era%20Definition%20Wording.md): the original glossary definition of Era.
 - [Currency Unit BVU](Currency%20Unit%20BVU.md): lines whose BVU notation became VU (CF-032).
 - [Equipment Price Configuration](Equipment%20Price%20Configuration.md): original equipment price cells (CF-033).

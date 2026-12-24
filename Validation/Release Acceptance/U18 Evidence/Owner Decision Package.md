@@ -1,6 +1,6 @@
 # U18 Owner Decision Package
 
-Consolidated owner decisions for U18 (Settlements, Factions and Followers). Prepared 2026-12-24 under CF-055. **Nothing here is implemented.** Existing approvals are not re-asked; only genuine open decisions or conflicts appear. Baseline: [README](README.md). Every recommendation keeps D100 primary resolution, existing secondary dice, theater-of-the-mind play, paper-first operation and no mandatory accounting. None adds a die, track, grid or software requirement.
+Consolidated owner decisions for U18 (Settlements, Factions and Followers). Prepared 2026-12-24 under CF-055. **Owner answers (2026-12-24, CF-056): U18-01 A (in place of the recommended B); U18-02 A; U18-03 A, with campaign-configured population-to-labor conversions allowed; U18-04 a1 and b1; U18-05 A; U18-06 A; U18-07 A; U18-08 A. All are implemented; see [Implementation and Verification](Implementation%20and%20Verification.md).** The text below is the package as presented, before implementation. Existing approvals are not re-asked; only genuine open decisions or conflicts appear. Baseline: [README](README.md). Every recommendation keeps D100 primary resolution, existing secondary dice, theater-of-the-mind play, paper-first operation and no mandatory accounting. None adds a die, track, grid or software requirement.
 
 ## U18-01: Classification of F23A helper provisions
 

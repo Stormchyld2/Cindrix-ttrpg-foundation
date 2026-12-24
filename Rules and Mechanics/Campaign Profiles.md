@@ -25,6 +25,7 @@ A campaign profile (above) is a **named bundle** of choices. The Foundation's co
 | Currency and value | currency or value unit, wages, prices, starting funds | [Economics and Trade](Economics%20and%20Trade.md), [Property and Facilities](Property%20and%20Facilities.md) |
 | Local economic condition | whether a market functions, is disrupted (F18C market state) or is run by barter, labor or custody | [Economics and Trade](Economics%20and%20Trade.md) |
 | Chronology and transitions | optional dates, regional thresholds and transitions | [Game Foundations](Game%20Foundations.md), [World Simulation](World%20Simulation.md) |
+| Settlement and faction administration | review interval for settlements, factions and property; an optional population-to-labor conversion (the Foundation supplies none) | [Construction](Construction.md#settlement-condition-and-review-u18-04), [Factions and Followers](Factions%20and%20Followers.md) |
 
 Rules of use:
 

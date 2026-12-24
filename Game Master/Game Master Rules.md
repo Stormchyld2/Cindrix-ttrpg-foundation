@@ -95,7 +95,7 @@ Next event/review: ______
 | | | | | |
 | | | | | |
 
-For a helper record use the NPC card plus type, scope, compensation, duration, standing and termination terms. Use approved F23A direction and compensation procedures where applicable; playtest required. Do not introduce a separate loyalty track. F22 owns capacity; F18 owns transactions. For a simple residence or contact, a single line of notes is enough.
+For a helper record use the NPC card plus type, scope, compensation, duration, standing and termination terms. Use approved F23A direction and compensation procedures where applicable; playtest required. Do not introduce a separate loyalty track. If the helper also has a loyalty to a faction, note it as a second standing with its own scope (U18-06). Put a work crew on the project or facility record instead (workers, lead, labor-hours, agreed pay); it does not use anyone's command limit (U18-08). F22 owns capacity; F18 owns transactions. For a simple residence or contact, a single line of notes is enough.
 
 **Publication check:** These are reusable source templates, not final print layouts. No new rules or mandatory records.
 
@@ -126,7 +126,7 @@ Region: ______ Profile and campaign date: ______ Visible to: players / GM only
 
 A reusable summary of existing settlement records, expandable as required. It adds no rule, does not replace the authoritative detailed records and introduces no competing calculation. Use existing fields and units only. Property: F22. Money and markets: F18. Stock: F17 and F20. Construction and projects: F21. Organizations: F16 and F23. Events: F24. Separate installed capacity, operational capacity, demand and actual service.
 
-Settlement ID: ______ Name: ______ Location or map: ______ Profile and campaign date: ______ Population: ______ Leadership and authority (F16, F23): ______
+Settlement ID: ______ Name: ______ Location or map: ______ Profile and campaign date: ______ Population: ______ Scale label (optional, no effect): ______ Leadership and authority (F16, F23): ______
 
 | Function | Installed capacity | Operational capacity | Demand | Actual service | Notes |
 |---|---|---|---|---|---|
@@ -141,12 +141,12 @@ Settlement ID: ______ Name: ______ Location or map: ______ Profile and campaign 
 | Education | | | | | |
 | Trade | | | | | |
 
-Labor, morale and infrastructure: ______ Currencies and units accepted (F18): ______ Markets and suppliers (market ID, location, access): ______ Property and facility records (F22A): ______ Stock and inventory references (F17, F20): ______ Regional indicators affecting this settlement (card reference): ______ Open projects and due events (F21, F24): ______ Next review date: ______
+Labor available until next review (labor-days, and source: listed workers / declared pool / campaign conversion): ______ Committed: ______ Morale and infrastructure: ______ Condition in a sentence (no score): ______ Currencies and units accepted (F18): ______ Markets and suppliers (market ID, location, access): ______ Property and facility records (F22A): ______ Stock and inventory references (F17, F20): ______ Regional indicators affecting this settlement (card reference): ______ Open projects and due events (F21, F24): ______ Review interval: ______ Next review date: ______
 
 ## Faction extension to the organization record (F23)
-For an active faction add objectives, territory, membership/asset references, and relevant relationships only. Record standing toward a named audience using GM-07; preserve GM-only knowledge. For an optional progress clock declare the target and prerequisites before work begins; record evidenced milestones, cap progress at target, and verify prerequisites before completion. Do not create a global faction score or duplicate assets.
+For an active faction add objectives, territory, membership/asset references, and relevant relationships only. Record standing toward a named audience using GM-07; preserve GM-only knowledge. For territory list named places, facilities and access actually held, with the basis and any dispute. Read influence from assets, access, authority and relationships; write no influence number. For an optional progress clock declare the target, prerequisites, costs, labor and work interval before work begins; note what earned each step so nothing is credited twice, cap progress at target, and verify prerequisites before completion. Do not create a global faction score or duplicate assets.
 
-Audience/scope ____ | Standing ____ | Source/event/date ____ | Visibility ____ | Objective ____ | Clock progress/target ____ | Prerequisites ____ | Next action/review ____.
+Audience/scope ____ | Standing ____ | Source/event/date ____ | Visibility ____ | Objective ____ | Clock progress/target ____ (what earned each step ____) | Work interval, costs, labor ____ | Prerequisites ____ | Territory: place or access / basis / disputed by ____ | Next action/review ____.
 
 ## Shared campaign event ledger (F24)
 Use one ledger for faction actions, legal follow-ups, outbreaks, property events and other scheduled consequences. Record only relevant events. Advance the campaign clock to the next meaningful due event; verify prerequisites, resolve uncertainty under existing rules, apply effects once, disclose only observable consequences, then continue. Review conflicting same-time events together. Explicitly reschedule or abandon blocked events; do not silently complete them. Link to authoritative inventory, faction or settlement records instead of copying balances.
@@ -255,14 +255,25 @@ Editorial tabletop guidance using F16/F16A, F23/F23A, F24, F18, F22 and F26. Pla
 ### Civic and organizational play
 Establish the institution's purpose, actual jurisdiction, decision process, current leadership, resources and affected people. Ask what the characters want to accomplish and what authority or consent is required. Routine participation needs no check. For meaningful uncertainty, declare a feasible result and use the existing social, research, leadership or project procedure; do not treat a successful check as an appointment, election, legal judgment or consent from everyone. Use fictional institutional procedures established before the outcome. Resolve off-screen administration in a summary unless players want to explore it.
 
-For a new association, record purpose, willing members, agreed responsibilities, authority, actual funds/assets and access. Use the existing GM-17 organization record, F18 obligations, F17 stock, F22 facilities and F23 faction record. Leadership changes, departure, division or merger require an actual decision and agreed or adjudicated asset disposition; do not duplicate assets, assume universal loyalty or erase debts. Proposed F23A encounter command limits are not a membership cap.
+For a new association, record purpose, willing members, agreed responsibilities, authority, actual funds/assets and access. Use the existing GM-17 organization record, F18 obligations, F17 stock, F22 facilities and F23 faction record. Leadership changes, departure, division or merger require an actual decision and agreed or adjudicated asset disposition; do not duplicate assets, assume universal loyalty or erase debts. F23A encounter command limits are not a membership or employment cap (U18-08).
 
 **Worked example:** Residents form a voluntary association to reopen a reading room. The owner permits access, two volunteers agree to help, and the association agrees to pay a supplier from its actual funds. The council schedules a review for Friday. Ordinary agreement requires no roll. If an uncertain proposal is contested, declare the feasible concession and use F16; the council still decides according to its established fictional procedure. A separate neighborhood group may pursue an unrelated goal. The characters may join, negotiate, volunteer or walk away. Record actual consent, payment and service capacity rather than a new influence meter.
 
 ### Standing and independent action
 Use GM-07 for scoped standing and the existing GM-17 faction extension/event ledger. A faction at +2 toward the association receives a verified significant benefit; the GM adjudicates +2, producing +4 toward that audience only. A separate audience remains unchanged. Do not award another increase merely because the associated check succeeded. Optional R03 attitude adjustment only as F16 permits. Hidden motives and standings remain private until observable consequences are disclosed.
 
-If an organization undertakes a project, use F23 optional progress clocks only for meaningful milestones. Declare target and prerequisites using current F23 and [Factions and Followers](../Rules%20and%20Mechanics/Factions%20and%20Followers.md) (historical §8.4) (4 minor, 6 significant, 8 major, 12 regional). A completed clock with a missing prerequisite remains blocked; a clock is not authority, stock, or consent. Advance F11 to the next meaningful event under F24; check access, actual resources and conflicting simultaneous actions before recording effects once. For Standard, a goal, next event and brief outcome suffice; do not simulate every faction or impose an extra faction turn.
+If an organization undertakes a project, use the F23 optional progress clock only where tracking it matters. It advances by evidenced milestones, by Universal Progress Tracking, or both, and each accomplishment counts once (U18-07). Declare target and prerequisites using current F23 and [Factions and Followers](../Rules%20and%20Mechanics/Factions%20and%20Followers.md) (historical §8.4) (4 minor, 6 significant, 8 major, 12 regional). A completed clock with a missing prerequisite remains blocked; a clock is not authority, stock, or consent. Advance F11 to the next meaningful event under F24; check access, actual resources and conflicting simultaneous actions before recording effects once. For Standard, a goal, next event and brief outcome suffice; do not simulate every faction or impose an extra faction turn.
+
+### Faction influence and projects at the table (U18-05 to U18-07)
+Apply [Territory and influence](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#territory-and-influence-u18-05) and [Faction projects](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#faction-projects-u18-07).
+
+1. **Can it?** Name what the faction wants, where and from whom. Check only the records that goal needs: assets, access, authority, relationships. A liked faction with no authority cannot give an order; a hated one holding the only bridge still decides who crosses.
+2. **Is it in doubt?** If not, it happens in its actual time and at its actual cost, or it does not happen. If it is one uncertain act, use one check. If it is sustained work worth following, use one tracker.
+3. **At the review,** go through the work intervals that actually passed. For each: were time, cost and labor really spent? Then mark the check result or +1 for routine work. Mark a milestone only for something no interval credited.
+4. **Two factions affect each other?** Move each side's own standing entry once for the event. They need not move by the same amount.
+5. **Full tracker?** Check the prerequisites. If one is missing, it waits. If all hold, apply the result and its standing change once.
+
+Three lines on the faction record are enough: what it holds, what it wants next, and the tracker if one is in use. Skip factions that do not currently matter.
 
 ### Legal and institutional consequences
 Use GM-07 and F16A's six-step fictional procedure when applicable; use the approved procedure and OD-29 granular fictional values, subject to playtest. Establish jurisdiction, interested enforcer, evidence and severity. Distinguish suspicion, accusation and established findings; an accusation is not guilt. A minor property dispute can end at contact, a settlement, or a proportionate penalty rather than automatically proceeding through all steps. A character can contest evidence, seek an advocate, negotiate or accept a consequence. Record any actual obligation in F18 and custody change in F17; use F11 for time. No automatic standing penalty beyond the applicable event; no double-counted standing. Respect agreed boundaries and abstract distressing scenes when desired. Actual local institutional functioning, not era alone, determines access and procedure. This is fictional gameplay, not real-world legal guidance.
@@ -292,6 +303,17 @@ Use the GM-17 project desk tables and F21's approved roll-under workmanship proc
 Establish the community's actual authority, population, facilities, staff, inputs, access, service demand and dependencies. Use F22 capacity and F21 projects. Construction completion is not the same as operational service. Review the next significant maintenance, supply or staffing event on the shared F24 ledger. Players may lead, volunteer, trade, negotiate or leave. The community is not automatically theirs to command.
 
 **Example:** A clinic has installed capacity 10, staffing-supported capacity 6, input-supported capacity 4 and demand 8 in consistent service units. It delivers at most 4, leaving shortfall 4. If an actual supply delivery raises input-supported capacity to 7 and staffing remains 6, delivered capacity becomes 6 and shortfall 2. Do not automatically add deaths, stress or standing loss; apply existing governing rules only when an actual event justifies them. A new building alone does not improve staffing or supplies.
+
+### Settlement review at the table (U18-02 to U18-04)
+Apply [Construction, F22](../Rules%20and%20Mechanics/Construction.md#settlement-condition-and-review-u18-04). Choose any review interval that suits the campaign and write it on the settlement sheet. Between reviews, act only on major events.
+
+1. **What happened?** Post events, arrivals and departures since the last review. Count each at this review only.
+2. **What works?** Update the services in use.
+3. **How do people feel?** Apply the existing morale triggers, if morale is in use.
+4. **Who can work?** If labor is a real limit, write one number of labor-days for the coming interval and take each commitment from it once. Named workers are listed separately, never in both places.
+5. **What is next?** Check projects, due events and the next review date. Then describe the settlement in one sentence. Do not calculate an overall score.
+
+**Example.** At Stillwater's four-week review, population is 120 and the scale label is "river town". Water demand is 12 units a day and 9 are delivered (75%), so the water rating is 4. No essential service is at 2 or lower and nobody died; a long dispute over grazing was settled, so morale goes from 3 to 4. The GM declares 60 labor-days. The mill takes 25 and the cistern 30, leaving 5. The summary reads: "Short of water but coping, and in better spirits since the grazing settlement." A flood two weeks later prompts an extra review; the grazing settlement is not counted again.
 
 ### GM records and profile continuity
 Reuse GM-09 resource ledger, GM-17 property/project/organization records and event ledger, GM-10 market card and GM-08 route worksheet. For a production activity add source/lot reference, required inputs, work and completion date, declared output and actual output/loss. For a facility record installed/staff/input capacity, demand, delivered service and next dependency review. These are optional annotations, not extra ledgers. Standard records only meaningful constraints; Advanced/Simulation may detail season, schedules and resource flows. In Core, ordinary services and suppliers may already meet needs; Signal Lost may disrupt them; Dead Zone may require local production. Never assume collapse, scarcity or institutional failure merely from player preference.
