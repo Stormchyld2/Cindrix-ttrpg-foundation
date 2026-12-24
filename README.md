@@ -22,6 +22,15 @@ Independently playable paper tabletop RPGs. The Foundation is genre-neutral and 
 2. For Foundation development, read the [Development records](Development/README.md) and the [Foundation Development Roadmap](Development/Foundation%20Development%20Roadmap.md).
 3. To start a game from this template, follow [Initialization](Governance/PROJECT-INITIALIZATION.md), complete the [Project Definition](Development/PROJECT-DEFINITION.md) and obtain owner approval.
 4. Follow the [Development Lifecycle](Governance/DEVELOPMENT-LIFECYCLE.md).
+5. Read the [Foundation Integration Guide](Development/Foundation%20Integration%20Guide.md) and consult the [Mechanical Index](Development/MECHANICAL-INDEX.md) before designing or extending any mechanic.
+
+## Using the Foundation to build a game
+
+Inherit the universal core and organizational framework; select optional modules according to the approved game definition. Assess each Mechanical Index entry for applicability and resolve its dependencies. Configure permitted [campaign profiles](Rules%20and%20Mechanics/Campaign%20Profiles.md), [catalogue interfaces](Rules%20and%20Mechanics/Catalogue%20Interfaces.md) and [optional rules](Rules%20and%20Mechanics/Optional%20Rules.md). Do not treat archived setting-specific data or proposed values as mandatory universal rules.
+
+Before developing a game-specific mechanic, identify the gameplay requirement and consult the index: **reuse → configure → extend → propose a universal enhancement → create a genuinely game-specific mechanic**. Stop at the first adequate approach. Record dependencies and permitted configuration; obtain owner approval for substantive changes. The Foundation remains the universal master; derived games must not silently alter it. D100 primary resolution, D20 supporting mechanics, paper independence and Theater of the Mind remain binding.
+
+Record the exact Foundation revision or accepted release version used by each game, separately from the organizational framework version, ruleset revision date and game version. Review dependencies and migration effects before updating. Maintain the index with every approved mechanical addition, change or retirement. The index is a living navigation reference, not a substitute for authoritative rules or evidence. See the Integration Guide for complexity assessments, extension procedures, version updates and verification requirements.
 
 ## Governance
 - [DEVELOPMENT-GOVERNANCE](Governance/DEVELOPMENT-GOVERNANCE.md)
