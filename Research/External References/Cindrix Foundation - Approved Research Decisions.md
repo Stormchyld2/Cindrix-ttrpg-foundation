@@ -1,0 +1,601 @@
+# Cindrix TTRPG Foundation — Approved Comparative Research Decisions
+
+**Living implementation reference | Revision 1 | 24 December 2026**  
+**Owner:** Jay · **Design collaborator:** Atlas  
+**Scope:** approved additions arising from the separate comparative SRD research and paper-TTRPG design discussion; not the complete Foundation approval register.
+
+## Purpose and status
+
+This is the standalone decision document for our research-driven mechanical enhancements. It is deliberately outside the repository so the research discussion can continue without interrupting Claude's active development session. It captures the final rules and decisions at the recorded checkpoint in full detail, rather than the initial proposed mechanics or a synopsis.
+
+**Do not implement an item merely because it appears here.** Approved design and implementation status are different. Already implemented work must not be implemented a second time. Future additions belong in this document until Jay expressly schedules a separate implementation batch. Authoritative mechanics remain in the Foundation repository; this document is a portable snapshot and decision record, not an overriding ruleset.
+
+### Decision and implementation index
+
+| Item | Research topics | Approval / integration records | Status at snapshot |
+|---|---|---|---|
+| Resource depletion | R18 | CF-048–050; OQ-16–19; CF-045 rounding | Implemented; owner-approved structure and provisional numerical working defaults |
+| Regional/settlement resource availability | R19–20 | CF-048–050; OQ-13–15, OQ-20–24 | Implemented; owner-approved structure and provisional numerical working defaults |
+| Universal progress tracking | R11–17 | CF-051–054; OQ-25–28 | Implemented as the single authoritative extended-task framework; numerical calibration outstanding |
+| Independent danger tracking | R11–17, within UPT | CF-051–054 | Implemented within UPT; not a separate subsystem |
+| Character/module complexity, NPC and encounter design, ability specification, hazards | R39, R43–49, R51, R71–72 | Research candidates only | Not approved for mechanical implementation in this discussion; retain for review |
+
+### Non-negotiable design boundaries
+
+- D100 remains primary and D20 the established secondary die. Other polyhedral dice are justified optional tools only.
+- Paper-first, theater-of-the-mind play. No mandatory grid, tokens, software or external service. A dice tray utility may be offered separately but is not required or commissioned here.
+- Foundation stays genre-neutral, classless at its base, modular and usable for a single campaign profile or multiple configurable ones. Blackbox Protocol, Signal Lost, Dead Zone and Avendria's Legacy are application examples, not mandatory defaults.
+- Minimal bookkeeping: one record for one fact, one mechanical effect for one cause, no duplicate progress/resource/stock ledger unless different facts genuinely need separate records.
+- Retain established time, prerequisites, costs, constraints, explicit subsystem exceptions and source traceability. Real-world session cadence must not reset the game world.
+- No new mechanics, numerical values or balancing adjustments without owner authorization. Provisional defaults are not playtested or final.
+- General comparative research findings are inspiration only. Do not copy third-party games' settings, wording or entire systems; no license clearance is established by this record.
+- This artifact does not authorize changes to Claude's current assignment, development phase, issue register or other repositories.
+
+### Source checkpoint and evidence
+
+The read-only repository checkpoint is [main at a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/commit/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c), observed 24 December 2026. The primary research record is [Comparative SRD Research.md](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Research/External%20References/Comparative%20SRD%20Research.md), especially the initial 22 December approval and sections 017 and 018 (blob `f18dfd6b9fb30ecfdfbc2c742c87608b327a7768`). Later owner approvals and integration are recorded in the [Decision Register](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Development/DECISION-REGISTER.md) (blob `b1d4332a5380e855913d6889ded9d48277237d8a`).
+
+The following three chapters preserve the **complete current rules text**, including worked examples, populated reference tables and blank templates, as retrieved from the owner repository. Headings and source links are adapted for this portable document; no mechanical wording or numbers are changed. Earlier tentative parameters in the research record were resolved by subsequent owner decisions, so the final implementation text takes precedence over initial research proposals.
+
+| Chapter | Authoritative source | Retrieved blob SHA |
+|---|---|---|
+| 1 | [Resource Depletion and Availability.md](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resource%20Depletion%20and%20Availability.md) | `a33d7def6e16695a1f2b4def146d20e07e9d1762` |
+| 2 | [Resource Availability Reference Tables.md](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resource%20Availability%20Reference%20Tables.md) | `13b7c1d70b1297bbecb22e6c995601a93af20aa5` |
+| 3 | [Universal Progress Tracking.md](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md) | `c1f83d54f5245d810578359443895dbf3a26be02` |
+
+**RDA verification status.** The implementation [c4306a7](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/commit/c4306a73894ad27fa96d5284ea4ff655c0dffb87) recorded 39 implementation desk checks. CF-050 records Jay's approval of the three housekeeping choices (reset the carried consumption tally on depletion, retain the replenishment remainder during depletion, round reference figures to the nearest 5), and Atlas's targeted independent verification as reported by Jay: all twelve decisions, 40 columns/320 percentages and representative calculations. [RDA evidence](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Validation/Release%20Acceptance/RDA%20Evidence/README.md). This document reads back the current files; it does not rerun those tests or independently claim new test results.
+
+**UPT verification status.** CF-052 records implementation of the four OQ-25–28 decisions, 38 initial desk checks and archived R02 material. CF-053 records corrections after review of `d17c6c2`, six additional archived passages (22 total), 41 desk checks and the corrected count of 34 possible progress states including zero across the four sizes. CF-054 records the explicit retention of investigation's specialized objective and defender trace targets and the targeted independent verification of `8c01d3d` as reported by Jay. [UPT evidence](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Validation/Release%20Acceptance/UPT%20Evidence/README.md). Human playtesting, pacing and numerical calibration remain open for both systems. No new independent verification or human playtesting is asserted in this document.
+
+---
+
+## 1. Resource Depletion and Availability
+
+- Record ID: RDA (decisions CF-048 and CF-049)
+- Owner / authority: owner direction of 2026-12-22 and 2026-12-23 recorded in [Comparative SRD Research](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Research/External%20References/Comparative%20SRD%20Research.md#017--owner-approved-resource-depletion-and-availability-design-direction-2026-12-23); implementation authorized 2026-12-23 14:06Z; the twelve design decisions (OQ-13 to OQ-24) were resolved by the owner on 2026-12-23 14:24Z and are recorded in the [Decision Register](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Development/DECISION-REGISTER.md) under CF-049.
+- Approval classification: the **structure and procedures** are owner-approved (CF-049). **Every numerical value is a provisional working default that requires calibration and playtesting**, including the depletion threshold, the equal D20 bands, the seven-day fallback interval and every figure in the [Reference Tables](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resource%20Availability%20Reference%20Tables.md). Nothing here has been playtested; human playtesting and calibration obligations are preserved.
+- Applicable revision: Foundation main after `ea03755`.
+- Related records: [Economics and Trade](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Economics%20and%20Trade.md) (F17, F17D, F18C), [Inventory Rules](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Inventory%20Rules.md), [Survival](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Survival.md) (F20), [World Simulation](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/World%20Simulation.md) (F24), [Time and Actions](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Time%20and%20Actions.md), [Resolution](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resolution.md) (rounding, CF-045), [Campaign Profiles](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Campaign%20Profiles.md).
+
+### Purpose
+
+Two optional, genre-neutral procedures that answer different questions and are never merged:
+
+- **Depletion** answers *how long the supplies a group already holds will last*. It is an abstract alternative to exact counting for supplies whose exact quantity the game does not need to know.
+- **Availability** answers *how much of a resource a place can supply right now*. It is a reusable regional or settlement supply condition that persists between sessions.
+
+Both use one table style (a die selects a stage or a column). Neither adds a mandatory subsystem. A game that wants only exact counts, only fixed pools, or only the F18C market states uses none of this file.
+
+### Applicability and prerequisites
+
+- Optional. A game elects depletion, availability, both or neither, and may elect them for some resources only.
+- D100 remains the primary resolution mechanic and D20 the established secondary mechanic. D12, D10, D8, D6 and D4 are needed **only when elected**.
+- Paper only. A pencil, the records below and physical dice suffice. No grid, hex, software or per-transaction simulation is used.
+- No game-specific content. Resources, categories, intervals and values are configurable; the examples and the reference tables are illustrations and working defaults, not canon.
+
+### Terms and what stays separate
+
+| Term | Meaning | Owner of the fact |
+|---|---|---|
+| Resource quantity | How much of a supply a holder has | Exact count (Inventory, F20 days of supply) or a depletion stage (this file) |
+| Equipment condition | Wear of an item (Usable, Degraded, Unusable) | Inventory Rules, F21 |
+| Temporary readiness | Short-term fitness such as fatigue or pressure | Existing readiness and pressure rules |
+| Permanent competence | Skills and competencies | Competencies, Advancement |
+| Access | Whether the buyer may obtain an item (codes C, R, Ra, U) | F17D |
+| Stock | What a seller physically holds | F17, Inventory Rules |
+| Availability profile | The share of normal stock a place can supply in a resource category | This file |
+| Market state and price | F18C route, local supply, state, price factor, purchase limits | Economics and Trade F18C |
+| Affordability and price | Purchasing power and cost | F18, F18A |
+| Legal restriction | Permission to possess or sell | Law and faction rules, F17D access step |
+
+A stage or profile never changes any other row. Each effect is applied **once, at its own layer**: a shortage already expressed by an F18C state factor is not applied a second time by an availability profile; a profile adds no price factor, purchase limit or access restriction; and a depleted stage is never also charged as an exact quantity (see [No double charging](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resource%20Depletion%20and%20Availability.md#15-no-double-charging)).
+
+### Part 1. Stepped resource depletion
+
+#### 1.1 Stages
+
+A depletion-tracked supply (a **pool**) is always at one stage:
+
+| Stage | Die | Optional descriptive label |
+|---|---|---|
+| 5 | D12 | abundant |
+| 4 | D10 | well stocked |
+| 3 | D8 | adequate |
+| 2 | D6 | low |
+| 1 | D4 | critical |
+| 0 | none | depleted (exhausted) |
+
+Labels are optional. A pool starts at the stage the GM states from the fiction.
+
+#### 1.2 Depletion check
+
+1. A **qualifying interval** is a span of use the game declares meaningful for that resource. Intervals are **game-configurable**; the list below gives illustrations only, not defaults. Individual uses inside an interval trigger nothing.
+2. At the end of a qualifying interval in which the pool was used, the pool is checked as many times as section 1.4 requires. A check is one roll of the pool's current die.
+3. If the roll is **1 or 2** (depletion threshold 1–2), the pool drops one stage (D12 to D10, D10 to D8, D8 to D6, D6 to D4, D4 to depleted). Otherwise the stage is unchanged.
+4. Depleted means exhausted: the pool supplies nothing. Consequences are those of the existing rule for that supply (for example F20 deprivation for food and water). This file adds no new penalty.
+5. A pool not used during the interval is not checked.
+
+The threshold 1–2 is **owner-adopted subject to playtesting**. A game may declare a different threshold; the probabilities and longevity for thresholds 1, 2 and 3 are in the [RDA Evidence](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Validation/Release%20Acceptance/RDA%20Evidence/README.md).
+
+Illustrative qualifying intervals (not defaults): food, a day; water, a day or an extended activity; ammunition reserves, after an encounter; fuel, an operating interval of the vehicle or machine; medicine, a treatment; crafting materials, a work interval; ritual or spell components, a relevant casting; batteries, an operating interval; settlement provisions, a week; expedition supplies, a travel interval.
+
+#### 1.3 Replenishment
+
+Replenishment restores a pool from the supplies **actually acquired**, never from time alone.
+
+1. For each resource the game declares a **restoration quantity Q**: the fixed quantity of that supply that restores one stage. Q is one figure per resource; a game may declare a different Q for a particular stage.
+2. The pool keeps a **remainder** (a tally of acquired quantity not yet enough for a stage). When supplies are acquired, add the acquired quantity to the remainder. While the pool is below stage 5 and the total is at least Q, subtract Q and raise the pool one stage. Repeat.
+3. If the pool is below stage 5 after that, the total left (always less than Q) is the new remainder and stays on the record.
+4. If the pool reaches stage 5, any quantity left over is **not lost and is not kept as a remainder**: it is recorded as **separate exact stock**. The holder may later add separate stock to the pool; that is then an acquisition, counted once, and the quantity leaves the separate stock.
+5. A pool cannot rise past what its holder can store or carry under the existing capacity rules.
+6. Acquisition is whatever the existing rules produce (purchase, scavenging, production, gift, delivery). The acquired quantity is counted once.
+7. When a pool becomes depleted, its remainder keeps its value; replenishment then raises it from stage 0 as above.
+
+#### 1.4 Shared pools and consumption units
+
+Demand is measured in **consumption units** defined by **how the resource is actually used**, declared by the game for each resource (the resource's **consumption driver**):
+
+| Resource (illustration) | Consumption driver | One unit |
+|---|---|---|
+| Food, water | Each person fed | One person at the standard requirement (a person needing more or less counts proportionally) |
+| Vehicle or machine fuel | Each vehicle or machine operated | One vehicle operated for the interval. Passengers and crew do not change it |
+| Ammunition reserves | Each firing group in the encounter | One group |
+| Medicine | Each patient treated | One patient |
+| Ritual or spell components | Each relevant casting | One casting |
+
+For each resource the game also declares **S**, the number of consumption units that produce one check. The pool record carries a **carried tally** of consumption units not yet used. At the end of each qualifying interval:
+
+1. Add that interval's consumption units to the carried tally.
+2. **Checks = the whole number of S contained in the carried tally** (round down).
+3. Subtract checks × S from the tally and keep the remainder for the next interval. Incomplete units are **carried forward, never rounded up** at any interval.
+4. Roll the checks one after another with the die current at that moment, stopping at once if the pool becomes depleted. A depleted pool's carried tally is set to 0.
+
+A newly created pool has a carried tally of 0.
+
+#### 1.5 No double charging
+
+- An expenditure is charged to **exactly one** account, exact or abstract.
+- A game may hold **exact quantities and an abstract reserve together**: known units (for example loaded rounds) stay exact and fall one at a time; the die tracks only the **reserve** whose count the game does not keep. A unit moved from the reserve into exact tracking is taken from the reserve once.
+- A die can never supply what is known not to exist. An exact count of zero supplies nothing, whatever the die says.
+- Fixed pools (an explicit capacity such as a magazine, a charge count or a power rating) remain as the existing rules state and are not converted into stages.
+- F20 days of supply is a derived view of exact stock. A pool tracked by stage does not also keep a days count for the same supply.
+
+### Part 2. Hierarchical resource availability
+
+#### 2.1 Structure
+
+A **resource availability table set** has five tables, one for each **severity category** (the prevailing condition):
+
+| Category | Secondary die | Columns |
+|---|---|---|
+| 1 (most severe) | D4 | 4 |
+| 2 | D6 | 6 |
+| 3 | D8 | 8 |
+| 4 | D10 | 10 |
+| 5 (most favourable) | D12 | 12 |
+
+That is 40 columns. Each column holds the **complete availability profile**: one **percentage of normal stock** for every resource category the game defines. One secondary roll selects one column and therefore every resource category at once; there is no roll per resource or per merchant. The Foundation provides one complete reference set of all 40 columns and blank templates in [Resource Availability Reference Tables](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resource%20Availability%20Reference%20Tables.md). Its figures are provisional working defaults; a game may replace any of them.
+
+#### 2.2 What a percentage means
+
+An availability percentage is the **proportion of normal stock** that is available. A seller's **available stock level** = its normal stock of that resource category × the percentage, rounded once to a whole sale unit (Resolution rounding convention, CF-045). *Normal stock* is the quantity the GM or the game establishes for that seller when fully supplied. The percentage is **not** a probability of finding an item, and no routine per-item roll and no second purchase restriction is derived from it.
+
+#### 2.3 The three procedures
+
+| Procedure | When | What is rolled | Effect |
+|---|---|---|---|
+| **Initial generation** | A profile first needs a condition | D20 selects the category, then that category's die selects the column | Records category and column |
+| **Variation** | A refresh is due (2.5) | Only the current category's die. The D20 is **not** rolled | Replaces the column; category unchanged |
+| **Transition** | A development justifies lasting change (2.6) | Nothing by default | The GM moves the category; then a variation roll selects a column |
+
+**D20 category bands.** Equal bands are the **configurable working default**: 1 to 4 category 1, 5 to 8 category 2, 9 to 12 category 3, 13 to 16 category 4, 17 to 20 category 5. A game may reweight them. The GM may **assign** the category without rolling when established circumstances dictate, and records it as assigned.
+
+**Persistence.** The category is persistent. It does not change because a session ended, because time passed or because a variation gave a poor column.
+
+#### 2.4 Profile scope
+
+- The default is a **regional profile**. A **settlement override** (its own category, column and record line) is made only where a settlement's circumstances materially differ from its region.
+- A settlement without an override uses the regional profile. All merchants and facilities share the profile of their settlement or region; merchants are not individually generated.
+- The one-roll rule applies **per profile**: the regional profile and each settlement override are each rolled at most once per refresh.
+
+#### 2.5 Refresh and continuity
+
+- **At most one routine variation roll per profile** is made in session preparation, and only when the in-game time since that profile's last refresh has reached its **refresh interval**.
+- Refresh intervals are **configurable in-game durations**, declared per profile for its location, setting and economic circumstances. **Seven days is the optional fallback** used only when a game declares nothing. Illustrative ranges (not defaults): major commercial centre 1 to 3 days, established town 3 to 7, rural settlement 7 to 14, remote settlement 14 to 30; an isolated outpost depends on deliveries and wilderness on natural replenishment.
+- A real-world session boundary, weekly cadence or calendar date never resets or refreshes a profile.
+- **Never refresh during a continuing shopping trip.** If play resumes mid-trip, or before the interval has elapsed, the existing column is kept. A refresh is applied only in preparation, or on arrival at the profile after an absence.
+- **No rerolls.** The D20 is never rerolled in a routine refresh. Ordinary merchant visits and repeated shopping attempts generate no roll and cannot be repeated for a better result.
+- **Merchants carry only goods appropriate to their business.** A percentage applies only to categories a merchant actually deals in.
+- **Supply severity and resupply frequency are independent.** The category and column say how much can be supplied; the interval says how often it is re-examined.
+
+#### 2.6 Stock, events and transitions
+
+- Where quantities are tracked, **purchases reduce established stock.** A refresh **never erases previous purchases, losses or other recorded stock changes, never creates unexplained inventory and never overrides established fictional circumstances**. At a refresh, tracked stock is restored only toward the new available stock level, never above that level, and stock actually held is never removed by the refresh.
+- **Actual events change stock directly:** deliveries, losses, raids, disruptions and player interventions add or remove tracked stock at once.
+- **Transition.** A lasting change of category needs a **recorded cause** (for example a route cut or restored, a destroyed or rebuilt facility, a harvest, a sustained player intervention). **Ordinary developments change the category by one step** (toward category 1 for deterioration, toward category 5 for recovery). **Exceptional developments may justify a larger change at the GM's discretion**, with the cause recorded. The category stays within 1 to 5. After a transition, the new category's die selects the column. Recovery is causal and gradual; it is never automatic with time.
+- **Regional indicators.** F24 indicators (food distribution, transportation, economy, healthcare and others) may be cited as a cause; the records are never required to move together.
+
+#### 2.7 Interaction with existing market rules
+
+| Existing rule | Relation |
+|---|---|
+| F17D codes C, R, Ra, U | Unchanged. The profile never changes a code. Access is decided first. |
+| F17 stock and restock | The profile's refresh interval replaces the weekly restock note for that profile only. Where a game does not use this file, F17 is unchanged. |
+| F18 price | Unchanged. A profile adds no price factor. |
+| F18C market state, price factors, limits | Unchanged and authoritative where used. **Availability, F18C states, prices, access and stock stay distinct; no scarcity effect is applied twice.** A game that uses both declares which one expresses each shortage. |
+| F20 days of supply | Exact food and water stock stays in days of supply; a stage-tracked pool is a game choice for an uncounted supply (1.5). |
+| F24 world simulation | Cited causes only (2.6). |
+
+### GM availability record
+
+One line per profile (regional or settlement override):
+
+| Field | Content |
+|---|---|
+| Unit | Region or settlement name, and whether regional or an override |
+| Category | 1 to 5, and whether rolled (D20) or assigned |
+| Die and column | The secondary die and the selected column number |
+| Percentages | The column's percentage for each resource category (copied once from the table) |
+| Last refresh | In-game date and time of the last variation or transition |
+| Interval | Refresh interval (seven days if none declared) |
+| Notes | Causes of transitions; deliveries, losses, interventions; tracked stock changes |
+
+Blank form:
+
+| Unit | Category (D20 / assigned) | Die and column | Percentages by resource category | Last refresh (in-game) | Interval | Notes |
+|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |
+
+Pool record (one line per depletion-tracked pool): pool and holder; stage (die); consumption driver and unit; S; carried tally; Q; remainder; separate stock; date of last check.
+
+### Worked examples
+
+Numbers in the examples are fixtures chosen to exercise the procedures. They are not defaults, and no example is canon.
+
+**Example 1, modern: vehicle fuel (S = 1, Q = 10 litres).** Fuel is a pool at D10 (stage 4); the interval is a day of driving and the driver is the vehicle operated. A car carrying four people and a car carrying one each give 1 unit a day: 1 check. Day 1 roll 7: no change. Day 2 roll 2: the pool drops to D8. The group buys 20 litres: D8 rises to D10 and then to D12 (stage 5), nothing left over. Buying 30 litres instead: D10, D12, and the 10 litres left over become separate exact stock.
+
+**Example 2, survival: shared food (S = 4, Q = 10 rations).** Three people at the standard requirement, pool at D8 (stage 3). Day 1: units 3, carried tally 3, checks ⌊3÷4⌋ = 0, tally kept 3. Day 2: tally 6, 1 check (roll 5: no change), tally 2. Day 3: tally 5, 1 check (roll 1: the pool drops to D6), tally 1. Foraging yields 15 rations: remainder 15, D6 rises to D8 (remainder 5), which stays on the record.
+
+**Example 3, fantasy: spell components (exact plus reserve).** A caster holds three exact rare crystals, reduced one per use, and a pouch of common powder tracked as a pool at D10 with the casting as driver (S = 3). A casting that uses a crystal is charged to the exact count only. Each casting that uses the powder adds one unit; the third casting in the carried tally triggers one check. If the crystals reach zero, the die cannot supply any.
+
+**Example 4, availability (settlement override).** A region's profile is category 3 (D8), column 5 (percentages from the [Reference Tables](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resource%20Availability%20Reference%20Tables.md): food 55%, water 60%, medicine 35%). A frontier settlement's circumstances materially differ, so it gets its own profile: D20 = 7, category 2 (D6); D6 = 4, column 4 (food 30%, water 45%, medicine 20%, fuel 15%, tools 30%, construction materials 25%, ammunition 20%, clothing 55%). Its normal food stock is 40 units; 30% available stock is 12 units. The interval is the seven-day fallback. The group returns on day 4 of the same trip: the column is kept. After 12 days away, at the next preparation the interval has elapsed: the GM rolls only D6 and records the new column; had a bridge been destroyed, the GM would record that cause and move the category one step.
+
+**Example 5, stock continuity.** A seller has a normal stock of 80 units; at the old column (50%) its level is 40 and it holds 40. The group buys 15: 25 held. At refresh the new column is 25%: level 20. The seller keeps the 25 it holds (nothing is removed) and receives no restock until its stock is below 20. At a later refresh to 75% the level is 60: it may restock toward 60, never above it, with the deliveries explained in the fiction.
+
+### Verification reference
+
+Depletion longevity, boundaries and the executed checks are in the [RDA Evidence](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Validation/Release%20Acceptance/RDA%20Evidence/README.md). At threshold 1–2 with independent checks and no replenishment: stage probabilities 1/6, 1/5, 1/4, 1/3, 1/2 and expected checks 6, 5, 4, 3, 2 (20 from D12). This arithmetic validates the threshold; it is not a balance finding.
+
+---
+
+## 2. Resource Availability Reference Tables
+
+- Record ID: RDA-T (decision CF-049; part of [Resource Depletion and Availability](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resource%20Depletion%20and%20Availability.md#part-2-hierarchical-resource-availability))
+- Approval classification: the owner approved providing one complete, configurable, genre-neutral reference set (2026-12-23). **Every number below is a provisional working default that requires calibration and playtesting.** The values are not balanced, not playtested and not canon. They contain no setting-specific inventory.
+
+### How to use
+
+1. Select the category (D20 or assignment) and roll that category's die to select a column.
+2. Read down the column: each figure is the **percentage of normal stock** available in that resource category. A seller's available stock level is its normal stock × the percentage, rounded once to a whole sale unit (exact halves upward, Resolution rounding convention CF-045).
+3. A game may replace any value, rename, add or remove resource categories, or use the blank tables at the end. Resource categories not sold by a merchant are ignored.
+
+### Construction of the working defaults (so a game can replace them consistently)
+
+- Category 2 (D6) is the research's illustrative severe-shortage table, adopted verbatim for the eight categories it lists.
+- Every other table is generated from the first and last figure of each resource's row: the figures between are straight-line steps from the first to the last column, rounded to the nearest 5 (exact halves upward). The first and last figures are:
+
+| Resource category | Cat 1 | Cat 2 | Cat 3 | Cat 4 | Cat 5 |
+|---|---|---|---|---|---|
+| Food | 0–20 | 10–50 | 30–70 | 55–90 | 80–100 |
+| Water | 5–30 | 20–60 | 40–75 | 65–95 | 85–100 |
+| Medicine | 0–10 | 5–30 | 15–50 | 35–75 | 65–100 |
+| Fuel and power | 0–10 | 5–25 | 15–45 | 35–70 | 65–100 |
+| Clothing and textiles | 5–30 | 30–70 | 50–85 | 70–95 | 85–100 |
+| Tools | 0–15 | 15–40 | 30–60 | 50–80 | 75–100 |
+| Construction materials | 0–15 | 10–35 | 25–55 | 45–75 | 70–100 |
+| Ammunition | 0–10 | 5–30 | 15–45 | 35–70 | 65–100 |
+
+- Every figure is between 0 and 100. Within a table, columns never decrease. Between tables, both endpoints never decrease from one category to the next, so a more favourable category is never worse at either end.
+- No column is meant to be a normal market (100 percent) except at the favourable end of category 5.
+
+### Category 1 (most severe), D4: 4 columns
+
+| Resource category | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Food | 0% | 5% | 15% | 20% |
+| Water | 5% | 15% | 20% | 30% |
+| Medicine | 0% | 5% | 5% | 10% |
+| Fuel and power | 0% | 5% | 5% | 10% |
+| Clothing and textiles | 5% | 15% | 20% | 30% |
+| Tools | 0% | 5% | 10% | 15% |
+| Construction materials | 0% | 5% | 10% | 15% |
+| Ammunition | 0% | 5% | 5% | 10% |
+
+### Category 2, D6: 6 columns
+
+| Resource category | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| Food | 10% | 20% | 25% | 30% | 40% | 50% |
+| Water | 20% | 30% | 40% | 45% | 50% | 60% |
+| Medicine | 5% | 10% | 15% | 20% | 25% | 30% |
+| Fuel and power | 5% | 10% | 10% | 15% | 20% | 25% |
+| Clothing and textiles | 30% | 40% | 50% | 55% | 60% | 70% |
+| Tools | 15% | 20% | 25% | 30% | 35% | 40% |
+| Construction materials | 10% | 15% | 20% | 25% | 30% | 35% |
+| Ammunition | 5% | 10% | 15% | 20% | 25% | 30% |
+
+### Category 3, D8: 8 columns
+
+| Resource category | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Food | 30% | 35% | 40% | 45% | 55% | 60% | 65% | 70% |
+| Water | 40% | 45% | 50% | 55% | 60% | 65% | 70% | 75% |
+| Medicine | 15% | 20% | 25% | 30% | 35% | 40% | 45% | 50% |
+| Fuel and power | 15% | 20% | 25% | 30% | 30% | 35% | 40% | 45% |
+| Clothing and textiles | 50% | 55% | 60% | 65% | 70% | 75% | 80% | 85% |
+| Tools | 30% | 35% | 40% | 45% | 45% | 50% | 55% | 60% |
+| Construction materials | 25% | 30% | 35% | 40% | 40% | 45% | 50% | 55% |
+| Ammunition | 15% | 20% | 25% | 30% | 30% | 35% | 40% | 45% |
+
+### Category 4, D10: 10 columns
+
+| Resource category | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Food | 55% | 60% | 65% | 65% | 70% | 75% | 80% | 80% | 85% | 90% |
+| Water | 65% | 70% | 70% | 75% | 80% | 80% | 85% | 90% | 90% | 95% |
+| Medicine | 35% | 40% | 45% | 50% | 55% | 55% | 60% | 65% | 70% | 75% |
+| Fuel and power | 35% | 40% | 45% | 45% | 50% | 55% | 60% | 60% | 65% | 70% |
+| Clothing and textiles | 70% | 75% | 75% | 80% | 80% | 85% | 85% | 90% | 90% | 95% |
+| Tools | 50% | 55% | 55% | 60% | 65% | 65% | 70% | 75% | 75% | 80% |
+| Construction materials | 45% | 50% | 50% | 55% | 60% | 60% | 65% | 70% | 70% | 75% |
+| Ammunition | 35% | 40% | 45% | 45% | 50% | 55% | 60% | 60% | 65% | 70% |
+
+### Category 5 (most favourable), D12: 12 columns
+
+| Resource category | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Food | 80% | 80% | 85% | 85% | 85% | 90% | 90% | 95% | 95% | 95% | 100% | 100% |
+| Water | 85% | 85% | 90% | 90% | 90% | 90% | 95% | 95% | 95% | 95% | 100% | 100% |
+| Medicine | 65% | 70% | 70% | 75% | 80% | 80% | 85% | 85% | 90% | 95% | 95% | 100% |
+| Fuel and power | 65% | 70% | 70% | 75% | 80% | 80% | 85% | 85% | 90% | 95% | 95% | 100% |
+| Clothing and textiles | 85% | 85% | 90% | 90% | 90% | 90% | 95% | 95% | 95% | 95% | 100% | 100% |
+| Tools | 75% | 75% | 80% | 80% | 85% | 85% | 90% | 90% | 95% | 95% | 100% | 100% |
+| Construction materials | 70% | 75% | 75% | 80% | 80% | 85% | 85% | 90% | 90% | 95% | 95% | 100% |
+| Ammunition | 65% | 70% | 70% | 75% | 80% | 80% | 85% | 85% | 90% | 95% | 95% | 100% |
+
+### Blank reusable templates
+
+Copy one table per category; write the game's resource categories in the first column. The record form is in [GM availability record](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resource%20Depletion%20and%20Availability.md#gm-availability-record).
+
+**Category 1 (most severe), D4**
+
+| Resource category | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+|  |   |   |   |   |
+
+**Category 2, D6**
+
+| Resource category | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+|  |   |   |   |   |   |   |
+
+**Category 3, D8**
+
+| Resource category | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+|  |   |   |   |   |   |   |   |   |
+
+**Category 4, D10**
+
+| Resource category | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+|  |   |   |   |   |   |   |   |   |   |   |
+
+**Category 5 (most favourable), D12**
+
+| Resource category | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |   |   |   |   |   |   |   |   |   |   |   |   |
+
+---
+
+## 3. Universal Progress Tracking
+
+- Record ID: UPT (decisions CF-051 and CF-052)
+- Owner / authority: owner-approved design in [Comparative SRD Research, section 018](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Research/External%20References/Comparative%20SRD%20Research.md#018--owner-approved-universal-progress-tracking-2026-12-23); implementation authorized by the owner on 2026-12-23 15:03Z; the four integration decisions (OQ-25 to OQ-28) were resolved by the owner on 2026-12-23 21:33Z and are recorded under CF-052.
+- Approval classification: the design and its integration with the existing rules are **owner-approved** (section 018; CF-052). This module is the **single authoritative extended-task framework** and consolidates R02's extended-task provisions (see [Consolidation of R02](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md#consolidation-of-r02-cf-052)). Sizes, increments and work intervals are working values that have not been playtested; playtesting and calibration obligations are preserved.
+- Related records: [Resolution](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resolution.md) (D100 degrees, R02 assistance and extended tasks, consequences), [Time and Actions](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Time%20and%20Actions.md) (F11, F11A Help), [Crafting](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Crafting.md), [Construction](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Construction.md), [Investigation](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Investigation.md), [Advancement and Training](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Advancement%20and%20Training.md), [Factions and Followers](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Factions%20and%20Followers.md) (progress clocks), [Psychology](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Psychology.md) (pressure), [World Simulation](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/World%20Simulation.md) (F24).
+
+### 1. Purpose and applicability
+
+A **progress tracker** records accumulated progress toward a task that cannot reasonably be resolved by one check and whose progress is **not already recorded** by an authoritative measure. It is genre-neutral and paper-first: a pencil and a line on a record suffice. D100 remains the primary resolution mechanic; this module adds no die, pool, currency or resolution engine.
+
+- **Ordinary tasks use no tracker.** Routine and impossible actions need no roll; a single uncertain act is one check; where an existing resolution procedure is sufficient, it is used.
+- **Use a tracker** only for an extended task: sustained work where progress accumulates over several work intervals (examples: constructing, crafting, repairing, researching, investigating, medical recovery, performing a ritual, infiltrating, developing a settlement, negotiating, containing an emergency), and only where the owning subsystem's rules allow it.
+- **One framework.** This is the only extended-task procedure in the Foundation; no other tracker is kept for the same work.
+- **Do not duplicate an authoritative record.** Where a subsystem already tracks completed labor hours, training hours, project stages or another measurable progress, that record stays authoritative and no second tracker is kept for the same work (section 9).
+- No tracker is mandatory, no danger tracker is compulsory, no software, grid or hex is needed.
+
+### 2. Tracker sizes and records
+
+| Scope | Size (progress required) |
+|---|---|
+| Minor extended task | 4 |
+| Moderate extended task | 6 |
+| Substantial extended task | 8 |
+| Major extended task | 12 |
+
+- The GM sets the size **before work begins**, with the task's completion conditions and work interval (section 4).
+- A **particularly large project** consists of several **stages**, each a standardized tracker of one of these sizes representing a distinct necessary body of work (for example a major project of three stages: 8, 6, 6). Only the current stage is tracked; a completed stage tracker is removed.
+- **Two interchangeable representations.** *Numerical*: written as progress over size, such as 5/8. *Segmented*: a row of boxes of that size with the first five marked. They mean the same thing. **Keep one; never maintain both** for the same tracker.
+- **Four independent things.** *Scope* is how much work (the size). *Difficulty* is how hard each check is (the existing difficulty ladder). *Work interval* is the time one attempt takes. *Accumulated progress* is what has been achieved. Easy work can be lengthy (a large size, easy checks); hard work can be brief (a small size, hard checks).
+- **One tracker per task.** Several workers on one task share one tracker (section 5). No individual progress trackers are kept.
+
+### 3. Advancing progress
+
+| Result of the interval | Progress |
+|---|---|
+| Failure | 0 |
+| Ordinary success | +1 |
+| Exceptional success | +2 |
+| Assured routine work (no roll) | +1 per completed work interval |
+
+**Outcome terminology (owner decision OQ-26, CF-052).** All existing D100 outcome thresholds and other outcome effects are preserved; this module adds no threshold. A **standard or strong** success is an **ordinary success** (+1 abstract progress). An **exceptional or critical** success is an **exceptional success** (+2). A failure or a critical failure advances no progress. Other effects of a degree (the fictional benefits of a strong, exceptional or critical result, and the consequences and complication of a critical failure) apply as the existing resolution rules say.
+
+- **One check per work interval** is made by the person the method of section 5 makes responsible. The check is made at the difficulty and with the modifiers of the existing ladder. No extra roll is made for the same work interval.
+- **Assured routine work.** If the worker is qualified, has the equipment and materials and faces no meaningful uncertainty (the Foundation's existing definition of routine), the completed interval adds +1 with no roll. Any separate check the owning subsystem requires for quality or consequence is still made as that subsystem says.
+- **Failure does not erase accumulated progress; a critical failure removes none automatically (OQ-27, CF-052).** A failure has the consequence the existing resolution rules and the circumstances justify (lost time, wasted materials, detection, instability, actual damage), declared in advance where the risk could be perceived. A critical failure keeps its existing declared consequence and complication (R01). Accumulated progress is removed **only** where the consequence would cause that loss in the fiction (for example a collapse that destroys the work done). No progress is lost by default.
+- **Retries and pushes.** R02 retries and the optional push apply to the interval's check as written in [Resolution](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resolution.md). A push never provides a free work interval and never advances progress beyond the one result of the interval.
+- **Requirements are not bypassed.** Competency, tool, material, resource and time requirements of the task still apply, and each interval consumes them as the owning rules say. **Exceptional success advances abstract task progress only.** It does not satisfy mandatory training hours, required physical labor, resource expenditure or an established assessment requirement.
+
+### 4. Declared before work begins
+
+The GM establishes, before work starts: the goal and **completion conditions**; the **size**; the **deadline** and consequences where the task has one; the **work interval** (an actual span of in-game time, chosen for the task and not imposed on unrelated activities); the lead competency and prerequisites; the difficulty; and any **danger trigger** (section 7). The work interval is **not subdivided** later to generate extra progress. It changes only if circumstances materially change, and the change is recorded.
+
+### 5. Cooperation
+
+Two distinct methods. Choose one for each participant for each work interval.
+
+**Assisted work.** One **qualified lead** performs the task. Others help under the existing assistance mechanics ([Resolution](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resolution.md) R02: up to two eligible helpers, +5 each, total +10; F11A Help). **One check** is made. The result gives the interval's progress to the one tracker. Helpers make no check and add no progress of their own. Typical: a task where one person must do the delicate work while others support (disarming an explosive, repairing a small engine, surgery).
+
+**Parallel work.** Several **qualified participants** each perform a **divisible portion** of the task during the same work interval. Each participant makes **their own check** (or earns assured routine progress) and the progress from each is added to the **one shared tracker** when their interval is completed. Typical: constructing a building, searching a large building, harvesting a field.
+- The GM declares the task's **divisibility** and its **parallel capacity**: the number of participants the task can usefully take at once, set by the portions available, the workspace, the equipment, the materials and the qualified personnel. Participants beyond the capacity cannot contribute through parallel work.
+- Each parallel participant must satisfy the task's competency, tool and material requirements.
+- A **hired work crew** contributes as parallel workers under these same limits, or through the labor-hour record where one governs the work. Employing the crew does not use an employer's F23A command limit ([Helpers and work crews](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Factions%20and%20Followers.md#2a-helpers-and-work-crews-u18-08), U18-08).
+
+**Exclusivity.** A participant contributes **by only one method in a work interval**: as the lead, as a helper, or as a parallel worker. A helper to a lead does not also contribute progress in parallel in that interval. No contribution is counted twice, and **no extra cooperation bonus or separate teamwork mechanic** exists beyond R02 assistance.
+
+### 6. Interruptions, retention and completion
+
+**Retention.** Accumulated progress is **kept by default**: during voluntary breaks, between sessions, and while a project is suspended. Real-world session boundaries change nothing.
+**Suspension.** Work is **suspended** while required materials, equipment or qualified personnel are unavailable. A suspended project needs **no additional bookkeeping** unless active deterioration warrants it.
+**Loss.** Progress is removed only for a causal reason: environmental damage or deliberate destruction removes the **affected** progress (the GM states how much of the work was affected); an interruption of a time-sensitive process applies the established consequences of that process.
+**Elapsed time and resources** keep their existing records; progress adds no second clock or ledger.
+
+**Completion.** The task is complete when accumulated progress **reaches its size**. There is **no additional completion check**. This prohibits only redundant checks introduced by this module: mandatory assessments, inspections and qualification requirements of the owning subsystem stay. **Excess progress does not automatically transfer** to another task or stage; nothing is carried over. A completed tracker is removed from active tracking.
+
+**Milestones** are optional. Declare one only where it yields a meaningful result (a usable partial product, an access gained, an interim effect). No milestone is mandatory and none is tracked unless declared.
+
+### 7. Independent danger tracking
+
+An optional **danger tracker** of the same sizes (4, 6, 8, 12) represents a genuine **escalating threat** attached to the work (a failing structure, a rising alarm, a spreading hazard).
+- Use one only when such a threat exists. **No danger tracker is compulsory.**
+- The GM declares before work: the threat, its size, **what advances it** (established events, elapsed time or consequences of actions), and its **predetermined consequence** on completion.
+- It **does not advance whenever a progress check fails**, unless the circumstances declared as its trigger apply.
+- **Reuse existing threat mechanics.** Where an existing pressure, hazard, alert or deterioration mechanic already represents the threat (for example psychological pressure, an F15A alert marker, F22C deterioration, an F24 scheduled event), use that mechanic and do not add a duplicate danger tracker.
+- When the danger tracker completes, its predetermined consequence occurs.
+- **Simultaneous completion.** If progress and danger both complete in the same work interval, **both established outcomes apply** unless one logically prevents the other; the GM judges that from the fiction (for example completing the repair may prevent the failure that the filled danger would cause). No fixed order and no separate resolution is added.
+
+### 8. Minimal bookkeeping
+
+No tracker for ordinary tasks; no compulsory danger tracker; no duplicate numerical and segmented records; no duplicate time or resource records; no separate progression currency; no check for assured routine work; no mandatory milestones; no tracking of suspended projects without deterioration; no universal work interval. **Record only:** the task, size, current progress (one representation), work interval, who may contribute in parallel (if used), the danger tracker and its trigger and consequence (if used), and the prerequisite or suspension reason.
+
+Tracker line: task | size | progress (5/8 or boxes) | interval | method (assisted or parallel, capacity) | danger (size, n, trigger, consequence) | notes.
+
+### 9. Integration with existing subsystems
+
+| Subsystem | Treatment |
+|---|---|
+| Crafting and Construction (labor hours, elapsed time, stages, one D100 per stage) | Their hours, stages and checks remain authoritative. Use no tracker for work whose progress those records already measure. A tracker may represent work with no such record (a repair with no hour figure, for example). Exceptional success does not shorten required labor hours. |
+| Advancement and Training (credited hours, assessment) | Training hours and assessments remain authoritative; no tracker replaces them and no exceptional success credits hours. |
+| Investigation and research (F15A and F15B grades, alert marker) | Grades 1 to 4 use tracker sizes 4, 6, 8 and 12 (OQ-28, CF-052); difficulty modifiers, work intervals, essential clue access and the alert procedure are unchanged. Specialized investigation procedures keep their approved values and are not standard tracker sizes: the complex-objective targets (2, 3, 3, 5 for grades 1 to 4) and the defender trace targets (3 at grades 1 and 2, 6 at grades 3 and 4). The three-step alert marker is an existing threat mechanic and is preserved. |
+| Factions and Followers (progress clocks of 4, 6, 8 and 12 steps) | The faction project clocks already use these sizes. One tracker per project. It may advance by evidenced milestones, by this module's checks and routine intervals, or both, and each accomplishment is credited once ([Faction projects](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Factions%20and%20Followers.md#faction-projects-u18-07), U18-07). The cap at target, real prerequisites, costs, labor, time and standing tiers are unchanged. A danger tracker may represent a declared threat to the project. |
+| Injuries, disease, medical recovery | Existing recovery rules own recovery time; a tracker is used only where an extended treatment has no such record. |
+| Rituals, exploration, negotiation, settlement development | A tracker may be used under the owning rule; the owning rule's prerequisites and costs still apply. |
+| Time and Actions (F11, F11A) | Work intervals are F11 time; assistance is F11A Help and R02. |
+| Resolution | Outcomes use the existing degrees and consequences; no threshold is added. |
+| Pressure, hazards, deterioration, alerts | Reused as danger instead of a duplicate tracker (section 7). |
+
+### Consolidation of R02 (CF-052)
+
+The owner resolved the integration decisions on 2026-12-23: this module is the **single authoritative extended-task framework** (OQ-25). It replaces the R02 extended-task provisions (default targets 3, 6 and 10; progress +1 to +4; the default critical-failure loss of progress; and the statement that parallel contributors use assistance), which are archived intact in [Resolution R02 Extended-Task Progress](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Archive/Superseded%20Material/Resolution%20R02%20Extended-Task%20Progress.md). **Preserved in [Resolution](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Rules%20and%20Mechanics/Resolution.md), and not superseded:** assistance (up to two eligible helpers, +5 each, +10 total), retries, the optional push and the pushing clarification of 2026-12-15, and combined skills; they are superseded only where the cooperation provisions of section 5 apply to extended tasks. Retained R02 extended-task provisions are carried into sections 3, 4 and 6: declared goal, prerequisites, lead skill, interval, size, deadline and consequences; actual time and resources per interval; completion at the size with no overflow; retention on stop and resume; no extra roll in a work interval; routine progress without a roll.
+
+The change in expected task length (smaller increments than the old +1 to +4 for strong, exceptional and critical results, and different sizes) is a **playtesting and calibration consideration**; no corrective modifier has been introduced. The comparison is in the [UPT Evidence](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Validation/Release%20Acceptance/UPT%20Evidence/README.md).
+
+### 10. Worked examples
+
+Fixtures only; no example is canon or a default.
+
+**Example 1, modern: rewiring a building (moderate, size 6, parallel).** The GM sets size 6, a work interval of half a day, and a parallel capacity of 3 (three separable circuits, tools for three). Three qualified electricians each make a check per interval. Interval 1: results ordinary, failure, ordinary: +1 +0 +1 = 2 (2/6). A fourth qualified helper cannot contribute: capacity is 3. Interval 2: one exceptional (+2), two ordinary (+1 each): 4 more (6/6). The task completes with no further check. Had interval 2 produced 5, the extra 1 would be discarded, not carried to another job.
+
+**Example 2, survival: building a shelter (substantial, size 8, assisted lead, danger 4).** Weather is closing in. The GM declares a work interval of half a day, a danger tracker of 4 that advances one box for each full day the shelter stays unroofed (elapsed time is the declared trigger), and the consequence "soaked and chilled" on completion. The lead makes one check per interval, with two helpers (+10) on a −10 task. Intervals 1 to 3: ordinary (+1), failure (0), exceptional (+2): 3/8. One full day has passed: danger 1/4. A voluntary night's rest keeps 3/8 (progress is retained); the rest is elapsed time, so the danger follows its declared trigger and nothing else. A storm that tears off the roof removes the roofing progress (the GM states that 2 of the 3 progress were roofing): 1/8.
+
+**Example 3, fantasy: a ritual (major, size 12 in stages 8 and 4).** A warding ritual of two stages. Stage 1 (size 8): the officiant makes one check per interval; assured routine work applies to a practiced preliminary chant (+1, no roll) while the exacting phases are rolled. The component supply is exhausted at 5/8: work is suspended; progress is kept, with no bookkeeping, until components are brought. Stage 1 completes at exactly 8/8; stage 2 (size 4) starts empty. An exceptional success on stage 1 does not satisfy the ritual's required hours of attendance, which are recorded and still owed.
+
+**Example 4, investigation (grade 3 research, size 8).** A researcher reconstructs a damaged archive's record (Difficult, −20, the F15 grade 3 size 8, a work interval of an evening). Standard +1, failure 0, strong +1, exceptional +2: 4/8. The archive is closed for a week for reasons outside the work: the progress is retained and nothing is tracked while it is suspended. The independent route to the same essential fact stays open (essential clue access is unchanged). The hidden alert marker of a rival is not a progress tracker and is not advanced by the failure.
+
+**Example 5, simultaneous completion (repair against failure).** A reactor-style repair of size 8 and a danger tracker of 6 (overheating), both completing in the same interval. The repair completing prevents the failure the filled danger would cause (the fiction supports it), so only the repair outcome applies. If the repair instead finishes a task that cannot undo the damage already done (the filled danger is a flood already begun), both apply.
+
+### Verification reference
+
+The executed checks and the open decision numbers are in the [UPT Evidence](https://github.com/Stormchyld2/Cindrix-ttrpg-foundation/blob/a05c23a8bdc66a92c0bdf8b94a3227e47d1ee34c/Validation/Release%20Acceptance/UPT%20Evidence/README.md). They are the implementing agent's desk verification, not independent verification or playtesting.
+
+---
+
+## 4. Owner approval crosswalk for later handoff
+
+This index is for checking scope and traceability, not another copy of the operative rules. All detailed provisions are in chapters 1–3. The subsequent implementation decisions supersede preliminary open questions in older research notes.
+
+| Decision ID | Approved subject | Where preserved |
+|---|---|---|
+| OQ-13 | Meaning of availability percentages | Chapter 1 §2.2 |
+| OQ-14 | D20 banding and configuration | Chapter 1 §2.3 |
+| OQ-15 | Regional profile and settlement override | Chapter 1 §2.4 |
+| OQ-16 | Depletion threshold | Chapter 1 §1.2 |
+| OQ-17 | Resource-specific check intervals | Chapter 1 §1.2 |
+| OQ-18 | Fixed replenishment and retained supplies | Chapter 1 §1.3 |
+| OQ-19 | Shared-resource consumption scaling | Chapter 1 §1.4 |
+| OQ-20 | Time-based refresh and fallback | Chapter 1 §2.5 |
+| OQ-21 | Separate availability, stock, access, price and market states | Chapter 1 §2.7 |
+| OQ-22 | Causally justified severity transitions | Chapter 1 §2.6 |
+| OQ-23 | Populated 40-column reference set | Chapter 2 |
+| OQ-24 | Populated and blank templates | Chapter 2 |
+| CF-050 | Three approved housekeeping details | Chapter 1 §§1.3–1.4; chapter 2 table construction |
+| OQ-25 | One authoritative extended-task framework; R02 consolidation | Chapter 3, Consolidation of R02 |
+| OQ-26 | D100 outcome mapping | Chapter 3 §3 |
+| OQ-27 | No automatic critical-failure progress loss; preserve consequences | Chapter 3 §3 |
+| OQ-28 | Standardized investigation grades | Chapter 3 §9 |
+| CF-053–054 | Reconciled wording, exceptions and preserved specialized targets | Chapter 3 §9 and Consolidation of R02 |
+
+## 5. Deferred research discussion queue — NOT APPROVED mechanics
+
+Only discuss these when Jay chooses the next topic. They are candidates for baseline comparison, not findings that the Foundation is deficient; none creates an implementation assignment or a reason to interrupt work in another chat.
+
+| Priority | Research topic | Question to explore |
+|---|---|---|
+| Next | R39 — Character and module complexity | Could simple descriptive play-complexity guidance help players and GMs choose options without introducing another numerical ranking, replacing training complexity or making classes mandatory? |
+| After that | R43–49 — NPC and encounter design | Can existing NPC records, opponent roles, groups, morale, retreat, surrender, complications and threat assessment be made more useful without introducing obligatory encounter budgets or new stat inflation? |
+| Later | R51 — Standardized ability specification | Would a common record for activation, requirements, duration, effects, boundaries, costs, interaction and termination reduce rules ambiguity? Compare existing templates first. |
+| Later | R71–72 — Environmental hazards | Do existing procedures adequately distinguish warning, exposure, trigger, consequence, mitigation and recovery, including one-shot and ongoing hazards? |
+| Phase 4 parking lot | Gamemaster Reference Toolkit | Already deferred as a production aid, not a new mechanical system: create printable references and screen inserts from finalized authoritative rules. |
+
+Other comparative observations remain in the source research record; this document deliberately does not promote them to Approved.
+
+## 6. Continuing this document
+
+For each new design decision:
+1. Record a stable entry ID, date, topic and source inspiration; compare the relevant authoritative baseline before assuming a gap.
+2. Discuss the actual design question, alternatives and consequences with Jay. Prefer using existing mechanics and minimizing bookkeeping. Record what is explicitly approved, including exact numbers, exceptions, dependencies, procedures and limitations; preserve unresolved decisions separately.
+3. Add full approved wording here. Mark its status: **Approved — awaiting scheduled implementation**, **Implemented — self-verified**, **Independently verified (scope stated)**, or **Human playtested (evidence stated)**. Numerical calibration has its own status.
+4. No repository edits or commits from this discussion merely to record an approval. Keep the working document updated separately. Once Jay wants a batch implemented, prepare one bounded Claude task with model recommendation, source references and acceptance criteria.
+5. On completion, read back the authoritative changes, record the implementation commit and evidence, and update the decision's status. Do not put already implemented material back into the implementation queue. Never label a suggestion Approved.
+
+### New decision entry (blank reusable form)
+
+- **Decision ID / date:**
+- **Research topic and source:**
+- **Existing baseline and genuine gap:**
+- **Owner-approved mechanical text:**
+- **Approved parameters, exceptions and dependencies:**
+- **Open questions / provisional values:**
+- **Paper bookkeeping impact:**
+- **Implementation state and authorization:**
+- **Commit / self-verification / independent verification / playtesting evidence:**
+
+## 7. Future implementation gate
+
+When Jay explicitly schedules a research-derived batch, use **Claude Sonnet 5.5 by default** (Opus 5.6 only if substantive complexity warrants it). Select only entries marked Approved — awaiting scheduled implementation. Reconcile against the then-current authoritative Foundation and AGENTS.md, preserve existing approved rules, archive superseded material with traceability where necessary, and stop individual provisions needing new design decisions without inventing values. Verify every authorized provision in executable paper play, update only applicable development records and verify committed readback. Report self-verification separately from independent verification and human playtesting.
+
+At this checkpoint there is **no newly confirmed pending implementation assignment from the two approved research packages**. U18's separate development track is outside this document's scope; its integration references in chapter 3 are retained because they are part of the current authoritative UPT text. U19 and other development packages are not authorized by this record.
+
+**End of revision 1.** Future approvals are appended here rather than interleaved with another active development session.
