@@ -114,7 +114,7 @@ Stop at the time limit even mid-scene. Write down the state so the next session 
 Use the printed tables in [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md#f289--consolidated-six-preset-master-matrix-and-closure-rules-2026-12-06), not memory. For each preset the GM checks one line per item and writes the finding class from file 01 for any failure.
 
 1. The preset is one of the six in Optional Rules, and Standard is the only default.
-2. The preset only changes detail and record depth; arithmetic and character systems are unchanged ([universal invariants](../Rules%20and%20Mechanics/Optional%20Rules.md#universal-invariants-across-all-six-presets)).
+2. The preset changes detail and record depth. Arithmetic and character systems are unchanged except for the [approved differences](../Rules%20and%20Mechanics/Optional%20Rules.md#approved-rule-differences-between-presets) ([universal invariants](../Rules%20and%20Mechanics/Optional%20Rules.md#universal-invariants-across-all-six-presets)).
 3. Leave options that are not under test off in these exercises. The F20A (Disease) case procedure and profiles are approved working defaults (OD-31) with an optional epidemic clock; the F28A Resolve numbers are approved optional working values (OD-31), off in every preset unless elected. Both still need playtesting. This exercise does not test approved F23A, F19A, F19C or F19D applications; omit them here and keep F18B proposed options off. Approval is not human playtest evidence.
 4. Profile applicability: the options the scene uses apply to the profile the campaign uses; no barter-only provisions where currency still works, and no currency prices where the campaign has no currency.
 5. Tracking fields: the sheet or tracker has a field for every record the preset asks for (table in section 4).
@@ -130,7 +130,7 @@ Use the printed tables in [Optional Rules](../Rules%20and%20Mechanics/Optional%2
 | standard | Run every playtest track the derived game defines | sheets, survival and supply tracker |
 | advanced | Run one exercise on capacity and load, one on packages and containers, and one on consumption and transfers | F17A sheet fields (capacity, load, band), days-of-supply line |
 | simulation | Read-only walk: GM reads the Simulation columns in Optional Rules and confirms what extra records it asks for; no session time | notes, findings log |
-| custom | Choose one independent option (for example F17A encumbrance on a Standard base), check its dependencies and compatibility | dependency list, snapshot |
+| custom | Choose one option that makes a campaign Custom (for example F17A encumbrance on a Standard base), check its dependencies and compatibility | dependency list, snapshot |
 
 ### 5. Invalid or incomplete configuration
 The recovery rule: explicit GM review, validate prerequisites, overdue events require review, no automatic catch-up and no duplicate replay; disabling a module suspends pending events and preserves history and consequences. Exercise it once on paper: the GM selects the F17A encumbrance option without recording the sheet fields, notices the missing prerequisite, stops, records the gap, and either completes the fields or disables the option. Disabling stops future effects; it never reverses history. Where the rules give no step for a case, the GM records a missing-procedure finding and does not invent one.

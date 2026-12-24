@@ -18,6 +18,7 @@ Both use one table style (a die selects a stage or a column). Neither adds a man
 ## Applicability and prerequisites
 
 - Optional. A game elects depletion, availability, both or neither, and may elect them for some resources only.
+- **Presets (U21-D05):** both halves are off by default in all six complexity presets. Either may be elected in any preset, and electing one does not make a campaign Custom. See the [module configuration table](Optional%20Rules.md#module-configuration-table).
 - D100 remains the primary resolution mechanic and D20 the established secondary mechanic. D12, D10, D8, D6 and D4 are needed **only when elected**.
 - Paper only. A pencil, the records below and physical dice suffice. No grid, hex, software or per-transaction simulation is used.
 - No game-specific content. Resources, categories, intervals and values are configurable; the examples and the reference tables are illustrations and working defaults, not canon.

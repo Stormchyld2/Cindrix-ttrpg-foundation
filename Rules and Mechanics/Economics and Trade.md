@@ -275,7 +275,7 @@ Means and detailed currency accounting cannot operate as two independent sources
 | Simulation | Production, logistics, labor and market trends |
 | Custom | Selected compatible procedures |
 
-The Quick Start and Casual configurations are proposed extensions.
+All six are owner-approved (U13-22). Casual's simplified wealth is a shorter record of the same money. It does not switch on the Means rating above, which a campaign elects separately in any preset.
 
 ### 14. Decisions requiring approval
 
@@ -584,7 +584,11 @@ Source: [Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md](https://githu
 
 # F18C disrupted-market profile market procedure and GM worksheet
 
-**Status:** Proposed (P). First written 2026-12-07 (D5); amended the same day under the creator's decisions, which fixed the five-state price progression and the market-state reconciliation, rejected universal weekly purchase limits, and approved the 75% merchant rate as an adjustable baseline. Limits, thresholds and the anti-exploit rules below are proposed defaults for playtesting (F36). 
+**Status: split (U21-D11, 2026-12-24); playtest required (F36).** First written 2026-12-07 (D5); amended the same day under the creator's decisions, which fixed the five-state price progression and the market-state reconciliation, rejected universal weekly purchase limits, and approved the 75% merchant rate as an adjustable baseline (DR-20, 2026-12-09).
+
+- **Approved working.** The market states and their reconciliation (section 1), the five price factors with Unavailable (section 2) and the 75% merchant rate (section 4). They apply **only where the GM has declared that market disrupted**, to the named market and supply category.
+- **Proposed, not used.** The purchase and rationing limits (section 3), the ×3 and ×10 crisis factors, state-change thresholds, and the restrictions and anti-exploit rules in section 4. Until the owner approves them, a purchase is bounded by actual seller stock and an agreed F18 quote. A sale to a market is bounded by whether it wants the goods and what it can pay in the fiction.
+- **One shortage, once.** If an availability profile already expresses a shortage, no F18C state expresses the same one.
 
 **Scope.** A market whose local economic condition is disrupted (the source game's Signal Lost profile), whatever the profile, economy or technology around it. Prices, funds, wages and purchases stay in the profile currency (dollars, in cents, in the source game) as in F18. Such a market inherits the daily reference wage table of the functioning-market configuration in nominal dollars (F22G 9a, 2026-12-09); the GM's recorded wage for a position overrides it, and no market state, scarcity or crisis factor changes a wage automatically. The separate economy of a barter, labor or custody market (D4/D13), its units and its merchant capacities never apply here. Availability codes and access stay in F17D; seller stock and weekly restock timing stay in F17. This procedure supplies what those documents left open: what a market's supply condition costs, how much a buying group may take, and what a market pays when it buys.
 

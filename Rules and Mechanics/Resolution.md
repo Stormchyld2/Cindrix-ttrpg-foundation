@@ -13,7 +13,7 @@ This is arguably the most universal part of our existing system. Very little mec
 | D100 | Attribute checks, skill checks, attacks and opposed checks |
 | D20 | Harm, initiative, chance rolls, random tables and optional independent circumstances |
 
-D100 and D20 remain the only required dice across the Cindrix game line.
+D100 and D20 are the only universally required dice across the Cindrix game line. Elected modules may require additional approved dice.
 
 ### 2. Degrees of success
 
@@ -121,7 +121,7 @@ The same procedure can support research, engineering, magical rituals, construct
 
 | ID | Proposed decision |
 | --- | --- |
-| U03-01 | Retain D100 and D20 as the only required dice. |
+| U03-01 | Retain D100 and D20 as the only universally required dice; elected modules may require additional approved dice (as clarified by CF-072). |
 | U03-02 | Retain all existing degrees of success and probabilities. |
 | U03-03 | Retain the difficulty ladder and target limits. |
 | U03-04 | Retain direct attribute and skill checks. |
@@ -197,7 +197,7 @@ Retry only after changed circumstances, new information, new resources or meanin
 **Approved R02 clarification (2026-12-15):** Pushing a failed check never grants an additional combat action, bypasses the restrictions on opposed checks, or provides a free extended-task interval; all existing action, time, resource, and consequence requirements remain in effect.
 Extended tasks are governed by [Universal Progress Tracking](Universal%20Progress%20Tracking.md) (CF-052, consolidating R02). Retained from R02: the GM defines goal, prerequisites, lead skill, work interval, size, deadline and consequences before work; each interval consumes actual time and resources; the task finishes at its size with no overflow benefit; stop and resume retains progress unless deterioration is justified; no additional roll for the same work interval; routine work grants +1 per interval without a roll. Critical failure no longer removes progress automatically; its declared consequence and complication apply (R01) and progress is lost only where causally justified. Project-specific time, material and quality tables are governed by [Crafting](Crafting.md) and [Construction](Construction.md). Combined skills: select lead skill when one dominates; distinct sequential prerequisites use separate checks only when each has meaningful stakes; contributors to a single check use assistance (above), and contributors to an extended task use the assisted and parallel methods of Universal Progress Tracking; if inseparable equally essential competencies use lower effective target, one roll. Never average to bypass prerequisites.
 ### R03 Difficulty and modifier handling
-Add -30 severe between -20 difficult and -40 extreme. Full ladder +30 very easy,+20 easy,+10 favorable,0 standard,-10 challenging,-20 difficult,-30 severe,-40 extreme. Choose one difficulty for inherent task, add distinct situational modifiers (including applicable specialization, assistance, adaptation, attribute adjustment); do not double count. Clamp final target 1–99 only after sum. No universal extra modifier cap beyond specific limits and final clamp. The Quick Start, Casual and Standard cap on combined injury, stress and condition penalties is one such limit ([Combat](Combat.md), conditions; summarized under Stacked penalties below). Routine/impossible determined first.
+Add -30 severe between -20 difficult and -40 extreme. Full ladder +30 very easy,+20 easy,+10 favorable,0 standard,-10 challenging,-20 difficult,-30 severe,-40 extreme. Choose one difficulty for inherent task, add distinct situational modifiers (including applicable specialization, assistance, adaptation, attribute adjustment); do not double count. Clamp final target 1–99 only after sum. No universal extra modifier cap beyond specific limits and final clamp. The Quick Start, Casual and Standard cap (also the Custom default) on combined injury, stress and condition penalties is one such limit ([Combat](Combat.md), conditions; summarized under Stacked penalties below). Routine/impossible determined first.
 ### R04 Circumstance D20
 Optional, GM declares before D100 only when an independent uncertainty matters (e.g. time, external interruption, collateral resource cost), not routine checks or every attack. Roll together if convenient or immediately after D100, independent dice. 1–3 major complication 15%; 4–7 minor 20%; 8–17 neutral 50%; 18–20 opportunity 15%. Declare plausible consequence categories before rolling; respect primary result, no arbitrary injury or automatic reversal. On failure opportunity may offer new information or alternative path, not retroactive success. If no plausible independent outcome, omit die. Example successful repair with minor complication consumes extra spare part if available; repair still succeeds. GM may omit throughout campaign. 
 
@@ -292,7 +292,7 @@ For an ungoverned circumstance independent of ability, see [GM chance roll](#gm-
 **Example:** base skill 60 gives targets **90 / 80 / 70 / 60 / 50 / 40 / 30 / 20** across the ladder, before other distinct modifiers.
 
 ## Stacked penalties: order and cap (Quick Start, Casual and Standard)
-Advanced and Simulation keep cumulative penalties with no −30 cap (step 2 is skipped; the raw −40 infeasibility test still applies).
+Advanced and Simulation keep cumulative penalties with no −30 cap (step 2 is skipped; the raw −40 infeasibility test still applies). Custom uses the steps below, cap included, unless the campaign records "no penalty cap", in which case it follows Advanced (U21-D07).
 1. **Feasible?** Judge on the raw penalties first: raw sum over −40, or impossible in the fiction, means no roll.
 2. **Cap:** injury (highest once) + stress band (highest once) + conditions, combined no worse than **−30**.
 3. **Difficulty** (R03 ladder) is applied separately, outside the cap.

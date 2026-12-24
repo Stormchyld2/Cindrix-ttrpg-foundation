@@ -354,7 +354,7 @@ Standard narrative blocks with declared duration and supply costs; Advanced segm
 
 ## Travel and other rules
 
-F11 advances campaign time, including stops and detours. F17 and F17A determine carried mass, capacity and load class; apply the F19B foot-travel speed factor once, and never to vehicle travel. F20 governs supplies: a completed segment charges only its declared cost, and an interrupted or blocked segment does not charge in advance. Daily food and water demand is not deducted a second time as a travel expense. F19 exertion can reduce stamina to zero but does not become HP damage. Exposure, stress and hazard injury need their own procedures; a weather label causes no damage by itself. Resolve each travel segment and hazard once, and check that a hazard's effect is authorized before applying it. The F19B travel calibration is approved; the detailed F19C hazard procedure is Proposed.
+F11 advances campaign time, including stops and detours. F17 and F17A determine carried mass, capacity and load class; apply the F19B foot-travel speed factor once, and never to vehicle travel. F20 governs supplies: a completed segment charges only its declared cost, and an interrupted or blocked segment does not charge in advance. Daily food and water demand is not deducted a second time as a travel expense. F19 exertion can reduce stamina to zero but does not become HP damage. Exposure, stress and hazard injury need their own procedures; a weather label causes no damage by itself. Resolve each travel segment and hazard once, and check that a hazard's effect is authorized before applying it. The F19B travel calibration is approved; the F19C hazard procedure is approved working (2026-12-15) and is used whenever a hazard arises. Both require playtesting.
 
 ## Core hazard reference
 F19C supplies the Core environmental hazard procedure (owner-approved 2026-12-15, playtest required); F12/F13 own harm, F12B owns Burning and area effects, F14 owns pressure, F20 owns shortage and F19B owns travel exertion. F19A's existing riding profile is the horse's and the universal Foundation does not restrict riding animals to horses (CF-024); its draft and pack roles remain separate.
@@ -603,9 +603,10 @@ Source: [Rules/World-Systems/F19C-Core-Environmental-Hazards.md](https://github.
 
 # F19C — Core Environmental Hazards
 
-Fictional game mechanics only, not safety or medical advice. **Status: Approved by owner 2026-12-15 for the unified exposure procedure and Moderate/High suffocation and radiation profile guidance; playtest required.** Canon kept: D100 checks on R03, D20 environmental harm under F12, injury and recovery under F13, stress fully recoverable under F14. No new die, track, harm adjustment or automatic death.
+Fictional game mechanics only, not safety or medical advice. **Status: Approved by owner 2026-12-15 for the unified exposure procedure and Moderate/High suffocation and radiation profile guidance; playtest required.** It is a conditional core procedure in all six presets: used whenever a hazard arises, never elected as a module, and no campaign has to include hazards (U21-D03). Canon kept: D100 checks on R03, D20 environmental harm under F12, injury and recovery under F13, stress fully recoverable under F14. No new die, track, harm adjustment or automatic death.
 
-## Procedure (P)
+<a id="procedure-p"></a>
+## Procedure
 
 Describe a warning, the threatened character, a feasible way to avoid the hazard, its harm profile and the next consequential exposure interval before resolution. The GM must declare that interval before the exposure is resolved and may not shorten it retroactively after seeing the result. Routine avoidance needs no roll. If an uncertain attempt can prevent exposure, resolve the applicable ordinary D100 skill check; failure leaves the character exposed. For ongoing internal exposure use F13's CON resistance procedure instead of a second avoidance check for the same event. For an area effect use F12B, not a separate roll against each source. Record the event and next review on the F11 clock. End further exposure checks when the character is clear of the hazard; persistent conditions and recovery follow their owning rules. Do not charge the same exposure twice.
 
@@ -679,6 +680,8 @@ A guide can lead a route check when their expertise is decisive and others can r
 Example: Navigation 55 with two relevant helpers and difficult −20 gives target 45. A roll 35 is standard success. The group learns the usable route, but someone with an independent physical restriction still uses F13/F19 where applicable. An extra observer who cannot contribute provides no additional bonus.
 
 ## 5. Regional exploration (Block 6.5)
+
+**Regional Map Exploration. Status: approved optional working procedure (OD-29; confirmed by U21-D02, 2026-12-24); playtest required.** Off unless a campaign elects it, in any preset. No map is ever required, and there are no hex or square grids, grid movement or tactical positioning.
 
 Optional map-based exploration: use a real geography or fictional regional map, with unknown locations distinguished from GM truth. Geographical maps, distances, scales and regional boundaries are informational aids only; choose any scale before use, not a universal distance or time rate. No grid-based or grid-dependent gameplay mechanic is permitted (CF-034). Track current position, known routes, landmarks, unresolved areas, actual route distance and conditions. Players choose a destination or area to examine; GM establishes F19 segment costs, any meaningful hazard and what can be seen. Resolve only meaningful uncertainty, update knowledge and time, retain unfinished routes. F24 records independent changes. No mandatory roll per cell, movement-point currency, or guaranteed encounter.
 
@@ -874,7 +877,7 @@ Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protoc
 
 ## F19C.1 — Hidden obstacles and persistent scene hazards (OD-32)
 
-**Owner-approved working procedure; F36 required.** This is a fictional tabletop adjudication aid, not a description of physical trap design, construction or defeat. Use the existing F15 clue, F19C exposure, F11 clock and F12B area/condition owners; no new dice, harm bands or progression track.
+**Owner-approved working procedure; F36 required.** Like F19C, it is used in any preset whenever such a hazard is present, and is not an elected module (U21-D03). This is a fictional tabletop adjudication aid, not a description of physical trap design, construction or defeat. Use the existing F15 clue, F19C exposure, F11 clock and F12B area/condition owners; no new dice, harm bands or progression track.
 
 - Before a scene, record the hazard's location or affected area, observable cues, the fictional event that activates it, applicable consequence, duration or next interval, feasible avoidance, and whether/how it can stop. Do not invent those parameters after a roll. A hidden hazard is not an excuse to withhold an observable warning.
 - If interaction is uncertain and a character is in a position to perceive relevant cues, use R01/F15 for one appropriate Search or raw PER check (learned search versus immediate noticing under OD-27); obvious cues need no roll, unavailable sensory information cannot be revealed by chance. A success reveals actionable game information; failure may cost time or leave uncertainty, not automatically trigger the hazard. Do not gate a necessary clue behind this one roll.

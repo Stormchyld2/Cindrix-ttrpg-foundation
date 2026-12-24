@@ -338,7 +338,7 @@ If a mark or roll was recorded incorrectly, the player and GM compare the sessio
 
 **Judgment-call register:** (P) Audit trail and chronological correction procedure, including pending unresolved records. Not playtested; F36 must test whether corrections remain straightforward after later advancement.
 
-**Succession reference (Block 4):** F07A owns the proposed successor and retirement options, including the existing lead-in and standing proposals; GM-16 and F28B record campaign choices. No inherited competencies or CDR. F10 remains the training and advancement authority.
+**Succession reference (Block 4):** F07A owns the successor and retirement procedures (sections 3.2 to 3.4, approved working under OD-32), including the lead-in and standing provisions; its long-campaign aging review remains Proposed; GM-16 and F28B record campaign choices. No inherited competencies or CDR. F10 remains the training and advancement authority.
 
 **Everyday-life application:** F10A provides optional downtime, personal objectives, connections, credentials and obligations procedures. F10 remains sole advancement/learning authority; no objective-completion award.
 

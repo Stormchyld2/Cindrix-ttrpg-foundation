@@ -365,15 +365,10 @@ Closing stock = opening stock + received resources + completed production − co
 ### Species-specific survival
 Species profiles specify nutrition (type/quantity), hydration (water or alternative), respiration (breathable environments), temperature tolerance, rest/sleep/recovery, disease susceptibility/resistance, habitat compatibility and supernatural sustenance. No species bonuses, immunities or requirements are established here.
 
-### Complexity (Quick Start and Casual descriptions remain proposed)
-| Configuration | Management |
-|---|---|
-| Quick Start | Essential hazards and supplies |
-| Casual | Abstract supplies and significant shortages |
-| Standard | Days of supply and deprivation |
-| Advanced | Quantities, condition, expiry and exposure |
-| Simulation | Detailed production, consumption and replenishment |
-| Custom | Selected compatible procedures |
+<a id="complexity-quick-start-and-casual-descriptions-remain-proposed"></a>
+### Complexity
+
+All six configurations are owner-approved (U15-22) and listed once, in [section 12](#12-survival-complexity-configurations).
 
 Ordinary food, water and shelter may be covered by lifestyle expenses when access is reliable. Game/campaign determines detailed tracking requirements; preserve the Blackbox reference configurations as setting references. Theater of the Mind mandatory. No new numerical mechanics. Preserve packaged-food records, GM deprivation procedures, Blackbox reference Dead Zone subsistence decisions, deferred compensation proposals and unresolved economic findings; complete source verification remains pending. All 26 decisions are recorded in the approval register.
 
@@ -413,7 +408,7 @@ The user-approved numbers stated in this file govern (historical source: DESIGN-
 F17 is the only physical stock record; supply records refer to its lots rather than keeping a second inventory. A reservation (F18) reduces what is available without reducing the physical quantity; releasing it restores availability without creating stock. A transfer keeps the quantity and needs matching units or an approved conversion. Check expiry and quality before consumption; the GM decides whether degraded goods are usable. Consume declared project inputs exactly once; failed or abandoned work releases only unused reservations. Record output only when requirements are met; a repair changes an existing item. Review the fictional daily demand (one food and one water unit) once per category per day, without charging the same ration again as a travel cost (F19). F11 sets day boundaries, F13 governs stamina and harm, and F21 and F22 govern projects and facilities. No automatic damage or mortality clock applies.
 
 ## Current deprivation reference (2026-11-30 balance revision)
-the restated §7.3 rule governs daily deprivation and protected shortage stamina; it supersedes the earlier provisional shortage summary above. Standard uses the approved whole-day lookup in the restated §7.3 rule (and 4.2C): count whole days a category went unsupplied (half a ration or more counts as supplied); every four consecutive fully supplied days remove one counted day; thresholds water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day. Advanced/Simulation retain fractional accounting. See GM-09, including [B05](#b05) for a change to Standard. Playtest required.
+the restated §7.3 rule governs daily deprivation and protected shortage stamina; it supersedes the earlier provisional shortage summary above. Quick Start, Casual and Standard use the approved whole-day lookup in the restated §7.3 rule (and 4.2C): count whole days a category went unsupplied (half a ration or more counts as supplied); every four consecutive fully supplied days remove one counted day; thresholds water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day. Advanced/Simulation retain fractional accounting. Custom records which of the two it uses. See GM-09, including [B05](#b05) for a change to the whole-day method and [its reverse](#b05-reverse) for a change to the fractional method. Playtest required.
 
 ## Block 5: survival at the table (author direction 2026-12-09)
 Standard procedure. It uses the approved one ration of food and one of water per character per eligible day and the current deprivation lookup above; no value, threshold or consequence changes.
@@ -654,7 +649,7 @@ GM declares altered demand before the interval when fictional conditions justify
 Count inventory **once**: ownership in F17, consumption in F20, production/repair in F21–F22. Identify finite, renewable, recoverable, manufacturable and environmental sources. No automatic replenishment.
 
 ## Deprivation quick reference — approved, playtest required
-Use the following thresholds in all modes; Standard uses the whole-day lookup (a category's counted days; half a ration or more counts as supplied; the restated §7.3 rule); Advanced/Simulation use fractional counters.
+Use the following thresholds in all modes; Quick Start, Casual and Standard use the whole-day lookup (a category's counted days; half a ration or more counts as supplied; the restated §7.3 rule); Advanced/Simulation use fractional counters; Custom uses the one it recorded.
 
 | Condition | Water shortage counter | Food shortage counter | Effect |
 |---|---:|---:|---|
@@ -677,6 +672,25 @@ While either counter remains above zero, apply the Advanced/Simulation method to
 When both balances reach zero with Standard selected, activate Standard at once. Its first counted day is the next eligible review. Do not reuse earlier days for a Standard streak. Outstanding stamina loss remains on the record for ordinary recovery, with no automatic refund.
 
 Character ____ | Date ____ | Active method ____ | Pending method ____ | Food shortage ____ | Water shortage ____ | Fully supplied streaks ____ | Unrecovered shortage stamina ____ | Condition ____ | Next review ____.
+
+<a id="b05-reverse"></a>
+**Changing from the whole-day method to Advanced or Simulation · every profile.** *Owner-approved, U21-D12 (CF-090); playtest required.* Use this for any change from the whole-day method (Quick Start, Casual, Standard, or Custom using it) to the fractional method. Convert each character once, with food and water worked out separately:
+
+**B = max(0, D − 0.25 × R)**
+
+- **D** is the outstanding counted shortage days in that category.
+- **R** is the fully supplied days in the current streak that have not yet removed a counted day: 0, 1, 2 or 3. A day with at least half a ration but less than a full one is not fully supplied, so it ends the streak and R starts again at 0.
+- **B** is the new fractional balance. Keep it exactly; never round.
+
+**When.** Finish the current day's review under the whole-day method first, including any new shortage and any counted day a fourth full day removes. Then convert. The first fractional review is the next daily review. If the change is agreed partway through a day, only the shortage method waits.
+
+**What stays.** Stamina already lost, injuries and other consequences stand. There is no charge, refund or recovery for the change, and no past day is reassessed. It is not a new deprivation event, so it brings no new pressure check. Shortage stamina stays unrecovered until both balances reach zero. Write the converted streak as 0: those days are now in B and cannot be used again.
+
+**Penalties are read again.** From the conversion on, read the ongoing effect in the table above from B. The time left to recover is the same under either method, but the penalty may differ meanwhile. *Example:* water, D = 2 and R = 3, gives B = 1.25. Either way five more fully supplied days clear it. The whole-day count of 2 was Deprived; a balance of 1.25 is below 2, so that penalty ends now.
+
+**No gain from changing back and forth.** If B05 is still pending, the fractional method never stopped: cancel the pending change and keep the balances, with no conversion. After a conversion, returning to the whole-day method follows B05 and waits until both balances are zero. If the streak was never recorded, it stays unknown until the GM establishes it with a note; do not assume a number that favors either side.
+
+Character ____ | Date ____ | Food D ____ R ____ B ____ | Water D ____ R ____ B ____ | Unrecovered shortage stamina ____ (unchanged) | Condition ____ | Next review ____.
 
 **GM boundary:** Use existing injury, stress and environmental harm rules where applicable. No independent dehydration death clock or real-world treatment claims.
 

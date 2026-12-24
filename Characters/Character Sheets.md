@@ -81,7 +81,7 @@ Five trackers cover encounter, development projects, adaptation milestones, surv
 
 **Page 4 · Standard.** Disregard the printed tick and stamina instructions for Standard. Copy this key beside the daily rows. Keep group days of supply while tracking is required. Only when shortage or a decision requires individual detail, enter intake and the shortage record per affected person and category under [F20](../Rules%20and%20Mechanics/Survival.md). Half a daily unit or more counts as supplied. At half there is no new shortage or shortage stamina loss. Below half count one unsupplied day and apply the flat 5 stamina loss for that unmet category once. Keep fully supplied recovery days distinct from merely meeting the half threshold. Apply the F20 four-day recovery and protected stamina rules. Deduct actual stock once.
 
-Quick Start and Casual may record declared abstract conditions. If using Standard, use the key above. Advanced and Simulation use F20 fractional accounting. Never combine two shortage systems.
+Quick Start and Casual use the same key as Standard, with a shorter record. Advanced and Simulation use F20 fractional accounting, and Custom uses the one it recorded. Never combine two shortage systems. When a character's method changes, use the record line beside [B05](../Rules%20and%20Mechanics/Survival.md#b05).
 
 **Page 1 · Encounter.** Beside each participant record the original initiative die, applicable adjustments and resulting order. Keep the die when an adjustment changes.
 

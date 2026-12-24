@@ -121,7 +121,7 @@ An illness entry gives these fields:
 | **Unwell** | −10 on physical and concentration tasks the illness plausibly affects | Moderate injury penalty size |
 | **Ill** | −20 on those tasks; the character cannot do strenuous activity | Severe injury penalty size |
 | **Weakened** | Stamina recovery per hour is reduced by 1 (minimum 1) | |
-| **Sleepless** | Illness may prevent adequate rest; determine eligibility under the existing recovery rules. Eight-hour stamina recovery gain is halved, rounded down, when otherwise eligible (existing proposed physical effect). Whenever rest qualifies, stress recovery follows F14 normally: 20 for adequate eight-hour sleep, 5 per eligible quiet hour or 5 for qualifying support under existing limits. No illness-specific stress recovery rate. Psychological ruling approved by Jason. | F13/F14 |
+| **Sleepless** | Illness may prevent adequate rest; determine eligibility under the existing recovery rules. Eight-hour stamina recovery gain is halved, rounded down, when otherwise eligible (approved working value, OD-31). Whenever rest qualifies, stress recovery follows F14 normally: 20 for adequate eight-hour sleep, 5 per eligible quiet hour or 5 for qualifying support under existing limits. No illness-specific stress recovery rate. Psychological ruling approved by Jason. | F13/F14 |
 
 An illness penalty counts as the character's **one** injury penalty for those tasks (F13: apply the highest once, no stacking with injuries).
 

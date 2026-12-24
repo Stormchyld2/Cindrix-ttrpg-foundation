@@ -43,7 +43,7 @@ The entire U17 package is owner approved with its stated provisional and optiona
 [Crafting](Crafting.md) owns the complete approved U16 rules, including the six compatible crafting configurations: Quick Start (essential repairs and simple projects), Casual (materials, time and one check when necessary), Standard (recipe cards and workmanship), Advanced (components, substitutions and repair requirements), Simulation (production chains, facilities and scheduling), and Custom (selected compatible procedures). These are detail configurations, not new numerical crafting rules. The existing D100 resolution and workmanship thresholds, eligibility, declared consequences, resources and minimum elapsed duration remain unchanged. All configurations remain playable entirely through Theater of the Mind, paper records and the existing dice system. Existing optional ratings and new recipe/module content retain their prior approval status.
 
 
-All approval and proposal statuses retained. The large F28 matrix is a working reference, not additional approval. No confidential anomaly dossiers included.
+Approval status is stated once, in the [module configuration table](#module-configuration-table). The F28 matrices describe what each preset does and approve nothing. This file holds no anomaly entries: the source game's twelve are intact in the [archive](../Archive/Blackbox%20Reference/Configuration/Optional%20Rules%20Setting%20Content/Anomaly%20Catalogue.md).
 
 Source: [Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md) · blob `7dbdbf24561cd8d25e7eec322ec1f073917cea46`.
 
@@ -54,21 +54,53 @@ This file is the tabletop authority for this subject (historical source: DESIGN-
 ## Optional module
 Grounded core complete without anomalies. Campaign opts in by agreed tone and boundaries; no compulsory supernatural explanation, global conspiracy or sanity loss. Original phenomenon categories psychological, technological, biological, environmental, paranormal, cosmic; zombie supplement deferred per canonical direction.
 ## Dossier and resolution
-ID, GM truth/ambiguity, observable signs, triggers, limits, effects, dependencies, discovery routes, counterplay, tone and visibility. Use F15 evidence and F14 pressure, F12/F13 fictional harm when applicable; no separate mandatory dice or automatic psychological condition. Declare feasible effects and stakes before checks; repeated unchanged exposure not repeated pressure farming. Counterplay may be avoidance, investigation, containment in abstract fiction or negotiated resolution; no guaranteed combat solution. Essential discoveries follow F15 independent routes. GM truth never leaks through player handouts.
+ID, GM truth/ambiguity, observable signs, triggers, limits, effects, dependencies, discovery routes, counterplay, tone and visibility. Use F15 evidence and F14 pressure, F12/F13 fictional harm when applicable; no separate mandatory dice or automatic psychological condition. Declare feasible effects and stakes before checks; repeated unchanged exposure not repeated pressure farming. Counterplay may be avoidance, investigation, containment in abstract fiction or negotiated resolution; no guaranteed combat solution. Essential discoveries follow F15 independent routes. GM truth never leaks through player handouts. The [template](#template-f25-dossier-existing-rules-only) and a complete example are below.
 ## Modes and example
-Standard narrative/conditions; Advanced investigation and exposure records; Simulation optional detailed event tracking. Example unexplained signal interference may have mundane or anomalous cause selected by GM; evidence distinguishes observations from interpretations. Dossier, encounter and evidence cards. Respect player agency and consent, allow abstraction or omission. Original anomaly catalogue and scenario content remain production work; F36 tests tone and fairness.
+Standard narrative/conditions; Advanced investigation and exposure records; Simulation optional detailed event tracking. Example unexplained signal interference may have mundane or anomalous cause selected by GM; evidence distinguishes observations from interpretations. Dossier, encounter and evidence cards. Respect player agency and consent, allow abstraction or omission. A game that uses anomalies writes its own dossiers. F36 tests tone and fairness.
 
 ## Anomalies and other rules
 
 Anomalies are optional and never block grounded play. F15 governs evidence and independent discovery routes, F14 pressure and recovery, F12 and F13 effects and harm, and F24 scheduling and event history. The grounded, ambiguous and supernatural readings are GM options and are not revealed to players. There is no compulsory sanity track, automatic pressure farming, guaranteed combat solution or required supernatural explanation.
 
-**Reading the entries.** A-02's nightly low-pressure wording is a new event only for a distinct night; a repeated, unchanged event gives no extra pressure. Harm from A-04's machinery and A-06's stings needs contact or exposure, not mere discovery. A-10's high pressure applies only where its stated person-related condition holds. A-02 never halves otherwise eligible stress recovery. A-05 restricts physical recovery only; psychological recovery follows F14. Leaving prevents exposure while a character is absent; it does not by itself cure an effect or prevent return.
+### Rules every anomaly follows
 
-## Owner-approved recovery reconciliation (Block 3)
-A-02 Shared Sleep and A-05 The Quiet Bloom use normal F14 stress recovery whenever rest qualifies. A-02 applies pressure only for a genuinely distinct event; it does not halve eligible recovery. A-05's exposure restriction applies to physical recovery only. The earlier open recovery discrepancy is resolved by Jason's written ruling; F14 remains authoritative. Existing reference results remain historical, not human playtests.
+*Owner-approved principles, kept from the Block 3 rulings (U21-D15). They create no new mechanic.*
 
+- **Pressure needs a distinct event.** Each genuinely new and troubling event is one F14 pressure event. Meeting the same unchanged thing again gives no extra pressure.
+- **Discovery is not exposure.** Finding or studying a phenomenon causes no harm. Harm needs actual contact or exposure in the fiction.
+- **Physical and stress recovery are separate.** An effect that blocks physical recovery while exposure continues does not touch F14 stress recovery, and an effect on stress does not touch healing. Eligible rest restores stress normally under F14. Nothing here causes permanent stress loss or an automatic psychological condition.
+- **Stronger pressure needs a stated condition.** If an anomaly can cause a high (20) event, its dossier says exactly when. Otherwise the ordinary intensity applies.
+- **Leaving ends exposure while the character is away.** It does not by itself cure an effect already suffered, and it does not prevent return.
+- **The reading belongs to the campaign.** Record which interpretation this campaign uses. It is not canon for any other campaign.
 
-**Owner-approved Block 3 ruling (2026-12-06):** A-02 applies pressure only for a genuinely distinct troubling night and does not reduce eligible F14 stress recovery. A-05 may block physical recovery while exposure continues but does not alter F14 psychological recovery. These are separate effects; no new recovery mechanic is introduced.
+<a id="owner-approved-recovery-reconciliation-block-3"></a><a id="anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25"></a><a id="psychological"></a><a id="technological"></a><a id="biological"></a><a id="environmental"></a><a id="paranormal"></a><a id="cosmic"></a><a id="block-3-production-notes-proposed"></a>**The source game's twelve anomalies (A-01 to A-12).** They are inherited setting content, not Foundation content, and no game needs them. All twelve are preserved whole, with every specific ruling and the full Block 3 recovery reconciliation, in the [archive](../Archive/Blackbox%20Reference/Configuration/Optional%20Rules%20Setting%20Content/Anomaly%20Catalogue.md) (GM-only). A derived game may adopt them deliberately as its own setting material.
+
+**GM ONLY — BEGIN**
+
+### Template (F25 dossier, existing rules only)
+
+Each dossier has a stable ID, category, observable signs, triggers, effects, limits, discovery routes (at least two independent, F15), counterplay, dependencies, tone and visibility, and **three readings**: *Grounded* (a mundane explanation the GM can choose), *Ambiguous* (evidence supports more than one view; the GM may leave it open), *Optional supernatural* (only if the group opts in). Keep what players can observe apart from the GM's truth.
+
+Effects use only existing rules: the −10, −20 and −30 penalty sizes of [F13](Injuries%20and%20Recovery.md#health-and-injury), F14 pressure events (low 5, moderate 10, high 20; one check per distinct event, no repeated farming) and the F12 harm profiles. No new dice, no sanity track, no automatic condition. GM truth stays out of handouts.
+
+### Example dossier: The Bell That Rings Alone
+
+*An illustration, not canon. It uses only established rules, and its particular effects are not defaults for other anomalies.*
+
+- **Category:** environmental.
+- **Signs:** a bell in an empty tower rings once at dusk.
+- **Trigger:** being within earshot at dusk.
+- **Effect:** a low pressure event (5) the first time a character has reason to fear it. Hearing it again unchanged adds nothing. While it rings, −10 to tasks that depend on hearing.
+- **Limits:** sound only; it causes no harm.
+- **Ways to find out (two or more):** the rope and fittings; the keeper's log; a watcher posted inside.
+- **Ways to deal with it:** tie the clapper, avoid the tower at dusk, or learn the cause.
+- **Grounded:** cooling metal shifts a worn mount.
+- **Ambiguous:** the mount is worn, but not enough.
+- **Supernatural, only if the group chose it:** it rings for someone.
+
+It fits a fantasy town, a modern village or a space station chapel.
+
+**GM ONLY — END**
 
 
 ---
@@ -92,14 +124,49 @@ Source: [Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md](
 
 # F28 Complexity and Optional Rules
 
-**OD-29 approval boundary update (2026-12-18).** F19A mounted/animal travel and F19D exploration/extended activity applications, F23A helper procedure and F16A granular fictional law now have owner-approved working calibration subject to their owning clarifications and F36. These apply when relevant, not as mandatory features of unrelated scenarios; optional regional map exploration remains elected. Previous Proposed-status rows and descriptions in the historical draft matrices for these subjects are superseded on classification only; they do not set new complexity assignments or enable unrelated modules. F15A–C bounded abstract approvals follow Investigation's OD-29 declaration; remaining technical and source-only proposals are excluded. At OD-29 these other modules were not approved; see the later OD-31 scoped disposition. All other preset and consent boundaries remain unchanged. The owner confirmed the F23A classification on 2026-12-24 (U18-01, CF-056) and the F23A rows below now show it.
+**OD-29 approval boundary update (2026-12-18).** F19A mounted/animal travel and F19D exploration/extended activity applications, F23A helper procedure and F16A granular fictional law now have owner-approved working calibration subject to their owning clarifications and F36. These apply when relevant, not as mandatory features of unrelated scenarios; optional regional map exploration remains elected. The matrix rows that still showed the old Proposed status were corrected on 2026-12-24 (U21-D01); the [module configuration table](#module-configuration-table) gives the current status of every module. F15A–C bounded abstract approvals follow Investigation's OD-29 declaration; remaining technical and source-only proposals are excluded. At OD-29 these other modules were not approved; see the later OD-31 scoped disposition. All other preset and consent boundaries remain unchanged. The owner confirmed the F23A classification on 2026-12-24 (U18-01, CF-056).
 
 Source: [owner-approved tabletop OD-29](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/2098e1e8971a0068089db2eefc2a8a04bd32610d), adopted in Cindrix Foundations by owner direction 2026-12-18; playtest required.
 
 This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F28, not compared line by line); delegated working foundation. Existing approved decisions preserved.
 
 ## Presets
-Quick Start guided subset; Casual simplified tracking; Standard default complete core; Advanced detailed records; Simulation optional granular accounting; Custom independent subsystem choices. Presets select detail, not separate character systems. Core resolution, agency, continuity and authoritative records remain enabled or explicitly replaced by compatible alternative. Disabled modules generate no new effects; historical consequences persist.
+Quick Start guided subset; Casual simplified tracking; Standard default complete core; Advanced detailed records; Simulation optional granular accounting; Custom for choices that change what a preset includes. Presets select detail, not separate character systems, apart from the [approved differences](#approved-rule-differences-between-presets) listed below. Core resolution, agency, continuity and authoritative records remain enabled or explicitly replaced by compatible alternative. Disabled modules generate no new effects; historical consequences persist.
+
+### What makes a campaign Custom
+
+*Owner-approved, U21-D06 (CF-084).* **An independently selectable module does not change the campaign's complexity preset. A selection that overrides a preset-defined mechanical procedure, or is explicitly restricted to Custom, makes the configuration Custom.**
+
+| Choice | Preset name |
+|---|---|
+| Any module marked *Elective* in the module configuration table, in any combination | Unchanged. Example: "Standard, with Gentle death and depletion for lamp oil" |
+| Detail a preset already includes or offers, such as encumbrance in Advanced | Unchanged |
+| Resolve or Team Resolve (F28A); lingering injuries (F13A) | Custom. These two are Custom only |
+| Below Advanced: mass-based encumbrance (F17A), loads and capacity for ammunition (F12A), functional objectives (F12) or disuse review (F10) | Custom |
+| In any preset: a penalty treatment or a food and water shortage method other than the preset's own | Custom |
+
+Prerequisites and compatibility limits apply to every choice. Custom never makes a Proposed or undeveloped rule available. A new module is not Custom only merely because it is optional: its owner's record says which kind it is.
+
+### Approved rule differences between presets
+
+*Owner-approved, U21-D08 (CF-086).* Core procedures are the same in all six presets. These are the exceptions, and there are no others.
+
+| Subject | Quick Start, Casual, Standard | Advanced, Simulation | Custom |
+|---|---|---|---|
+| Combined injury, stress and condition penalty ([Combat, F12B](Combat.md#1-conditions)) | No worse than −30, after the raw −40 feasibility test | No cap; the same raw −40 feasibility test | The −30 cap, unless the campaign records "no penalty cap" |
+| Food and water shortage ([Survival](Survival.md#deprivation-quick-reference--approved-playtest-required)) | Whole-day method | Fractional method | One of the two, recorded |
+| Ammunition (F12A) | One use per encounter | Loads, capacity and reload costs | Either, recorded |
+| Load (F17A) | No load classes. A Standard table may declare a burden for a journey (F19B) | Load classes in use | Either, recorded |
+
+**On, or only available?** Advanced and Simulation use fractional shortage, loads and load classes by default. They only *offer* functional objectives (F12), disuse review (F10) and agreed persistent pressure conditions (F14). Nothing on that second list is in play until the table chooses it. Simulation's linked records are chosen the same way, subject by subject.
+
+**Custom penalty cap (U21-D07, CF-085).** Custom uses Standard's −30 cap unless the campaign records "no penalty cap". Only those two treatments exist; no other cap value may be set. Under either, a raw total worse than −40 is infeasible and is not rolled.
+
+### Where a campaign writes its choices
+
+*Owner-approved, U21-D17 (CF-095).* Each campaign keeps **one** configuration record: its campaign agreement, the optional [Campaign settings block](../Game%20Master/Campaign%20Management.md#gm-16--session-zero-procedure-and-printable-worksheet) in GM-16, or another record it already has. These are alternatives. Write the preset, each elected module and any departure from a default there once. If nothing is written, play is Standard with no elective modules.
+
+A Session Zero is one way to agree these choices and is never required. Where an owning rule says a module is elected at Session Zero, a group without one makes the same agreement before play or at a campaign boundary, with the same consent.
 ## Configuration matrix
 | Subsystem | Standard | Advanced | Simulation |
 |---|---|---|---|
@@ -109,59 +176,37 @@ Quick Start guided subset; Casual simplified tracking; Standard default complete
 | Equipment | Condition | Maintenance | Components |
 | Investigation | Clues | Reliability/custody | Procedure |
 | Settlement | Stocks/projects | Labor/capacity | Infrastructure flows |
-Quick Start/Casual simplify presentation without changing approved core arithmetic. Optional rules declare ID, purpose, applicability, dependencies, incompatibilities, inputs, procedure, modifiers, outcomes, example, GM guidance, references and conversion.
+Quick Start and Casual simplify presentation and use Standard's arithmetic, including its −30 penalty cap and whole-day shortage method. Optional rules declare ID, purpose, applicability, dependencies, incompatibilities, inputs, procedure, modifiers, outcomes, example, GM guidance, references and conversion.
 ## Changes
 GM previews dependency closure and affected records, obtains table agreement where agency/tone changes, snapshots, applies at meaningful boundary, records migration. Preserve HP, stress, skills, CDR, clock, stock and historical conditions; never reset to gain benefits. When detail increases, unknown historical fields stay unknown or GM explicitly establishes baseline; decreasing detail archives rather than deletes. Example disabling detailed spoilage stops future module events but does not restore lost stock. F36 tests workload and accessibility; no automatic numerical changes.
 
 ## Changing complexity settings
 
-The named presets keep their rules; detail labels are not numerical modifiers. A Custom selection must satisfy declared dependencies and incompatibilities; reject a change that does not. Get table agreement, change at a meaningful boundary and keep the earlier records. Preserve HP, stress, skills, CDR, time, stock, conditions and history. A disabled module has no further effect, but past losses and consequences stand. Quick Start and Casual simplify presentation and keep the core arithmetic.
+The named presets keep their rules, including the [approved differences](#approved-rule-differences-between-presets); detail labels are not numerical modifiers. A Custom selection must satisfy declared dependencies and incompatibilities; reject a change that does not. Get table agreement, change at a meaningful boundary and keep the earlier records. Preserve HP, stress, skills, CDR, time, stock, conditions and history. A disabled module has no further effect, but past losses and consequences stand. Quick Start and Casual simplify presentation and use Standard's arithmetic.
 
 ## Quick-Start publishing interpretation (2026-12-06; no mechanical changes)
-The six-row matrix above describes **examples** of increasing detail from Standard to Advanced to Simulation; it is not an exhaustive list of all Blackbox Protocol systems or a complete settings table for Quick Start, Casual or Custom. A publication using Quick Start introduces only the core subsystems needed to play its guided scenarios, using their approved numbers, core D100 arithmetic and existing character records. Simplifying instructions, reference charts or tracking must not silently disable essential rules or overwrite approved injury, stress, evidence, equipment, time or advancement consequences. Optional detail is identified by its authoritative rule ID, not inferred from a matrix cell. F28A Resolve is an optional module with provisional playtest values, not an automatic Quick-Start resource; F28B tone/lethality choices remain separate from the complexity preset and do not authorize unapproved optional mechanics. For the two Quick-Start handbooks, see their shared publication program (not in this vault).
+The six-row matrix above gives **examples** of increasing detail from Standard to Advanced to Simulation. It is not a list of every system or a settings table for Quick Start, Casual or Custom. A publication using Quick Start introduces only the core subsystems needed to play its guided scenarios, using their approved numbers, core D100 arithmetic and existing character records. Simplifying instructions, reference charts or tracking must not silently disable essential rules or overwrite approved injury, stress, evidence, equipment, time or advancement consequences. Optional detail is identified by its authoritative rule ID, not inferred from a matrix cell. F28A Resolve is an optional module, not an automatic Quick Start resource. F28B tone and lethality choices are separate from the complexity preset and do not authorize optional mechanics.
 
-A complete six-preset cross-subsystem mapping would be a distinct, reviewed extension to F28. Any such expansion must enumerate actual approved modules and explicit dependencies, clarify unsupported/irrelevant cases and validate conversion without altering authoritative mechanics. Do not interpret absence from the illustrative matrix as omission from the game.
+F28.1 to F28.8 below map every subject across the six presets. Do not read absence from the six-row example as omission from the game.
 
-## Six-preset subsystem coverage register — 2026-12-06
+<a id="six-preset-subsystem-coverage-register--2026-12-06"></a>
+## Reading the preset matrices
 
-**Draft configuration expansion for owner review; no new mechanical approvals.** This register covers the gameplay families in the current Rules/README.md index, including its later expansion entries. The original six-row detail matrix remains authoritative within its stated scope. This register does not establish additional numerical settings or claim exhaustive individual module closure.
+Read the subject before the preset, and read the [module configuration table](#module-configuration-table) for whether a module is approved, how it is switched on and what it needs. Words used in the cells:
 
-**Read the subject before the preset.** F20A (Disease) covers the twelve retained profiles. Their inclusion does not by itself activate the optional illness parameters or epidemic clocks. F20A (Agriculture) governs production and its separately labeled assumptions. F23 faction rules do not activate F23A helpers; F23A is an owner-approved working procedure, used only where helpers are part of play (U18-01). F25 anomalies require agreement on tone and boundaries. Resolve has no Core pool. Its approved working numbers, including Team Resolve, require explicit Custom table agreement; F36 calibration remains pending. Forgiving does not activate it.
-
-Guided core means teach the existing required procedure; Core means retain all applicable approved requirements. Approved detail means only explicitly authorized optional procedures at the relevant level; where no such assignment exists, retain Core and flag the assignment unresolved rather than infer it. If relevant means scenario/era applicability, not permission to waive consequences. Independent means separate Session Zero selection, not a complexity-derived risk change. Custom preserves mandatory core and checks F27/F28 dependencies. Proposed procedures are excluded from every official preset until separately approved. Existing six-row detail selections continue to apply where relevant, subject to owning-rule approval boundaries.
-
-| Subsystem | Owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
-|---|---|---|---|---|---|---|---|
-| Creation, occupations, skills | F07–F09 | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
-| Identity, age, succession, languages | F07A/B | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
-| Advancement, training, competencies, downtime | F10–F10C | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
-| Resolution, assistance, push, circumstances | R01–R06 | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
-| Time, actions, initiative | F11/F11A | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
-| Combat, weapons, armor, vehicles, NPC groups | F12–F12C | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
-| Harm, treatment, recovery, mortality | F13/F07A/F28B | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
-| Psychology and pressure | F14/F14A | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
-| Investigation and evidence | F15 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Security, technology, infiltration | F15A–C | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Social, reputation, law | F16/F16A | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Equipment, ammunition, inventory, encumbrance | F17/F17A | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Commerce, income, banking, financing | F18–F18B | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Travel, mounts, environment, exploration | F19–F19D | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Food, water, deprivation, disease | F20/F20A (Disease) | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Crafting, repairs, manufacturing | F21 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Construction, agriculture, settlements, property | F22/F22A/F20 and F20A (Agriculture) | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Factions, allies, hirelings | F23 (F23A helpers: approved working procedure where helpers are in play, playtest required; never automatic) | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Persistent world, events | F24 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Anomalies | F25 | Opt-in | Opt-in | Opt-in | Opt-in | Opt-in | Opt-in |
-| Adventure, campaign, profile continuity | F02/F26 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Homebrew and configuration | F27/F28 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Resolve | F28A | Off | Off | Off | Off | Off | Disabled in every preset. Provisional playtest values (D5); explicit Custom agreement required. |
-| Tone and lethality | F28B | Independent | Independent | Independent | Independent | Independent | Independent |
+- **Guided:** teach the existing required procedure through the scene. **Compact:** the same procedure with shorter records. Neither removes a consequence.
+- **Core:** all applicable approved requirements.
+- **Detail** in Advanced and Simulation: only procedures the owner has approved for that level. Where no such assignment exists, use Core.
+- **When relevant:** the scenario or setting calls for it. It is not permission to waive consequences.
+- **Independent** or **off unless chosen:** a separate choice, never derived from complexity.
+- **Not used:** no preset uses it. The module table says why.
+- **Custom** keeps the mandatory core and checks F27 and F28 dependencies.
 
 ### Unassigned options
-An option with no preset assignment stays off unless the table agrees to it under Custom. Nothing activates automatically.
+An option with no recorded preset assignment stays off, in Custom too, until the owner records one. Nothing activates automatically.
 
 ## F28.1 — Character systems reconciliation (2026-12-06)
-This detailed mapping supersedes the generic character-family rows above. Guided means presentation only; all applicable approved rules and records remain intact. P means proposed and not activated by any official preset. Optional means a documented choice, not automatic activation.
+This detailed mapping supersedes the generic character-family rows above. Guided means presentation only; all applicable approved rules and records remain intact. Optional means a documented choice, not automatic activation.
 
 | Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
 |---|---|---|---|---|---|---|
@@ -175,19 +220,20 @@ This detailed mapping supersedes the generic character-family rows above. Guided
 | F10 disuse review | Off | Off | Off | Optional | Optional | Optional Advanced/Simulation detail |
 | F07A identity prompts | Optional narrative | Optional narrative | Optional narrative | Optional narrative | Optional narrative | Optional narrative |
 | F07A mortality alternatives | Independent | Independent | Independent | Independent | Independent | Independent |
-| F07A long-campaign aging and detailed succession procedures | P | P | P | P | P | P |
-| F07B language numerical calibration (ceilings, learning hours; the language record itself is standard) | P | P | P | P | P | P |
-| F09B skill examples | P | P | P | P | P | P |
-| F10A detailed downtime/objective procedures | P | P | P | P | P | P |
-| F10B proposed evidence reuse and detailed ledger fields; F10 correction addendum | P | P | P | P | P | P |
+| F07A succession, retirement and replacement characters | When a character leaves play | Same | Same | Same | Same | Same |
+| F07A long-campaign aging review | Not used | Not used | Not used | Not used | Not used | Not used |
+| F07B language ceilings and learning hours (the language record itself is standard) | Provisional numbers; see the module table | Same | Same | Same | Same | Same |
+| F09B skill examples | Not used | Not used | Not used | Not used | Not used | Not used |
+| F10A detailed downtime/objective procedures | Not used | Not used | Not used | Not used | Not used | Not used |
+| F10B evidence reuse rule and detailed ledger fields; F10 correction addendum | Not used | Not used | Not used | Not used | Not used | Not used |
 
-**Required records and dependencies.** F07: ruleset/era, identity, age and elected trade, primary O-ID and full [five-point allocation](Occupational%20Attribute%20Development.md), seven permanent Base entries totaling 350 (345 by one F07.2 method + five primary, each 15 plus its primary award through 80 at creation), signed temporary Modifiers recorded separately (effective = Base + Modifier), derived statistics, allocation provenance, occupation IDs and qualifications, grants, skills, competencies, specializations, resources and validation. F08/F09: occupation and competency catalogue IDs, prerequisite or scoped approved equivalency evidence, acquisition route, level, costs and grant provenance. Preserve era-specific occupation budgets BP100/SL80/DZ60 and personal competency budgets BP10/SL15/DZ20; secondary background and personal skill allocations follow F07/F08. No preset grants fresh creation points on transition. Starting funds BP $2,500 total; SL/DZ placeholders are not defaults. F07A age trade is a player choice within standard creation, including the age-50+ one-skill 25-point exception within the 100-point personal pool and 85 ceiling. F09 underlying skill base is floor(attribute Base/2), creation cap85, advancement cap99; no global CDR gate.
+**Required records and dependencies.** F07: ruleset and campaign profile, identity, age and elected trade, primary O-ID and full [five-point allocation](Occupational%20Attribute%20Development.md), seven permanent Base entries totaling 350 (345 by one F07.2 method + five primary, each 15 plus its primary award through 80 at creation), signed temporary Modifiers recorded separately (effective = Base + Modifier), derived statistics, allocation provenance, occupation IDs and qualifications, grants, skills, competencies, specializations, resources and validation. F08/F09: occupation and competency catalogue IDs, prerequisite or scoped approved equivalency evidence, acquisition route, level, costs and grant provenance. Use the occupation budget and personal competency budget of the [allocation scheme](Occupations.md) and profile the campaign selects; secondary background and personal skill allocations follow F07/F08. No preset grants fresh creation points on transition. Starting funds are the campaign's own ([Starting wealth](Economics%20and%20Trade.md#5-starting-wealth)). F07A age trade is a player choice within standard creation, including the age-50+ one-skill 25-point exception within the 100-point personal pool and 85 ceiling. F09 underlying skill base is floor(attribute Base/2), creation cap85, advancement cap99; no global CDR gate.
 
 F10/F10C: retain underlying values, eligible marks, actual hours, nonstacking credit mode (1/1.25/1.5/1.75/2), effective hours, project target, prerequisites, slots, evidence, assessment and earned CDR. Intensive requires preapproval and qualified supervision/resources. CDR is earned only on approved completion and affects extra learning slots, not level eligibility. F11 supplies elapsed time; no duplicate credit. F10B approved 20-active-hour monthly floor, 30-day sustained development, skill-before-attribute order and consecutive nominations apply unchanged. Proposed detailed ledger schema and failed-check evidence reuse restriction are not ratified here. Disuse review after six months is optional Advanced/Simulation contextual unfamiliarity, with optional -5 contextual penalty; never underlying skill loss. Custom may select that existing detail, not invent a new penalty.
 
 F07A Gentle/No death selections depend on F13/F28B and recorded preplay agreement; detailed F13A lingering injury is optional, off by default. Language capability is a standard mechanic in every preset (author decision 2026-12-13); its ceilings and learning hours remain provisional and playtest-required. F10A scope approval is not procedure approval; ordinary activities still use existing F10/F11/F16–F24 owners. No objective reward, XP or additional learning pool.
 
-**Continuity:** retain character identity, attributes, skills, competencies, CDR, hours, qualifications, resources, career history and applicable deficits on preset changes; disabling disuse ends future optional reviews, not historical facts. Guided pregens transfer without recreation. No mandatory new numerical setting is introduced. The one-for-one occupation alternative rule is retained at its F07 owner; unresolved EQ-052 publication wording is not resolved by this matrix.
+**Continuity:** retain character identity, attributes, skills, competencies, CDR, hours, qualifications, resources, career history and applicable deficits on preset changes; disabling disuse ends future optional reviews, not historical facts. Guided pregens transfer without recreation. No mandatory new numerical setting is introduced. The one-for-one occupation alternative rule is retained at its F07 owner; the EQ-052 skill overlap is settled by OD-27 (see F28.3).
 
 ## F28.2 — Resolution, time, combat, health and pressure configuration
 
@@ -204,18 +250,18 @@ Source authority: [R01–R06](Resolution.md), F11/F11A, F12–F12C, F13/F13A and
 | F11 clock, deadlines, concurrency | Guided elapsed blocks | Compact blocks | Calendar and meaningful blocks | Individual schedules and interruptions | Event/resource ledger | Core clock; independent detail |
 | F11 mechanical time standard and calendars | Same | Same | Same | Same | Same | Durations never change with preset, calendar or pace of play; calendars are campaign configuration |
 | F11 action budget and initiative | Guided; quick initiative option available | Compact; quick option available | Rolled initiative default | Rolled default | Rolled default | Core budget; explicit quick option |
-| F11 surprise and joiners; F11A proposed additions | Provisional only | Provisional only | Provisional only | Provisional only | Provisional only | Explicit authorized playtest only |
-| F11 delay and ready (4.3; F11A Ready/Delay entries) | Off | Off | Off; optional add-on | Optional add-on; provisional | Optional add-on; provisional | Explicit authorized playtest only |
+| F11 joining combat (4.4); F11A Help, basic Take cover, Use item, Operate or interact | Guided when relevant | Compact | Core | Core | Core | Mandatory when applicable |
+| F11 special surprise procedure, Delay and Ready; F11A Aim, dedicated Hide action, Hunker down | Not used | Not used | Not used | Not used | Not used | Not used |
 | F12 attacks, defense, grappling, chases, harm | Guided when relevant | Compact | Core | Core | Core | Mandatory when applicable |
 | F12/F12A range and ammunition | Abstract bands and encounter uses | Same | Same | Distance detail; defined capacity/load costs | Advanced plus resource ledger | Compatible abstract or detailed accounting |
 | F12/F12A armor, rapid fire | Guided when relevant | Compact | Core | Core | Core | Core; equipment prerequisites |
-| F12 functional objectives | Not default | Not default | Not default | Available | Available | Explicit compatible selection |
+| F12 functional objectives | Not included | Not included | Not included | Available by choice | Available by choice | Available by choice; choosing it below Advanced makes the campaign Custom |
 | F12 equipment wear | No granular ledger | Same | Condition record | Detailed condition | Explicit wear events and resource records | Independent compatible detail |
 | F12B conditions, area effects, vehicle combat | Guided if relevant | Compact | Core if relevant | Detailed conditions | Detailed records | Core effects when applicable |
 | F12C minor NPCs and NPC Groups | Available GM abstraction | Available | Available | Available | Available | Independent GM selection |
-| F12C force clashes | Optional provisional use | Same | Same | Same | Same | Explicit opt-in |
+| F12C force clashes | Off unless chosen | Same | Same | Same | Same | Independent opt-in |
 | F13 HP, severity, stability, deterioration, consciousness | Guided | Compact | HP and primary condition | Individual injury records | Advanced plus care capacity | Core outcomes; independent records |
-| F13/F14/F12B stacked injury, stress and condition penalties | Cumulative, combined cap −30; feasibility on raw sum first | Cumulative, combined cap −30; feasibility on raw sum first | Cumulative, combined cap −30; feasibility on raw sum first | Cumulative, no cap | Cumulative, no cap | Follows selected modules |
+| F13/F14/F12B stacked injury, stress and condition penalties | Cumulative, combined cap −30; feasibility on raw sum first | Cumulative, combined cap −30; feasibility on raw sum first | Cumulative, combined cap −30; feasibility on raw sum first | Cumulative, no cap | Cumulative, no cap | Combined cap −30, or "no penalty cap" if the campaign records it; feasibility on raw sum first |
 | F13 recovery and stamina (approved baseline: [Injuries and Recovery](Injuries%20and%20Recovery.md) (historical §§3, 4.3)) | Guided if relevant | Compact | Core | Detailed care/rest records | Provider, supply and time ledger | Core outcomes; compatible detail |
 | F13 falls, environmental harm, poison and illness resistance (owner-governed; author decision 2026-12-10, see F13 row-split record) | Guided if relevant | Compact | Core | Detailed care/rest records | Provider, supply and time ledger | Core outcomes; compatible detail |
 | F13A lingering injuries | Off | Off | Off | Off | Off | Explicit Custom table agreement only |
@@ -228,7 +274,7 @@ Source authority: [R01–R06](Resolution.md), F11/F11A, F12–F12C, F13/F13A and
 
 - R01–R06: routine/impossible before dice; one lead check, full effective attribute for raw capacity, relevant skill for learned technique; one inherent difficulty, distinct modifiers, final target 1–99; natural 01/100 and highest applicable degree precedence. Opposition uses category then signed margin. Assistance is +5 per eligible helper, maximum +10. Retries require changed circumstances or declared cost; optional push only within R02 restrictions. Extended progress and costs remain identical. R04 is independent uncertainty, never reversal of the primary result. Use the [GM chance roll](Resolution.md#gm-chance-roll) only for otherwise ungoverned circumstances independent of ability. R05 rejects a separate pressure die; F14 owns stress.
 - F11: one authoritative clock; six-second rounds, one main action, movement and reaction, no banking. Rolled D20 initiative is canon; deterministic quick option is explicitly permitted by F11. Preserve original initiative die, spent actions, deadlines, unfinished work and unique event IDs. Provisional extensions remain identified as such even where F12 references them.
-- F12–F12B: retain the D100 attack/defense procedure and single D20 harm per hit, profile/degree adjustments, applicable stacked armor capped at 3, no minimum penetrating harm. Area effects and collisions use their owning shared-roll procedures; vehicle Hull is distinct from occupant HP. F12C approved group abstraction retains its own per-hit harm procedure and does not grant a numeric multiple-opponent attack bonus. Named NPCs retain full records. Force clashes remain optional and provisionally approved, not a mandatory Simulation subsystem.
+- F12–F12B: retain the D100 attack/defense procedure and single D20 harm per hit, profile/degree adjustments, applicable stacked armor capped at 3, no minimum penetrating harm. Area effects and collisions use their owning shared-roll procedures; vehicle Hull is distinct from occupant HP. F12C approved group abstraction retains its own per-hit harm procedure and does not grant a numeric multiple-opponent attack bonus. Named NPCs retain full records. Force clashes are optional, not a mandatory Simulation subsystem.
 - F13: preserve penetrating harm separately from actual HP decrement, severity, relevant impairment, stability, consciousness, deterioration boxes, eligible rest and care. No automatic death at zero HP; F28B sets deterioration limits and F07A governs selected mortality alternatives. No automatic recovery or extra award from changing detail. F13A remains off by default despite references in the lethality dial.
 - F14: one WIL check per meaningful distinct pressure event, intensities 5/10/20, stress 0–100, applicable band and recovery unchanged. No compulsory extra checks, automatic sanity loss or loss of player agency. Persistent conditions require agreement; F14A examples do not change arithmetic.
 - Migration: retain actual ammunition and expenditure history; no universal conversion between encounter uses and individual loads, no free replenishment. Archive detailed conditions, Hull, injuries, pressure events, care and elapsed intervals when reducing detail; unknown historical detail stays unknown. Never reset HP, stamina, stress, deterioration or scheduled consequences. Preview dependencies and affected records before changing settings at an agreed meaningful boundary. F28A Resolve procedures remain off by default. No era label changes the core arithmetic or independently activates an option.
@@ -237,7 +283,7 @@ Source authority: [R01–R06](Resolution.md), F11/F11A, F12–F12C, F13/F13A and
 
 ## F28.3 — Investigation, security, social interaction and law (2026-12-06)
 
-This mapping supersedes the corresponding broad coverage rows without ratifying new procedures. Guided and compact presentation preserve applicable core outcomes and visibility. P denotes proposed detail, excluded from official defaults; Custom does not confer approval.
+This mapping supersedes the corresponding broad coverage rows without ratifying new procedures. Guided and compact presentation preserve applicable core outcomes and visibility. Custom does not confer approval.
 
 | Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
 |---|---|---|---|---|---|---|
@@ -247,25 +293,27 @@ This mapping supersedes the corresponding broad coverage rows without ratifying 
 | F15 visibility and GM truth separation | Mandatory | Mandatory | Mandatory | Mandatory | Mandatory | Mandatory |
 | F15/F19D sustained research | Guided if relevant | Compact progress | Extended-task progress | Detailed intervals | Time/resource records | Core plus compatible detail |
 | F15A approved task scope and authorization distinction | Guided if relevant | Compact | Core | Core | Core | Mandatory when applicable |
-| F15A detailed security grades, intervals and response proposals | P | P | P | P | P | Authorized playtest only |
+| F15A security grades, intervals and response | When a barrier matters | Same | Same | Same | Same | Mandatory when applicable |
 | F15B approved alert-state scope and fictional causality | Guided if relevant | Compact | Core | Core | Core | Mandatory when applicable |
-| F15B granular intrusion and alert-effect proposals | P | P | P | P | P | Authorized playtest only |
-| F15C optional operation procedure | P | P | P | P | P | Authorized playtest only |
+| F15B system grades, intrusion and alert effects | When a system matters | Same | Same | Same | Same | Mandatory when applicable |
+| F15C operation procedure | Off unless chosen | Same | Same | Same | Same | Independently selectable |
+| F15D questioning, disguise and false records | When a scene calls for it | Same | Same | Same | Same | Same |
 | F16 social resolution and player agency | Guided | Compact | Core | Core | Core | Mandatory core |
 | F16 attitude, standing and reputation | Guided | Compact | Qualitative NPC cards; faction standing | Relationship and faction records | Evolving networks | Core plus compatible detail |
 | F16 optional contextual standing modifier | Independent opt-in | Same | Same | Same | Same | Independent opt-in |
 | F16 authority and obligations | Guided if relevant | Compact | Core records | Detailed relationships | Network and obligation records | Core plus compatible detail |
 | F16/GM-18 optional starting rank | Independent opt-in | Same | Same | Same | Same | Independent opt-in |
 | F16A approved six-step legal procedure and profile adaptation | Guided if relevant | Compact | Core | Core | Core | Mandatory when applicable |
-| F16A unreviewed granular numerical subproposals | P | P | P | P | P | Authorized playtest only |
+| F16A severity, legal clock, defense and adviser values | When law is involved | Same | Same | Same | Same | Mandatory when applicable |
+| F16B offers, corruption and scoped notoriety | When a scene calls for it | Same | Same | Same | Same | Same |
 | F16A safety and off-screen presentation | Independent table agreement | Same | Same | Same | Same | Independent table agreement |
 
 ### Invariants, records and dependencies
 
 - F15: retain objective truth separately from player knowledge; at least two independent discovery routes per essential conclusion, preferably three. Reveal obvious accessible clues without rolling; uncertainty may cost declared time, detail or reliability, never erase an obvious clue. Preserve evidence IDs, source, observation/discovery times, provenance, epistemic status, reliability rationale, links, access and custody history. Compact cards may summarize these records but cannot erase consequential custody gaps or contradictory accounts. No automatic truth detection or player handout of GM-only truth. F11 owns elapsed time, extended-task progress (Universal Progress Tracking), F26 adventure content.
-- F15A/B: retain approved task-based skill scope, authorization separate from capability, and existing competency prerequisites and nonstacking under F09. EQ-052 alternative-skill concordance remains unresolved; no highest-skill substitution is authorized here. Preserve applicable fictional access, detection and response state; F15B Quiet/Noticed/Locked down scope follows plausible causality, not automatic escalation or duplicate events. Network availability follows the actual era and setting. Detailed grades, intervals, modifiers and response schedules remain proposals. P-105/P-106 retain authorized defensive scope. F15C does not introduce approved preparation bonuses, mandatory phases or new tracks through any preset.
+- F15A/B: retain approved task-based skill scope, authorization separate from capability, and existing competency prerequisites and nonstacking under F09. Mechanics governs mechanical bypass (OD-27, settling EQ-052); no highest-skill substitution is authorized. Preserve applicable fictional access, detection and response state; F15B Quiet/Noticed/Locked down scope follows plausible causality, not automatic escalation or duplicate events. Network availability follows the campaign's technology and setting. The abstract grades, intervals, modifiers and response rules are used as their owners state them; named or technical methods stay excluded. P-105/P-106 retain authorized defensive scope. No preset switches on F15C, so its preparation bonuses, phases and site alert apply only where the table chose it.
 - F16: retain NPC goals, boundaries, relationships, trust, affiliation, obligations, authority and scoped reputation. Faction standing remains -10 to +10, starts at 0, and changes once per evidenced event by the owning minor/significant/major tiers (+/-1/2/3), clamped to bounds. Individual numeric standing is optional. Bands are cues, not automatic modifiers; the existing optional contextual R03 step remains independent. Preserve event ID, audience, scope, source, date, verification, before/after, rationale and visibility. No mind control, automatic concessions, global morality score or automatic rank grant. GM-assigned rank remains default; GM-18 optional starting rank is approved pending playtest, never reroll existing appointments.
-- F16A: retain approved Notice, Contact, Penalty, Detention, Charge or judgment, Sanction framework with evidence, motivated enforcer, jurisdiction and adjudication. No automatic escalation; preserve defense and resolution opportunities. Core uses functioning institutions; Signal Lost permits skipped/delayed steps where disrupted; Dead Zone uses local settlement/faction authority. Unreviewed numerical subproposals are not ratified by this mapping. F15 owns evidence, F16 standing/authority, F17 custody, F18 financial obligations, F23 faction clocks and F24 propagation; do not duplicate consequences across owners. Table safety and off-screen presentation are independent of complexity.
+- F16A: retain approved Notice, Contact, Penalty, Detention, Charge or judgment, Sanction framework with evidence, motivated enforcer, jurisdiction and adjudication. No automatic escalation; preserve defense and resolution opportunities. Where institutions function, use every step. Where they are disrupted, steps may be skipped or delayed. Where none remain, local settlement or faction authority acts. F15 owns evidence, F16 standing/authority, F17 custody, F18 financial obligations, F23 faction clocks and F24 propagation; do not duplicate consequences across owners. Table safety and off-screen presentation are independent of complexity.
 
 **Changing presets:** preserve evidence, truth visibility, access and custody, open research progress, alert state, scoped standing, appointments, obligations, pending legal events and elapsed time. Archive detail rather than delete; unknown history stays unknown. Disabling optional detail does not erase evidence, reset standing or alert, cancel lawful obligations or reverse sanctions. No new numeric rule, competency, mandatory module or source amendment.
 
@@ -283,24 +331,27 @@ This mapping supersedes the corresponding broad coverage rows. Guided and compac
 | F17A Athletics capacity adjustment | No band effects | Same | Same | Approved adjustment | Approved adjustment | With mass-based encumbrance |
 | F17 shared stock, reservations and fulfillment | Guided if used | Compact | Authoritative ledger | Same | Same plus optional logistics | Mandatory integrity |
 | F18 local quotes, currency and barter | Guided if relevant | Compact | Agreed exchange | Regional quotes and quantities | Optional economic detail | Core plus compatible detail |
+| F18C market states, price factors and merchant rate | Only where the GM declares a market disrupted | Same | Same | Same | Same | Same |
+| F18C purchase limits, crisis factors, state-change thresholds and anti-exploit rules | Not used | Not used | Not used | Not used | Not used | Not used |
+| [Resource availability](Resource%20Depletion%20and%20Availability.md#part-2-hierarchical-resource-availability) | Off unless elected | Same | Same | Same | Same | Independently selectable |
 | F18 purchases, resale and compensation | Guided | Compact | Core | Core | Core | Mandatory integrity |
 | F18/F18A starting funds and monthly accounting | Guided if applicable | Compact | Flat monthly cycle | Same | Same | Core cash accounting if selected |
 | F18A lifestyle costs and net-income bands | Guided if applicable | Compact | Reference costs and net-income bands | Same | Same | Same owner-approved reference; Means campaigns use Means only |
 | F18 Means 0–6 alternative | Independent opt-in | Same | Same | Same | Same | Mutually exclusive with cash tracking |
 | F18 basic banking | Guided if accessible | Compact | Core cash feature | Same | Same | Cash mode and service access required |
-| F18B purchase financing | Guided if eligible | Compact | Core cash feature | Same | Same | Cash mode and service access required |
-| F18B proposed numerical terms | Proposed working defaults | Same | Same | Same | Same | No ratification by preset |
-| F18B monthly payment, arrears and REPO | Guided if applicable | Compact | Core financial procedure | Same | Same | Mandatory for applicable agreements |
+| F18B purchase financing, where the campaign has a lender | Guided if eligible | Compact | Core cash feature | Same | Same | Cash mode and service access required |
+| F18B numerical terms, where the campaign has a lender | No preset ratifies them; see the module table | Same | Same | Same | Same | Same |
+| F18B monthly payment, arrears and REPO, where the campaign has a lender | Guided if applicable | Compact | Core financial procedure | Same | Same | Mandatory for applicable agreements |
 | F18/F18B service disruption and profile transition | Guided | Compact | Core | Core | Core | Mandatory continuity |
 
 ### Invariants, dependencies and records
 
 - F17: one canonical product identity, separate seller offers and campaign/branch stock; stable item/lot, owner, custodian, location, access, condition, quantity/unit, mass/bulk, compatibility, requirements and cost basis. No duplicate kit, stock, negative quantity or implicit unit conversion. Reservations reduce available stock, not physical stock; fulfillment debits seller and credits recipient once. F12A/B own combat statistics; F20 consumption and F21 repairs retain authority. Catalogue release status and current canonical offers govern checkout, not historical catalogue counts. Missing mass remains unknown, not zero.
 - F17A: effective STR x 0.5 kg converted once to pounds (STR x 1.10231 lb); use approved ounce rounding and Athletics tiers at 40/55/70/85 (+5/10/15/20%, cap 20%) when detailed encumbrance applies. Count containers and contents once; exclude remote stock. Preserve the four approved bands and their penalties at the owning rule; use the same adjusted capacity for travel and encounter classifications. F19B burdened/heavily burdened travel factors apply once, not a second penalty. Standard uses counts and feasibility; no automatic detailed encumbrance penalty. Mounts and vehicles use their own capacities.
-- F17: campaign supply is separate from catalogue reference data. Seven in-game days per restock review; Core normally replenishes fully, while Signal Lost and Dead Zone can experience shortages and disrupted supply. GM overrides persist. Rare salvage may not restock. Exact targets and probabilities remain uncalibrated. Retailer finances, NPC demand and supply-chain simulation are not mandatory.
-- F18: Core local currency, Signal Lost accepted mixed currency/exchange, Dead Zone local accounting/barter; no universal conversion or replacement grant. Preserve agreed quote, validity, quantity/unit, counterparties, access, consent, fees and actual settlement. Cash and bank are two owned balances with accessible subsets, not additional pools. Core US baseline starting funds $2,500 total once; F18A approved lifestyle and income references unchanged. Monthly remainder is display only: post actual income and paid expenses once. No automatic overdraft, cash sweep, duplicate lifestyle purchases or hardship track. Optional itemized accounting must not double-charge expenses. Means is an alternative, not parallel cash or loan accounting.
-- F18B: financing is a normal Core cash feature, not an Advanced-only module. Preserve eligibility, affordability, consent, seller access and actual stock; proposed down payment, flat charge, term, debt ratio, early settlement and nonfinanced-charge defaults remain proposed. One scheduled installment per due cycle; authorized suspension/outage defers rather than creates missed payments. One outstanding installment notice, two on an agreement suspend new financing, three on a specific agreement enable discretionary REPO for that asset only. No automatic seizure. Actual recovery and settlement atomic with F17 custody; approved closure stops installments, residual obligation only by explicit GM agreement. Preserve campaign/character-scoped history, including REPO; no global player penalty. Conventional banking/financing offline by default in Dead Zone; Signal Lost service access GM-controlled. No new financial grant on era change.
-- The GM maintains one campaign stock, balance, agreement and custody record. No duplicate transactions, unapproved adjustments or additional routine bookkeeping. Core resale listings follow the [F18 listing procedure](Economics%20and%20Trade.md#market-profile-resale-listings-author-approved-2026-12-14-d-p4-02).
+- F17: campaign supply is separate from catalogue reference data. Seven in-game days per restock review; how fully sellers replenish follows the campaign's market profile, and disrupted profiles can have shortages. Ordinary weekly restocking applies only to stock that no [availability profile](Resource%20Depletion%20and%20Availability.md#27-interaction-with-existing-market-rules) governs, and one shortage is never counted twice. GM overrides persist. Rare salvage may not restock. Exact targets and probabilities remain uncalibrated. Retailer finances, NPC demand and supply-chain simulation are not mandatory.
+- F18: currency, accepted tender, exchange and barter follow the campaign's [economic configuration](Campaign%20Profiles.md#currency-and-economic-configuration-cf-032); no universal conversion or replacement grant. Preserve agreed quote, validity, quantity/unit, counterparties, access, consent, fees and actual settlement. Cash and bank are two owned balances with accessible subsets, not additional pools. Grant the campaign's starting funds once; F18A approved lifestyle and income references unchanged. Monthly remainder is display only: post actual income and paid expenses once. No automatic overdraft, cash sweep, duplicate lifestyle purchases or hardship track. Optional itemized accounting must not double-charge expenses. Means is an alternative, not parallel cash or loan accounting.
+- F18B: where the campaign has a lender, financing is a normal cash feature, not an Advanced-only module. Preserve eligibility, affordability, consent, seller access and actual stock; proposed down payment, flat charge, term, debt ratio, early settlement and nonfinanced-charge defaults remain proposed. One scheduled installment per due cycle; authorized suspension/outage defers rather than creates missed payments. One outstanding installment notice, two on an agreement suspend new financing, three on a specific agreement enable discretionary REPO for that asset only. No automatic seizure. Actual recovery and settlement atomic with F17 custody; approved closure stops installments, residual obligation only by explicit GM agreement. Preserve campaign/character-scoped history, including REPO; no global player penalty. Whether banking and financing operate is a campaign setting, and the GM controls access where services are disrupted. No new financial grant on a change of profile.
+- The GM maintains one campaign stock, balance, agreement and custody record. No duplicate transactions, unapproved adjustments or additional routine bookkeeping. Resale listings in a functioning market follow the [F18 listing procedure](Economics%20and%20Trade.md#market-profile-resale-listings-author-approved-2026-12-14-d-p4-02).
 
 **Changing presets:** preserve stock, reservations, pending orders, quantities/units, actual custody, condition, known masses, campaign clock/restock history, overrides, cash/bank accessibility, quotes, obligations, payment schedules, arrears and REPO history. Archive detailed records when reducing detail; never refill, regrant, reprice or forgive debt merely because of a preset change. Means conversion requires explicit adjudication and preservation of underlying historical obligations; no automatic conversion rate or concurrent accounting. No new numeric rules or catalogue amendments.
 
@@ -316,21 +367,23 @@ This mapping supersedes corresponding broad coverage rows. Guided/compact presen
 | F19B exertion and recovery | Guided | Compact | Meaningful blocks | Cumulative precise accounting | Same | Mandatory applicable effects |
 | F19B burden effects | Feasibility | Feasibility | Declared burden where applicable | F17A derived bands | F17A derived bands | Compatible F17/F17A mode |
 | F19B bicycle, vehicle and boat travel | Guided if used | Compact | Approved travel reference | Segment records | Detailed schedules | Approved reference |
-| F19A supported riding animals | Campaign configuration; no universal restriction to horses (CF-024) | Same | Same | Same | Same | Configuration |
-| F19A detailed gait, animal stamina, load, care and mounted combat | Proposed | Proposed | Proposed | Proposed | Proposed | Explicit playtest only |
-| F19 environmental exposure and hazard consequences | Guided | Compact | Existing core checks | Event records | Event records | Mandatory applicable core |
-| F19C unified hazard procedure and profile guidance | Proposed | Proposed | Proposed | Proposed | Proposed | Explicit playtest only |
-| F19D exploration activities and team assistance applications | Scope approved; applications proposed | Same | Same | Same | Same | Explicit playtest applications |
-| F19D extended research and negotiations applications | Scope approved; applications proposed | Same | Same | Same | Same | Explicit playtest applications |
-| F19D Regional Map Exploration (renamed by owner decision CF-025; formerly "regional map/grid exploration"; no grid-dependent movement, resolution or exploration mechanic is permitted) | Proposed optional application | Same | Same | Same | Same | Explicit playtest only |
-| F19D competitions and gatherings applications | Scope approved; applications proposed | Same | Same | Same | Same | Explicit playtest applications |
+| F19A mounts and working animals: gait, stamina, load and care | When animals are used | Same | Same | Same | Same | Same; which animals exist is campaign configuration |
+| Mounted combat; mount profiles beyond F19A | Not used | Not used | Not used | Not used | Not used | Not used |
+| F19C environmental hazards; F19C.1 hidden obstacles and scene hazards | Whenever a hazard arises | Same | Same | Same, with event records | Same, with event records | Mandatory when applicable |
+| F19D exploration activities and team assistance | When the activity occurs | Same | Same | Same | Same | Same |
+| F19D extended research and negotiations | When the activity occurs | Same | Same | Same | Same | Same |
+| F19D Regional Map Exploration (informational maps; no grid) | Off unless elected | Same | Same | Same | Same | Independently selectable |
+| F19D competitions and gatherings | When the activity occurs | Same | Same | Same | Same | Same |
+| F19E expanded vehicles | Where such vehicles exist | Same | Same | Same | Same | Same |
 | F20 resource identity, stock and allocation | Guided | Compact | Abstract rations | Quantities and lots | Detailed balances | Mandatory ledger integrity |
-| F20 daily food/water demand and shortage | Guided record of declared conditions or selected F20 accounting | Compact record of declared conditions or selected F20 accounting | Whole-day shortage lookup after [B05](Survival.md#b05) | Fractional accounting | Fractional accounting | Compatible accounting mode |
+| F20 daily food/water demand and shortage | Whole-day method, guided record | Whole-day method, compact record | Whole-day shortage lookup after [B05](Survival.md#b05) | Fractional accounting | Fractional accounting | One recorded method: whole-day or fractional |
+| [Resource depletion](Resource%20Depletion%20and%20Availability.md#part-1-stepped-resource-depletion) for named supplies | Off unless elected | Same | Same | Same | Same | Independently selectable |
 | F20 shelter, sanitation and energy constraints | Guided | Compact | Contextual conditions | Detailed records | Detailed records | Applicable core constraints |
 | F20 quality, expiry and spoilage | Guided if relevant | Compact | Usability | Quality and expiry | Detailed lot records | Core plus compatible detail |
 | F20 production, replenishment and loss | Guided if relevant | Compact | Declared inputs/output | Seasonal capacity | Optional detailed yields/labor | Core plus compatible detail |
 | F20A twelve fictional disease profiles | Retained catalogue | Same | Same | Same | Same | Subject to table boundaries |
-| F20A granular disease parameters and epidemic clocks | Optional, provisional | Optional, provisional | Optional, provisional | Optional, provisional | Optional, provisional | Table opt-in (D6) |
+| F20A illness case procedure | When an illness is established in play | Same | Same | Same | Same | Same; table boundaries apply |
+| F20A epidemic clock | Off unless chosen | Same | Same | Same | Same | Independently selectable |
 | F20A illness-related stress recovery | F14 unchanged | Same | Same | Same | Same | Mandatory F14 when rest qualifies |
 
 ### Invariants, dependencies and records
@@ -338,18 +391,18 @@ This mapping supersedes corresponding broad coverage rows. Guided/compact presen
 - F19/F19B own strategic travel duration and exertion, F11 owns the actual clock, F06/F12B own encounter movement. Declare feasible route, mode, terrain, pace and costs; no mandatory roll per mile or map cell. Zero speed is blocked, not infinite time. Exact duration rounds upward once to integer seconds; Standard may declare approximate blocks without rounding an already exact clock. Retain completed distance, stops and detours; recalculate only remaining travel. Map truth and character knowledge remain separate.
 - F19B approved foot baseline 4 km/h, eight-hour travel day, terrain factors 1/0.75/0.5/0.25 or blocked, pace factors 0.75/1/1.25/1.5 and stamina rates 1/2/5/10 per hour; retain owning pace limits. Weather/darkness may move terrain down one row once, not add another speed multiplier. Apply applicable burden speed factors 0.75/0.5 once, and approved exertion factors twice/three times respectively; qualifying weather demand doubles exertion once. Standard feasibility/declared burden does not activate F17A detailed encumbrance penalties. Bicycle, motor vehicle and boat use F19B approved mode references, not encounter speed; do not apply foot burden to motor vehicles.
 - F19B cumulative fractional-hour accounting: retain exact movement rate-seconds and prior charged stamina; charge only the difference to the ceiling of cumulative expenditure. Checkpoints and route segmentation alone do not reset rounding. Genuine new activity starts a new interval. Stops are not movement. Exhaustion stops strenuous activity; clamp stamina at zero, no HP conversion. F13 recovery and protected shortage loss remain authoritative.
-- F19A riding animals are a campaign configuration: the universal Foundation does not restrict riding animals or other mounts to horses (CF-024; the source game's horses-only restriction is preserved as an archived Blackbox configuration). The existing profiles cover horses as mounts and cattle, dogs and goats/sheep in draft, pack and herd roles; no other mount profile is approved (E11, E12). Gait ratios, animal stamina, load factors, riding modifiers, mounted combat and feed/care parameters remain proposed. F19B approved general mode references do not ratify F19A draft values. No new mount profiles.
-- F19C proposed unified hazard procedure remains outside official defaults. Existing R03/F12/F13/F14 and F12B govern applicable checks, harm, exposure, recovery, pressure and area effects. No automatic harm from terrain/profile/weather label; do not duplicate avoidance/resistance or burning/drowning effects for the same event. F20 demand and F19B exertion are distinct from actual injury. Preserve hazard IDs and next review time.
-- F19D approved scope does not ratify working applications: exploration activities, research, negotiations, shared assistance, regional exploration, competitions and gatherings reuse existing authorities R01–R06/F11/F15/F16/F19/F20/F23/F26. No new action economy, skill, meter, mandatory check frequency or guaranteed resource. Preserve essential clue access, actual consent, meaningful uncertainty, feasible time and independent individual hazards. Existing R02 assistance remains available under its own approval, not newly approved by this mapping.
+- F19A sections 1 to 8 are the working rules for animals in play (OD-29): gait ratios, animal stamina, load factors, riding modifiers, feed, water and care. Which animals exist is a campaign configuration; the universal Foundation does not restrict riding animals or other mounts to horses (CF-024; the source game's horses-only restriction is preserved as an archived Blackbox configuration). The existing profiles cover horses as mounts and cattle, dogs and goats/sheep in draft, pack and herd roles; no other mount profile is approved (E11, E12). Mounted combat has not been developed (E12), and the animal travel rules do not supply it.
+- F19C is used whenever a hazard arises, in all six presets (U21-D03). It is not an elected module, and no campaign has to include hazards. The GM declares the warning, the threatened character, a feasible way to avoid it, the harm profile and the next exposure interval before resolution. R03, F12, F12B, F13 and F14 supply the checks, harm, area effects, recovery and pressure. F19C.1 governs hidden obstacles, including what the GM keeps hidden and what must be observable. No automatic harm from terrain/profile/weather label; do not duplicate avoidance/resistance or burning/drowning effects for the same event. F20 demand and F19B exertion are distinct from actual injury. Preserve hazard IDs and next review time.
+- F19D activities (exploration, research, negotiations, shared assistance, competitions and gatherings) are used when they occur (OD-29) and reuse existing authorities R01–R06/F11/F15/F16/F19/F20/F23/F26. No new action economy, skill, meter, mandatory check frequency or guaranteed resource. Preserve essential clue access, actual consent, meaningful uncertainty, feasible time and independent individual hazards. [Regional Map Exploration](Travel%20and%20Environment.md#5-regional-exploration-block-65) is a separate elective procedure (U21-D02): maps are geographical and informational aids, with no hex or square grid, grid movement, tactical positioning or required map.
 - F20 physical stock is F17's sole ledger; resource flows reference actual lots. One abstract food and water ration unit each per eligible character-day, with altered demand declared before review. Current [Survival](Survival.md) (historical §7.3) and F20 deprivation reference supersede the old flat five-stamina shortcut: the Standard whole-day lookup of [Survival](Survival.md) (historical §7.3) (half a ration or more counts as supplied; four consecutive fully supplied days remove one counted day; water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day). Advanced/Simulation retain fractional accounting. Guided/compact use the same Standard reference, not a new deprivation rule. Preserve protected recovery accounting, no automatic HP loss or mortality timetable. No four-slot limit adopted in F20.
 - F20 actual consumption once per distinct event; no duplicate daily ration charge as travel cost. No future untraveled segment charges. Reservations are not consumption; release restores availability only. Validate unit, quality, expiry, capacity, inputs, labor and elapsed time before crediting production; F21/F22 own projects/facilities. No universal spoilage rate, infinite renewable supply or invented physical conversion. Shelter/sanitation/energy failures are contextual feasibility constraints, not automatic daily damage.
-- F20A retention of D-01–D-12 approved; granular infection, incubation, interval, recovery progress, effects, treatment and epidemic-clock parameters are optional provisional material (D6). No default activation.
+- F20A: the illness case procedure is used in any preset once an illness is established through exposure and the fiction (OD-31, U21-D04). Exposure, infection, resistance, treatment and recovery follow [Disease](Disease.md) and F13. No one falls ill by a routine roll, table boundaries still apply, and the twelve profiles D-01–D-12 and their parameters stay GM material. The settlement epidemic clock is separate and off unless chosen.
 
-**Changing presets:** preserve actual campaign time, completed distance, remaining route, character knowledge, hazard/exposure IDs and next reviews, cumulative exertion and prior charges, stamina and protected shortage loss, daily review IDs, fractional shortage history, consecutive full-day recovery progress, stock/lot quantities and units, reservations, expiry, actual consumption, production commitments, illness history and applicable ongoing effects. Archive finer records when simplifying; do not reset deprivation, round away historical fractions, refill supplies, repeat charges or cure conditions through preset change. For Advanced or Simulation to Standard, follow [B05](Survival.md#b05) per character before using the whole-day lookup. Only deprivation accounting may have to wait. Any other conversion between fractional and tick accounting must preserve underlying history and use owner-approved adjudication where no conversion rule exists. Unknown data stays unknown. No new numerical mechanics or approval of draft parameters. Production atomicity, partial-day/party-size scheduling, mixed-mode travel, quality adjudication, calibration and F36 human playtesting remain open.
+**Changing presets:** preserve actual campaign time, completed distance, remaining route, character knowledge, hazard/exposure IDs and next reviews, cumulative exertion and prior charges, stamina and protected shortage loss, daily review IDs, fractional shortage history, consecutive full-day recovery progress, stock/lot quantities and units, reservations, expiry, actual consumption, production commitments, illness history and applicable ongoing effects. Archive finer records when simplifying; do not reset deprivation, round away historical fractions, refill supplies, repeat charges or cure conditions through preset change. For Advanced or Simulation to Standard, follow [B05](Survival.md#b05) per character before using the whole-day lookup. Only deprivation accounting may have to wait. From the whole-day method to Advanced or Simulation, use the [conversion beside B05](Survival.md#b05-reverse). Quick Start and Casual already use the whole-day method. No other conversion rule exists; any other change must preserve underlying history and goes to the owner. Unknown data stays unknown. No new numerical mechanics or approval of draft parameters. Production atomicity, partial-day/party-size scheduling, mixed-mode travel, quality adjudication, calibration and F36 human playtesting remain open.
 
 ## F28.6 — Crafting, manufacturing, construction and property (2026-12-06)
 
-This mapping supersedes broad coverage rows, not owning mechanics. Profile eligibility is independent of complexity: specialist (reference Core), expanded (reference Signal Lost), comprehensive (reference Dead Zone), subject to actual catalogue, access and prerequisites.
+This mapping supersedes broad coverage rows, not owning mechanics. Profile eligibility is independent of complexity: specialist, expanded or comprehensive crafting is a campaign choice, subject to actual catalogue, access and prerequisites.
 
 | Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
 |---|---|---|---|---|---|---|
@@ -363,8 +416,8 @@ This mapping supersedes broad coverage rows, not owning mechanics. Profile eligi
 | F21 stages, rework and abandonment | Guided if relevant | Compact | Declared stages and costs | Stage ledger | Linked project ledger | Mandatory actual consequences |
 | F21 repair and maintenance | Guided | Compact | Instance condition | Component/quality records | Workshop scheduling | Mandatory instance identity |
 | F21 manufacturing output | Guided | Compact | Completed output lot | Lot provenance | Production chain | Mandatory unique output |
-| F21 quality-sensitive valuation | Actual quote | Same | Actual quote | Quote detail | Quote detail | F18 authority; multipliers proposed |
-| F21 recovered recipe data | Proposed content | Same | Same | Same | Same | Explicit validation/playtest only |
+| F21 quality-sensitive valuation | Actual quote | Same | Actual quote | Quote detail | Quote detail | F18 authority; no quality multiplier |
+| F21 recovered recipe data | Not used | Not used | Not used | Not used | Not used | Not used |
 | F22 construction and handover | Guided if used | Compact | Size class and project queue | Inspection and dependencies | Linked infrastructure | Mandatory completion gates |
 | F22 settlement and population records | Guided if relevant | Compact | Summary | Detailed records | Linked trends | Mandatory actual events |
 | F22 installed/operational capacity and demand | Guided | Compact | Service summary | Capacity and staffing | Infrastructure flows | Approved applicable calculation |
@@ -372,8 +425,8 @@ This mapping supersedes broad coverage rows, not owning mechanics. Profile eligi
 | F22 labor and upkeep | Guided if relevant | Compact | Declared commitments | Labor/upkeep ledger | Linked schedules | Approved applicable costs |
 | F22 available labor (U18-03) | If labor is scarce | Same | One number per review interval | Recorded workers | Linked schedules | Population conversion only if campaign-configured |
 | F22 morale and reviews | Guided if relevant | Compact | Recorded event review | Detailed review | Linked world events | Approved review rules |
-| F22A property/business/HQ scope | Available if relevant | Same | Same | Same | Same | Scope approved |
-| F22A detailed property operating procedure | Proposed | Proposed | Proposed | Proposed | Proposed | Explicit playtest only |
+| F22A property/business/HQ scope | Available if relevant | Same | Same | Same | Same | Same |
+| F22A detailed property operating procedure | Not used | Not used | Not used | Not used | Not used | Not used |
 | F22A optional business demand generation | Off unless selected | Same | Same | Same | Same | Independently selectable |
 | F22A ownership, access and obligations | Guided | Compact | Existing F17/F18/F16 records | Linked records | Linked records | Mandatory authority and consent |
 
@@ -383,11 +436,11 @@ This mapping supersedes broad coverage rows, not owning mechanics. Profile eligi
 - [Construction](Construction.md#u17-01--construction-scale-and-competency-requirements) uses the ten-scale ladder from final adjusted labor hours: ceilings 2/6/16/40/120/400/1200/3000/8000/20000; maximum crews 1/1/2/2/3/4/6/8/12/20; competency none/I/II/III/III/IV/V/V/V plus supervising lead/V plus supervising lead. Use actual eligible crew and eight active hours per workday, plus applicable calendar waiting. Scale 8+ mandatory stages; F21 allows appropriate smaller declared stages. One level short only under qualified supervision at −10; workable inferior substitution −10 only when validated under R03. R03 and CCDD-20 own target calculation. No per-hour checks.
 - Qualified routine work may take guaranteed Standard without a roll, or player elects one quality-risk roll. Nonroutine uncertainty uses one canonical D100 roll-under per declared completion/stage, one lead and eligible R02 helpers. Resolve canonical success and criticals first. Successful workmanship: Exceptional at level 3/4/5 if natural roll <=6/11/16 respectively; otherwise Superior at level 2+ if margin >=ceil(0.35*T); otherwise Standard if margin >=ceil(0.15*T); otherwise Basic. Level 1 caps at Standard, level 2 at Superior; natural 01 does not bypass gates, natural 100 never produces quality. T is canonical adjusted target. Historical roll-high table is nonoperational. Approved thresholds remain playtest-required; fixed low-roll bands can dominate rare successes at low T.
 - F21 recipe-declared rework or permitted imperfect output follows its own requirements. For **construction** use [U17-05 and F22D §7](Construction.md#u17-05--construction-checks-and-failure): spent time and consumed materials remain spent, record Failed / Pending Rework, check dependencies, new attempt pays actual required time and materials, and every required stage must succeed. More specific existing or predeclared consequences and canonical criticals govern; no automatic catastrophe or free retry. General equipment repair, one repair-supply use where applicable, existing instance identity, manufacturing unique output and quality-sensitive valuation remain in [Crafting](Crafting.md) and F18. Building restoration is under [U17-25/F22C](Property%20and%20Facilities.md#u17-25--property-repair-and-restoration); use 25% or 50% of adjusted construction labor, separate actual parts, own scale, full reconstruction if destroyed. Materials half reference price remains GM pricing aid only, not guaranteed cost. No new fabrication or construction rate.
-- Progressive crafting plan and recovered Stage 1 data are not approved new SKUs or automatic stock grants. Revalidate historical 945-product crosswalk against current authoritative catalogue and seller/package data; F09 qualification, F17 stock and F18 quotes prevail. Complexity never unlocks era-ineligible recipes or substitutes for competencies.
+- Progressive crafting plan and recovered Stage 1 data are not approved new SKUs or automatic stock grants. Revalidate historical 945-product crosswalk against current authoritative catalogue and seller/package data; F09 qualification, F17 stock and F18 quotes prevail. Complexity never unlocks recipes the campaign profile does not allow or substitutes for competencies.
 - F22 uses F21 project contract plus access, dependencies, inspection and handover. Named facility or specific infrastructure reference takes precedence over generic Small 40, Medium 400, Large 2,000 and Major 8,000+ low-mechanization baseline hours. Read the ten-scale ladder after method/site adjustment; maximum crew 20; projects over 20,000 hours subdivide with separate actual resources; scale 8+ staged. Elapsed workdays = labor divided by (actual eligible crew × eight active hours), plus applicable calendar waiting. Completion creates a facility, not automatic service. Under F22F use simple operation and required Available/Limited/Unavailable utility states; optional detail operational capacity = min(adjusted installed, staffing-supported, input-supported), zero when a needed utility is unavailable. Delivered min(demand, operational capacity), shortfall max(0,demand-delivered), only for rated services; preserve facility identity through disruption.
 - [Property and Facilities](Property%20and%20Facilities.md#u17-24--maintenance) Standard has no recurring property or residential utility ledger. Optional maintenance R = 10% of adjusted construction labor **annually**, not monthly: 100% or more no new shortfall; 50% to below 100% backlog; below 50% one condition step without duplicate backlog. Apply F22C backlog threshold, restoration, vacancy and exemption procedures and status qualifications. Labor actual committed hours (40 default full-time weekly reference); no duplicate worker allocation or upkeep. Service units and ratings retain the approved detailed references for water/sanitation/food daily need of 10, healthcare one patient, education five learners, workshops one station: delivered/demand rating 6 at 100%, 5 at ≥90%, 4 at ≥75%, 3 at ≥50%, 2 at ≥25%, 1 above zero, 0 at none; zero-demand cases require owner adjudication, not invented ratio. Storage/power/livestock/residential/transport capacity-only. Actual events and applicable review rules govern consequences; no automatic casualties or population changes.
 - Morale 0–6 GM-set, changes only at review on recorded events under 8.4: -1 for any essential service at 2 or lower or death/violent event; +1 completed project raising rating, celebration or resolved dispute. Morale <=2 cue only. The campaign or GM chooses the settlement review interval, and a major event may also prompt a review; each event counts at one review only ([U18-04](Construction.md#settlement-condition-and-review-u18-04)). There is no overall settlement condition score. F16 governance, F18 trade, F23 faction consequences, F24 events, F13 harm retain ownership. Population changes only on actual recorded events, no automatic demographic rates.
-- F22A scope and optional demand generation approved; detailed operating application remains proposed. Existing property access, custody, consent, lease, stock, staffing and obligations use owning rules; no new property action points, passive profit, duplicate lifestyle charge or automatic profile confiscation. Optional D20 uncertain business demand per meaningful operating period (normally monthly): 1–2 50%, 3–5 75%, 6–15 100%, 16–18 125%, 19–20 150%. Known orders excluded; no roll for unavailable markets. Declare expected demand and indivisible-unit treatment before roll. Actual capacity, inputs, staffing, F18 agreements/payments constrain delivery; receipts not personal income until agreed distribution. Optional rule independent of preset, no automatic activation or duplicate demand roll.
+- F22A: the detailed operating procedure is not used. Existing property access, custody, consent, lease, stock, staffing and obligations use owning rules; no new property action points, passive profit, duplicate lifestyle charge or automatic profile confiscation. Optional D20 uncertain business demand per meaningful operating period (normally monthly): 1–2 50%, 3–5 75%, 6–15 100%, 16–18 125%, 19–20 150%. Known orders excluded; no roll for unavailable markets. Declare expected demand and indivisible-unit treatment before roll. Actual capacity, inputs, staffing, F18 agreements/payments constrain delivery; receipts not personal income until agreed distribution. Optional rule independent of preset, no automatic activation or duplicate demand roll.
 
 ### U17-33 — Superseded F28.6 wording (relocated; historical, not operative)
 
@@ -408,10 +461,10 @@ Configuration maps existing authority and detail, not new mechanics.
 | F23 optional progress clocks | Off unless selected | Same | Same | Same | Same | Independently selectable |
 | F23 review and labor | Guided | Compact | Chosen interval (U18-04) | Scheduling detail | Linked commitments | F11 authority |
 | F23 succession/split/merger/dissolution | Guided if relevant | Compact | Event and transfer record | Detailed provenance | Linked organizational history | Mandatory integrity |
-| F23A helper classifications and acquisition | Guided if helpers used | Compact if helpers used | Approved working procedure if helpers used | Same | Same | Selectable; never automatic; playtest required |
-| F23A command limits and direction | Guided if helpers used | Compact if helpers used | Approved working procedure if helpers used | Same | Same | Selectable; never automatic; playtest required |
-| F23A pay ratios and provisions | Guided if helpers used | Compact if helpers used | Approved working procedure if helpers used | Same | Same | Selectable; never automatic; playtest required |
-| F23A loyalty defaults and departure thresholds | Guided if helpers used | Compact if helpers used | Approved working procedure if helpers used | Same | Same | Selectable; never automatic; playtest required |
+| F23A helper classifications and acquisition | Guided if helpers used | Compact if helpers used | Full procedure if helpers used | Same | Same | Same; never automatic |
+| F23A command limits and direction | Guided if helpers used | Compact if helpers used | Full procedure if helpers used | Same | Same | Same; never automatic |
+| F23A pay ratios and provisions | Guided if helpers used | Compact if helpers used | Full procedure if helpers used | Same | Same | Same; never automatic |
+| F23A loyalty defaults and departure thresholds | Guided if helpers used | Compact if helpers used | Full procedure if helpers used | Same | Same | Same; never automatic |
 | F23A helper and work crew boundary (U18-08) | Same rule | Same | Same | Same | Same | Employment never uses the command limit |
 | F11/F12/F13/F14/R02 existing NPC action, harm, pressure and assistance rules | Guided | Compact | Owning rules | Same | Same | Mandatory when applicable |
 | F24 authoritative entity references | Guided | Compact | Relevant state | Regional records | Linked flows | No shadow ledgers |
@@ -421,7 +474,7 @@ Configuration maps existing authority and detail, not new mechanics.
 | F24 event identity and causal triggers | Guided | Compact | Name and date; marked done | Causal links | Linked triggers | No event applied twice |
 | F24 actual state versus knowledge | Separate | Separate | Separate | Separate | Separate | Mandatory privacy |
 | F24 lasting conditions | Guided if relevant | Compact | One unrated line | Same | Same | Act only through the rules that own each effect |
-| F24 regional indicators | Off unless selected | Off unless selected | Off unless selected | Off unless selected | Off unless selected | Campaign-named; provisional 0–6 words; no automatic cascade |
+| F24 regional indicators | Off unless selected | Off unless selected | Off unless selected | Off unless selected | Off unless selected | Campaign-named; no automatic cascade |
 | F24 campaign transitions | Off unless wanted | Same | Same | Same | Same | Campaign's own conditions; never automatic |
 | F24 collapse scenarios and overlays | Optional direction | Same | Same | Same | Same | No compulsory collapse |
 | F24 snapshots and corrections | Guided | Compact | Strike through and add a dated line | Detailed snapshots | Linked history | Mandatory continuity |
@@ -468,9 +521,9 @@ Complexity selects detail, not tone, canon, mandatory content or approval status
 ### Invariants and approval boundaries
 
 - F25 optional only, grounded core complete without it. Agree tone and boundaries independently of preset; permit abstraction or omission. Six phenomenon categories psychological, technological, biological, environmental, paranormal, cosmic; zombie supplement deferred. No compulsory supernatural explanation, conspiracy, sanity track or automatic psychological condition. Dossier stable ID, GM truth/ambiguity, observable signs, triggers, limits, effects, dependencies, discovery routes, counterplay, tone and visibility. Grounded/ambiguous/supernatural readings GM-facing; observations distinct from interpretations.
-- F15 essential discoveries retain independent routes (minimum two); F14 owns pressure/recovery, F12/F13 effects/harm, F24 scheduling. Declare feasible effects/stakes; unchanged exposure cannot repeat pressure by replay. Avoidance, investigation, containment or negotiation may be viable; no guaranteed combat solution. A-02 distinct nights only; normal qualifying F14 stress recovery, no halving. A-05 normal qualifying stress recovery, exposure restriction physical recovery only. A-04/A-06 harm requires actual fictional contact; A-10 high pressure only under its stated person-related condition. Departure prevents exposure while absent, not universal cure.
+- F15 essential discoveries retain independent routes (minimum two); F14 owns pressure/recovery, F12/F13 effects/harm, F24 scheduling. Declare feasible effects/stakes; unchanged exposure cannot repeat pressure by replay. Avoidance, investigation, containment or negotiation may be viable; no guaranteed combat solution. Pressure only for genuinely distinct events; qualifying F14 stress recovery stays normal; an exposure restriction on physical recovery affects physical recovery only; harm requires actual fictional contact or exposure; high pressure only under a condition the dossier states. Departure prevents exposure while absent, not universal cure. The full wording is under [F25](#rules-every-anomaly-follows).
 - F26 scenario contract stable ID/version, premise, profile/date, audience, duration, tone/boundaries, prerequisites, briefing, locations, NPCs/factions, objectives, essential/optional clues, events, obstacles, alternative approaches, consequences, scaling, handouts and continuation. Validate feasible entry, clue redundancy, timeline, resources and alternatives. No forced plot outcome, mandatory combat, occupation or investigation. Failure changes actual time/resources/knowledge rather than arbitrarily removing all essential routes. Scaling declared fictional circumstances, not retroactive hidden target changes. F07 pregens/custom parity; F10 review not automatic award; F11 time, F15 evidence, F16 social, F23 factions and F24 consequences remain authoritative.
-- Zero Day teaching sequence briefing/evidence/interview/location/optional secondary dice example/deduction/danger or alternative/debrief and advancement review. Instructional sequence not forced solution or completed publication. F26 historical reference labels a contemporary Zero Day draft Dead Air; reconcile naming against current era-specific adventure authority before publication, not silently rename or infer a plot here. Solo/GM-less future optional. Draft, pregens, handouts, accessibility and human/physical print acceptance remain separate gates.
+- An introductory adventure may teach in this order: briefing, evidence, interview, location, optional secondary dice example, deduction, danger or an alternative, debrief and advancement review. The sequence is instructional, not a forced solution or a completed publication. A derived game names and writes its own. Solo/GM-less future optional. Draft, pregens, handouts, accessibility and human/physical print acceptance remain separate gates.
 - Missions include assigned/public/private/group/personal objectives, ordinary employment and recurring work. GM sets eligibility, stakes, duration, deadlines, compensation, participants and adjudicates outcomes; players apply/accept/decline/negotiate as permitted. F11/GM-18 clock and split-party, F17/F18 compensation, F24 consequences. Personal objectives private unless shared. No duplicate rewards.
 - GM-18 Quick Start and Guided Creation are campaign preparation procedures, not new complexity presets. Shared Workshop instructional, not required canon. Optional collapse overlays approved direction, [World Simulation](World%20Simulation.md#optional-campaign-transitions-u19-08) optional transitions, F24 actual consequences. No compulsory collapse or adventure; campaign outcomes never become official canon automatically.
 - F27 layer order Core -> settings -> supplements -> homebrew -> campaign overrides. Official records immutable; stable namespaced ID/version/origin. Higher layer wins only explicit compatible replacement of target ID/version; unrelated duplicate IDs reject; competing same-layer overrides block until GM selects precedence. Cosmetic/narrative/addition/extension/modification/replacement/total conversion supported as declared types; total conversion declares replacement core and compatibility boundaries. F28 preset settings resolve in this hierarchy; Custom is not permission to bypass prerequisites or rewrite official records.
@@ -480,7 +533,7 @@ Complexity selects detail, not tone, canon, mandatory content or approval status
 
 ## F28.9 — Consolidated six-preset master matrix and closure rules (2026-12-06)
 
-**Purpose and authority.** F28.1–F28.8 are the detailed six-column configuration matrices. This section is their consolidated index and governing interpretation, not a replacement for their owner-specific rows. The [F28 reconciliation record](../Archive/Blackbox%20Reference/Source%20Recovery/Archive/Migration%20History/F28%20Reconciliation%20Record.md) keeps the supporting inventories. If a summary conflicts with a detailed owner row or the owning rule, the current owning rule and its explicit approval record prevail; the discrepancy must be logged and corrected rather than guessed. No matrix entry creates a new mechanic or changes a source rule.
+**Purpose and authority.** F28.1–F28.8 are the detailed six-column configuration matrices and this section is their index. Three things have three homes. **How a rule works** is in the owning file. **Whether a module is approved, how it is switched on and what it needs** is in the [module configuration table](#module-configuration-table), and nowhere else. **What each preset does with it** is in the matrices, which cannot approve, propose or withdraw anything. The [F28 reconciliation record](../Archive/Blackbox%20Reference/Source%20Recovery/Archive/Migration%20History/F28%20Reconciliation%20Record.md) keeps the supporting inventories. If a matrix or the table disagrees with the owning rule and its approval record, the owning rule and record prevail; log and correct the discrepancy rather than guessing.
 
 ### Master matrix index
 
@@ -497,48 +550,24 @@ Complexity selects detail, not tone, canon, mandatory content or approval status
 
 ### Preset semantics
 
-- **Quick Start:** a teaching/presentation route through the same approved core rules. It may use pregenerated characters, guided examples, concise records and scenario-relevant procedures. It may not remove an applicable core consequence, change arithmetic, grant free resources, make an essential rule optional or force a particular occupation/adventure.
-- **Casual:** reduces bookkeeping and display detail. It does not reduce harm, pressure, time, costs, evidence standards, resource consumption, player agency or other applicable core outcomes.
+- **Quick Start:** a teaching/presentation route through the same approved core rules. It may use pregenerated characters, guided examples, concise records and scenario-relevant procedures. It uses Standard's arithmetic. It may not remove an applicable core consequence, grant free resources, make an essential rule optional or force a particular occupation/adventure.
+- **Casual:** reduces bookkeeping and display detail. It does not reduce harm, pressure, time, costs, evidence standards, resource consumption, player agency or other applicable core outcomes, and it uses Standard's arithmetic. Casual's simplified wealth is a shorter record of the same money; it does not switch on Means (F18), which a campaign elects separately.
 - **Standard:** the complete default tabletop experience using all applicable approved core procedures. A rule does not become optional merely because it is not called out in a Standard row.
-- **Advanced:** enables only owner-approved optional detail explicitly assigned to Advanced or independently selected by the table. Proposed procedures remain proposed.
+- **Advanced:** uses the detail assigned to it by default, and offers further approved options that stay off until the table chooses them ([which is which](#approved-rule-differences-between-presets)). Proposed procedures remain proposed.
 - **Simulation:** adds linked accounting and persistent detail only where the owning rule authorizes it and the GM/table elects it. It does not mandate autonomous world simulation, additional harm, more pressure, scarcity, hostile NPC behavior or automatic event resolution.
-- **Custom:** selects compatible, approved options independently. It cannot bypass mandatory core rules, source approval, prerequisites, F27 layer precedence, dependency closure, incompatibility checks, consent, information boundaries or migration safety. A proposed procedure is not made approved by selecting Custom.
+- **Custom:** a configuration with at least one choice that [overrides a preset or is Custom only](#what-makes-a-campaign-custom). It keeps the −30 penalty cap unless the campaign records "no penalty cap". It cannot bypass mandatory core rules, source approval, prerequisites, F27 layer precedence, dependency closure, incompatibility checks, consent, information boundaries or migration safety. A proposed procedure is not made approved by selecting Custom.
 
 ### Independent selections and non-preset controls
 
-| Selection / control | Governing treatment |
-|---|---|
-| F07A Gentle death / No death | Independent campaign/table agreement recorded before play; not derived from complexity. |
-| R02 Push and R04 circumstance D20 | Independent optional selections under their owning rules; never inferred from preset. |
-| F12C minor NPC/group abstraction | GM abstraction available where useful; named NPCs retain full records. |
-| F12C force clashes | Optional provisional use only under its recorded approval boundary; never a mandatory Simulation feature. |
-| F14 persistent pressure conditions | Requires player/GM agreement; no automatic diagnosis or forced behavior. |
-| F16 contextual standing modifier and GM-18 starting-rank table | Independent choices; optional starting-rank use remains subject to its playtest status. |
-| F17A encumbrance | Approved optional Advanced/Simulation detail; off in Quick Start/Casual/Standard; Custom may select compatible detail. |
-| F18 Means 0–6 | Independent campaign accounting alternative; mutually exclusive with cash accounting. |
-| F18B financing numerical defaults | Proposed until expressly ratified; no preset activates them as approved numbers. |
-| F19A mounted numerical procedures | Proposed; no universal restriction of riding animals or mounts to horses applies (CF-024). |
-| F19B travel detail | Use the approved travel reference where applicable; presentation/record depth may vary, without stacking load/exertion effects. |
-| F19C environmental hazard procedure | Proposed; existing F12/F13/F14 rules remain applicable. |
-| F19D detailed exploration applications | Scope approved; working applications remain proposed for playtest. |
-| F20A twelve disease profiles | Catalogue inclusion retained; detailed disease parameters are provisional working defaults; epidemic clocks optional and off by default; table boundaries apply. |
-| F21 workmanship/quality detail | Use only the approved D100 roll-under procedure and declared recipe consequences; playtest remains required. |
-| F22A optional business-demand roll | Independent opt-in in any preset; not automatically enabled by Advanced/Simulation. |
-| F23 optional faction progress clocks | Independent per-project use with a declared positive-integer target; no universal clock length. One tracker per project, advanced by milestones, by Universal Progress Tracking or both, crediting each accomplishment once (U18-07). |
-| F23A helpers | Owner-approved working procedure (U18-01); numbers are working defaults, playtest required. Used where helpers are part of play; no preset activates it automatically. |
-| F25 anomaly/horror content | Independent campaign opt-in and Session Zero boundaries; off by default in every preset. |
-| F26 collapse overlays | Independent campaign choice; never a compulsory profile transition. |
-| F27 homebrew packages | Only compatible, validated, compatible homebrew materials after preview, GM approval, snapshot and safe activation. |
-| F28A Resolve | Optional module with provisional playtest values (D5); disabled in every preset. |
-| F28B tone/lethality dials | Independent campaign agreement; not complexity settings and do not activate optional F13A or F28A procedures. |
+Every independent choice is marked *Elective* in the [module configuration table](#module-configuration-table) below. Making one never changes the preset's name ([what makes a campaign Custom](#what-makes-a-campaign-custom)). Choose any that suit the group, check what each needs, and write them once in the [campaign record](#where-a-campaign-writes-its-choices).
 
 ### Universal invariants across all six presets
 
-1. **Core arithmetic and source authority:** one canonical D100 resolution system, one authoritative clock, existing harm/stress/recovery rules, and owner-controlled procedures. Presentation changes do not create alternate mechanics.
+1. **Core arithmetic and source authority:** one canonical D100 resolution system, one authoritative clock, existing harm/stress/recovery rules, and owner-controlled procedures. Presentation changes do not create alternate mechanics. The only rule differences between presets are the [approved ones](#approved-rule-differences-between-presets).
 2. **Character continuity:** preserve identity, attributes, skills, competencies, qualifications, advancement/CDR, resources and history. A preset change never recreates a character or grants fresh creation/advancement points.
 3. **Time and event integrity:** preserve elapsed time, deadlines, completed work, event IDs, causal links and scheduled consequences. No wall-clock advancement, replayed event or duplicate outcome.
 4. **Evidence and agency:** preserve objective truth versus character knowledge, independent routes to essential discoveries, consent, player agency, GM-only information and agreed safety boundaries.
-5. **Inventory and economics:** one authoritative stock/custody ledger and one financial journal; no duplicate grants, restocks, transactions, income, consumption, reservations or settlements.
+5. **Inventory and economics:** one authoritative stock/custody ledger and one financial journal. Where a campaign tracks a supply by depletion die, the stage and its tally are that supply's only record; no duplicate grants, restocks, transactions, income, consumption, reservations or settlements.
 6. **Resource and project integrity:** actual inputs, labor, capacity, time, prerequisites and output are recorded once. A repair does not create an item; a completed project does not bypass facility handover or operational capacity.
 7. **World continuity:** faction, settlement, regional and profile state use authoritative records. Meeting a condition does not force a transition; the campaign states whether a transition can be reversed (U19-08).
 8. **Optional-module lifecycle:** disabling an option stops future optional effects only after dependency/event review. It never restores spent resources, reverses consequences, erases history or deletes required records.
@@ -551,41 +580,95 @@ Complexity selects detail, not tone, canon, mandatory content or approval status
 
 Before changing a preset, check the owning rules and layer precedence, module approval, profile, inputs, records, dependencies, conflicts, event ownership, continuity and disclosure. GM reviews affected characters, records, events and history and approves at a meaningful boundary.
 
-### Optional module closure table (compiled 2026-12-13)
-This table gathers what the owning rules already say. It approves and activates nothing; each module keeps its recorded status. Where an owner stated no fallback, the fallback here is **Proposed, playtest required**. A module that is off has no hidden default.
+<a id="optional-module-closure-table-compiled-2026-12-13"></a>
+### Module configuration table
 
-| Module | Needs | Conflicts or limits | When off |
-|---|---|---|---|
-| R02 push | A failed, non-critical check | Once per check | The result stands |
-| R04 circumstance D20 | An independent uncertainty declared before the D100 | Not on every check | No circumstance roll |
-| F07A Gentle death or No death | Agreement recorded before play; F13; F28B lethality | One of the two, not both | Standard mortality (F13) |
-| F10 disuse review | Advanced, Simulation or Custom; F10 records | None stated | No disuse review |
-| F12C force clashes | GM choice; F12 | Player characters are never abstracted | Resolve with F12, using NPC groups where useful |
-| F14 persistent conditions | Player and GM agreement | No automatic diagnosis | F14 stress bands only |
-| F16 standing modifier | A Supportive or Hostile band | Single modifier, never stacked | Standing is a cue only |
-| GM-18 starting rank table | An eligible appointment | Never rerolls an appointment | GM assigns rank |
-| F17A encumbrance | Item masses; effective STR | Apply a load class once | No calculated load class. Unless a Standard or Custom table declares a burden (F19B, When burden is in use), no burden speed or stamina multiplier for people or animals (F19, F19A, F19B). Vehicle capacity is a guide. The GM judges what is feasible |
-| F18 Means 0–6 | Campaign-level choice | Excludes cash accounting and so F18B | Cash accounting |
-| F18B financing defaults | Cash accounting; seller access | Excludes Means; defaults are proposed | Terms are agreed and recorded for each offer |
-| F19A mounted numbers | A horse; F19 route | Riding animals per campaign configuration (no universal restriction to horses, CF-024) | GM declares mounted speed, care and any wagon or pack capacity before travel |
-| F19C hazard procedure | F12, F13, F14 | No duplicate harm for one event | GM declares the harm profile and check before the roll, under F12 and F13 |
-| F19D exploration applications | R01–R06, F19 | No new action economy | Ordinary checks |
-| F20A illness parameters and epidemic clock | An established exposure; table boundaries | Values are provisional (D6) | One CON infection check per exposure; before it, the GM declares harm profile, interval, number of intervals and treatment; resolve with F13 resistance checks. Outbreaks are F24 events the GM schedules and ends |
-| F22A business demand roll | An operating business record | No passive or duplicate income | Only recorded transactions pay |
-| F23 progress clocks | A declared positive-integer target | A clock never replaces prerequisites | Record milestones only. Where a procedure names a clock (legal step 5, outbreak and containment), the GM declares the number of milestones needed, records each, and applies that procedure's result when the number is reached |
-| F23A helpers | Helpers in play; F16 standing | Approved working procedure, playtest required (U18-01); no preset activates it automatically | Helpers are ordinary GM-run NPCs with no command limit or price ratios; assistance uses R02, and any pay is agreed and recorded per offer |
-| F24 world activity | F11 clock | One list; no second clock, daily processing or required event roll | The clock and its deadlines only; commitments already made still come due |
-| F24 regional indicators | Names chosen by the campaign; a recorded cause for each change | Off in every preset unless selected; 0–6 words provisional; not a service rating, market state or availability category | Lasting conditions describe the region |
-| F24 campaign transitions | More than one profile; conditions written in advance; group's agreement | Never automatic | The profile is unchanged |
-| F25 anomalies | Session Zero consent and boundaries | Off by default in every preset | Grounded play, complete without them |
-| F26 collapse overlays | Campaign choice | No forced profile transition | The profile is unchanged |
-| F27 homebrew | Validated package, preview, GM approval | Competing same-layer overrides block activation | Official layer only |
-| F28A Resolve | Custom playtest agreement at Session Zero | Individual or Team, never both; no preset activates it | Assistance, and R02 push if that is on |
-| F28B dials | Campaign agreement | Forgiving does not switch on Resolve | Tense tone and Standard lethality |
-| F11 delay and ready | Authorized playtest (provisional) | Off in most presets | Act on your turn with the standard F11 actions; nothing is held |
-| F13A lingering injuries | Explicit Custom table agreement | Approved working option; off by default | Recovery follows F13 only; no lingering effect |
-| Minor NPCs and NPC groups | GM choice; F12 | Player characters are never grouped | Run each NPC individually from its normal record |
-| F15C heist procedure | F15, F15A, F15B | Optional, playtest required | Resolve each obstacle as an ordinary check or intrusion task; no preparation list or beat reduction |
+*Owner-approved as the one place that states a module's status and how it is switched on (U21-D13, CF-091).* The owning rule stays authoritative for how the module works. The table approves nothing by itself: each status is the owner decision named in its row. **Human playtesting is outstanding for every row.**
+
+**Kinds**
+
+- **Conditional core:** part of the rules in all six presets. It is used whenever its subject comes up and is not elected.
+- **Preset detail:** belongs to Advanced and Simulation. "On" means in use there by default; "offered" means the table must still choose it. Choosing it in Quick Start, Casual or Standard makes the campaign Custom.
+- **Elective:** an independent choice in any preset. It never changes the preset's name.
+- **Custom only:** choosing it makes the campaign Custom.
+- **Proposed:** written, but not approved. No preset uses it, and Custom does not make it available.
+- **Undeveloped:** no rule has been written. There is nothing to choose.
+
+**Dice** lists what the module itself calls for. D100 and D20 are the only universally required dice; only resource depletion and resource availability need others. **When off** gives the approved rule that applies instead. Where there is none, the row says so. For a Proposed row it is the existing approved rule, which is not itself Proposed.
+
+| ID | Module | Kind | Owning rule | Approval | Default | Presets | Needs | Limits | Dice | Record | When off |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| F07A-SUCC | Succession, retirement and replacement characters | Conditional core | [F07A §3](Character%20Creation.md#3-death-retirement-and-the-successor) | Approved working (OD-32) | Used when a character leaves play | All six | None | No inherited skill, competency or CDR | None | The new character sheet | Cannot be switched off. If the subject never comes up, it is never used |
+| F07B | Languages | Conditional core | [F07B](Character%20Creation.md#f07b--languages) | Approved standard mechanic; the ceilings and learning hours are **provisional** | On | All six | F10 for learning hours | Not an optional module | D100 | Language ratings on the sheet | Cannot be switched off. If the subject never comes up, it is never used |
+| F11-JOIN | Joining combat | Conditional core | [F11 4.4](Time%20and%20Actions.md#44-joining-and-leaving-mid-encounter) | Approved working (U21-D10); one same-round case is **under review** (see F11 4.4) | Used when someone joins a fight | All six | F11 4.1 initiative | No free action, second turn or action in a place already passed | D20 | Encounter order | Cannot be switched off. If the subject never comes up, it is never used |
+| F11A-BASIC | Help, basic Take cover, Use item, Operate or interact | Conditional core | [F11A](Time%20and%20Actions.md#f11a--standard-actions) | Approved working (U21-D10) | On | All six | F11 action budget | Help is the R02 bonus (+5, at most +10), never extra; cover must really block the line; equipment entries set their own costs | D100 only if uncertain | None | Cannot be switched off. If the subject never comes up, it is never used |
+| F11A-CARRY | Moving a companion | Conditional core | [F11A](Time%20and%20Actions.md#f11a--assisted-movement-and-transporting-an-incapacitated-companion-od-32) | Approved working (OD-32) | Used when someone is carried | All six | F17A capacity where load classes are in use | The passenger gains no movement | D100 only if uncertain | None | Cannot be switched off. If the subject never comes up, it is never used |
+| F14A | Pressure examples | Conditional core | [F14A](../Game%20Master/Pressure%20Examples.md) | Approved GM guidance (OD-31) | GM reference | All six | F14 | Examples only; no new mechanic | None | None | Cannot be switched off. If the subject never comes up, it is never used |
+| F15A | Security, entry and response | Conditional core | [F15A](Investigation.md#f15a--physical-security-and-entry) | Approved abstract procedure (OD-21, OD-27, OD-29) | Used when a barrier matters | All six | F15; F09 prerequisites | No real technique; Mechanics governs mechanical bypass | D100 | Site state | Cannot be switched off. If the subject never comes up, it is never used |
+| F15B | System intrusion and alert | Conditional core | [F15B](Investigation.md#f15b--technology-intrusion) | Approved abstract procedure (OD-21, OD-29) | Used when a system matters | All six | F15; technology exists in the setting | No real technique; no automatic escalation | D100 | Alert state | Cannot be switched off. If the subject never comes up, it is never used |
+| F15D | Questioning, disguise and false records | Conditional core | [F15D](Investigation.md#f15d--questioning-disguise-and-fictional-false-records-od-30) | Approved (OD-30) | Used in scenes that call for it | All six | F15, F16 | No mind control; no real technique | D100 | None beyond evidence notes | Cannot be switched off. If the subject never comes up, it is never used |
+| F16A | Law and legal consequences | Conditional core | [F16A](Social%20Interaction.md#f16a--law-and-legal-consequences) | Approved working (OD-29) | Used when law is involved | All six | Evidence, a motivated enforcer and jurisdiction | No automatic escalation; its own legal clock runs whether or not F23 project clocks are elected | D100 | Case line | Cannot be switched off. If the subject never comes up, it is never used |
+| F16B | Offers, corruption and scoped notoriety | Conditional core | [F16B](Social%20Interaction.md#f16b--offers-corruption-and-scoped-notoriety-od-30) | Approved (OD-30) | Used in scenes that call for it | All six | F16 | No automatic daily checks | D100 | Recognition line, only if it recurs | Cannot be switched off. If the subject never comes up, it is never used |
+| F18C-STATE | Disrupted market: states, price factors, 75% merchant rate | Conditional core | [F18C](Economics%20and%20Trade.md#f18c-disrupted-market-profile-market-procedure-and-gm-worksheet) | Approved working (DR-20; U21-D11) | Used only where the GM declares a market disrupted | All six | Cash accounting; a named market and supply category | One shortage is expressed once: here or by an availability profile, never both. The state never changes stock or access | None | Market line | Cannot be switched off. If the subject never comes up, it is never used |
+| F19A | Mounts and working animals | Conditional core | [F19A](Travel%20and%20Environment.md#f19a--mounts-and-animal-travel) | Approved working, sections 1 to 8 (OD-29) | Used when animals are used | All six | F19 route; an animal with an approved profile | Which animals exist is campaign configuration (CF-024). Does not supply mounted combat | D100 only if uncertain | Animal line | Cannot be switched off. If the subject never comes up, it is never used |
+| F19C | Environmental hazards | Conditional core | [F19C](Travel%20and%20Environment.md#f19c--core-environmental-hazards) | Approved working (2026-12-15; CF-076; U21-D03) | Used whenever a hazard arises | All six | F12, F13, F14 | Declared before the roll; one event harms once; no campaign must include hazards | D100, D20 | One line per active hazard | Cannot be switched off. If the subject never comes up, it is never used |
+| F19C.1 | Hidden obstacles and scene hazards | Conditional core | [F19C.1](Travel%20and%20Environment.md#f19c1--hidden-obstacles-and-persistent-scene-hazards-od-32) | Approved working (OD-32) | Used whenever one is present | All six | F15, F19C | An observable warning always exists; a missed clue does not trigger the hazard | D100, D20 | GM hazard line | Cannot be switched off. If the subject never comes up, it is never used |
+| F19D | Exploration, research, negotiation, competitions and gatherings | Conditional core | [F19D](Travel%20and%20Environment.md#f19d--exploration-and-extended-activities) | Approved working (OD-29) | Used when the activity occurs | All six | R01–R06, F19 | No new action economy or check frequency | D100 | Progress line if extended | Cannot be switched off. If the subject never comes up, it is never used |
+| F19E | Expanded vehicles | Conditional core | [F19E](Travel%20and%20Environment.md#f19e--expanded-vehicle-classes-and-journeys-od-30) | Approved working (OD-30) | Used where such vehicles exist | All six | Access, crew and competency | F12B applies as F19E states; no wider aerial or naval combat system (E12) | D100 only if uncertain | Vehicle line | Cannot be switched off. If the subject never comes up, it is never used |
+| F20A-ILL | Illness case procedure | Conditional core | [F20A](Disease.md#f20a--disease-catalogue) | Approved working default (OD-31; U21-D04) | Used when an illness is established in play | All six | An established exposure; F13 | No routine illness roll; table boundaries; profiles are GM material | D100, D20 | One line per ill character | Cannot be switched off. If the subject never comes up, it is never used |
+| F24 | World activity | Conditional core | [F24](World%20Simulation.md) | Approved working (U19) | Used when the world moves on | All six | F11 clock | One list; no second clock, daily processing or required event roll | D100 only if uncertain | World list | Cannot be switched off. If the subject never comes up, it is never used |
+| F10-DISUSE | Disuse review | Preset detail | [F10B](Advancement%20and%20Training.md#f10b--advancement-checkpoints-skill-checkpoint-rolls-and-attribute-advancement) | Retained optional detail | Offered in Advanced and Simulation; off until chosen | Advanced, Simulation, Custom | F10 records; six months unused | −5 contextual only; never lowers the skill | None | F10 record | No disuse review |
+| F12-OBJ | Functional objective (−20) | Preset detail | [F12](Combat.md#3-weapon-linked-conditions) | Retained Advanced option | Offered in Advanced and Simulation; off until chosen | Advanced, Simulation, Custom | F12 | Not a called shot | D100 | None | Attacks cause harm as usual; called shots do not exist |
+| F12A-LOAD | Loads, capacity and reload costs | Preset detail | [F12A](Combat.md#ammunition-and-reload) | Approved | On in Advanced and Simulation | Advanced, Simulation, Custom | A weapon entry with capacity | Never both this and a per-encounter use for one weapon | None | Loads held | One ammunition use per firing encounter |
+| F17A | Mass-based encumbrance | Preset detail | [F17A](Inventory%20Rules.md#f17a-carry-capacity-weight-classes-and-encumbrance) | Approved (2026-12-01) | On in Advanced and Simulation | Advanced, Simulation, Custom | Item masses; effective STR | Apply a load class once | None | Load class | No calculated load class. Unless a Standard or Custom table declares a burden (F19B, When burden is in use), no burden speed or stamina multiplier for people or animals (F19, F19A, F19B). Vehicle capacity is a guide. The GM judges what is feasible |
+| F20-FRAC | Fractional shortage method | Preset detail | [Survival](Survival.md#deprivation-quick-reference--approved-playtest-required) | Approved | On in Advanced and Simulation | Advanced, Simulation, Custom | F17 stock | Never combined with the whole-day method; change only by B05 or its reverse | None | Food and water balances | The whole-day method |
+| R02-PUSH | Push | Elective | [R02](Resolution.md#r02-assistance-retries-and-extended-checks) | Approved | Player's choice on a failed check | All six | A failed, non-critical check | Once per check; no extra combat action | D100 | None | The result stands |
+| R04 | Circumstance D20 | Elective | [R04](Resolution.md#r04-circumstance-d20) | Approved | Off unless declared | All six | An independent uncertainty declared before the D100 | Not on every check; no tone switches it on | D20 | None | No circumstance roll |
+| F07A-MORT | Gentle death or No death | Elective | [F07A §3.1](Character%20Creation.md#31-defaults) | Approved (2026-12-01) | Off | All six | Agreement recorded before play; F13; F28B box count | One of the two, not both | None | Campaign record | Standard mortality (F13) |
+| F12C-MIN | Minor NPCs and NPC Groups | Elective | [F12C](../Game%20Master/NPCs.md#f12c--minor-npcs-npc-groups-and-group-conflict) | Approved (OD-31) | GM's choice | All six | F12 | Player characters are never grouped; named NPCs keep full records | D100, D20 | Encounter note | Run each NPC individually from its normal record |
+| F12C-CLASH | Force clashes | Elective | [F12C](../Game%20Master/NPCs.md#f12c--optional-group-procedures) | Approved optional (OD-31) | Off | All six | GM choice; F12 | Player characters are never abstracted; not mass combat (E13) | D100, D20 | Encounter note | Resolve with F12, using NPC Groups where useful |
+| F14-PERS | Persistent pressure condition | Elective | [F14](Psychology.md#8-persistent-psychological-conditions) | Approved | Off; offered in Advanced and Simulation | All six, by agreement | Player and GM agreement | No automatic diagnosis or forced behavior | None | Condition line | F14 stress bands only |
+| F14B | Fictional dependence | Elective | [F14B](Psychology.md#f14b--fictional-dependence-and-recovery-od-30) | Approved optional (OD-30) | Off | All six | The player's consent, agreed before use | Values are abstract; activates no other module | D100 | One line per condition | No dependence rule applies; F14 is unchanged |
+| F15C | Operation (heist) procedure | Elective | [F15C](Investigation.md#f15c--infiltration-and-heist-subsystem) | Approved optional (OD-21, OD-29) | Off | All six | F15, F15A, F15B | Abstract only | D100 | Site alert and a short list | Resolve each obstacle as an ordinary check or intrusion task; no preparation list or beat reduction |
+| F16-MOD | Contextual standing modifier | Elective | [F16](Social%20Interaction.md) | Approved | Off | All six | A Supportive or Hostile band | ±10 once, never stacked | None | Existing standing | Standing is a cue only |
+| GM18-RANK | Starting rank table | Elective | [GM-18](../Game%20Master/Campaign%20Management.md#optional-starting-rank-assignment-owner-direction-2026-11-30) | Approved (2026-11-30) | Off | All six | An eligible appointment | Never rerolls an appointment | D20 | The appointment | GM assigns rank |
+| F18-MEANS | Means 0–6 | Elective | [F18](Economics%20and%20Trade.md#12-optional-abstract-wealth-system) | Approved (U13-21) | Off | All six | Campaign-level choice | Excludes cash accounting and so F18B. Casual does not switch it on | None | One rating | Cash accounting |
+| F18B | Purchase financing | Elective | [F18B](Economics%20and%20Trade.md#f18b--cindrix-financial-and-purchase-financing) | Direction approved; every percentage, term and limit is **Proposed** | Offered only where the campaign has a lender | All six | A lender; cash accounting; seller access | Excludes Means | None | Agreement line | No financing by this procedure. Any terms are agreed and recorded for each offer (F18) |
+| RDA-DEP | Resource depletion | Elective | [RDA Part 1](Resource%20Depletion%20and%20Availability.md#part-1-stepped-resource-depletion) | Structure approved (CF-049); every number is **provisional** | Off | All six | Named supplies the campaign does not count exactly | The stage and its tally are the only record of the pool; loaded ammunition stays a separate exact count from the reserve. For a small group, counting may be less writing | D12, D10, D8, D6, D4 | One line per supply: stage, normal use, tally | Exact counts under F17, F20 and F12A |
+| RDA-AVA | Resource availability | Elective | [RDA Part 2](Resource%20Depletion%20and%20Availability.md#part-2-hierarchical-resource-availability) | Structure approved (CF-049); every number is **provisional** | Off | All six | The five reference tables; an established normal stock | Adds no price, access or purchase limit; one shortage is expressed once. Weekly restock does not apply to stock it governs | D20, then D12, D10, D8, D6 or D4 | One line per region or settlement | F17 stock and ordinary weekly restock; F18C where a market is disrupted |
+| F19D-MAP | Regional Map Exploration | Elective | [F19D §5](Travel%20and%20Environment.md#5-regional-exploration-block-65) | Approved optional working (OD-29; U21-D02) | Off | All six | F19 route | Maps are information only: no hex or square grid, grid movement, tactical positioning or required map | D100 only if uncertain | Known and unknown routes | Ordinary F19 travel and F19D exploration. A map may still be shown as a picture |
+| F20A-EPI | Epidemic clock | Elective | [F20A §4](../Game%20Master/Disease%20Profiles.md#4-epidemic-clock-settlement-scale-p) | Approved optional (OD-31) | Off | All six | F20A; F24; explicit agreement | GM only | D100 only if uncertain | Six segments per outbreak | Outbreaks are F24 events the GM schedules and ends |
+| F22A-DEM | Business demand roll | Elective | [F22A](Property%20and%20Facilities.md#optional-business-demand-generation--owner-approved-2026-11-30) | Approved (2026-11-30) | Off | All six | An operating business record | No passive or duplicate income | D20 | Business record | Only recorded transactions pay |
+| F23-CLOCK | Faction progress clocks | Elective | [F23](Factions%20and%20Followers.md#faction-projects-u18-07) | Approved (U18-07) | Off; chosen per project | All six | A declared positive-integer target | One tracker per project; each accomplishment counted once; never replaces prerequisites | None | Project line | Record milestones only |
+| F23A | Helpers: followers, allies and hirelings | Elective | [F23A](Factions%20and%20Followers.md#f23a--followers-allies-and-hirelings) | Approved working (OD-29; U18-01) | Used when a campaign has helpers; never automatic | All six | F16 standing | Command limit; work crews are counted as labor instead | D100 only if uncertain | Helper line | Helpers are ordinary GM-run NPCs with no command limit or price ratios; assistance uses R02, and any pay is agreed and recorded per offer |
+| F24-IND | Regional indicators | Elective | [F24](World%20Simulation.md#lasting-conditions-u19-06) | Approved optional (U19-07); the 0–6 words are **provisional** | Off | All six | Names chosen by the campaign; a recorded cause for each change | Not a service rating, market state or availability category | None | World list | Lasting conditions describe the region |
+| F24-TRANS | Campaign profile transitions | Elective | [F24](World%20Simulation.md#optional-campaign-transitions-u19-08) | Approved (U19-08) | Off | All six | More than one profile; conditions written in advance; the group's agreement | Never automatic. The campaign says whether one can be reversed | None | World list | The profile is unchanged |
+| F25 | Anomalies and optional horror | Elective | [F25](#f25-anomalies-and-optional-horror) | Framework approved | Off | All six | Consent and agreed boundaries | No sanity track; no tone, preset or lethality setting switches it on | D100 only if uncertain | Dossier | Grounded play, complete without them |
+| F26-COLL | Collapse overlays | Elective | [F26](#invariants-and-approval-boundaries-1) | Approved direction | Off | All six | Campaign choice | No forced profile transition | None | World list | The profile is unchanged |
+| F27 | Homebrew packages | Elective | [F27](#f27-homebrew-and-extensibility) | Delegated working rules | Off | All six | A compatible, validated package; preview; GM approval; a copy of the campaign first | Competing same-layer overrides block activation. A package that overrides a preset procedure makes the campaign Custom | Any the package declares and the owner has approved | Package record | Official layer only |
+| F28B | Tone and lethality dials | Elective | [F28B](#f28b--tone-and-lethality-dials) | Approved (2026-11-30) | Tense tone, Standard lethality | All six | Campaign agreement; F13, F14 | Not a complexity setting; switches on no other module | None | Two entries in the campaign record | Tense tone and Standard lethality |
+| GM-AIDS | Encounter budget and quick builds (GM-02A, GM-05A) | Elective | [GM-02A](../Game%20Master/Game%20Master%20Rules.md#gm-02a--encounter-generation-and-danger-budgeting-od-30), [GM-05A](../Game%20Master/NPCs.md#gm-05a--generic-actor-and-creature-quick-builds-od-30) | Approved optional GM aids (OD-30) | GM's choice | All six | None | Preparation only; no resolution modifier | None | GM notes | Judge danger with GM-02; build NPCs from GM-05 |
+| F13A | Lingering injuries | Custom only | [F13A](Injuries%20and%20Recovery.md#f13a--lingering-injuries-optional-addendum) | Approved optional (OD-31) | Off | **Custom only** | Explicit table agreement; F13 | One per episode; no lethality setting switches it on | D20 list pick, or GM picks; D100 | Condition line | Recovery follows F13 only; no lingering effect |
+| F28A | Resolve or Team Resolve | Custom only | [F28A](#f28a--hero-resource-decision-and-the-optional-resolve-module) | Approved optional (OD-31) | Off | **Custom only** | Explicit table agreement | Individual or Team, never both; no lethality setting switches it on | None | "Resolve __ / 3" or the team pool | Assistance, and R02 push |
+| F07A-AGE | Long-campaign aging review | Proposed | [F07A §2.3](Character%20Creation.md#f07a--personal-identity-age-and-succession) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | Aging changes no numbers after creation |
+| F09B | General skill examples | Proposed | [F09B](Skills.md) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | The F09 skill rules |
+| F10A | Detailed downtime and objective procedures | Proposed | [F10A](Advancement%20and%20Training.md#f10a--everyday-life-and-personal-development) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | F10, F11 and F16 to F24 for the activity itself |
+| F10B-EVID | Failed-check evidence reuse rule; detailed ledger fields; F10 correction addendum | Proposed | [F10B](Advancement%20and%20Training.md#f10b--advancement-checkpoints-skill-checkpoint-rolls-and-attribute-advancement) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | The approved F10B checkpoints |
+| F11-SURP | Special surprise procedure | Proposed | [F11 4.2](Time%20and%20Actions.md#42-surprise-round) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | Ordinary awareness: opposed Stealth if in doubt; everyone rolls initiative and keeps their turn; no one can react to an attack they have not noticed |
+| F11-DELAY | Delay and Ready | Proposed | [F11 4.3](Time%20and%20Actions.md#43-delay-and-ready) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | Act on your turn with the approved F11 actions; nothing is held |
+| F11A-AIM | Aim and its +10 | Proposed | [F11A 3.1](Time%20and%20Actions.md#31-aim) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | An ordinary attack; no aiming bonus |
+| F11A-HIDE | Dedicated Hide action | Proposed | [F11A 3.3](Time%20and%20Actions.md#33-hide) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | Hide with an ordinary opposed Stealth check under R01, at the time or action cost the GM declares first (F11) |
+| F11A-HUNK | Hunker down | Proposed | [F11A 3.4](Time%20and%20Actions.md#34-take-cover) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | The −10 or −20 the cover itself gives |
+| F18C-LIMIT | Market purchase limits, ×3 and ×10 crisis factors, state-change thresholds, anti-exploit rules | Proposed | [F18C](Economics%20and%20Trade.md#f18c-disrupted-market-profile-market-procedure-and-gm-worksheet) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | Actual seller stock and an agreed F18 quote |
+| F20A-BIO | Biological and food figures marked Proposed | Proposed | [Agriculture §§5a, 5c, 6](Agriculture.md) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | No approved figure: use only the approved U17 yields and conversions |
+| F21-VALUE | Quality value multipliers | Proposed | [Crafting](Crafting.md) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | The actual quote (F18) |
+| F21-RECIPE | Recovered recipe data | Proposed | [Crafting](Crafting.md) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | No approved recipe from that data; write a recipe card under U16 |
+| F22A-OPS | Detailed property operating procedure | Proposed | [F22A](Property%20and%20Facilities.md#f22a--property-businesses-and-headquarters) | **Proposed** | Not used | None; a separately authorized playtest only | Owner approval | Selecting Custom does not approve it | None while unused | None | The rules that own each act: F16, F17, F18, F21, F22 |
+| E12-COMBAT | Mounted combat; wider aerial and naval combat | Undeveloped | None (E12) | **No rule exists** | Not available | None | Owner authorization and development | No preset or matrix row implies it exists | None | None | **No approved procedure.** Animal travel (F19A) does not supply mounted combat, and F12B with F19E covers vehicles only as far as they state |
+| E11-MOUNT | Mount, familiar and companion profiles beyond F19A | Undeveloped | None (E11) | **No rule exists** | Not available | None | Owner authorization and development | No preset or matrix row implies it exists | None | None | **No approved profile.** Use an animal that has one |
+| E13-MASS | Mass combat and siege warfare | Undeveloped | None (E13) | **No rule exists** | Not available | None | Owner authorization and development | No preset or matrix row implies it exists | None | None | **No approved procedure.** Force clashes do not supply it |
+| E01-E10 | Species, classes, talents, magic, rituals, divine and psychic abilities, summoning, alchemy and curses, creature creation | Undeveloped | None (E01 to E10) | **No rule exists** | Not available | None | Owner authorization and development | No preset or matrix row implies it exists | None | None | **No approved procedure** |
+| E14-E18 | Technology levels, augmentation, equipment balancing, encounter threat and adventure design expansions | Undeveloped | None (E14 to E18) | **No rule exists** | Not available | None | Owner authorization and development | No preset or matrix row implies it exists | None | None | **No approved procedure** beyond the current rules |
 
 Turning any module off follows the module event continuity rule below.
 
@@ -599,7 +682,7 @@ Source: [Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.
 
 Fictional tabletop reference. Companion to F28 (complexity and optional rules), R02 (retries and pushing), R04 (circumstance D20) and F14. **Status: Decision approved by Jason 2026-11-30: no hero resource in Core, with Resolve as an optional module.** The Resolve numbers in section 5 (pool size, refresh, earning, spends, Team Resolve) are **owner-approved optional working standards** (OD-31; original D5, 2026-12-13), provisional pending F36. The module is disabled in every preset.
 
-The benchmark games each carry some way for a player to bend a bad roll or protect a character: luck, fate, inspiration, hero points. Blackbox Protocol has none written. This file records the decision, argues for a default, and specifies the optional module so the ruling is a choice between finished options.
+The benchmark games each carry some way for a player to bend a bad roll or protect a character: luck, fate, inspiration, hero points. The core Foundation rules have none. This file records the decision, argues for a default, and specifies the optional module so the ruling is a choice between finished options.
 
 **Marking.** *(P)* marks a new number or judgment call. Section 6 lists them.
 
@@ -624,17 +707,18 @@ Push is already a risk-for-reroll valve. What the game lacks is a way for a *pla
 
 | Option | What it is | For | Against |
 |---|---|---|---|
-| **A. None** | Written down as a deliberate choice. Push, assistance and recoverable stress are the safety valves. | No new bookkeeping. Keeps the grounded thriller tone and the D100 probabilities in R06 intact. Matches canon that failure has costs but never kills the story. | A player at a crucial roll has only Push. No way to reward a character taking on a complication. |
+| **A. None** | Written down as a deliberate choice. Push, assistance and recoverable stress are the safety valves. | No new bookkeeping. Keeps the D100 probabilities in R06 intact. Matches canon that failure has costs but never kills the story. | A player at a crucial roll has only Push. No way to reward a character taking on a complication. |
 | **B. Optional Resolve module** (section 5) | A small per-session pool. Spend one for +10 before a roll or to halve one stress gain. | Gives players one deliberate lever. Bounded and refreshes, so it never builds into permanent power. | One more thing to track. Pushes outcomes toward success. |
 | **C. Core hero point** | Every character always has Resolve and it is part of the rules text. | The most consistent with other games. | Changes the core probabilities. Weakens the tension the game is built on. |
 
 ## 4. Decision (approved by Jason, 2026-11-30)
 
-**Adopt A for the Core text, and ship B as a labeled optional module** in the Core appendix and in the GM Handbook. The Core Rulebook states plainly: "Blackbox Protocol has no luck, fate or hero-point mechanic by default; use Push (R02) when the stakes justify the risk." A table that wants a lever turns on Resolve at Session Zero (F28 optional rules; a Session Zero line item, F03). This keeps canon unchanged and makes the optional lever a table choice, not a rules change. *(P)*
+**Adopt A for the Core text, and ship B as a labeled optional module** in the Core appendix and in the GM Handbook. A game's core rulebook states plainly: "This game has no luck, fate or hero-point mechanic by default; use Push (R02) when the stakes justify the risk." A table that wants a lever elects Resolve by agreement, as a Custom choice, and writes it once in the campaign record (at Session Zero, if the group holds one). This keeps canon unchanged and makes the optional lever a table choice, not a rules change. *(P)*
 
 Option C is not recommended: it would move the default probabilities that R06 documents and that the combat balance work is built on.
 
-## 5. The Resolve module (optional; provisional playtest values)
+<a id="5-the-resolve-module-optional-provisional-playtest-values"></a>
+## 5. The Resolve module (optional; approved working values, playtest required)
 
 ### 5.1 The pool
 Each player character has **Resolve** (a whole number, 0 to 3). It is a play resource, not an attribute, a derived statistic or a stress track. It never reduces anything else and no event removes it permanently. *(P)*
@@ -680,8 +764,8 @@ These close the places where 5.1 to 5.5 left the table to improvise. They change
 - **Timing.** Edge is declared before the dice on one check and applies to that roll. A Push reroll (R02) is another roll of the same check: Edge does not carry to it and cannot be spent again. Steady is spent once per pressure event, after the WIL check has resolved, and only on the stress that event gave.
 - **Stacking.** Edge is a distinct R03 modifier. It adds to assistance (R02) and to any dial modifier such as the Forgiving +10 to stabilize (F28B), and the final target is clamped to 1 to 99 once, after all modifiers.
 - **Never spent on.** Death, deterioration boxes or any mortality outcome; a critical result; a clue; an impossible act; someone else's check. A medic may spend their own Edge on their own stabilization check.
-- **Persistence.** The pool is written on the sheet as "Resolve __ / 3" and carries between sessions. The session refresh only raises a pool below 2 to 2; it never lowers one. Turning the module off preserves the written value but it cannot be spent; turning it on again resumes it.
-- **Team Resolve.** The pool is set at the start of each session to the number of player characters present at that session start, with maximum one more. A campaign uses individual pools or Team Resolve, never both, and changes only at Session Zero or a campaign boundary.
+- **Persistence.** The pool is written on the sheet as "Resolve __ / 3" and carries between sessions. The session refresh only raises an individual pool below 2 to 2; it never lowers one. Team Resolve works differently (next item). Turning the module off preserves the written value but it cannot be spent; turning it on again resumes it.
+- **Team Resolve.** The pool is set at the start of each session to the number of player characters present at that session start, with maximum one more. It is set afresh each session, so points left over from the last session do not carry into it. A campaign uses individual pools or Team Resolve, never both, and changes only at Session Zero or a campaign boundary.
 - **Approval.** OD-31 approves section 5 including these completion rules as optional working calibration, subject to F36. The module is off in every preset; Custom may switch it on only by explicit table agreement at Session Zero. Forgiving does not activate it.
 
 ## 6. Judgment-call register
@@ -695,7 +779,7 @@ These close the places where 5.1 to 5.5 left the table to improvise. They change
 
 ## 7. Consistency with canon
 
-- **Human only; no ancestries.** Resolve is the same for every character.
+- **The same for every character.** Resolve does not depend on who or what the character is.
 - **Stress stays fully recoverable.** Steady reduces a gain; nothing here causes permanent loss.
 - **D100 for skills, D20 for initiative.** Resolve adds a modifier; it adds no die.
 - **Point-based creation, competency-based advancement.** Resolve is not bought at creation and is not advancement.
@@ -711,9 +795,9 @@ Source: [Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md](http
 
 # F28B — Tone and Lethality Dials
 
-Fictional tabletop reference. Companion to F28 (complexity presets), F03 (agency and GM authority), [Session Zero](Game%20Foundations.md#f0202-canon-principles-and-session-zero) and the Session Zero worksheet. **Status: approved by Jason 2026-11-30 (Block 2 ruling 6, as drafted); numbers still need playtest. Originally Proposed.** Session Zero asks about tone, realism and complexity in words only. This one-page file turns the tone and lethality answers into **three dials with three settings each**. Every setting is either an existing rule switched on or off, or a named, small change to one existing number. Defaults are the approved canon, so a table that does nothing plays the standard game.
+Fictional tabletop reference. Companion to F28 (complexity presets), F03 (agency and GM authority), [Session Zero](Game%20Foundations.md#f0202-canon-principles-and-session-zero) and the Session Zero worksheet. **Status: approved by Jason 2026-11-30 (Block 2 ruling 6, as drafted); numbers still need playtest. Originally Proposed.** Session Zero asks about tone, realism and complexity in words only. This one-page file turns the tone and lethality answers into **two dials with three settings each**, beside the six complexity presets. Every setting is either an existing rule switched on or off, or a named, small change to one existing number. Defaults are the approved canon, so a table that does nothing plays the standard game.
 
-**Marking.** *(P)* is a new number or judgment call. Section 4 lists them. Dials change presentation and risk only: they never change D100 skill arithmetic, the R03 ladder, the harm formula or the approved training and advancement numbers. Dials are chosen at Session Zero, written on the one-page campaign agreement and revisited by table agreement at any time (F03, F28 changes procedure).
+**Marking.** *(P)* is a new number or judgment call. Section 4 lists them. Dials change presentation and risk only: they never change D100 skill arithmetic, the R03 ladder, the harm formula or the approved training and advancement numbers. Dials are agreed before play (at Session Zero, if the group holds one), written once in the [campaign record](#where-a-campaign-writes-its-choices) and revisited by table agreement at any time (F03, F28 changes procedure).
 
 ## 1. The three dials
 
@@ -721,19 +805,21 @@ Fictional tabletop reference. Companion to F28 (complexity presets), F03 (agency
 |---|---|---|---|
 | **Tone** | Grounded | **Tense** | Harrowing |
 | **Lethality** | Forgiving | **Standard** | Unforgiving |
-| **Complexity** (existing F28 preset) | Casual | **Standard** | Simulation |
+| **Complexity** (existing F28 preset) | Quick Start, Casual | **Standard** | Advanced, Simulation |
 
-Complexity is F28's own preset list and is only listed here so the page covers all three Session Zero answers.
+Complexity is F28's own list of six presets and is only listed here so the page covers all three Session Zero answers. The sixth, **Custom**, is a [set of choices](#what-makes-a-campaign-custom) rather than a point on the scale.
 
 ## 2. Tone dial
 
-Tone controls how often and how hard the GM brings pressure, and whether the anomalous is in play. It adds no number.
+Tone controls how often and how hard the GM brings pressure. It adds no number and **switches on no optional module** (U21-D09). Complexity, tone, lethality and modules are separate choices, subject to each module's needs and limits. The last two guidance columns matter only to a group that already uses R04 or has chosen anomalies, and R04 still needs an independent uncertainty declared first.
 
-| Setting | Pressure events (F14) | Circumstance D20 (R04) | Anomalies (F25) | Table feel |
+| Setting | Pressure events (F14) | If the group uses the circumstance D20 (R04) | If the group chose anomalies (F25) | Table feel |
 |---|---|---|---|---|
-| **Grounded** | The GM calls an event only for a clear threat; intensity 5 is common, 20 is rare | Rarely, only for time and resource costs | Off | Competence, problem solving and the world as it is |
-| **Tense** *(default)* | The GM calls events for threats and hard choices; the three approved F14 intensities (5, 10, 20); F14A supplies GM guidance examples | When an independent uncertainty matters | Optional, grounded or ambiguous readings | The standard game |
-| **Harrowing** | The GM calls events more readily and favors intensity 10 and 20 | Whenever a scene could turn on an outside factor | On, any reading the table chose | Dread, isolation, loss |
+| **Grounded** | The GM calls an event only for a clear threat; intensity 5 is common, 20 is rare | Rarely, only for time and resource costs | Grounded readings suit this tone | Competence, problem solving and the world as it is |
+| **Tense** *(default)* | The GM calls events for threats and hard choices; the three approved F14 intensities (5, 10, 20); F14A supplies GM guidance examples | When an independent uncertainty matters | Grounded or ambiguous readings suit this tone | The standard game |
+| **Harrowing** | The GM calls events more readily and favors intensity 10 and 20 | When a scene could turn on an independent outside factor | Any reading the group chose | Dread, isolation, loss |
+
+A group that has not chosen anomalies has none, at any tone.
 
 Content boundaries and safety tools (F03, the worksheet) override tone at all times. Tone never forces violence, a lasting mental condition or a character's loss of control: F14's player-chosen responses stay (a major event creates, at most, an agreed fictional pressure condition, [Psychology](Psychology.md) (historical §4.4a)).
 
@@ -769,7 +855,7 @@ Examples. A medic with Medicine 60 tries to stabilize a fallen character. At **F
 
 ## 5. Campaign agreement line
 
-Add two lines to the Session Zero campaign agreement: **Tone: ____ (Grounded, Tense or Harrowing). Lethality: ____ (Forgiving, Standard or Unforgiving).** Optional notes: any lever changed from the table above.
+Write two entries, once, in the [campaign record](#where-a-campaign-writes-its-choices): **Tone: ____ (Grounded, Tense or Harrowing). Lethality: ____ (Forgiving, Standard or Unforgiving).** Optional notes: any lever changed from the table above.
 
 ## 6. Acceptance
 
@@ -778,75 +864,13 @@ Verify box counts, stabilization arithmetic and the approved default column. Not
 
 ---
 
-**GM ONLY — BEGIN**
-
-# Anomaly catalogue — twelve original anomalies (approved direction, 2026-11-25)
-
-Status: **Approved by Jason as the working catalogue.** Original concepts; descriptions may be refined in the Anomaly Compendium. Owning book: Anomaly Compendium. Optional module (F25): the core game is complete without it, and every anomaly has a grounded reading.
-
-## Template (F25 dossier, existing rules only)
-Each entry has: category, observable signs, triggers, effects, limits, discovery routes (at least two independent, F15), counterplay, and **three readings**: *Grounded* (a mundane explanation the GM can choose), *Ambiguous* (evidence supports more than one view; the GM may leave it open), *Optional supernatural* (only if the group opts in). Effects use only Section 4.3 condition penalties (−10/−20/−30), Section 4.4 pressure events (low 5, moderate 10, high 20; one check per distinct event, no repeated farming) and Section 4.2 harm profiles. No new dice, no sanity track, no automatic condition (F25). GM truth stays out of handouts.
-
-| # | Name | Category |
-|---|---|---|
-| A-01 | The Insistent Memory | Psychological |
-| A-02 | Shared Sleep | Psychological |
-| A-03 | The Answering Line | Technological |
-| A-04 | Ghost Schedule | Technological |
-| A-05 | The Quiet Bloom | Biological |
-| A-06 | Hollow Hive | Biological |
-| A-07 | Whiteout Pocket | Environmental |
-| A-08 | The Long Echo | Environmental |
-| A-09 | Return Visitors | Paranormal |
-| A-10 | The Counting House | Paranormal |
-| A-11 | Borrowed Hours | Cosmic |
-| A-12 | The Wrong Sky | Cosmic |
-
-## Psychological
-**A-01 The Insistent Memory.** *Signs:* several unconnected people recall the same detailed event that no record supports. *Trigger:* exposure to a specific location or object. *Effect:* moderate pressure event on discovering the contradiction; −10 to tasks needing confident recall until resolved. *Limits:* only memory, never behaviour control; affects people who touch the object. *Discovery:* conflicting witness statements; the object traced to a common source. *Counterplay:* remove the object; document and cross-check records. *Grounded:* suggestion and a viral false story. *Ambiguous:* a group belief that has taken on a life of its own. *Supernatural:* the place keeps an imprint.
-
-**A-02 Shared Sleep.** *Signs:* a group dreams the same setting for a week. *Trigger:* shared shelter or proximity. *Effect:* a low pressure event on a genuinely distinct troubling night; unchanged repetition is not a new pressure event. Eligible sleep and quiet rest recover stress normally under F14; exposure may make rest ineligible only under F14's ordinary conditions. *Limits:* ends when the group separates for a few days. *Discovery:* dream journals; a shared environmental cause such as noise or a gas leak. *Counterplay:* change shelter, separate, seek medical review. *Grounded:* shared stressor plus conversation. *Ambiguous:* an unknown environmental trigger. *Supernatural:* a place or presence reaching out.
-
-## Technological
-**A-03 The Answering Line.** *Signs:* an out-of-service phone or radio line answers with partial voices. *Trigger:* dialing a specific number or tuning a frequency at night. *Effect:* moderate pressure event the first time; no harm. *Limits:* audio only, certain devices only. *Discovery:* call logs, device teardown, spectrum scan. *Counterplay:* disconnect, trace, shield. *Grounded:* crosstalk and a buffer replaying old calls. *Ambiguous:* an unexplained signal source. *Supernatural:* the dead speaking.
-
-**A-04 Ghost Schedule.** *Signs:* automated systems run tasks nobody scheduled, at the same hour. *Trigger:* one building's control system. *Effect:* resource drain or misdirected machinery; harm only if people stand in the way (4.2 environmental, high). *Limits:* confined to one network. *Discovery:* system logs; maintenance records. *Counterplay:* isolate or reset the system. *Grounded:* an orphan script and a clock fault. *Ambiguous:* tampering by an unknown party. *Supernatural:* a will in the machine.
-
-## Biological
-**A-05 The Quiet Bloom.** *Signs:* an unfamiliar fungus-like growth spreads in damp rooms; people nearby feel lethargic. *Trigger:* extended stay in the affected rooms. *Effect:* −10 to physical tasks after repeated days, and physical recovery is blocked while exposed. Psychological recovery remains governed by F14, with no anomaly-specific restriction. *Limits:* needs humidity; dies in dry conditions. *Discovery:* sample analysis; local medical clustering. *Counterplay:* dry and ventilate, remove material, seek care. *Grounded:* ordinary mold of an unusual species. *Ambiguous:* a novel organism. *Supernatural:* something feeding on the building.
-
-**A-06 Hollow Hive.** *Signs:* an apiary or colony abandons its home overnight with food stores intact. *Trigger:* a nearby specific plant or chemical. *Effect:* resource loss; stings if disturbed (low harm). *Limits:* affects only insect colonies and a few animals. *Discovery:* the site and field notes; a plant survey. *Counterplay:* remove the source, relocate colonies. *Grounded:* collapse from pests or chemicals. *Ambiguous:* an unidentified toxin. *Supernatural:* the colonies fled something unseen.
-
-## Environmental
-**A-07 Whiteout Pocket.** *Signs:* a patch of terrain where fog and sound dampen unpredictably and navigation gear misreads. *Trigger:* entering at certain temperature and wind. *Effect:* getting lost (Navigation at −20), stress if separated. *Limits:* fixed area; ends when conditions change. *Discovery:* local guides; weather and terrain survey. *Counterplay:* markers, rope lines, avoidance. *Grounded:* microclimate and magnetic ore. *Ambiguous:* an unusual atmospheric effect. *Supernatural:* ground that wants visitors.
-
-**A-08 The Long Echo.** *Signs:* a valley repeats sounds seconds late and altered. *Trigger:* a loud sound inside the valley. *Effect:* low pressure event; may mask real danger sounds (Search −10). *Limits:* acoustic only. *Discovery:* sound recording and mapping. *Counterplay:* avoid, or use non-sound signals. *Grounded:* terrain acoustics. *Ambiguous:* an unexplained delay. *Supernatural:* the valley remembering.
-
-## Paranormal
-**A-09 Return Visitors.** *Signs:* a closed house is entered at night; items are moved, nothing is taken. *Trigger:* an anniversary or a family member's presence. *Effect:* moderate pressure event; no harm. *Limits:* only moves objects, never attacks. *Discovery:* cameras, logs, neighbour accounts. *Counterplay:* secure the house, investigate, talk to family. *Grounded:* a hidden resident or sleepwalker. *Ambiguous:* unexplained motion. *Supernatural:* a lingering presence.
-
-**A-10 The Counting House.** *Signs:* an archive keeps correct counts of things that should be unknowable. *Trigger:* asking it a count. *Effect:* an information advantage with a declared cost (time, a favor); high pressure event if the count concerns a person. *Limits:* answers numbers only. *Discovery:* records, repeated queries. *Counterplay:* stop using it, destroy records. *Grounded:* an unusually clever filing system. *Ambiguous:* a hidden informant. *Supernatural:* an entity that counts.
-
-## Cosmic
-**A-11 Borrowed Hours.** *Signs:* clocks in one building disagree with the outside by exactly one hour, growing daily. *Trigger:* staying inside long enough. *Effect:* confusion and schedule failures; moderate pressure event on realization. *Limits:* returns to normal on leaving. *Discovery:* synchronized clocks and logs. *Counterplay:* leave, use outside timekeeping. *Grounded:* a faulty network time source. *Ambiguous:* unexplained timing drift. *Supernatural:* time bending around the place.
-
-**A-12 The Wrong Sky.** *Signs:* observers see the same unfamiliar star pattern for a few minutes on clear nights. *Trigger:* a specific night and location. *Effect:* high pressure event for those who study it; no physical harm. *Limits:* visual only; does not recur on schedule. *Discovery:* photographs, telescope data, sky charts. *Counterplay:* record it, avoid dwelling on it. *Grounded:* an atmospheric or satellite effect. *Ambiguous:* an unidentified object. *Supernatural:* a sky from somewhere else.
-
-**Owner-approved Block 3 reconciliation:** A-02 and A-05 preserve ordinary F14 stress recovery whenever its eligibility requirements are met. Neither causes permanent stress loss; A-05's physical restriction does not modify F14.
-
-## Block 3 production notes (Proposed)
-Open with campaign opt-in, agreed boundaries and grounded/ambiguous/optional supernatural readings (F25). Organize the existing A-01–A-12 dossiers by their six catalogue categories; preserve original concepts. Each dossier separates observable player-facing information from GM truth and records triggers, limits, independent discovery routes, counterplay, exposure and resolution. Link F15, F12/F13, F14 and F24 for their respective procedures rather than reprinting alternate mechanics.
-
-A-02 and A-05 now follow Jason's approved recovery reconciliation: eligible F14 rest recovers stress normally; no automatic or permanent psychological loss. A-05's physical recovery restriction is separate. A-02 repeated exposure requires a distinct event to trigger pressure. Record the interpretation chosen for each campaign without making it universal canon.
-
-**GM ONLY — END**
 
 
 ---
 
 ## F27 and F28 — Homebrew dependencies at the table
 
-- Six named preset records, with Standard as the sole default; Custom requires explicit compatible selections.
+- Six named preset records, with Standard as the sole default; Custom requires explicit compatible selections that [make a campaign Custom](#what-makes-a-campaign-custom).
 - F27 dependency checks pin canonical owner/prerequisite revisions, validate transitive package dependencies and conflicts, reject missing/unapproved dependencies and cycles, and preserve the Core → settings → supplements → homebrew → campaign precedence.
 
 Record the compatible version range for each dependency, configuration and changes to existing records. Preview the effects on characters and preserve a copy of the campaign before applying the approved changes together. Before disabling homebrew, check which records would lose a required reference. Keep historical records and their pinned versions.

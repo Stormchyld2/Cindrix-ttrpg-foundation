@@ -388,7 +388,7 @@ Session Zero is a conversation, held before play, where the group agrees how the
 | Player expectations | Investigation, survival, politics, combat, trade or a mix; how much combat | F01, CCDD-15 |
 | Character relationships | How the characters know each other and why they work together; no mandatory party roles | F07 |
 | Content boundaries | Topics to avoid or handle off-screen; safety tools the group uses; consent | F03 |
-| Optional horror and anomalies | Whether anomalies are in play and which readings (grounded, ambiguous, supernatural) | F25, [Anomaly catalogue](Optional%20Rules.md#anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25) |
+| Optional horror and anomalies | Whether anomalies are in play and which readings (grounded, ambiguous, supernatural) | F25, [Anomalies and Optional Horror](Optional%20Rules.md#f25-anomalies-and-optional-horror) |
 | Campaign objectives | Short case, long campaign, sandbox; whether the group wants a transition between profiles | F26, F02.05 |
 | Character continuity | New characters or persistent ones; how deaths, retirement and successors are handled; carrying records between profiles | F10, Section 5 |
 | Table logistics | Dice, paper materials and schedule | Game Foundations |
@@ -529,7 +529,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Harm die | D20 base harm 1–4 plus Low/Moderate/High/Extreme profile +0/+1/+2/+3. | 4.2 |
 | Indicator (regional) | An optional 0–6 rating of one part of a region's state, named by the campaign; provisional words. Off unless selected. | F24, U19-07 |
 | Initiative | floor((DEX+PER)/2) stat. Encounter initiative score = D20 + IM, IM=floor((Initiative−50)/10). | 3.4, 4.1A |
-| Surprise (round 1) | Surprised participants lose main action, movement and reaction in round 1 only. | 4.1A |
+| Surprise (round 1) | *Proposed, not used (U21-D10).* A special procedure in which surprised participants lose main action, movement and reaction in round 1 only. Ordinary awareness applies instead. | 4.1A |
 | Influence | What a faction can bring about in one matter and place, read from its assets, access, authority and relationships. Not a number. | F23, U18-05 |
 | Injury severity | Minor 1, moderate 2–3, severe 4–6, critical 7+ post-protection loss. | 4.3 |
 | Labor-day; labor pool | Eight active hours of one eligible worker; one declared number of labor-days for unlisted workers for one review interval. No Foundation conversion from population. | F22, U18-03 |
@@ -585,7 +585,7 @@ One owning book per mechanic. Other books summarize and reference; they never re
 | *Source-game index row relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
 | *Source-game index row relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
 | Investigation and evidence | Investigation Handbook | F15 |
-| Anomalies | Anomaly Compendium | F25, [Anomaly catalogue](Optional%20Rules.md#anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25) |
+| Anomalies | Anomaly Compendium | F25, [Anomalies and Optional Horror](Optional%20Rules.md#f25-anomalies-and-optional-horror); [archived source-game catalogue](../Archive/Blackbox%20Reference/Configuration/Optional%20Rules%20Setting%20Content/Anomaly%20Catalogue.md) (GM-only) |
 | *Source-game index row relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
 | Homebrew and packages | Homebrew Creator's Guide | F27 |
 | Complexity modes | Core Rulebook | F28 |
@@ -669,8 +669,10 @@ Source definitions, not new mechanics. (P) denotes Proposed source rules; approv
 |---|---|---|
 | Age review / successor (P) | Optional aging review and replacement character without inherited skill or CDR | F07A |
 | Language ceiling | Lowest required modality limits uncertain feasible checks. Numerical values provisional (P); playtest required | F07B |
-| Aim / Help / Hide / Take cover / Use item / Operate (P) | Standard action options | F11A |
-| Delay / Ready / Joiner | Initiative handling for later actions, triggers and new participants | F11 |
+| Help / Take cover / Use item / Operate | Standard actions; approved working, playtest required | F11A |
+| Aim / Hide action / Hunker down (P) | Standard action options, Proposed | F11A |
+| Joining combat | Initiative handling for new participants; approved working, playtest required | F11 |
+| Delay / Ready (P) | Initiative handling for later actions and triggers, Proposed | F11 |
 | Range band (P) | Engaged, near, far or out of reach; class-dependent modifiers | F12A |
 | Harm profile | Low, Moderate, High or Extreme adjustment to D20 base | F12 |
 | Armor coverage | Applicable harm type; stacked total capped once | F12, F12A |
@@ -759,9 +761,9 @@ Identifiers are unique. **F18B** is purchase financing ([Economics and Trade](Ec
 |---|---|---|---|
 | F17B | No-market profile campaign-date applicability | Proposed | [Inventory Rules](Inventory%20Rules.md) |
 | F17C | No-market profile local candidates: assessment and activation | Proposed | [Inventory Rules](Inventory%20Rules.md) |
-| F18C | Disrupted-market profile market procedure (dollars only) | Proposed | [Economics and Trade](Economics%20and%20Trade.md) |
+| F18C | Disrupted-market profile market procedure (dollars only) | Split (U21-D11): price states, factors and 75% merchant rate approved working (DR-20); purchase limits, crisis factors, thresholds and anti-exploit rules Proposed | [Economics and Trade](Economics%20and%20Trade.md) |
 | F20A (Agriculture) | [Agricultural production](Agriculture.md) | Reference parameters, conversion method, shortage handling and livestock structure approved. Food values in §§5a/5c and biological figures in §6 remain proposed except where separately approved. | Rules/World-Systems/F20A-Agricultural-Production-Procedure.md |
-| F20A (Disease) | [Disease catalogue](Disease.md) | Retention of D-01–D-12 approved. Granular procedures and epidemic clocks proposed. F13 and F14 govern existing effects and recovery. | [Disease](Disease.md) |
+| F20A (Disease) | [Disease catalogue](Disease.md) | D-01–D-12, the illness case procedure and the GM profile values approved as working defaults (OD-31), playtest required. Epidemic clock approved as optional, off by default. F13 and F14 govern existing effects and recovery. | [Disease](Disease.md) |
 | F22 | Construction and settlements | Approved | [Construction](Construction.md) |
 | F22A | Property and headquarters | Approved scope | [Property and Facilities](Property%20and%20Facilities.md) |
 | F22B | Property acquisition and operating costs (lease formula withdrawn) | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |

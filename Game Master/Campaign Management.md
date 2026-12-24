@@ -102,7 +102,7 @@ Profile/date: __________ Place: __________
 
 Tone: __________ Lethality (F28B): __________
 
-Modes/modules: __________ Resource tier: __________
+Preset, elected modules and any departure from a default: __________ Resource tier: __________
 
 Boundaries and agreed safety tools: __________
 
@@ -112,6 +112,8 @@ Open questions / revisit: __________
 
 **Campaign settings (optional)**
 
+**One record.** A campaign keeps its choices in one place: the agreement above, this block, or another record it already has. They are alternatives, so write each choice once ([Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md#where-a-campaign-writes-its-choices)). If nothing is written, play is Standard with no elective modules.
+
 Fill in only the lines this campaign uses and leave the rest blank. If a detail already has its own record, write where it is kept, not the detail itself. Settings can be agreed here or decided by the GM before play; a campaign without a Session Zero can use this block alone, or none of it.
 
 | Setting | This campaign | Where the rule is |
@@ -120,7 +122,7 @@ Fill in only the lines this campaign uses and leave the rest blank. If a detail 
 | Starting funds, or none | __________ | [Starting wealth](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#5-starting-wealth) |
 | Cost of a modest month of living, if the campaign has one | __________ | [Lifestyle and living expenses](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#7-lifestyle-and-living-expenses); used by [GM-12](#3-sizes-p) |
 | Calendar in use (name it; details stay in its template) | __________ | [Campaign Calendar Configuration](../Templates/CAMPAIGN-CALENDAR-CONFIGURATION.md) |
-| Optional modules in use, if not already on the Modes/modules line | __________ | [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md#independent-selections-and-non-preset-controls) |
+| Complexity preset, elected modules and any departure from a default (such as "no penalty cap"), if not already in the agreement above | __________ | [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md#module-configuration-table) |
 | Resource depletion, availability, both or neither; for which supplies | __________ | [Resource Depletion and Availability](../Rules%20and%20Mechanics/Resource%20Depletion%20and%20Availability.md#applicability-and-prerequisites) |
 | Review interval for settlements and factions | __________ | [Settlement review](../Rules%20and%20Mechanics/Construction.md#settlement-condition-and-review-u18-04), [Factions](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#f23-factions-and-organizations) |
 | Change of campaign profile, if any: written conditions, and whether it can be reversed | __________ | [Optional campaign transitions](../Rules%20and%20Mechanics/World%20Simulation.md#optional-campaign-transitions-u19-08) |
@@ -137,7 +139,7 @@ Fill in only the lines this campaign uses and leave the rest blank. If a detail 
 Not playtested; F36 must test ease of use and consent-sensitive facilitation. Physical print test remains with Jason.
 
 ## Continuity reference (Block 4)
-When discussing the existing Character continuity question, consult F07A's proposed retirement and successor options and approved optional Gentle and No death variants and F28B's approved lethality dial. Record the selected options in the existing campaign agreement. No new question, compulsory variant or rule is added.
+When discussing the existing Character continuity question, consult F07A's retirement and successor procedures (approved working, OD-32) and approved optional Gentle and No death variants and F28B's approved lethality dial. Record the selected options once, in the campaign's configuration record. No new question, compulsory variant or rule is added.
 
 
 ---
@@ -147,14 +149,16 @@ When discussing the existing Character continuity question, consult F07A's propo
 Printable single-page aid, for the opening session. **Status: Approved working GM guidance (U20-D01, 2026-12-24), playtest required.** It reproduces no rules and adds no mechanic: each line points to the rule that owns it. Tick the box or fill the blank. Use it after Session Zero, if the group held one ([worksheet](../Rules%20and%20Mechanics/Game%20Foundations.md#f0202-canon-principles-and-session-zero)) and before the first dice.
 
 ## 1. Campaign frame
-- [ ] Campaign profile: ______ Start date: ______ Place: ______ (skip what the campaign agreement already states)
-- [ ] Campaign settings that apply are known: currency, starting funds, calendar, modules, review intervals. Read them from the [Campaign settings block](#gm-16--session-zero-procedure-and-printable-worksheet) or the campaign's own records; do not copy them here.
-- [ ] Complexity preset (F28): Quick Start / Casual / Standard / Advanced / Simulation / Custom. Optional modules on: ______
-- [ ] Tone and lethality dials written on the campaign agreement (F28B): Tone ______ Lethality ______
+Confirm that the campaign's [one configuration record](../Rules%20and%20Mechanics/Optional%20Rules.md#where-a-campaign-writes-its-choices) answers these, wherever it is kept. Do not copy the answers here.
+
+- [ ] Campaign profile, start date and place
+- [ ] Currency, starting funds, calendar and review intervals, where the campaign uses them
+- [ ] Complexity preset (F28). If none is written, it is Standard
+- [ ] Elected modules and any departure from a default, or none. Each has what it needs ([module table](../Rules%20and%20Mechanics/Optional%20Rules.md#module-configuration-table)), including Resolve (F28A) if a Custom campaign uses it
+- [ ] Tone and lethality (F28B). If none is written, Tense and Standard
 - [ ] Resource tier: constrained / ordinary / well-supported
-- [ ] Content boundaries and safety tools agreed (F03, Session Zero worksheet): ______
+- [ ] Content boundaries and safety tools agreed (F03)
 - [ ] Premise in one sentence: ______________________________________________
-- [ ] Hero resource: none (default). Resolve module off / on (F28A)
 
 ## 2. Party
 Check against canonical creation (F07); do not rebuild the sheet here.

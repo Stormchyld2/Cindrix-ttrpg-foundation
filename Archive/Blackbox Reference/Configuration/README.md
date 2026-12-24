@@ -20,6 +20,7 @@ Hold, intact and outside the active Foundation defaults, the source game's confi
 - [Game Foundations Setting Content](Game%20Foundations%20Setting%20Content/README.md): source-game material relocated under CF-036.
 - [Rules Prose Wording](Rules%20Prose%20Wording.md): original wording of 10 rewritten rules sentences (CF-036).
 - [Rules Setting Content](Rules%20Setting%20Content/README.md): source-game material relocated under CF-036.
+- [Optional Rules Setting Content](Optional%20Rules%20Setting%20Content/README.md): the source game's twelve anomalies and the configuration wording relocated from Optional Rules under CF-092 and CF-093.
 - [Catalogues](Catalogues/README.md): era-tagged catalogue records relocated by CF-031.
 
 ## Subject ownership

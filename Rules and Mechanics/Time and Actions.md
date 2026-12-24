@@ -130,13 +130,14 @@ Retain the existing standard actions and expand the library as additional module
 | Observe or search | Main | Existing |
 | Stabilize | Main | Existing |
 | Aim | Main | Proposed |
-| Help | Main | Proposed |
-| Hide | Main | Proposed |
-| Take cover | Movement or main | Proposed |
-| Use item | Variable | Proposed |
-| Interact | Variable | Proposed |
-| Ready | Main and reaction | Provisional |
-| Delay | Initiative adjustment | Provisional |
+| Help | Main | Approved working (U21-D10) |
+| Hide (dedicated action) | Main | Proposed |
+| Take cover | Movement | Approved working (U21-D10) |
+| Hunker down behind cover | Main | Proposed |
+| Use item | Variable | Approved working (U21-D10) |
+| Interact | Variable | Approved working (U21-D10) |
+| Ready | Main and reaction | Proposed |
+| Delay | Initiative adjustment | Proposed |
 | Cast spell | Spell-dependent | Future module |
 | Channel ability | Ability-dependent | Future module |
 | Command companion | Module-dependent | Future module |
@@ -181,7 +182,7 @@ This directly supports advancement, crafting, research, magical development, con
 | Simulation | Detailed time, activity and event ledgers |
 | Custom | Selected compatible procedures |
 
-The Quick Start and Casual descriptions are proposed extensions. Existing Standard, Advanced and Simulation procedures remain intact.
+All six are owner-approved (U07-13). What each preset does is in [Optional Rules, F28.2](Optional%20Rules.md#f282--resolution-time-combat-health-and-pressure-configuration).
 
 Increased bookkeeping detail must not automatically generate additional actions, training credit or rewards.
 
@@ -210,7 +211,7 @@ My recommendation is to approve all sixteen decisions.
 
 Source reviewed: Time and Actions.md.
 
-Surprise, delay, ready, encounter joining and several standard actions remain provisional or proposed. The initiative modifier calibration also requires playtesting. Approval of this universalization package would not automatically change those statuses.
+Help, basic Take cover, Use item, Operate or interact, and joining combat are approved working procedures that require playtesting (U21-D10, 2026-12-24). The special surprise procedure, Delay, Ready, Aim, the dedicated Hide action and the hunker-down benefit remain Proposed. The initiative modifier calibration also requires playtesting. Approval of the U07 package did not itself change those statuses.
 
 ### Related authority and source qualifications
 
@@ -241,7 +242,7 @@ Source: [Rules/Combat-and-Health/F11-Time-and-Action-Economy.md](https://github.
 
 # F11 — Time and Action Economy
 
-This file is the tabletop authority. Historical sources, not compared line by line: DESIGN-NOTES F02, F11, Section 3 derived movement, Section 4 encounter/recovery, CCDD-12 and F10. This is a delegated working rules reference. Section 4 initiative, surprise, delay/ready and joiner rules were added 2026-11-29 under Jason's direction. **Jason ruled on 2026-12-01 that initiative is a rolled D20 plus the Initiative modifier, and that the roll sets the turn order for play: rolled initiative is canon.** The surprise, delay/ready and joiner rules and the numerical values remain provisional until playtested (F36).
+This file is the tabletop authority. Historical sources, not compared line by line: DESIGN-NOTES F02, F11, Section 3 derived movement, Section 4 encounter/recovery, CCDD-12 and F10. This is a delegated working rules reference. Section 4 initiative, surprise, delay/ready and joiner rules were added 2026-11-29 under Jason's direction. **Jason ruled on 2026-12-01 that initiative is a rolled D20 plus the Initiative modifier, and that the roll sets the turn order for play: rolled initiative is canon.** Joining combat (4.4) is an approved working procedure (U21-D10, 2026-12-24). The special surprise procedure (4.2) and Delay and Ready (4.3) remain Proposed. All numerical values remain provisional until playtested (F36).
 
 ## 1. Shared clock
 One authoritative elapsed in-game clock per campaign, shown through one or more calendars. Record epoch/date, current instant, elapsed duration, event history and scheduled events. Use calendar and elapsed blocks. Calendar months follow campaign calendar, not fixed 30-day substitutes; F10 separately requires at least30 days for attribute development. Real-world discussion, session gaps do not advance fiction automatically. GM authorizes advancement, players declare actions. Historical corrections are audited, not ordinary backward time travel.
@@ -320,19 +321,27 @@ When an encounter begins, every participant (PCs and NPCs alike) rolls **one D20
 **Ties:** higher initiative score, then higher Initiative stat, then higher effective PER; if still tied, those participants act simultaneously: declare together and the GM adjudicates incompatible actions (existing rule). Tied participants whose actions do not conflict may act in any order the table prefers.
 
 ### 4.2 Surprise round
-*Provisional.* At the start of an encounter the GM determines each participant's awareness from the fiction (an ambush, a hidden threat). When awareness is genuinely uncertain, use an ordinary opposed D100 check: the hiding party's Stealth (or other applicable skill) against the observer's Search or applicable perception skill; the observer is surprised if they do not win. A participant is **surprised** if, at encounter start, they are unaware of at least one party that intends to act against them and were not otherwise alerted. In **round 1 only**, a surprised participant **loses their main action, movement allowance and reaction**. All participants roll initiative normally, so a surprised participant's score still sets their position from round 2. Non-surprised participants take round 1 in initiative order. This is not an extra round and gives no automatic hit: an attack on a participant with no reaction is an ordinary check (F12). If every participant is surprised, or none is, there is no surprise effect. A participant who becomes aware earlier in round 1 (for instance by being attacked) still loses the rest of round 1 and acts normally from round 2. Surprise applies only to round 1; later arrivals use 4.4.
+**Proposed (U21-D10).** Not used unless the owner approves it or authorizes a playtest.
+
+**What applies now** is ordinary resolution, already approved. The GM settles who is aware from the fiction. If that is in real doubt, make one opposed check, Stealth against Search or another applicable perception skill ([R01](Resolution.md#r01r06-core-resolution-rules-rule-owner)). Everyone rolls initiative and keeps a normal turn. Awareness limits reactions (section 4), so a character cannot react to an attack they have not noticed, but can react to any they have. There is no free round and no automatic hit.
+
+*Proposed procedure, kept as written:* At the start of an encounter the GM determines each participant's awareness from the fiction (an ambush, a hidden threat). When awareness is genuinely uncertain, use an ordinary opposed D100 check: the hiding party's Stealth (or other applicable skill) against the observer's Search or applicable perception skill; the observer is surprised if they do not win. A participant is **surprised** if, at encounter start, they are unaware of at least one party that intends to act against them and were not otherwise alerted. In **round 1 only**, a surprised participant **loses their main action, movement allowance and reaction**. All participants roll initiative normally, so a surprised participant's score still sets their position from round 2. Non-surprised participants take round 1 in initiative order. This is not an extra round and gives no automatic hit: an attack on a participant with no reaction is an ordinary check (F12). If every participant is surprised, or none is, there is no surprise effect. A participant who becomes aware earlier in round 1 (for instance by being attacked) still loses the rest of round 1 and acts normally from round 2. Surprise applies only to round 1; later arrivals use 4.4.
 
 ### 4.3 Delay and ready
-*Provisional; Advanced-optional add-on (F28).* Standard combat does not depend on this section: without it, participants act in initiative order (4.1) and use the ordinary reaction.
+**Proposed (U21-D10).** Not used in any preset unless the owner approves it or authorizes a playtest. Standard combat does not depend on this section: without it, participants act in initiative order (4.1) and use the ordinary reaction.
 
  **Delay:** at the start of their turn, before using any action, a participant may delay. They may then act immediately after any other participant's turn ends (never inside another's turn), and from then on their initiative score is just below that participant's score for the rest of the encounter. If they have not acted by the end of the round, they lose that round's main action and movement; their score is unchanged. A delaying participant keeps their reaction for the round.
 
 **Ready:** a participant may spend their **main action** to ready a response to a stated, perceivable trigger. The response is either **one main-action task** or **one movement** (using an unspent movement allowance). When the trigger occurs, before their next turn, the response happens immediately, interrupting the triggering event, and uses the participant's **reaction**. A reaction can be used only once per round, so a participant cannot both spend a reaction on a readied response and use it to defend. If the trigger does not occur before the participant's next turn begins, the readied action expires unused. A readied attack is an ordinary attack check and its target may still react.
 
 ### 4.4 Joining and leaving mid-encounter
-*Provisional.* A participant who joins an encounter already in progress (arrives, becomes aware, is drawn in) **rolls initiative when they join**: D20 + IM. If their score places them later in the current round than the participant whose turn it is, they act in that place this round with a full action budget; otherwise they first act in the next round. Joiners are not surprised (surprise is round 1 only), but an unaware participant has no reaction until aware, as before. A participant who leaves or is removed is dropped from the order; a participant unable to act skips their turn. If a participant returns, they keep their original score if they never left the encounter, otherwise they roll again as a joiner.
+*Approved working procedure, playtest required (U21-D10).* A participant who joins an encounter already in progress (arrives, becomes aware, is drawn in) **rolls initiative when they join**: D20 + IM. If their score places them later in the current round than the participant whose turn it is, they act in that place this round with a full action budget; otherwise they first act in the next round. Joiners are not surprised (surprise is round 1 only), but an unaware participant has no reaction until aware, as before. A participant who leaves or is removed is dropped from the order; a participant unable to act skips their turn. If a participant returns, they keep their original score if they never left the encounter, otherwise they roll again as a joiner.
 
-**Standard actions list (proposed):** see F11A for aim, help, hide, take cover, use item and operate or interact.
+**Limits that already apply.** Section 4 gives each participant one main action, one movement allowance and one reaction per round, and joining does not add to that. A joiner acts only in a place still to come, never one already passed. Joining is not a free action, an extra turn or a way to undo what has happened.
+
+**Under owner review: returning in the same round.** Read alone, the last sentence above would let someone who has already acted, left and come back in the same round roll again and, with a low enough score, take a second full turn. That conflicts with section 4, and section 4 controls: nobody gets a second main action, movement allowance or reaction in one round. The original wording is kept, and no replacement timing is given here until the owner decides.
+
+**Standard actions list:** see [F11A](#f11a--standard-actions) for help, take cover, use item, and operate or interact (approved working), and for aim, the hide action and hunker down (Proposed).
 
 ## 5. Concurrent activity and interruptions
 Record participant, start/end, activity, resource reservations, progress, outcome and status. Independent actors can work simultaneously; elapsed clock advances by union of concurrent intervals, not sum. Same actor cannot allocate overlapping exclusive active work. Passive processes may run alongside active work if resources and supervision allow; passive time is not active learning credit. Shared resources cannot exceed available capacity. Interruptions stop active credit at boundary; retain eligible completed progress, reevaluate prerequisites and resume with remaining work. Example: two characters research and repair from 09:00–11:00; campaign advances two hours, each receives at most two hours eligible activity. A 10:00 meeting interrupts only attendees, not unrelated work.
@@ -356,9 +365,9 @@ Source: [Rules/Combat-and-Health/F11A-Standard-Actions.md](https://github.com/St
 
 # F11A — Standard Actions
 
-Fictional tabletop reference. Companion to F11 section 4 (action economy), F12 and F12A. **Status: Proposed, playtest required.** This file gives the table one plain list of the things a character can do with a main action, a movement or a reaction. It adds no die, pool or track. Everything uncertain is one D100 check on the R03 ladder.
+Fictional tabletop reference. Companion to F11 section 4 (action economy), F12 and F12A. **Status (U21-D10, 2026-12-24): Help, basic Take cover, Use item, and Operate or interact are approved working procedures; Aim, the dedicated Hide action and Hunker down are Proposed. Playtest required.** This file gives the table one plain list of the things a character can do with a main action, a movement or a reaction. It adds no die, pool or track. Everything uncertain is one D100 check on the R03 ladder.
 
-**Marking.** *(P)* is a new number or judgment call. Section 5 lists them all. Rules that already exist are only pointed to, never restated: F11 owns the budget, F12 owns attacks, grappling and reloading, F13 owns stabilizing, F15 owns searching.
+**Marking.** *(P)* marks an action that is still Proposed. Section 5 lists them all. Rules that already exist are only pointed to, never restated: F11 owns the budget, F12 owns attacks, grappling and reloading, F13 owns stabilizing, F15 owns searching.
 
 ## 1. The budget (existing rule, F11 section 4)
 
@@ -375,38 +384,59 @@ Each round a character has **one main action, one movement allowance and one rea
 | **Dash** | Main (converted) | None | A second movement allowance. | F11 |
 | **Stand up** | Movement | None | End prone. Dropping prone is incidental. | F12B |
 | **Aim** *(P)* | Main | None | See 3.1. | This file |
-| **Help** *(P)* | Main | None | See 3.2. | This file |
+| **Help** | Main | None | See 3.2. | This file |
 | **Hide** *(P)* | Main | Stealth vs Search | See 3.3. | This file |
-| **Take cover** *(P)* | Movement, or main to hunker down | None | See 3.4. | This file |
-| **Use item** *(P)* | Movement or main | Only if the task is uncertain | See 3.5. | This file |
+| **Take cover** | Movement | None | See 3.4. | This file |
+| **Hunker down** *(P)* | Main | None | See 3.4. | This file |
+| **Use item** | Movement or main | Only if the task is uncertain | See 3.5. | This file |
 | **Observe or search** | Main | PER, Search or Surveillance | Look for a specific thing. Results follow F15 clue rules. | F15 |
 | **Stabilize a fallen character** | Main | Medicine | Stop deterioration. | F13 |
-| **Ready** | Main, response uses reaction | Per the response | Prepare a response to a stated trigger. *(Advanced-optional.)* | F11 4.3 |
-| **Delay** | Not an action | None | Move later in the order. *(Advanced-optional.)* | F11 4.3 |
+| **Ready** *(P)* | Main, response uses reaction | Per the response | Prepare a response to a stated trigger. | F11 4.3 |
+| **Delay** *(P)* | Not an action | None | Move later in the order. | F11 4.3 |
 | **Defend** | Reaction | DEX evasion or Close Combat | Oppose an attack. | F12 |
-| **Operate or interact** *(P)* | Movement (simple) or main (complex) | Only if uncertain | Open a door, work a control, climb a short ladder, hand something over. | This file |
+| **Operate or interact** | Movement (simple) or main (complex) | Only if uncertain | Open a door, work a control, climb a short ladder, hand something over. | This file |
 | **Communicate** | Incidental (a sentence), main (a conversation under pressure) | Social skill only if uncertain | Shout a warning, give an order, negotiate. | F16 |
 
 If an action is not on this list, the GM sorts it into the closest row by what it demands: a hand and a moment is a movement, concentration or effort is a main action, an instant answer to something done to the character is a reaction.
 
 ## 3. New standard actions
 
-### 3.1 Aim *(P)*
+<a id="31-aim-p"></a>
+### 3.1 Aim
+**Proposed.** Not used unless the owner approves it or authorizes a playtest. Until then, attack normally: there is no aiming bonus.
+
 Spend a **main action** steadying a ranged weapon on one target. The aimer's **next ranged attack against that target with that weapon**, made before the end of their next turn, gets **+10**. The bonus is lost if the aimer takes harm, moves more than a step, changes target or weapon, or is made helpless. It does not stack with Press (F12): use whichever is higher. It is a distinct modifier from bracing (F12A) and from cover.
 
-### 3.2 Help *(P)*
+<a id="32-help-p"></a>
+### 3.2 Help
+*Approved working procedure, playtest required (U21-D10).*
+
 Spend a **main action** to materially assist one ally who is within reach of the task (engaged range for physical help, otherwise whatever the fiction allows). The ally's **next check before the helper's next turn** gets **+5**. This is the R02 helper bonus: up to two helpers may contribute and the total from all helpers never exceeds +10. The helper shares any consequences R02 gives to helpers. Help cannot be used where space, knowledge or circumstances prevent contribution (R02). It cannot raise a reaction that the ally has already declared.
 
-### 3.3 Hide *(P)*
+<a id="33-hide-p"></a>
+### 3.3 Hide
+**Proposed.** Not used unless the owner approves it or authorizes a playtest. **Hiding is still possible** by ordinary resolution: one opposed Stealth check (R01), where the fiction offers something to hide behind or in. The GM declares the time or action it takes before the roll, within the section 1 budget.
+
 Spend a **main action** to break line of sight and stay unseen. Hiding needs something to hide behind or in: cover, darkness, a crowd. With none, it is infeasible. Resolve an opposed D100: the hider's **Stealth** against each observer's **Search** or applicable perception skill, as F11 4.2 sets for uncertain awareness. An observer who does not win loses track of the hider (as in F11 4.2), who is treated as **unseen** to that observer. Attacking, speaking at normal volume or entering light ends it. An observer who is within engaged range, or who was already looking at the hider, can only be hidden from if the fiction allows. A hidden attacker's first attack is an ordinary check (no automatic hit, no bonus; F11 4.2 and F12 still apply).
 
-### 3.4 Take cover *(P)*
-Spend **movement** to reach a position that grants partial or substantial cover (F12: −10 or −20 to attacks against the character). If the character is already beside the cover, getting behind it is incidental. **Hunker down** is a **main action**: the character makes no attacks and ranged attacks against them treat partial cover as substantial (−20). Hunker down never gives more than −20 and cannot be combined with a second cover modifier. Cover that does not actually block a line of fire gives nothing.
+<a id="34-take-cover-p"></a>
+### 3.4 Take cover
+*Approved working procedure, playtest required (U21-D10).*
 
-### 3.5 Use item *(P)*
+Spend **movement** to reach a position that grants partial or substantial cover (F12: −10 or −20 to attacks against the character). If the character is already beside the cover, getting behind it is incidental. Cover that does not actually block a line of fire gives nothing.
+
+**Hunker down** *(P)*. **Proposed.** Not used unless the owner approves it or authorizes a playtest. *As written:* **Hunker down** is a **main action**: the character makes no attacks and ranged attacks against them treat partial cover as substantial (−20). Hunker down never gives more than −20 and cannot be combined with a second cover modifier.
+
+<a id="35-use-item-p"></a>
+### 3.5 Use item
+*Approved working procedure, playtest required (U21-D10).*
+
 The equipment entry or the GM states the cost. By default: an item already in hand is **free to use** if the use is incidental, **movement** to draw or switch an item that is ready (a holstered weapon, a belt tool, the next magazine), and **main action** to retrieve an item from a pack or to use anything complex. An action that needs a skill (applying a bandage, bypassing a lock) uses the check named by the system that owns it. Using an item does not create an extra action: it spends the action it costs.
 
-### 3.6 Operate or interact *(P)*
+<a id="36-operate-or-interact-p"></a>
+### 3.6 Operate or interact
+*Approved working procedure, playtest required (U21-D10).*
+
 Opening an unlocked door, working a switch or lever, hauling oneself over a low obstacle, handing an item to an ally and similar tasks cost **movement** if brief and **main action** if they need strength, care or two steps. A locked, jammed or secured barrier is not interaction: use physical security (F15A) or the athletics and breaching rules there.
 
 ## 4. Quick reference
@@ -414,24 +444,24 @@ Opening an unlocked door, working a switch or lever, hauling oneself over a low 
 | I want to… | Spend | Result |
 |---|---|---|
 | Hit something | Main | Attack check |
-| Get a better shot next turn | Main | Aim: +10 to next ranged attack |
+| Get a better shot next turn | Main | Aim *(P)*: +10 to next ranged attack |
 | Help a friend's roll | Main | Help: +5 to their next check |
-| Disappear | Main | Hide: Stealth vs Search |
+| Disappear | The time or action the GM declares | Ordinary opposed Stealth vs Search. The dedicated Hide action (main) is *(P)* |
 | Get behind something | Movement | Cover −10 or −20 against me |
-| Stay behind it and take less | Main | Hunker down: partial counts as substantial |
+| Stay behind it and take less | Main | Hunker down *(P)*: partial counts as substantial |
 | Pull something from my pack | Main | Item in hand |
 | Draw what's on my belt | Movement | Item in hand |
 | Stop someone dying | Main | Medicine check (F13) |
-| Wait for the door to open | Main | Ready, response uses reaction |
+| Wait for the door to open | Main | Ready *(P)*, response uses reaction |
 
 ## 5. Judgment-call register
 
-1. Aim bonus +10, one target and weapon, lost on harm or movement beyond a step; no stack with Press.
-2. Help bonus +5 for one named ally's next check, inside the existing R02 cap of +10.
-3. Hide is one opposed Stealth versus Search check on a main action, needing cover, darkness or a crowd; ended by attacking or speaking at normal volume.
-4. Hunker down turns partial cover into substantial (−20) and costs the whole main action.
-5. Default costs for using items (free, movement, main) when an entry does not state one.
-6. Operate or interact costs: movement if brief, main if strenuous or in two steps.
+1. *(Proposed)* Aim bonus +10, one target and weapon, lost on harm or movement beyond a step; no stack with Press.
+2. *(Approved working, U21-D10)* Help bonus +5 for one named ally's next check, inside the existing R02 cap of +10.
+3. *(Proposed)* Hide is one opposed Stealth versus Search check on a main action, needing cover, darkness or a crowd; ended by attacking or speaking at normal volume.
+4. *(Proposed)* Hunker down turns partial cover into substantial (−20) and costs the whole main action.
+5. *(Approved working, U21-D10)* Default costs for using items (free, movement, main) when an entry does not state one.
+6. *(Approved working, U21-D10)* Operate or interact costs: movement if brief, main if strenuous or in two steps.
 
 ## 6. Acceptance
 
