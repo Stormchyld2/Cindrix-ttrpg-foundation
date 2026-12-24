@@ -140,4 +140,21 @@ These are choices made inside the approved design. None changes an approved rule
 
 ## 10. Commits and read-back
 
-Filled in after the final commit (see below).
+| Commit | What it holds |
+|---|---|
+| `39db8ec` | Fifteen-topic core compatibility check, committed alone and first (20:55Z) |
+| `50a144a` | The rule, the template, cross-reference corrections, archive entry, this report (20:57Z) |
+| `199a4ba` | Registers (CF-165, CH-0048, DL-0060, CM-0036, CAN-057), Development Register, Roadmap, Plan, E03 package implementation record (20:58Z) |
+| The commit that adds this section | Read-back record only |
+
+All were pushed to `main` (`86c9acd..199a4ba` before this section), as the owner directed.
+
+**Fresh-clone read-back.** A new clone of `Stormchyld2/Cindrix-ttrpg-foundation` `main` at `199a4ba705e76d438d978eeeb53d316a4f542114` was made and checked, separately from the working tree:
+
+- The scripted check ran again: **64 of 64 pass** (AC01 to AC31 content checks, 25 fields, eight questions, twelve dimensions, links and anchors, no diff to F11, Resolution, F13, F14 or Attributes).
+- All ten archive entries were compared with `86c9acd`: each original is a verbatim line of that revision and its SHA-256 matches the recorded value (10 of 10).
+- CF-165, CH-0048, DL-0060, CM-0036 and CAN-057 are each present once in their register.
+- The three commits appear in the order above, so the compatibility check precedes every commit that holds rule text.
+- Against `86c9acd`, 24 files differ (3 new rule, template and evidence files plus the archive entry, and edits to indexes, registers and pointers). The five owning rule files named above have no diff.
+
+This is the implementing agent's read-back. It is not independent verification.
