@@ -76,9 +76,9 @@ F18A now supplies approved monthly income and lifestyle guidance, not a universa
 | Competent | **1×** | Technicians, guides, guards |
 | Expert | **2×** | Specialists, advisers, couriers with trusted routes |
 
-Add **Hazard**: dangerous work (an armed guard, a ride through bad territory) costs **+50%** *(P)*. In the reference Signal Lost and Dead Zone profiles, pay is usually goods or supply lots (F20) rather than cash, at the scarcity prices in GM-10. Hirelings also need **provisions** (one food and one water ration unit per day, F20), which the hirer supplies.
+Add **Hazard**: dangerous work (an armed guard, a ride through bad territory) costs **+50%** *(P)*. Pay may be cash, goods, supply lots, labor or any other consideration that the campaign's economy supports, recorded once as an F18 obligation and valued at the quotes agreed under [Economics and Trade](Economics%20and%20Trade.md). Hirelings also need **provisions** (one food and one water ration unit per day, F20), which the hirer supplies.
 
-**No earning to compare (Proposed 2026-12-13, retained under D-P2-07; playtest required).** If the hirer has no recorded earning for equivalent work, use the daily wage of a comparable worker in that place (a recorded wage for that position first; otherwise, in Core and Signal Lost, the daily reference wage for the competency level in [Property and Facilities](Property%20and%20Facilities.md), and in Dead Zone its VU wage scale by level).
+**No earning to compare (Proposed 2026-12-13, retained under D-P2-07; playtest required).** If the hirer has no recorded earning for equivalent work, use the daily wage of a comparable worker in that place (a recorded wage for that position first; otherwise the daily wage for the competency level that the campaign's profile supplies, in the profile's own currency or value unit, from the wage slot described in [Property and Facilities](Property%20and%20Facilities.md#3-wages-used) and [Campaign Profiles](Campaign%20Profiles.md#pt-14)). Where neither a recorded wage nor a profile-supplied wage exists, the parties agree and record a quote before work, or no hire occurs, as the OD-29 clarification above already provides.
 
 A helper is **never** purchased outright. People are not property, and a follower's cost is the care and risk the character takes on, not a price.
 
