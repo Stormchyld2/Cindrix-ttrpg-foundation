@@ -644,6 +644,605 @@ Games identify their Foundation version and game-specific extensions identify th
 
 **Owner decision date:** 2026-12-24. **Status:** Owner-approved design direction; awaiting scheduled reconciliation and implementation. Approval of this entry does not authorize changes to authoritative mechanics in this discussion. Existing approved procedures remain operative until reconciled. Examples are illustrative, not setting canon or calibrated rules.
 
+### Original approved discussions — full source record
+
+The following seven discussions preserve the original conversational wording, tables, examples, recommendations and qualifications, together with Jay's approval replies. The visual cards and progress displays are represented in Markdown; their visible text and values are retained. The original design wording controls over the earlier consolidated record below. This is an approval record, not an authoritative mechanical implementation.
+
+#### R43 — Original discussion
+
+Let's return to **R43–R49 — NPC and Encounter Design**, Jay.
+
+I want to approach these as a coordinated design package rather than seven disconnected mechanics. They all influence how much preparation and bookkeeping the GM must handle.
+
+| ID | Research topic | Design objective |
+|---|---|---|
+| R43 | Proportionate NPC records | Only track information relevant to play. |
+| R44 | Role-based adversaries | Define behavior and function rather than just statistics. |
+| R45 | Grouped adversaries | Simplify managing multiple NPCs. |
+| R46 | Morale and surrender | Allow believable responses to danger. |
+| R47 | Retreat and nonlethal defeat | Make death one possible outcome, not the default. |
+| R48 | Encounter complications | Create dynamic encounters beyond combat. |
+| R49 | Threat assessment | Help GMs evaluate danger without rigid level-based balancing. |
+
+## R43 — Proportionate NPC records
+
+The Foundation already contains NPC quick-build procedures, archetypes, minor NPCs and group conflict mechanics under GM-05 and F12C. We should build upon those rather than introduce a competing NPC system.
+
+My recommendation is to standardize three levels of NPC documentation.
+
+**Minor NPC**
+Low bookkeeping
+Name or description, immediate purpose, relevant capabilities and any necessary condition information. No full character sheet.
+
+*Examples: shopkeeper, guard, witness, traveler.*
+
+**Supporting NPC**
+Moderate bookkeeping
+Identity, motivations, relevant attributes, skills, competencies, equipment, applicable derived statistics, relationships and persistent conditions.
+
+*Examples: recurring merchant, hired companion, investigator, local faction representative.*
+
+**Major NPC**
+Detailed documentation
+Full character record where justified, including advancement, resources, relationships, capabilities, motivations and persistent mechanical state.
+
+*Examples: principal antagonist, permanent companion, faction leader, major campaign character.*
+
+### Important distinctions
+
+NPC documentation complexity should not determine NPC power.
+
+An ancient dragon could have a relatively compact mechanical record despite being extraordinarily dangerous. Conversely, an ordinary merchant might require a detailed record because of their continuing importance to a campaign.
+
+NPCs should also be expandable during play. If a minor NPC becomes important, the GM can develop their record into a supporting or major NPC without discarding established characteristics, relationships, injuries or previous outcomes.
+
+The underlying resolution mechanics remain the same. We are changing how much information needs to be prepared and recorded, not creating three different mechanical engines.
+
+### Decisions for discussion
+
+| Question | My recommendation |
+|---|---|
+| Should NPC records have three documentation tiers? | Yes. |
+| Should all NPCs require seven fully allocated attributes? | No, only where mechanically necessary. |
+| Should every NPC have an occupation and competency record? | No, record relevant capabilities only. |
+| Should NPCs be expandable during a campaign? | Yes, preserving established information. |
+| Should major NPCs always require a complete character sheet? | No, only when their mechanical involvement justifies it. |
+| Should documentation tier determine combat strength? | Absolutely not. |
+
+This would establish a consistent approach across fantasy, modern, science fiction and survival games without increasing the GM's workload unnecessarily.
+
+One qualification: these are proposed design principles. Before implementation, we will reconcile them against the existing F12C and GM-05 provisions to avoid duplication or inadvertently replacing approved mechanics.
+
+What do you think of these three documentation tiers?
+
+**Owner approval (verbatim):** yes
+
+---
+
+#### R44 — Original discussion
+
+R43 is approved. We'll retain the three NPC documentation tiers — Minor, Supporting and Major — with documentation depth determined by mechanical and narrative relevance, not power.
+
+## R44 — Role-based adversaries
+
+I want to distinguish an adversary's **capabilities, behavior and purpose** from their statistics.
+
+Rather than building another classification system that requires additional calculations, we could use descriptive encounter roles to help GMs prepare and operate adversaries.
+
+| Role | Primary behavior |
+|---|---|
+| Assault | Directly engages opponents and applies pressure. |
+| Defender | Protects individuals, locations or assets. |
+| Skirmisher | Exploits mobility, openings and vulnerable opponents. |
+| Ranged | Engages opponents from a distance. |
+| Controller | Restricts movement, access or available actions. |
+| Support | Assists, protects, heals or supplies allies. |
+| Commander | Coordinates others and directs collective actions. |
+| Infiltrator | Uses concealment, deception or surprise. |
+| Specialist | Employs distinctive technical, supernatural or environmental capabilities. |
+
+These roles would remain genre-neutral.
+
+A fantasy wizard, modern electronic warfare specialist and science-fiction drone operator could all fulfill the Controller role through entirely different capabilities.
+
+### Recommended governing principles
+
+- Roles provide behavioral guidance, not automatic statistical bonuses.
+- An NPC may fulfill multiple roles or change roles during an encounter.
+- Roles do not grant abilities the NPC does not possess.
+- Roles are optional preparation aids, not mandatory character classifications.
+- Roles remain independent of NPC documentation tier, competency and threat level.
+- All actions use existing Foundation mechanics.
+
+The GM could simply write **Defender / Commander** on an NPC record and immediately have a useful reference for how that character operates.
+
+I would avoid introducing role-specific action economies, modifiers or mandatory ability packages. Those would add complexity without sufficient benefit.
+
+**My recommendation:** standardize these nine descriptive roles as an optional GM preparation aid, subject to reconciliation with existing NPC procedures.
+
+Do you agree with that approach?
+
+**Owner approval (verbatim):** i do like this approuch
+
+---
+
+#### R45 — Original discussion
+
+Good. I consider R44 agreed in principle, including the nine descriptive roles and their independence from NPC power, documentation tier and mechanical bonuses.
+
+## R45 — Grouped adversaries
+
+This is particularly important for paper tabletop play. A GM should be able to manage an encounter involving twenty adversaries without maintaining twenty individual character sheets.
+
+The Foundation already has group conflict provisions under F12C. Rather than replacing them, I want to establish consistent principles for when and how NPCs are grouped.
+
+### Three approaches to NPC management
+
+| Approach | Application | Bookkeeping |
+|---|---|---|
+| Individual | NPCs acting independently or requiring individual resolution. | Individual records |
+| Coordinated group | NPCs working together toward a common objective while retaining individual identities. | Shared group record with individual exceptions |
+| Collective | Interchangeable minor NPCs operating as a single functional unit. | One collective record |
+
+A coordinated group might be a military patrol, an adventuring party or a team of investigators. A collective might be a swarm of insects, a mob of undead or a crowd of hostile civilians.
+
+### Group record
+
+I would recommend the following standardized information, recorded only where applicable:
+
+- Group identity and current member count.
+- Relevant capabilities and encounter roles.
+- Shared objective and behavioral guidance.
+- Relative position and engagement.
+- Applicable shared resources and conditions.
+- Leadership and morale.
+- Individual exceptions that materially affect play.
+
+The GM should not have to maintain both individual and collective records for interchangeable NPCs.
+
+### Group formation and separation
+
+Groups should be dynamic rather than permanent.
+
+For example, a patrol of eight guards might begin an encounter as one coordinated group. Three guards move to protect an entrance while five pursue the players. The GM can divide the patrol into two groups without generating eight character sheets.
+
+If one guard becomes individually important, that guard can be separated and given an appropriate NPC record.
+
+Existing injuries, resource expenditure and conditions must carry forward when groups divide or recombine. Grouping must never become a mechanism for resetting mechanical state.
+
+### Theater of the Mind
+
+Group positioning should use the Foundation's existing abstract positioning and engagement procedures. No additional grid, formation diagram or miniature placement should be required.
+
+### Recommended design decisions
+
+| Question | Recommendation |
+|---|---|
+| Should grouping be mandatory? | No. |
+| Can groups divide and recombine? | Yes. |
+| Can an individual be extracted from a group? | Yes. |
+| Should group size automatically grant bonuses? | No. Use existing assistance and group conflict rules. |
+| Should groups have separate morale mechanics? | No. Use a common morale framework. |
+| Should grouping erase individual injuries or conditions? | No. |
+| Should collective resolution reduce dice rolling? | Yes, where mechanically appropriate. |
+
+The key principle is **group NPCs to reduce administrative workload, not to arbitrarily increase or decrease their effectiveness.**
+
+Before implementation, we will reconcile these decisions against F12C, existing assistance rules and the approved follower and faction procedures. I don't want to accidentally introduce a second group conflict system.
+
+Do you agree with this approach?
+
+**Owner approval (verbatim):** i like this approuch
+
+---
+
+#### R46 — Original discussion
+
+R45 is approved in principle. Individual, coordinated group and collective management will provide scalable NPC administration without introducing a competing resolution system.
+
+## R46 — Morale and surrender
+
+One thing I dislike about many tabletop RPGs is the assumption that every adversary will fight until death. It makes encounters predictable and undermines believable worldbuilding.
+
+Morale should represent an NPC's willingness to continue pursuing an objective under adverse circumstances, rather than simply their courage.
+
+### Morale triggers
+
+Instead of requiring morale checks every combat round, I recommend event-driven checks.
+
+| Trigger | Example |
+|---|---|
+| Significant casualties | A group loses a substantial portion of its members. |
+| Leadership loss | A commander is killed, incapacitated or captured. |
+| Overwhelming opposition | An unexpected and substantially greater threat appears. |
+| Resource exhaustion | Ammunition, magical reserves or essential equipment are depleted. |
+| Objective failure | The asset the group was protecting is destroyed. |
+| Isolation | Reinforcements or escape routes become unavailable. |
+| Psychological pressure | Intimidation, supernatural terror or environmental danger. |
+| Changing circumstances | Continuing the encounter no longer serves the NPC's interests. |
+
+These are potential triggers, not automatic requirements to roll. If the appropriate response is obvious from the circumstances, the GM can resolve it narratively.
+
+### Morale outcomes
+
+I recommend five descriptive responses.
+
+| Response | Behavior |
+|---|---|
+| Resolute | Continues pursuing the objective. |
+| Hesitant | Becomes cautious, seeks cover or reassesses the situation. |
+| Disengaging | Attempts an organized withdrawal or defensive repositioning. |
+| Breaking | Abandons the objective and prioritizes immediate survival. |
+| Yielding | Surrenders, negotiates or otherwise ceases hostile action. |
+
+These should describe behavior rather than become five additional conditions that require tracking or automatic numerical penalties.
+
+An NPC that withdraws is not necessarily frightened. A competent commander might withdraw because continuing the engagement is strategically pointless.
+
+### Resolution
+
+My recommendation is to use the existing D100 resolution and psychological pressure mechanics, rather than introduce a dedicated morale attribute or resource pool.
+
+The GM considers relevant factors such as leadership, discipline, motivation, loyalty, perceived danger and available alternatives. Existing applicable modifiers and capabilities govern the check.
+
+For groups, use one collective morale check when the circumstances affect the group as a whole. Individual checks are reserved for meaningful exceptions.
+
+### Special considerations
+
+Not every adversary responds to morale in the same way.
+
+- Animals may retreat when injured or threatened.
+- Trained soldiers may conduct organized withdrawals.
+- Fanatics may continue despite overwhelming danger.
+- Constructs may follow programming or command priorities.
+- Undead may be driven by supernatural compulsions.
+- Intelligent adversaries may negotiate when their objectives can no longer be achieved through force.
+
+Game-specific modules can define these behavioral differences without creating entirely separate morale systems.
+
+### Recommended decisions
+
+| Question | Recommendation |
+|---|---|
+| Mandatory morale checks every round? | No. |
+| Dedicated morale statistic? | No. |
+| Existing D100 resolution? | Yes. |
+| Group-level morale checks? | Yes. |
+| GM narrative resolution when obvious? | Yes. |
+| Persistent morale tracker? | No, unless an applicable optional subsystem specifically requires one. |
+| Game-specific behavioral exceptions? | Yes. |
+| Automatic penalties from descriptive morale responses? | No. Existing conditions govern penalties. |
+
+This gives us believable adversary behavior with minimal bookkeeping.
+
+We would reconcile the approved design with F12C, F14 and R05 before implementation, preserving existing psychological pressure and group conflict mechanics.
+
+Do you agree with this direction?
+
+**Owner approval (verbatim):** i do like that direction
+
+---
+
+#### R47 — Original discussion
+
+R46 is approved in principle. Morale will be event-driven, use existing resolution mechanics and avoid dedicated statistics or unnecessary trackers.
+
+## R47 — Retreat and nonlethal defeat
+
+This naturally follows from morale. I want the Foundation to distinguish **winning an encounter from killing an opponent.**
+
+Combat is often a means of achieving an objective rather than the objective itself. The rules should accommodate that distinction for both player characters and NPCs.
+
+### Encounter outcomes
+
+| Outcome | Description |
+|---|---|
+| Objective achieved | A participant accomplishes their purpose without necessarily defeating the opposition. |
+| Withdrawal | A participant voluntarily leaves the encounter. |
+| Forced retreat | A participant is compelled to abandon their position or objective. |
+| Surrender | A participant voluntarily submits to opposing demands. |
+| Incapacitation | A participant becomes physically or mentally unable to continue. |
+| Capture | A participant is restrained or placed under another party's control. |
+| Dispersal | A collective loses its cohesion and ceases functioning as a group. |
+| Death | A participant dies under existing injury and mortality rules. |
+
+These are descriptive outcomes, not additional mechanical conditions.
+
+### Retreat and disengagement
+
+Retreat should be a viable tactical decision without guaranteeing a safe escape.
+
+I recommend distinguishing three circumstances:
+
+| Circumstance | Resolution |
+|---|---|
+| Unopposed withdrawal | No roll required when departure is reasonably possible. |
+| Contested withdrawal | Existing movement, engagement and opposed resolution mechanics apply. |
+| Extended pursuit | Existing pursuit procedures or Universal Progress Tracking where appropriate. |
+
+A withdrawal should not automatically trigger an additional attack simply because someone chooses to leave. Existing engagement and reaction rules determine whether opponents can interfere.
+
+### Nonlethal intent
+
+Players and NPCs should be able to declare an intention to incapacitate, restrain or capture rather than kill.
+
+However, intent alone should not guarantee a nonlethal outcome.
+
+The chosen method, equipment, capabilities, target characteristics and existing injury rules determine the actual consequences. This preserves the distinction between a controlled restraint, a blunt-force attack and an inherently lethal method.
+
+I would avoid introducing a separate nonlethal damage pool. We should use existing Health, Stamina, conditions and applicable restraint or incapacitation procedures.
+
+### Surrender and capture
+
+Surrender does not automatically mean capture. The opposing party may accept surrender, negotiate terms, demand disarmament, permit departure or attempt restraint.
+
+Likewise, capture does not erase existing injuries, equipment, relationships or mechanical state.
+
+These distinctions create opportunities for interrogation, prisoner exchanges, negotiated settlements, rescue scenarios and recurring adversaries without requiring additional subsystems.
+
+### Encounter completion
+
+An encounter ends when meaningful opposition to the immediate objective has ceased, not necessarily when every opponent has been eliminated.
+
+This applies equally to combat, pursuit, infiltration, social confrontation and other contested activities.
+
+### Recommended decisions
+
+| Question | Recommendation |
+|---|---|
+| Should retreat be a legitimate encounter outcome? | Yes. |
+| Should uncontested withdrawal require a roll? | No. |
+| Should escape always be guaranteed? | No. |
+| Should nonlethal intent be supported? | Yes. |
+| Should nonlethal intent guarantee survival? | No. |
+| Separate nonlethal damage pool? | No. |
+| Should players and NPCs follow the same underlying principles? | Yes. |
+| Should encounter completion require eliminating every adversary? | No. |
+| Should existing mechanical state persist after defeat? | Yes. |
+
+This would also benefit campaign continuity. Adversaries can survive, learn, reorganize, change allegiance or return under different circumstances.
+
+As with the previous decisions, we will reconcile this with existing combat, injury, pursuit and psychological pressure rules before implementation.
+
+**The governing principle: defeat is the loss of the ability or willingness to contest an objective. Death is only one possible form of defeat.**
+
+Do you agree?
+
+**Owner approval (verbatim):** i agree
+
+---
+
+#### R48 — Original discussion
+
+R47 is approved. Retreat, surrender, capture and other nonlethal outcomes will be recognized without introducing a separate damage or defeat system.
+
+## R48 — Encounter complications
+
+I want to make encounters more dynamic without making them more complicated to administer.
+
+An encounter should be capable of evolving because of its environment, participants, objectives and consequences. It should not simply be a repetitive exchange of attacks until one side wins.
+
+This applies to combat, exploration, investigation, negotiations and survival encounters.
+
+### Standard complication categories
+
+| Category | Examples |
+|---|---|
+| Environmental | Fire spreads, weather deteriorates, visibility decreases. |
+| Structural | A bridge becomes unstable, a building collapses, an escape route becomes obstructed. |
+| Opposition | Reinforcements arrive, adversaries change tactics, another faction intervenes. |
+| Resource | Equipment fails, supplies run low, power is interrupted. |
+| Time | A departure approaches, an opportunity closes, a deadline expires. |
+| Protection | Civilians become endangered, an ally requires assistance, an important asset is threatened. |
+| Information | New evidence emerges, an assumption proves incorrect, an unexpected identity is revealed. |
+| Social | Allegiances shift, negotiations deteriorate, a third party intervenes. |
+| Objective | The original objective changes, becomes inaccessible or conflicts with another priority. |
+
+These are GM preparation categories, not new mechanical subsystems.
+
+### Three complication triggers
+
+I recommend standardizing how complications enter play.
+
+| Trigger | Application |
+|---|---|
+| Established event | A predetermined event occurs when its established circumstances are met. |
+| Consequence | A participant's action or resolution outcome produces a logically related complication. |
+| Developing threat | An ongoing danger reaches a meaningful threshold or completes a progress tracker. |
+
+Complications should have a plausible cause. They should not be introduced arbitrarily because the GM believes the players are succeeding too easily.
+
+### Integration with Universal Progress Tracking
+
+This is where our previously approved progress framework becomes particularly useful.
+
+**Illustrative encounter: Evacuating a damaged facility**
+Not a new mechanical rule or canonical scenario
+
+Primary objective — Evacuate occupants 3/6
+
+■ ■ ■ □ □ □
+
+Developing danger — Structural failure 2/4
+
+■ ■ □ □
+
+Completing the evacuation tracker achieves the primary objective. Completing the danger tracker triggers the established structural failure consequence.
+
+The GM uses our existing standardized trackers rather than introducing a new encounter complication mechanic.
+
+Not every complication needs a tracker. A sudden equipment failure or an unexpected arrival can be resolved immediately.
+
+### GM encounter preparation
+
+For a prepared encounter, I recommend a compact, optional record:
+
+- Primary objective and opposing objectives.
+- Participants and relevant encounter roles.
+- Environmental and situational conditions.
+- Potential complications and their triggers.
+- Secondary objectives, if applicable.
+- Possible resolutions and consequences.
+
+Simple encounters may need only a few lines. Complex encounters may justify more extensive preparation.
+
+### Player agency
+
+Complications should create meaningful decisions, not merely impose additional penalties.
+
+For example, a spreading fire could force players to choose between pursuing an adversary, rescuing civilians or protecting important evidence. They may also find a creative solution that achieves several objectives.
+
+The GM should not predetermine which solution must succeed.
+
+### Recommended decisions
+
+| Question | Recommendation |
+|---|---|
+| Standardized complication categories? | Yes. |
+| Mandatory complication in every encounter? | No. |
+| Dedicated complication dice or resource pool? | No. |
+| Existing progress trackers where justified? | Yes. |
+| Complications tied to plausible causes? | Yes. |
+| Secondary and competing objectives? | Yes, where relevant. |
+| Arbitrary escalation to counter player success? | No. |
+| Optional encounter preparation record? | Yes. |
+| Mandatory additional encounter bookkeeping? | No. |
+
+The encounter preparation record can eventually be incorporated into our planned Gamemaster Reference Toolkit during Phase 4. We do not need to develop the printable aid now.
+
+**The governing principle: encounters should evolve through meaningful circumstances and consequences, not artificial escalation.**
+
+Do you agree with this approach?
+
+**Owner approval (verbatim):** i like that approuch
+
+---
+
+#### R49 — Original discussion
+
+R48 is approved. Encounter complications will be optional, causally grounded and integrated with existing mechanics and Universal Progress Tracking.
+
+## R49 — Threat assessment
+
+This is the final component of our NPC and encounter design package.
+
+I want to give GMs a reliable way to assess encounter difficulty without introducing a traditional Challenge Rating system or assuming every encounter must be balanced against the player characters.
+
+A universal, skill-based Foundation needs to accommodate wildly different threats across different genres.
+
+### Threat assessment dimensions
+
+Rather than assigning an adversary a single power rating, I recommend evaluating six dimensions.
+
+| Dimension | Assessment |
+|---|---|
+| Offensive capability | Ability to inflict harm or otherwise defeat opposition. |
+| Resilience | Ability to withstand damage, pressure and adverse conditions. |
+| Mobility | Ability to pursue, escape, reposition or control distance. |
+| Action capacity | Ability to act, coordinate and respond relative to the opposition. |
+| Special capabilities | Unusual abilities, equipment, powers or environmental advantages. |
+| Counterplay | Availability and accessibility of effective responses to the threat. |
+
+These dimensions help the GM understand *why* something is dangerous rather than simply assigning it a numerical value.
+
+### Contextual threat levels
+
+I recommend five descriptive threat levels relative to the participants and circumstances.
+
+**Minimal**
+Little meaningful danger under current circumstances.
+
+**Manageable**
+Meaningful opposition that participants are reasonably equipped to overcome.
+
+**Significant**
+Substantial risk requiring sound decisions and appropriate capabilities.
+
+**Severe**
+Serious potential for defeat, major losses or lasting consequences.
+
+**Overwhelming**
+Direct confrontation is unlikely to succeed without a substantial change in circumstances.
+
+These are advisory classifications, not mechanical modifiers.
+
+### Threat is contextual
+
+Consider the same adversary under different circumstances:
+
+| Circumstances | Illustrative assessment |
+|---|---|
+| Armed guard against an experienced, equipped group | Manageable |
+| Armed guard against an injured, unarmed individual | Severe |
+| Armed guard supported by a coordinated patrol | Significant or severe |
+| Armed guard unaware of the characters, who have an alternative route | Potentially minimal |
+
+The adversary's statistics have not necessarily changed. The circumstances have.
+
+This distinction is especially important for Blackbox Protocol, where equipment, ammunition, injuries, positioning and environmental conditions can substantially influence the danger of an encounter.
+
+It is equally applicable to Avendria's Legacy, where knowledge of supernatural weaknesses, magical protections and environmental opportunities may determine whether a powerful creature is survivable.
+
+### Assess the entire encounter
+
+The GM should consider more than the individual adversaries.
+
+Relevant factors include participant readiness, numerical superiority, equipment, terrain, visibility, surprise, time pressure, escape routes, secondary objectives and the consequences of failure.
+
+An otherwise manageable opponent may become a severe threat when encountered during a dangerous river crossing or while the characters are protecting injured companions.
+
+### Threat communication
+
+Players should have reasonable opportunities to recognize danger through observation, knowledge, investigation, experience and established environmental clues.
+
+This does not require revealing exact statistics or announcing the GM's threat classification.
+
+Uncertainty remains legitimate, but overwhelming threats should generally have discoverable warning signs where circumstances permit.
+
+### Encounter balance philosophy
+
+I recommend that we explicitly reject mandatory encounter balancing.
+
+The Foundation should support encounters that are:
+
+- Easily overcome.
+- Challenging but manageable.
+- Dangerous and costly.
+- Better resolved through negotiation, avoidance or preparation.
+- Effectively impossible through direct confrontation under current circumstances.
+
+The GM's responsibility is to present coherent circumstances and meaningful choices, not guarantee that every opponent can be defeated.
+
+### Recommended decisions
+
+| Question | Recommendation |
+|---|---|
+| Universal numerical Challenge Rating? | No. |
+| Standardized assessment dimensions? | Yes. |
+| Five descriptive threat levels? | Yes. |
+| Threat relative to participants and circumstances? | Yes. |
+| Automatic modifiers based on threat classification? | No. |
+| Mandatory encounter balancing? | No. |
+| Reasonable opportunities to recognize danger? | Yes. |
+| Game-specific threat assessment guidance? | Yes. |
+| Mandatory calculations or threat worksheets? | No. |
+
+A compact threat assessment reference could also become part of the Phase 4 Gamemaster Reference Toolkit.
+
+**The governing principle: assess danger, communicate it appropriately and preserve meaningful choices rather than artificially balancing the world around the characters.**
+
+If you approve this, we will have completed the design discussion for R43–R49. I recommend documenting all seven decisions together, in full, in our Approved Research Decisions file before moving on to R51.
+
+No authoritative mechanical changes have been made during this discussion.
+
+**Owner approval (verbatim):** i agree
+
+---
+
+### Historical consolidation — retained for traceability only
+
+The following earlier consolidated wording is retained intact as historical research documentation. It is not a substitute for the complete original approved discussions above. Its separate integration and acceptance notes remain implementation guidance, not additional mechanical approvals.
+
 ### R43 — Proportionate NPC records
 
 Standardize three documentation tiers, independent of power, competence and threat. Minor NPCs use a name or description, immediate purpose, relevant capabilities and necessary condition information; no full sheet is required (shopkeeper, guard, witness, traveler). Supporting NPCs record identity, motivations, relevant attributes, skills, competencies, equipment, applicable derived statistics, relationships and persistent conditions (recurring merchant, hired companion, investigator, faction representative). Major NPCs use detailed records, including advancement, resources, relationships, capabilities, motivations and persistent state where justified (principal antagonist, permanent companion, faction leader). A full character sheet is required only where mechanical involvement justifies it. Do not require seven fully allocated attributes, occupation or complete competency records for every NPC; retain information necessary for applicable resolution. A powerful dragon can have a compact record while an ordinary recurring merchant may need detailed documentation. NPCs can expand from minor to supporting or major during play, preserving established characteristics, relationships, injuries and outcomes. All tiers use the same underlying resolution engine. Reconcile GM-05, F12C and existing NPC quick-build and archetype procedures; do not replace approved mechanics or create a competing NPC engine.
