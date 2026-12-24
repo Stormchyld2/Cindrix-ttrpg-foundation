@@ -22,6 +22,8 @@ Controlling standard: [Worldbuilding Standards](../Governance/WORLDBUILDING-STAN
 
 ## Consequences
 
+- If the event still shapes play, state what remains of it as a lasting condition or a dated event for the world list ([World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md)). Name its cause; do not copy balances.
+
 <!-- Provide applicable details or link to authoritative evidence. -->
 
 ## Continuity dependencies

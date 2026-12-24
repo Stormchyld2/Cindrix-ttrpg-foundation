@@ -1,6 +1,6 @@
 # U19 Owner Decision Package
 
-Consolidated owner decisions for U19 (Persistent World Simulation and Events). Prepared 2026-12-24 under CF-060. **Status: awaiting owner decision. Every alternative below is Proposed and none is implemented.** Baseline and evidence: [README](README.md), where findings F01 to F17 are set out. Line numbers refer to `1c99e22`.
+Consolidated owner decisions for U19 (Persistent World Simulation and Events). Prepared 2026-12-24 under CF-060. **Status: answered. On 2026-12-24 (14:37Z) the owner approved the recommended alternative A for all twelve decisions, with clarifications (CF-061). The package below is kept as it was presented; where a clarification differs from it, the clarification governs (for example, U19-04 uses the existing tie procedure). What was done is in [Implementation and Verification](Implementation%20and%20Verification.md).** Baseline and evidence: [README](README.md), where findings F01 to F17 are set out. Line numbers refer to `1c99e22`.
 
 No recommendation adds a die, a score, a tracker type, a grid, software or a new numerical value. D100 stays the primary resolution mechanic. U17 and U18 are used as they stand.
 

@@ -99,13 +99,23 @@ For a helper record use the NPC card plus type, scope, compensation, duration, s
 
 **Publication check:** These are reusable source templates, not final print layouts. No new rules or mandatory records.
 
-## Regional starting card (blank template)
+## Regional starting card (optional, blank template)
 
-Copy one card per region. It pre-fills nothing; the GM enters each value and its source. Use it only where F24 world simulation and the campaign configuration apply; regional simulation is not mandatory in campaigns that do not use it. It adds no mechanic, threshold, clock or calculation (F24). Provisional scale: 0 nonfunctional, 1 near failure, 2 critical, 3 severely degraded, 4 disrupted, 5 strained, 6 operational.
+Use this card only if the campaign has selected [regional indicators](../Rules%20and%20Mechanics/World%20Simulation.md#optional-regional-indicators-u19-07). They are off in every preset otherwise, and an ordinary region is described by lasting conditions on the world list. Copy one card per region. It pre-fills nothing; the GM enters each value and its source. It adds no mechanic, threshold, clock or calculation (F24). Provisional scale: 0 nonfunctional, 1 near failure, 2 critical, 3 severely degraded, 4 disrupted, 5 strained, 6 operational.
 
 **Value entries (recordkeeping only).** Write a number from 0 to 6 once established. Write *Unknown* if not yet established. Write *N/A* if the indicator is not applicable under the selected rules configuration. A written 0 means an established value of zero, never unknown or not applicable. These distinctions change no value or calculation.
 
 Region: ______ Profile and campaign date: ______ Visible to: players / GM only
+
+Write the campaign's own indicators, as few as it will use. Leave any column blank that will not be used.
+
+| Indicator | Essential | Value (0–6, Unknown, N/A) | Source | Trend | Last update | Cause | Local exceptions | Dependencies | Recovery projects | Who can see it |
+|---|---|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | | | |
+| | | | | | | | | | | |
+| | | | | | | | | | | |
+
+**Modern example card (optional).** The source game's twelve indicators, for a modern setting that wants them.
 
 | Indicator | Essential | Value (0–6, Unknown, N/A) | Source | Trend | Last update | Cause | Local exceptions | Dependencies | Recovery projects | Who can see it |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -141,7 +151,7 @@ Settlement ID: ______ Name: ______ Location or map: ______ Profile and campaign 
 | Education | | | | | |
 | Trade | | | | | |
 
-Labor available until next scheduled review (labor-days, and source: listed workers / declared pool / campaign conversion): ______ Committed: ______ Morale and infrastructure: ______ Condition in a sentence (no score): ______ Currencies and units accepted (F18): ______ Markets and suppliers (market ID, location, access): ______ Property and facility records (F22A): ______ Stock and inventory references (F17, F20): ______ Regional indicators affecting this settlement (card reference): ______ Open projects and due events (F21, F24): ______ Review interval: ______ Next review date: ______
+Labor available until next scheduled review (labor-days, and source: listed workers / declared pool / campaign conversion): ______ Committed: ______ Morale and infrastructure: ______ Condition in a sentence (no score): ______ Currencies and units accepted (F18): ______ Markets and suppliers (market ID, location, access): ______ Property and facility records (F22A): ______ Stock and inventory references (F17, F20): ______ Lasting conditions, and any regional indicators in use, affecting this settlement: ______ Open projects and due events (F21, F24): ______ Review interval: ______ Next review date: ______
 
 ## Faction extension to the organization record (F23)
 For an active faction add objectives, territory, membership/asset references, and relevant relationships only. Record standing using GM-07, naming who holds the attitude and toward whom; preserve GM-only knowledge. For territory list named places, facilities and access actually held, with the basis and any dispute. Read influence from assets, access, authority and relationships; write no influence number. For an optional progress clock declare the target, prerequisites, costs, labor and work interval before work begins; note what earned each step so nothing is credited twice, cap progress at target, and verify prerequisites before completion. Do not create a global faction score or duplicate assets.
@@ -149,14 +159,18 @@ For an active faction add objectives, territory, membership/asset references, an
 Held by ____ | Toward (audience)/scope ____ | Standing ____ | Source/event/date ____ | Visibility ____ | Objective ____ | Clock progress/target ____ (what earned each step ____) | Work interval, costs, labor ____ | Prerequisites ____ | Territory: place or access / basis / disputed by ____ | Next action/review ____.
 
 ## Shared campaign event ledger (F24)
-Use one ledger for faction actions, legal follow-ups, outbreaks, property events and other scheduled consequences. Record only relevant events. Advance the campaign clock to the next meaningful due event; verify prerequisites, resolve uncertainty under existing rules, apply effects once, disclose only observable consequences, then continue. Review conflicting same-time events together. Explicitly reschedule or abandon blocked events; do not silently complete them. Link to authoritative inventory, faction or settlement records instead of copying balances.
+This is the campaign's [world list](../Rules%20and%20Mechanics/World%20Simulation.md#the-world-list-u19-02): one list for faction and NPC actions, legal follow-ups, outbreaks, property events, lasting conditions and other scheduled consequences. List only what could matter to the party. Advance the campaign clock to the next meaningful due event; verify prerequisites, resolve uncertainty under existing rules, apply effects once in the owning record, disclose only observable consequences, then continue. A plain line with what, when and who may know is enough; leave unused columns blank. For a blocked event, name what would unblock it, give it a new date or cancel it; do not silently complete it. Point to inventory, faction or settlement records instead of copying balances.
 
-| Event ID / cause | Due campaign time | Prerequisites / owner | Outcome / before-after reference | Visibility | Status / next review |
+- **Events that fall together:** if they can all happen, they do. Otherwise established facts decide, and only real doubt is rolled ([method](../Rules%20and%20Mechanics/World%20Simulation.md#events-that-fall-together-or-compete-u19-04)).
+- **Long absences:** one pass in date order. Group repeats only where the outcome is the same as settling each one ([method](../Rules%20and%20Mechanics/World%20Simulation.md#long-travel-downtime-and-absence-u19-05)).
+- **News:** characters learn when word could reach them ([method](../Rules%20and%20Mechanics/World%20Simulation.md#who-learns-and-when-u19-11)).
+
+| Event (and cause, if it matters) | Due: date, condition or repeating | Prerequisites | Result, with date (balances stay in their own record) | Who may know | Blocked, done or cancelled (blank while waiting) |
 |---|---|---|---|---|---|
 | | | | | | |
 | | | | | | |
 
-Example: A road repair event restores access; a linked market reopening remains blocked until stock and access prerequisites both hold. Record the road event once and reschedule the market review explicitly. No separate world clock or automatic profile transition.
+Example: A road repair event restores access; a linked market reopening remains blocked until stock and access prerequisites both hold. Mark the road event done once, and on the market line write what would unblock it. No separate world clock or automatic profile transition.
 
 ## Project and development desk references
 Use the existing development and extended-task trackers; no new form is necessary. For skill advancement (F10), one eligible mark per meaningful scenario or 40 active practice hours, D100 strictly above underlying skill, then D20 quarter-band gain 1–4 capped at 99. Attribute checks require approved monthly evidence including at least 20 active hours and at least 30 days of development (F10B); resolve skill checks before the attribute check and then recalculate derived statistics; consecutive-month nominations are permitted; one eligible attribute per checkpoint, roll above underlying for +1 capped at 100. Competency training uses F09, F10 and MANUAL-CHARTS MC-02–06; CDR grants capacity, not a global eligibility gate. Check the current approved training table and prerequisite equivalency rules before assigning hours.
@@ -185,7 +199,7 @@ Apply declared prerequisites, capacity, actual worker hours, elapsed minimum and
 *The earlier construction-elapsed-days reference was superseded by U17-33 and is preserved intact in [Archive/Superseded Material](../Archive/Superseded%20Material/Blackbox%20Superseded%20Passages.md) (CF-026). The generic class label does not determine stages; the actual adjusted scale does.*
 
 ## Profile and mode transition check (F10, F18–F20, F24, F28)
-Use the existing campaign agreement, event ledger and adaptation tracker. Record old/new profile and date, local infrastructure and access, accepted tender and accessible balances, carried stock and obligations, training progress and contextual deficits, and next review. No new starting funds, equipment, CDR or creation budget; no automatic reset of HP, stress or time. Apply only the largest relevant adaptation deficit; each distinct accepted milestone removes up to 5. Regional eligibility (Design Notes §8.1): Signal Lost when four of twelve indicators are ≤3 for 14 days, or two of electricity, communications, water and government are ≤2 for seven days. Dead Zone when eight indicators are ≤2 for 365 days and no outside restoration is expected. GM adjudicates, not automatic transition. Recovery does not reverse an established era. Mode changes preserve history and earned progress.
+Use the existing campaign agreement, event ledger and adaptation tracker. Record old/new profile and date, local infrastructure and access, accepted tender and accessible balances, carried stock and obligations, training progress and contextual deficits, and next review. No new starting funds, equipment, CDR or creation budget; no automatic reset of HP, stress or time. Apply only the largest relevant adaptation deficit; each distinct accepted milestone removes up to 5. A profile transition is possible when the campaign's own written conditions are met, including any start date for a condition that must last ([U19-08](../Rules%20and%20Mechanics/World%20Simulation.md#optional-campaign-transitions-u19-08)). GM adjudicates, not automatic transition; follow what the campaign stated about reversal. Mode changes preserve history and earned progress.
 
 ## Open-world play: everyday life and commerce (OW-1/2)
 Tabletop guidance, not new mechanics. Use the following procedures when the players choose ordinary life, work or enterprise as the focus of a session or campaign. Apply F10A, F18/F18A, F22A and F19D; use GM-07 for social adjudication, GM-10 for finances and the existing worksheets above. No mission, antagonist or combat encounter is required.

@@ -17,6 +17,8 @@ Part of the Blackbox reference configuration (CF-044). It states how the source 
 | Local economic condition | functioning markets | disrupted markets (F18C states) | barter, labor and custody | Economics and Trade, F18 and F18C |
 | Chronology (optional) | default start year 2026 | after Core | date window begins 2046 | Game Foundations; Inventory Rules F17B |
 
+**Transitions (optional).** The source game's dated chronology, regional thresholds, indicators and forward-only order are in [Regional Transition Configuration](Regional%20Transition%20Configuration.md) (relocated by U19-08, CF-061).
+
 ## Restoration
 
 To restore the source game: select, for a character, region, market or project, the values of one column in each domain and use the availability order above. The archived slot tables restore the profile-slot values (285 rows). Worked desk checks that restore these selections and recompute approved results are in the [IS-006 desk verification](../../../Validation/Release%20Acceptance/IS-006%20Evidence/Desk%20Verification.md).

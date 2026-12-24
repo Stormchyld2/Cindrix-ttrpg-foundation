@@ -1,5 +1,7 @@
 # U19 Evidence: Persistent World Simulation and Events
 
+> **Baseline record, kept as written.** The owner has since approved all twelve decisions (CF-061, 2026-12-24) and they are implemented; see [Implementation and Verification](Implementation%20and%20Verification.md). Statements below that nothing is implemented describe the position before that.
+
 Baseline findings for U19 under the owner's authorization of 2026-12-24 (14:29Z, CF-060). All checking here is **desk verification by the implementing agent (self-verification)**. It is not independent verification, human playtesting or numerical calibration. No rule file was changed. The open decisions are in the [Owner Decision Package](Owner%20Decision%20Package.md); none is implemented. U19 is not complete.
 
 ## 1. Checkpoint

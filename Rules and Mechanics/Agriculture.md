@@ -117,7 +117,7 @@ Status: **See §5a for the nine staple references and §5c-i for the later C5 ap
 Net rations already remove the seed kept for the next planting (10%, 15% and 8%) and storage and handling loss (10%, 15% and 5%); these losses are recorded once. A diet that gets less than 15% of its rations from legumes, animal products or vegetables counts as only 80% of its rations (dietary balance). Labor splits plant 30%, tend 20 to 30%, harvest 40 to 50%.
 
 ## 3. Growing conditions
-Declared for the region by the world-state indicators (F24), never by a roll: **favorable ×1.25, normal ×1.00, unfavorable ×0.60, failure ×0.20**. A condition can apply to one crop (a root-crop blight is a failure for potatoes only).
+Declared for the region by the GM from established circumstances, such as a [lasting condition](World%20Simulation.md#lasting-conditions-u19-06) (F24), never by a roll: **favorable ×1.25, normal ×1.00, unfavorable ×0.60, failure ×0.20**. A condition can apply to one crop (a root-crop blight is a failure for potatoes only).
 
 ## 4. Methods (field labor multiplier)
 Human-powered ×1.00 (hand tools, EQ-120). Animal-assisted ×0.65 (a draft animal for each 8 cultivated acres, care 0.25 worker-day per day). Mechanically assisted ×0.33 needs a tractor (EQ-114, Rare in the Blackbox reference Dead Zone profile) and fuel, so it is an exception and is not part of ordinary farming in the reference Dead Zone profile.

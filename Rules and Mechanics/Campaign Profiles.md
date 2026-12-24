@@ -24,7 +24,7 @@ A campaign profile (above) is a **named bundle** of choices. The Foundation's co
 | Technology and supply | availability codes of each catalogue record, per availability context; construction method factor; equipment catalogue and recipes | [Inventory Rules](Inventory%20Rules.md) (F17D), [Construction](Construction.md), [Crafting](Crafting.md) |
 | Currency and value | currency or value unit, wages, prices, starting funds | [Economics and Trade](Economics%20and%20Trade.md), [Property and Facilities](Property%20and%20Facilities.md) |
 | Local economic condition | whether a market functions, is disrupted (F18C market state) or is run by barter, labor or custody | [Economics and Trade](Economics%20and%20Trade.md) |
-| Chronology and transitions | optional dates, regional thresholds and transitions | [Game Foundations](Game%20Foundations.md), [World Simulation](World%20Simulation.md) |
+| Chronology and transitions | campaign calendar and optional dates; an optional proportional conversion for materially longer or shorter months or years (the Foundation supplies none); optional regional indicators, named by the campaign; optional transitions, with their written conditions and whether they can be reversed | [Time and Actions](Time%20and%20Actions.md), [World Simulation](World%20Simulation.md), [Game Foundations](Game%20Foundations.md) |
 | Settlement and faction administration | review interval for settlements, factions and property, by campaign requirements and in-game elapsed time; an optional population-to-labor conversion (the Foundation supplies none) | [Construction](Construction.md#settlement-condition-and-review-u18-04), [Factions and Followers](Factions%20and%20Followers.md) |
 
 Rules of use:
@@ -42,7 +42,7 @@ Currency names, currency units, economic configuration values and starting-wealt
 
 ## Optional profile transitions (CF-032)
 
-Moving a campaign from one profile to another is **optional**. A game may operate with a single profile and then ignores every transition provision. Where a campaign defines more than one profile, the transition provisions in [Game Foundations](Game%20Foundations.md) and [World Simulation](World%20Simulation.md) (forward-only order in the source game, regional eligibility thresholds, Game Master control of every transition) apply as written; they are the source game's configuration of the transition procedure and may be replaced by a derived game's own provisions. A transition is never required by any rule.
+Moving a campaign from one profile to another is **optional**. A game may operate with a single profile and then ignores every transition provision. Where a campaign defines more than one profile, it writes its own conditions in advance, states whether a transition can be reversed, and follows the procedure in [World Simulation](World%20Simulation.md#optional-campaign-transitions-u19-08) (U19-08). Meeting the conditions makes a transition possible; the Game Master decides. Characters, assets, debts, projects and history carry over. The source game's forward-only order, chronology and regional thresholds are its own configuration, kept in the archived [Regional Transition Configuration](../Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md). A transition is never required by any rule.
 
 ## Profile-slot tables
 

@@ -263,6 +263,8 @@ Use the **existing** NPC-03 record: STR55 CON55 DEX50 INT40 PER55 WIL50 PRE45; H
 
 **GM boundary:** No challenge rating, encounter-level math that changes resolution, automatic aggression or separate NPC progression. OD-30 GM-02A supplies the optional danger-preparation benchmark; GM-05A supplies generic builds. Use F11–F14 for actions, harm, conditions and stress. Existing archetypes are a prep aid, not a restriction on character concepts.
 
+**Off-screen activity (U19-10).** An NPC with a live goal that could matter to the party may act between scenes with their own time, means and skills. Follow [People acting on their own](../Rules%20and%20Mechanics/World%20Simulation.md#people-acting-on-their-own-u19-10); no separate turn, score or progression is used.
+
 
 
 ---

@@ -62,7 +62,7 @@ Support assigned missions, public contracts, targeted/private assignments, group
 GM-18 operationalizes this foundation through Quick Start and Guided Creation, ongoing continuity and optional worksheet sources. The Shared Workshop walkthrough is instructional, not required canon. Existing rule owners remain authoritative; no mandatory adventure, investigation, combat or collapse. Human and physical print acceptance remain open.
 
 ## Optional campaign overlays
-The creator-approved Collapse Scenario Overlay Framework supplies campaign-specific initiating pressures and preparation guidance without new mechanics. F02 and [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md) (historical §§8.1–8.2) govern eligibility and chronology; F24 owns actual consequences. Never require collapse or import campaign outcomes into official canon.
+The creator-approved Collapse Scenario Overlay Framework supplies campaign-specific initiating pressures and preparation guidance without new mechanics. [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#optional-campaign-transitions-u19-08) governs optional transitions, on conditions the campaign writes; F24 owns actual consequences. Never require collapse or import campaign outcomes into official canon.
 
 
 ---
@@ -214,7 +214,7 @@ Choose profile, date, location, premise, boundaries and characters; record acces
 | 7. Opportunities and commitments | Ask each player what they want. Prepare reachable opportunities, existing obligations, optional contracts and likely effects if ignored. Include non-adventure activities. | F10A/F18/F19D/F26; opportunity list; no compulsory mission |
 | 8. Time and consequences | Set campaign clock and meaningful scheduled/triggered developments. Declare applicable supplies, financial reviews, projects and dependencies; avoid redundant records. | F11/F24, GM-09/10/17; next meaningful event |
 | 9. Opening session | Give public facts; ask for first intent. Prepare feasible alternatives and relevant references. Validate character sheets; use GM-14 selectively. No required clue, danger, opponent or dice roll. | Opening situation; playable entry and fallback; F26 |
-| 10. Continue or conclude | After each session review actual consequences, progress, obligations, recovery and next player choices. Revisit scope, retire/replace characters or close by agreement. Transition only under existing criteria and GM adjudication if appropriate. | Session close record below, F07A/F10/F24/F28 |
+| 10. Continue or conclude | After each session review actual consequences, progress, obligations, recovery and next player choices. Revisit scope, retire/replace characters or close by agreement. Transition only if the group wants one, under the campaign's own written conditions and GM adjudication. | Session close record below, F07A/F10/F24/F28 |
 
 A playable prequel is play with recorded consequences; Session Zero is agreement, not a source of free training, assets or history changes. Neither is required. A campaign can start in any profile without playing another.
 
@@ -236,14 +236,14 @@ Before rolling establish the eligible career track and plausible appointments; i
 Status: owner approved 2026-11-30, including the D20 distribution; F36 human playtesting remains required. Do not apply to existing canon characters or established appointments.
 
 ## Concurrent activities (F11 §§1–3,5–8)
-Use one authoritative clock. Record each actor, intent, start, expected end, exclusive/passive classification, prerequisites, reservations, status, actual end and credited progress. Advance only with GM authorization to the earliest meaningful boundary (completion, interruption, scheduled event or chosen pause); resolve simultaneous events together, without automatic priority. Events at the current instant resolve before further advance. An earlier-finishing actor may declare new work immediately. Reject incompatible overlapping commitments and over-capacity reservations. Passive processes may overlap only with feasible resources/supervision; no active learning credit for passive time. Interrupt affected actors only; preserve eligible actual progress, release reservations, resume with a new interval after checking prerequisites. No retroactive action based on future information. Domain owners determine credit, consumption, recovery and outcomes; do not round each fraction to an hour. F24 event and outcome IDs prevent replay. Encounter intervals are elapsed once, not per participant; unrelated activities continue if feasible.
+Use one authoritative clock. Record each actor, intent, start, expected end, exclusive/passive classification, prerequisites, reservations, status, actual end and credited progress. Advance only with GM authorization to the earliest meaningful boundary (completion, interruption, scheduled event or chosen pause); resolve simultaneous events together, without automatic priority. Events at the current instant resolve before further advance. An earlier-finishing actor may declare new work immediately. Reject incompatible overlapping commitments and over-capacity reservations. Passive processes may overlap only with feasible resources/supervision; no active learning credit for passive time. Interrupt affected actors only; preserve eligible actual progress, release reservations, resume with a new interval after checking prerequisites. No retroactive action based on future information. Domain owners determine credit, consumption, recovery and outcomes; do not round each fraction to an hour. An event marked done on the F24 world list is not repeated. Encounter intervals are elapsed once, not per participant; unrelated activities continue if feasible.
 
 Example: 08:00 research (2h), employment (6h), shopping (1h), training (4h). Boundaries 09:00, 10:00, 12:00, 14:00. At 09:00 shopper can declare another activity. 13 actor-hours are not 13 campaign hours. At 10:00 an event interrupts only the affected characters. No automatic training award.
 
 ## Ongoing campaign loop
 Before play: read the last session summary; check due events, current commitments and player objectives. Ask what people want to pursue next. Prepare facts, access and likely consequences; do not preselect a successful outcome.
 
-During play: ask intent and approach; establish feasible stakes and time. Resolve routine or impossible tasks without a roll, uncertain consequential tasks using their owning rules. Follow the chosen pace. For parallel activities advance the shared clock once; allocate actual active hours without double counting. When time crosses a meaningful event, use F24: check prerequisites, resolve conflicts, apply actual effects once, disclose only observable consequences, then continue. Do not advance the world simply because real time passed between sessions.
+During play: ask intent and approach; establish feasible stakes and time. Resolve routine or impossible tasks without a roll, uncertain consequential tasks using their owning rules. Follow the chosen pace. For parallel activities advance the shared clock once; allocate actual active hours without double counting. When time crosses a meaningful event, use F24: check prerequisites, resolve conflicts, apply actual effects once, disclose only observable consequences, then continue. For a long jump, group unchanged repeats only where the outcome is the same ([U19-05](../Rules%20and%20Mechanics/World%20Simulation.md#long-travel-downtime-and-absence-u19-05)). Do not advance the world simply because real time passed between sessions.
 
 At close: record actual elapsed date/time, changed facts, resources, outstanding agreements, injuries/conditions and eligible recovery, learning evidence and projects, scoped standing events, and next choices. Review F10 advancement only for qualifying evidence; no automatic XP. Review income/lifestyle/debt only at relevant intervals; use actual receipts for businesses. Preserve unfinished goals and unresolved events. Invite feedback and update the campaign agreement by consent. If a player declines every prepared opportunity, ask for their own next goal rather than manufacturing an attack. If players split, alternate meaningful scenes and reconcile elapsed time.
 
@@ -260,7 +260,7 @@ Long campaigns: use F07A retirement/succession and F28B for selected lethality. 
 Combat, psychological pressure and optional anomalies use their existing references only when relevant. Standard may use a single page of notes; Advanced/Simulation use detailed existing records rather than extra mandatory checks.
 
 ## Session continuity
-Review current clock, unresolved commitments, character state, world events, assets and visibility. Record outcomes with source IDs; review F10 eligibility and F24 consequences, then save. Do not require closure of optional threads.
+Review current clock, unresolved commitments, character state, world events, assets and visibility. Record outcomes with their source; review F10 eligibility and F24 consequences, then save. Do not require closure of optional threads.
 
 ## Group play and parallel activity — GM desk procedure
 Keep the group together when their goals and actions naturally overlap. Do not require separate schedules, initiative outside encounters, or a formal leader for ordinary group activity. When individual characters temporarily pursue different activities, use F11 §§3, 5–7 and F24 rather than creating a new turn system.
@@ -446,7 +446,7 @@ Columns of a mission posting: **Where**, **Client**, **The job**, **Stakes and d
 Status: creator-approved campaign-design direction, 2026-11-28. Framework name and implementation details are working editorial proposals, not new mechanics. Restored to main 2026-12-03; F02, F24, F26, F27, F28 and F29 remain authoritative.
 
 ## Purpose
-The GM can run the same historical world and rules with different independently chosen causes of instability or collapse, years apart, producing distinct campaign histories. No universal collapse cause, mandatory storyline, inevitable threshold or compulsory transition. Actual era progression, if selected, remains forward-only. Core and Signal Lost describe warning signs and potential pressures; Dead Zone supplies a possible starting condition without a definitive origin story.
+The GM can run the same historical world and rules with different independently chosen causes of instability or collapse, years apart, producing distinct campaign histories. No universal collapse cause, mandatory storyline, inevitable threshold or compulsory transition. Whether a selected transition can be reversed is stated by the campaign (U19-08). Core and Signal Lost describe warning signs and potential pressures; Dead Zone supplies a possible starting condition without a definitive origin story.
 
 ## Layers
 1. Canonical setting: established history, geography, institutions, people, public and restricted knowledge.
@@ -471,7 +471,7 @@ A financial and supply-chain crisis; prolonged environmental pressures; internat
 The same baseline can support a new campaign with a new overlay, a variant of a previous overlay, or no collapse pressures at all. Preserve the original campaign record. Reuse scenario definitions separately from outcomes, and permit custom GM-created overlays. Use physical worksheets.
 
 ## Publication and reconciliation
-Use existing publication scopes, particularly Signal Lost, Dead Zone, Transition Handbook and GM Handbook, without introducing a new mandatory purchase. HW-16 reviews earlier narratives as optional example histories rather than universal outcomes. HW-17 checks information firewalls and HW-18 checks dependencies and continuity. Consult existing rules before proposing procedures or numeric thresholds; avoid duplicate simulation engines. The GM decides whether and when a campaign changes eras. Canonical dated chronology is Core 2026–2030, Signal Lost 2031–2045, Dead Zone begins in 2046 ([Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md) (historical §8.2), H04); alternate campaign dates require explicit GM selection. Dates are not automatic triggers. [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md) (historical §8.1) owns the approved regional eligibility thresholds and the twelve indicators on a provisional 0–6 scale. The GM controls transitions; a threshold is not an automatic trigger and recovery does not reverse an era. Existing three scenario concepts in 8.3 remain distinct from the four proposed showcase adventures below.
+Use existing publication scopes, particularly Signal Lost, Dead Zone, Transition Handbook and GM Handbook, without introducing a new mandatory purchase. HW-16 reviews earlier narratives as optional example histories rather than universal outcomes. HW-17 checks information firewalls and HW-18 checks dependencies and continuity. Consult existing rules before proposing procedures or numeric thresholds; avoid duplicate simulation engines. The GM decides whether and when a campaign changes profiles, on conditions the campaign writes ([World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#optional-campaign-transitions-u19-08), U19-08). Dates and conditions are not automatic triggers. The source game's dated chronology, regional thresholds and forward-only order are kept in its archived [Regional Transition Configuration](../Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md). Existing three scenario concepts in 8.3 remain distinct from the four proposed showcase adventures below.
 
 ## Required publication delivery and free showcase — 2026-11-28
 Creator directs brief player-facing treatment in Player's Handbook and comprehensive GM-facing treatment in GM Handbook, and now requires a free promotional supplement demonstrating replayability. Adopt four playable short campaigns under the working title *Blackbox Protocol: Divergent Futures*, targeting 96–128 illustrated pages. This is the required thirteenth planned publication, additional to the original twelve, not a replacement for Zero Day or a required purchase. See F29's dated addendum; the original branch-only planning restriction is historical; this framework is now consolidated on main without editing the paused handbook manuscript.
@@ -672,27 +672,10 @@ The GM keeps authority over the campaign **within canon**. Where the records are
 
 ---
 
-# Restricted GM reference — World Simulation
+# World events: where the rules are
 
-Source: [World Simulation.md](../Rules%20and%20Mechanics/World%20Simulation.md) (source lines 47–64 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+[World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md) (F24) owns world events, and this file no longer keeps a copy. Its shared list form is in [Game Master Rules](Game%20Master%20Rules.md#shared-campaign-event-ledger-f24).
 
-**GM ONLY — BEGIN**
+No random event roll is required. For an idea during preparation, use a GM-11 prompt table or the campaign's own D20 list; the result becomes an event only if it fits the established facts (U19-09).
 
-## Event tables (F24, optional)
-Roll a D20 or choose. Each entry lists an indicator effect (F02.07, 0–6). The GM applies it only if it fits the region's state (the restated §8.1 rule) and records the event (F24). Effects are one step unless stated.
-
-*The source game's per-era event lists are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own entries, each stating an indicator effect (F02.07, 0 to 6), and the GM applies an effect only if it fits the region's state.*
-
-Approved direction, 2026-11-25. Optional tables remain provisional.
-
-**GM ONLY — END**
-
----
-
-# Adjudicating world events — copied reference
-
-Source: [World Simulation.md](../Rules%20and%20Mechanics/World%20Simulation.md) (source lines 23–26 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
-
-## Adjudicating world events
-
-Resolve due events in order, check their prerequisites, adjudicate simultaneous events together and give each event one identifier, cause and visibility. F11 owns the campaign clock; F17, F20, F22 and F23 own their records, and events change those records rather than copies. A blocked event needs an explicit decision to reschedule or abandon it. Hidden events give players no GM-only knowledge.
+*The source game's per-era event lists are kept intact in the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036).*

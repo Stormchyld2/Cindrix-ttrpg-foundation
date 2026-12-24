@@ -286,12 +286,12 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 
 ## F02 — Setting structure and timeline continuity
 
-**Status (reconciled 2026-11-27):** Approved setting principles. Some historical rules questions below were subsequently resolved in F07–F14 and Design Notes; for profile transitions, the 0–6 regional indicator scale is provisional, the regional eligibility thresholds are approved and the GM controls every transition. Consult the current rules rather than treating every original “pending” note as active.
+**Status (reconciled 2026-11-27):** Approved setting principles. Some historical rules questions below were subsequently resolved in F07–F14 and Design Notes; for profile transitions, regional indicators are optional and their 0–6 words provisional, the campaign writes its own conditions and the GM controls every transition (U19-07, U19-08). Consult the current rules rather than treating every original “pending” note as active.
 
-> **Optional profile transitions (CF-032).** Provisions in this file about moving between the source game's three settings (eras) describe the source game's configuration of campaign-profile transitions. Transitions are optional; a game may operate with a single profile. See [Campaign Profiles](Campaign%20Profiles.md#optional-profile-transitions-cf-032).
+> **Optional profile transitions (CF-032).** Transitions are optional; a game may operate with a single profile. A campaign that wants one writes its own conditions and states whether it can be reversed ([World Simulation](World%20Simulation.md#optional-campaign-transitions-u19-08), U19-08). The source game's configuration is [archived](../Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md). See [Campaign Profiles](Campaign%20Profiles.md#optional-profile-transitions-cf-032).
 
 ### Preliminary cross-cutting decisions
-- Approved: where a campaign defines more than one profile, its settings may form a forward-only campaign timeline (the source game's order is archived in the Blackbox reference configuration); new campaigns may start in any profile; any decline or collapse remains optional for contemporary campaigns. Reconstruction does not reverse the timeline.
+- Approved: where a campaign defines more than one profile, they may be connected by a transition, and the campaign states whether it can be reversed (U19-08; the source game's forward-only order is archived in the Blackbox reference configuration); new campaigns may start in any profile; any decline or collapse remains optional for contemporary campaigns.
 - Approved: transitioning characters face meaningful deficits in skills and abilities required by unfamiliar circumstances. Prior experience is not automatically equivalent to new competencies. A reconstruction-period profile must provide broader opportunities to learn diverse survival, production and reconstruction skills. Distinguish native starting characters from transitioning survivors. Exact deficit, retraining, transfer and advancement mechanics pending.
 - Approved: starting skill percentage equals floor(governing attribute’s Base/2) before occupational bonuses and personal skill points. See [Attributes](Attributes.md) and [Skills](Skills.md) for current limits.
 - Approved: flexible career paths, grounded professional advantages, D20 secondary circumstance system, deterioration and reconstruction as meaningful gameplay. GM tracks world state with printable tabletop trackers.
@@ -319,17 +319,17 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 
 ### F02.05 — Setting transition requirements
 - Approved Option D: conditional progression with GM authorization. World conditions inform eligibility; no automatic transitions.
-- All 25 principles approved: GM authorization; world-state eligibility; no mandatory dates; independent infrastructure deterioration; duration distinguishes temporary and sustained collapse; regional variation; localized disasters do not automatically transition campaigns; preserve character records and knowledge; new competencies require learning; no replacement starting gear; wealth/resources may lose value; authority may diminish; relationships and affiliations evolve; introduce mechanics as relevant; native setting creation; dedicated transitional adaptation; reconstruction never reverses timeline; manual tracking; record transitions; GM may postpone; preparation through gameplay; individual/group/community transitions; Transition Handbook worked examples for both transitions.
-- The twelve indicators are confirmed. [World Simulation](World%20Simulation.md) owns the provisional 0–6 regional indicator scale (playtest required) and the approved regional transition eligibility thresholds (2026-11-25; historical §8.1). The GM controls profile transitions: reaching a threshold does not transition a region, and recovery does not reverse an established profile. Detailed procedures and worksheets must follow the current owning rules.
+- All 25 principles approved: GM authorization; world-state eligibility; no mandatory dates; independent infrastructure deterioration; duration distinguishes temporary and sustained collapse; regional variation; localized disasters do not automatically transition campaigns; preserve character records and knowledge; new competencies require learning; no replacement starting gear; wealth/resources may lose value; authority may diminish; relationships and affiliations evolve; introduce mechanics as relevant; native setting creation; dedicated transitional adaptation; whether reconstruction can reverse a transition is the campaign's choice (U19-08; the source game's rule that it never does is archived); manual tracking; record transitions; GM may postpone; preparation through gameplay; individual/group/community transitions; Transition Handbook worked examples for both transitions.
+- The twelve indicators confirmed for the source game are now a labelled optional example; a campaign that uses indicators names its own (U19-07). [World Simulation](World%20Simulation.md) owns the optional indicators, their provisional 0–6 words (playtest required) and the transition procedure (U19-08). The source game's approved thresholds (2026-11-25; historical §8.1) are in its archived [Regional Transition Configuration](../Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md). The GM controls profile transitions: meeting a condition does not transition a region. Detailed procedures and worksheets must follow the current owning rules.
 
 
 ### F02.06–10
-Persistent native/transitional character paths, transferable learning, competency deficits, retained history, independent regional world state, persistent calendar, flexible time scales, reconstruction and independent or forward-only transitional campaigns.
+Persistent native/transitional character paths, transferable learning, competency deficits, retained history, independent regional world state, persistent calendar, flexible time scales, reconstruction and independent or transitional campaigns.
 
 
 ### Current decisions and superseded pending notes — 2026-11-27
 
-- **Continuity:** A forward-only optional progression between a campaign's profiles remains available where the campaign defines more than one (CF-032). Starting directly in any profile is supported. The 0–6 regional indicator scale is provisional and the regional transition eligibility thresholds are approved, both in [World Simulation](World%20Simulation.md) (historical §8.1). The GM controls profile transitions; reaching a threshold causes no automatic transition and recovery no automatic reversal.
+- **Continuity:** An optional transition between a campaign's profiles remains available where the campaign defines more than one (CF-032). Starting directly in any profile is supported. Regional indicators are optional and their 0–6 words provisional; the campaign writes its own transition conditions and states whether a transition can be reversed ([World Simulation](World%20Simulation.md), U19-07 and U19-08). The GM controls profile transitions; meeting a condition causes no automatic transition.
 - **Character creation:** The original “rounding, allocation and caps pending” and “fourteen occupations unresolved” statements are historical. Current character creation is governed by [F07](Character%20Creation.md#f07--character-creation), [F08](Occupations.md#f08--occupational-framework-and-structural-audit) and [F09](Skills.md#f09--skills-and-specializations-framework-and-catalogue-arithmetic-audit). F08 records fourteen occupation *families* and 352 catalogue profiles across settings; these are not fourteen individual occupations. F09 sets thirty shared skills, a governing-attribute/2 base floor, creation cap 85, advancement cap 99, and competency progression. Do not infer additional starting grants from this document.
 - **Adaptation and advancement:** [F10](Advancement%20and%20Training.md#f10--advancement-and-career-evolution) defines context-specific adaptation milestones and retraining; transition preserves history and does **not** award a fresh creation budget or automatically remove underlying skills. F09/F10 no longer impose a global cumulative CDR training gate. Resource/qualification requirements still apply.
 - **Conflict and harm:** [F12](Combat.md#f12--combat) uses D100 checks/opposed actions and D20 harm; [F13](Injuries%20and%20Recovery.md#f13--damage-injuries-and-recovery) owns injury, environmental harm, illness and recovery. The historical “D20 secondary circumstance system” refers to optional R04 consequences. The separately approved [GM chance roll](Resolution.md#gm-chance-roll) covers only circumstances outside character ability and existing procedures. [F14](Psychology.md#f14--psychological-mechanics) owns psychological pressure.
@@ -412,6 +412,7 @@ Source: [Rules/Foundation/FOUNDATION-SUMMARY.md](https://github.com/Stormchyld2/
 User authorizes recommended options and supporting principles consistent with established direction, subject to review of the consolidated summary. This approves design direction, not untested mechanics.
 - F02.06: Option D persistent characters with adaptive development and all 30 previously proposed principles; native/transitional paths, retained knowledge, competency deficits, transferable learning, voluntary career evolution, multiple learning methods, expanded competencies for later profiles, optional skill degradation, manual tracking.
 - F02.07–10: independent regional world-state indicators, cascading deterioration and recovery; persistent calendar and flexible time scales; sustainable reconstruction; independent and forward-only transitional campaigns.
+  - Current reading (U19-07, U19-08): indicators are optional and never move each other automatically; a campaign chooses its own transition conditions and whether a transition can be reversed.
 - F03: player agency and GM sovereignty.
 - F04–10: approved/delegated working character defaults exist in Design Notes; audit corrections and outstanding items govern remaining development.
 - F11: flexible time/action economy; track detail only when relevant.
@@ -450,7 +451,7 @@ Exact procedures, numerical balance, research and publication manuscripts remain
 
 | Area | Current authority and state |
 |---|---|
-| Identity and profiles | [F01](#f01--game-identity-and-design-philosophy), [F02](#f02--setting-structure-and-timeline-continuity): approved philosophy, optional forward-only continuity between a campaign's profiles; provisional 0–6 indicator scale, approved regional eligibility thresholds, GM-controlled transitions with no automatic transition or reversal |
+| Identity and profiles | [F01](#f01--game-identity-and-design-philosophy), [F02](#f02--setting-structure-and-timeline-continuity): approved philosophy, optional transitions between a campaign's profiles on conditions the campaign writes; optional indicators with provisional 0–6 words; GM-controlled transitions, never automatic |
 | Creation, occupation, skills | [F07–F10](#where-each-rule-code-lives): creation, occupation, competency and advancement rules; fourteen occupation families, 352 profiles, thirty shared skills; no automatic new starting budget on transition |
 | Dice and action | [F11](Time%20and%20Actions.md), [F12](Combat.md#f12--combat): D100 checks and opposed actions; D20 harm; no obsolete smaller harm dice |
 | Injury and psychology | [F13](Injuries%20and%20Recovery.md#f13--damage-injuries-and-recovery), [F14](Psychology.md#f14--psychological-mechanics): injury, recovery, environmental harm, illness and stress; preserve player agency |
@@ -500,13 +501,14 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | GM | The player who adjudicates the world. | F03 |
 | Health (HP) | floor((STR+CON)/10), min 1; 0 means incapacitated. | 3.4, 4.3 |
 | Harm die | D20 base harm 1–4 plus Low/Moderate/High/Extreme profile +0/+1/+2/+3. | 4.2 |
-| Indicator | One of twelve 0–6 world-state ratings. | F02.07, 8.1 |
+| Indicator (regional) | An optional 0–6 rating of one part of a region's state, named by the campaign; provisional words. Off unless selected. | F24, U19-07 |
 | Initiative | floor((DEX+PER)/2) stat. Encounter initiative score = D20 + IM, IM=floor((Initiative−50)/10). | 3.4, 4.1A |
 | Surprise (round 1) | Surprised participants lose main action, movement and reaction in round 1 only. | 4.1A |
 | Influence | What a faction can bring about in one matter and place, read from its assets, access, authority and relationships. Not a number. | F23, U18-05 |
 | Injury severity | Minor 1, moderate 2–3, severe 4–6, critical 7+ post-protection loss. | 4.3 |
 | Labor-day; labor pool | Eight active hours of one eligible worker; one declared number of labor-days for unlisted workers for one review interval. No Foundation conversion from population. | F22, U18-03 |
 | Language modality | Expressive, receptive, reading, writing, each 0–5 (standard mechanic). | F07B |
+| Lasting condition | A drought, siege or similar state recorded as one unrated line on the world list. It acts only through the rules that own its effects. | F24, U19-06 |
 | Means | Optional 0–6 simplified wealth rating. | 7.2 |
 | Movement index | floor((STR+DEX+CON)/3). | 3.4 |
 | Native / transitional character | Created in a profile vs. moved between profiles. | F02.02, 5.4 |
@@ -524,6 +526,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Territory (faction) | The named places, facilities and access a faction actually holds. | F23, U18-05 |
 | Unstable | Zero-HP state with three deterioration boxes. | 4.3 |
 | Work crew | People hired or assigned to a job and counted by labor, not as F23A helpers. | F23A, U18-08 |
+| World list | The one GM list of events, conditions and commitments that could matter to the party. | F24, U19-02 |
 | Zero Day | The contemporary starter adventure. | F26 |
 
 ## Part 2 — Rules index and owning book
