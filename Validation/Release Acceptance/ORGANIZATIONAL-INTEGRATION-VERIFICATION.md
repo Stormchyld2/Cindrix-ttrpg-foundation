@@ -364,7 +364,15 @@ As reported by the owner on 2026-12-24, and recorded without claiming more: Atla
 - Investigation: the summary (targets 3/6/6/10) and the physical and system grade table (progress 3, 6, 6, 10) now show 4, 6, 8 and 12 for grades 1 to 4; difficulties, intervals and consequences are unchanged; the abstract security checks refer to the extended-task framework.
 - Resolution: the summary line that still specified targets 3/6/10 and progress 4/3/2/1/0 now states the standard framework. One Optional Rules label corrected.
 - Six further superseded passages are archived intact with SHA-256 (entries 17 to 22 of [Resolution R02 Extended-Task Progress](../../Archive/Superseded%20Material/Resolution%20R02%20Extended-Task%20Progress.md)).
-- Explicitly approved specialized investigation procedures are preserved and distinguished from the standard sizes: complex-objective targets 2, 3, 3, 5 (previously worded as half the grade target rounded up, now stated as values so they are not recalibrated to the new sizes) and defender trace targets 3 and 6. Whether they should scale with the new grade sizes is noted for the owner and not decided here.
+- Explicitly approved specialized investigation procedures are preserved and distinguished from the standard sizes: complex-objective targets 2, 3, 3, 5 (previously worded as half the grade target rounded up, now stated as values so they are not recalibrated to the new sizes) and defender trace targets 3 and 6. The owner decided on 2026-12-24 to retain them without recalibration (CF-054, section 31).
 - UPT Evidence U-02: the four tracker sizes have **34** progress states including zero (5 + 7 + 9 + 13), not 42. The section 28 and 29 claims are reconciled: the earlier checks scanned only some files and phrasings; the check set is now 41 including a scan of every active file for 14 stale phrasings, 41 of 41 passing (self-verification).
 
-Not verified: human playtesting; calibration (including the longer expected task durations); paper usability. Atlas's confirmation of these corrections is not claimed.
+Not verified: human playtesting; calibration (including the longer expected task durations); paper usability. Atlas's later verification of these corrections is recorded in section 31.
+
+## 31. Atlas's verification of 8c01d3d and the owner decision on specialized targets (CF-054)
+
+As reported by the owner on 2026-12-24 (03:46Z), and recorded without claiming more: Atlas independently verified the CF-052 corrections at `8c01d3d`, including the standardized investigation targets, the Resolution reconciliation, the six archived source passages and the corrected progress-state count (34, not 42). The implementing agent's own 41 desk checks remain self-verification.
+
+Owner decision recorded (CF-054): the existing specialized investigation objective and defender trace targets are **retained without recalibration** (complex-objective targets 2, 3, 3 and 5; defender trace targets 3 and 6), distinct from the standard tracker sizes 4, 6, 8 and 12. No design decision is reopened and no mechanic is added.
+
+Retained outstanding requirements: human playtesting, calibration (including the longer expected task durations recorded in the UPT Evidence) and paper-play usability. U18 remains paused.
