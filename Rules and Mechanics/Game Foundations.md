@@ -376,15 +376,15 @@ Status: **Approved by Jason as a recommended campaign-preparation procedure, not
 
 Session Zero is a conversation, held before play, where the group agrees how the campaign will work. It is optional and can be short. Nothing agreed is permanent: groups revisit it any time (F03). The GM keeps final adjudication; players keep ownership of their characters' choices.
 
-**Distinction from other early play (F02.02).** *Session Zero* is the planning conversation, with no play. A *playable prequel* is an earlier-dated adventure that is played; its outcomes may carry forward into campaign history. An *opening adventure* (such as Zero Day) is the first scenario of the campaign itself.
+**Distinction from other early play (F02.02).** *Session Zero* is the planning conversation, with no play. A *playable prequel* is an earlier-dated adventure that is played; its outcomes may carry forward into campaign history. An *opening adventure* is the first scenario of the campaign itself.
 
 ### Worksheet topics
 | Topic | Questions to settle | Related rules |
 |---|---|---|
-| Setting | Which campaign profile to start in, the starting year (profile-supplied; the Blackbox reference default is 2026), real or fictional geography, optional collapse scenario | F02, 8.1–8.3 |
+| Setting | Which campaign profile to start in, the starting year (profile-supplied), real or fictional geography, optional collapse scenario | F02, 8.1–8.3 |
 | Tone | Grounded, tense, hopeful, dark; how serious or light | F01 |
 | Realism | How strictly to apply injury, shortage and logistics | F28 modes |
-| Complexity | Standard, Advanced or Simulation; which optional modules to enable | F28 |
+| Complexity | Quick Start, Casual, Standard, Advanced, Simulation or Custom; which optional modules to enable | F28 |
 | Player expectations | Investigation, survival, politics, combat, trade or a mix; how much combat | F01, CCDD-15 |
 | Character relationships | How the characters know each other and why they work together; no mandatory party roles | F07 |
 | Content boundaries | Topics to avoid or handle off-screen; safety tools the group uses; consent | F03 |
@@ -396,7 +396,31 @@ Session Zero is a conversation, held before play, where the group agrees how the
 ### Output
 A one-page **campaign agreement**: profile and date, tone, modes and modules, boundaries, resource tier (constrained, ordinary or well-supported, Section 2.6), objectives, and any house rules. The GM keeps it and updates it when the group changes it (F27 campaign overrides).
 
-**GM Handbook production:** GM-16 provides the proposed printable worksheet and full facilitation procedure, preserving the approved questions. GM-14 covers first-session readiness.
+**GM Handbook production:** GM-16 provides the printable worksheet (approved working guidance, U20-D01) and full facilitation procedure, preserving the approved questions. GM-14 covers first-session readiness.
+
+## Gamemaster and Player Authority
+
+The Gamemaster presents and adjudicates the game world, controls non-player characters, determines whether attempted actions are routine, impossible or uncertain, and applies the appropriate rules and difficulty.
+
+Players retain authority over their characters' voluntary actions, decisions, intentions and beliefs, subject to established mechanical conditions and consequences.
+
+The applicable rules and agreed campaign configuration govern everyone at the table.
+
+Before a check, the Gamemaster communicates the foreseeable stakes and relevant circumstances to the extent that the characters could reasonably understand them. Information that is legitimately hidden may remain undisclosed.
+
+The Gamemaster may conceal information and resolve checks privately where appropriate, but must not secretly alter established mechanics or resolved outcomes to force a predetermined result.
+
+When no applicable rule exists, the Gamemaster makes a reasonable ruling using the closest established procedure, the circumstances of the game world and the campaign's agreed principles.
+
+Where practical, the ruling is established before resolution and applied consistently to comparable circumstances.
+
+Errors may be corrected openly. Temporary rulings do not automatically become permanent rules. Recurring rulings intended to modify or supplement the established mechanics should be recorded as campaign house rules.
+
+The Gamemaster retains authority over narrative pacing and time advancement in accordance with the Foundation's established time advancement rules.
+
+**Status and use.** Owner-approved wording, 2026-12-24 (U20-D03, CF-070). This is the one authoritative location of the F03 statement; other files refer to it. Every derived game's Gamemaster Manual includes it ([Publication Standards](../Governance/PUBLICATION-STANDARDS.md#required-gamemaster-manual-content)). It adds no resolution mechanic, no secret-check procedure and no required record of rulings.
+
+**Rules it works with.** Routine, impossible and uncertain actions, and stakes: [R01 to R06](Resolution.md#r01r06-core-resolution-rules-rule-owner) and [GM-01](Resolution.md#gm-01--difficulty-and-checks-quick-reference). Warning of danger: [GM-02](../Game%20Master/Game%20Master%20Rules.md#gm-02--encounter-danger). Clues: [F15](Investigation.md#f15-investigation-and-evidence). House rules: [F27](Optional%20Rules.md#f27-homebrew-and-extensibility). Time: [GM authority over time advancement](Time%20and%20Actions.md#gm-authority-over-time-advancement-owner-approved-2026-12-24). Campaign agreement: [Session Zero](#part-2--session-zero-approved-2026-11-25). Table examples: [Game Master Rules](../Game%20Master/Game%20Master%20Rules.md#gamemaster-and-player-authority-f03).
 
 
 ---
@@ -414,6 +438,7 @@ User authorizes recommended options and supporting principles consistent with es
 - F02.07–10: independent regional world-state indicators, cascading deterioration and recovery; persistent calendar and flexible time scales; sustainable reconstruction; independent and forward-only transitional campaigns.
   - Current reading (U19-07, U19-08): indicators are optional and never move each other automatically; a campaign chooses its own transition conditions and whether a transition can be reversed.
 - F03: player agency and GM sovereignty.
+  - Current reading (U20-D03): the operative statement is [Gamemaster and Player Authority](#gamemaster-and-player-authority). GM authority works within the established mechanics and the campaign agreement.
 - F04–10: approved/delegated working character defaults exist in Design Notes; audit corrections and outstanding items govern remaining development.
 - F11: flexible time/action economy; track detail only when relevant.
 - F12: consequential combat, firearms/melee/ranged, movement, cover, defense, nonlethal options.
@@ -531,7 +556,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Unstable | Zero-HP state with three deterioration boxes. | 4.3 |
 | Work crew | People hired or assigned to a job and counted by labor, not as F23A helpers. | F23A, U18-08 |
 | World list | The one GM list of events, conditions and commitments that could matter to the party. | F24, U19-02 |
-| Zero Day | The contemporary starter adventure. | F26 |
+| Introductory scenario | A first scenario that teaches play; supplied by the derived game. | F26 |
 
 ## Part 2 — Rules index and owning book
 One owning book per mechanic. Other books summarize and reference; they never restate numbers.
@@ -600,7 +625,7 @@ Rules are cited by code. Look the code up here.
 |---|---|
 | R01–R06 | [Resolution](Resolution.md) |
 | F01, F02 | [Game Foundations]() |
-| F03 (agency and GM authority) | [Game Foundations]() (F03 line of the foundation authorization) |
+| F03 (agency and GM authority) | [Gamemaster and Player Authority](#gamemaster-and-player-authority) in this file |
 | F04–F06 (early character defaults) | [Character Creation](Character%20Creation.md); encounter movement is owned by [Time and Actions](Time%20and%20Actions.md) |
 | F07, F07A, F07B | [Character Creation](Character%20Creation.md); attribute allocation in [Attributes](Attributes.md) |
 | F08 | [Occupations](Occupations.md) |
@@ -624,14 +649,14 @@ Rules are cited by code. Look the code up here.
 | F23, F23A | [Factions and Followers](Factions%20and%20Followers.md) |
 | F24 | [World Simulation](World%20Simulation.md) |
 | F25, F27, F28, F28A, F28B | [Optional Rules](Optional%20Rules.md) |
-| F26 | [Campaign Management](../Game%20Master/Campaign%20Management.md), [Zero Day](../Archive/Blackbox%20Reference/Source%20Recovery/Adventures/Zero%20Day.md) |
+| F26 | [Campaign Management](../Game%20Master/Campaign%20Management.md) |
 | F29, F30, F37 (publication and governance) | No play rule; see the foundation authorization in this file |
 | F33, F35, F36 (playtest and service labels) | No separate tabletop rule; F36 is human playtesting |
 | GM-01 | [Resolution](Resolution.md) |
-| GM-02 (Proposed) | [Encounter danger](../Game%20Master/Game%20Master%20Rules.md#gm-02--encounter-danger-proposed) |
+| GM-02, GM-02A | [Encounter danger](../Game%20Master/Game%20Master%20Rules.md#gm-02--encounter-danger), [Encounter generation and danger budgeting](../Game%20Master/Game%20Master%20Rules.md#gm-02a--encounter-generation-and-danger-budgeting-od-30) |
 | GM-03, GM-04, GM-06 to GM-12, GM-14, GM-16 to GM-18 | Headed sections carrying that code, in the subject files and the Game Master folder |
 | GM-05 | [NPCs](../Game%20Master/NPCs.md) |
-| GM-13 | [Zero Day](../Archive/Blackbox%20Reference/Source%20Recovery/Adventures/Zero%20Day.md) |
+| GM-13 | [Scenario handouts and props](../Game%20Master/Game%20Master%20Rules.md#gm-13--scenario-handouts-and-props) |
 
 ## 2026-11-26 rule update
 The former global CDR eligibility matrix is retired. Supporting-prerequisite equivalency is a GM-approved, evidence-backed waiver scoped to one prerequisite and target competency/level; it grants no level, CDR, hours, bonus or license. [Competencies](Competencies.md) and [Advancement and Training](Advancement%20and%20Training.md) are authoritative.
@@ -677,14 +702,14 @@ Source definitions, not new mechanics. (P) denotes Proposed source rules; approv
 | Terrain / Pace / Travel day | Approved strategic travel references | F19B |
 | Exposure interval (P) | Declared consequential hazard interval | F19C, F13 |
 | Potency / Incubation / Contagion (P) | Fictional illness exposure and progression | F20A (Disease) |
-| Unwell / Ill / Weakened / Sleepless (P) | Proposed illness conditions | F20A (Disease) |
+| Unwell / Ill / Weakened / Sleepless | Illness conditions; approved working defaults (OD-31), playtest required | F20A (Disease) |
 | Contact / Ally / Hireling / Follower | Helper relationships and obligations | F23A |
-| Resolve / Team Resolve (P) | Optional resource only; no Core hero pool | F28A |
+| Resolve / Team Resolve | Optional resource only, approved working values (OD-31), off unless elected; no Core hero pool | F28A |
 | Tone / Lethality dial | Approved campaign settings, playtest required | F28B |
-| Preparation checklist / Desk reference (P) | First-session and resolution aids | GM-14, GM-01 |
-| Encounter danger (P) | Qualitative warning, not challenge rating | [GM-02](../Game%20Master/Game%20Master%20Rules.md#gm-02--encounter-danger-proposed) |
+| Preparation checklist / Desk reference | First-session and resolution aids | GM-14, GM-01 |
+| Encounter danger | Qualitative warning, not challenge rating | [GM-02](../Game%20Master/Game%20Master%20Rules.md#gm-02--encounter-danger) |
 | Session Zero | Optional planning conversation | [Session Zero](#f0202-canon-principles-and-session-zero), GM-16 |
-| Random table / Reward size (P) | GM inspiration and reward guidance | GM-11, GM-12 |
+| Random table / Reward size | GM inspiration and reward guidance | GM-11, GM-12 |
 | Handout / Clue route | Player-facing evidence and independent discovery routes | GM-13, F15 |
 
 ## Block 3 ownership expansion (P)
@@ -718,9 +743,9 @@ Each line has one owning book. These subdivide the broad index entries, not relo
 | Random tables and rewards | GM Handbook | GM-11, GM-12 |
 | Handout creation procedure | GM Handbook | GM-13 |
 | First-session checklist and desk reference | GM Handbook | GM-14, GM-01 |
-| Dead Air scenario and specific handouts | Zero Day | F26, GM-13 kit |
+| Introductory scenario and its handouts | The derived game's own adventure | F26, GM-13 |
 
-F20A (Disease) Sleepless remains Proposed, requiring owner review; F14 remains authoritative. Dead Zone history deferred by Jason.
+F20A (Disease) Sleepless is an approved working default (OD-31), playtest required; F14 remains authoritative for stress recovery. Dead Zone history deferred by Jason.
 
 **Judgment-call register:** (P) Glossary wording and ownership subdivisions only, no numerical changes. Not playtested; F36 must test lookup usability.
 

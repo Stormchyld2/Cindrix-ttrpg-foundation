@@ -25,7 +25,7 @@ Approval and verification status: the imported templates were accepted with fram
 | [AUDIT-REPORT](AUDIT-REPORT.md) | Governance record | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 | [PLAYTEST-REPORT](PLAYTEST-REPORT.md) | Governance record | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007; TF-019); not exercised in a Cindrix game |
 | [PHASE-CLOSURE-REPORT](PHASE-CLOSURE-REPORT.md) | Governance record | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
-| [PUBLICATION-READINESS-REPORT](PUBLICATION-READINESS-REPORT.md) | Governance record | Imported with framework v1.0; required Gamemaster Manual check added 2026-12-24 (CF-062), so no longer identical to the source. The original is unchanged in Archive/Template History | Publication Standards | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
+| [PUBLICATION-READINESS-REPORT](PUBLICATION-READINESS-REPORT.md) | Governance record | Imported with framework v1.0; required Gamemaster Manual check added 2026-12-24 (CF-062) and extended to eight subjects with a completeness check (CF-069, CF-072), so no longer identical to the source. The original is unchanged in Archive/Template History | Publication Standards | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 
 ## Newly completed templates (6)
 

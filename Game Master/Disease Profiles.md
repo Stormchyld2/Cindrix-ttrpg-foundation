@@ -23,7 +23,7 @@ OD-31: owner-approved fictional working defaults, provisional pending F36; no cl
 
 ## 4. Epidemic clock (settlement scale) *(P)*
 
-For Signal Lost and Dead Zone (and Core in a local emergency), an outbreak in a community is tracked with F23 clocks, not case by case:
+Where ordinary services are disrupted or absent, or in a local emergency anywhere, an outbreak in a community is tracked with F23 clocks, not case by case:
 
 - **Outbreak clock** (6 segments): advances by 1 for each **week** (seven mechanical days, [F11](../Rules%20and%20Mechanics/Time%20and%20Actions.md#universal-calendar-standard-u19)) the outbreak runs unchecked. At 6 the settlement has a crisis: a large share of members are sick and services fail (F22, F24).
 - **Containment clock** (6 segments): advances by 1 for each week of meaningful effort: **isolation**, **sanitation** (F22), **supplies** (F20) and **care** (Medicine checks by providers). When it fills first, the outbreak ends.

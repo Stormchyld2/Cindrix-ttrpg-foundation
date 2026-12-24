@@ -20,7 +20,7 @@ The recovered U01–U15 design provisions are now documented under their owning 
 This existing playtest kit is a Blackbox-derived reference scenario, not a universal mandatory setting. Test shared mechanics using the owning Foundation rules and selected game configuration. Theater of the Mind only. No successful documentation check constitutes human playtesting or numerical balance validation.
 
 
-**Edition note (2026-12-14).** This kit cites GM-15 (a desk reference) in places. GM-15 is not part of this edition and states no rules of its own; use [GM-01 — Difficulty and Checks Quick Reference](../Rules%20and%20Mechanics/Resolution.md#gm-01--difficulty-and-checks-quick-reference) instead.
+**Edition note (2026-12-14).** This kit cites GM-15 (a desk reference) in places. GM-15 is not part of the active rules and states no rules of its own. Its recovered text is archived, unadopted, in [Source Recovery](../Archive/Blackbox%20Reference/Source%20Recovery/Game%20Master/README.md). In play, use [GM-01 — Difficulty and Checks Quick Reference](../Rules%20and%20Mechanics/Resolution.md#gm-01--difficulty-and-checks-quick-reference) instead.
 
 **Print with the legacy trackers.** Include the [tracker corrections and continuation fields](../Characters/Character%20Sheets.md) with pages 1, 2 and 4. For Standard check half supply and just below half separately. The first counts as supplied and the second incurs one shortage day and the applicable 5 stamina loss. Record any participant who instead follows the older footer. Test whether a second GM can resume the same development project without repeating its award.
 
@@ -106,34 +106,34 @@ Stop at the time limit even mid-scene. Write down the state so the next session 
 
 ## 05 · Cross-profile comparison and preset validation
 
-**NONCANONICAL — PLAYTEST ONLY.** No new presets are created. The six approved presets are quick-start, casual, standard (default), advanced, simulation and custom (F28 module manifest.v1, key `presets`; summary in F28 Complexity and Optional Rules §"Presets").
+**NONCANONICAL — PLAYTEST ONLY.** No new presets are created. The six approved presets are quick-start, casual, standard (default), advanced, simulation and custom (see [Optional Rules, Presets](../Rules%20and%20Mechanics/Optional%20Rules.md#presets)).
 
 *The source game's four comparable scenes across its three eras and the comparison matrix are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
 
 ### 3. Preset validation checklist
-Use the manifest, not memory. For each preset the GM checks one line per item and writes the finding class from file 01 for any failure.
+Use the printed tables in [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md#f289--consolidated-six-preset-master-matrix-and-closure-rules-2026-12-06), not memory. For each preset the GM checks one line per item and writes the finding class from file 01 for any failure.
 
-1. The preset id exists in `presets`, and exactly one preset is marked default (standard).
-2. The preset only changes detail and record depth; arithmetic and character systems are unchanged (manifest `invariants`).
-3. Leave proposed options off in these exercises. The F20A (Disease) profiles are retained, but granular illness procedures and epidemic clocks remain proposed. F28A Resolve numbers remain proposed. This exercise does not test approved F23A, F19A, F19C or F19D applications; omit them here and keep F18B proposed options off. Approval is not human playtest evidence.
-4. Profile applicability: the options the scene uses apply to the profile (the Blackbox reference profiles are Core, Signal Lost, Dead Zone); no barter-only provisions of the reference Dead Zone profile in the reference Signal Lost profile, no dollars in the reference Dead Zone profile.
+1. The preset is one of the six in Optional Rules, and Standard is the only default.
+2. The preset only changes detail and record depth; arithmetic and character systems are unchanged ([universal invariants](../Rules%20and%20Mechanics/Optional%20Rules.md#universal-invariants-across-all-six-presets)).
+3. Leave options that are not under test off in these exercises. The F20A (Disease) case procedure and profiles are approved working defaults (OD-31) with an optional epidemic clock; the F28A Resolve numbers are approved optional working values (OD-31), off in every preset unless elected. Both still need playtesting. This exercise does not test approved F23A, F19A, F19C or F19D applications; omit them here and keep F18B proposed options off. Approval is not human playtest evidence.
+4. Profile applicability: the options the scene uses apply to the profile the campaign uses; no barter-only provisions where currency still works, and no currency prices where the campaign has no currency.
 5. Tracking fields: the sheet or tracker has a field for every record the preset asks for (table in section 4).
-6. Standard versus Advanced: run S-B in Standard, then in Advanced with F17A encumbrance (option `blackbox:f28:option:f17a-encumbrance`, off in Quick Start, Casual and Standard; Advanced and Simulation detail; Custom may select it).
-7. Dependencies: each selected option's `dependencies` entries are active; if not, the GM stops and uses the recovery step below.
+6. Standard versus Advanced: run the same equipment scene in Standard, then in Advanced with F17A encumbrance (off in Quick Start, Casual and Standard; Advanced and Simulation detail; Custom may select it).
+7. Dependencies: everything each selected option depends on is active; if not, the GM stops and uses the recovery step below.
 8. Mid-campaign switch: preview affected records, table agreement, snapshot, apply at a scene boundary, keep all HP, stamina, funds, stock and conditions (F28 §"Changes").
 
 ### 4. Preset activation matrix to exercise
 | Preset | What the table does | Required records |
 |---|---|---|
-| quick-start | Run A1.1 and A1.2 with a pregen and the guided steps | pregen sheet |
-| casual | Run S-A and S-D with compact records | pregen sheet, encounter tracker |
-| standard | All of Tracks A, B and C1 | sheets, survival and supply tracker |
-| advanced | C2.3 to C2.5 | F17A sheet fields (capacity, load, band), days-of-supply line |
-| simulation | Read-only walk: GM reads the manifest values for Simulation and confirms what extra records it asks for; no session time | manifest read, findings log |
+| quick-start | Run one short scene with the guided steps, using a validated pregenerated character if the game supplies one | character sheet |
+| casual | Run one skill scene and one scene with a consequential action and recovery, with compact records | character sheet, encounter tracker |
+| standard | Run every playtest track the derived game defines | sheets, survival and supply tracker |
+| advanced | Run one exercise on capacity and load, one on packages and containers, and one on consumption and transfers | F17A sheet fields (capacity, load, band), days-of-supply line |
+| simulation | Read-only walk: GM reads the Simulation columns in Optional Rules and confirms what extra records it asks for; no session time | notes, findings log |
 | custom | Choose one independent option (for example F17A encumbrance on a Standard base), check its dependencies and compatibility | dependency list, snapshot |
 
 ### 5. Invalid or incomplete configuration
-The recovery rule is in the manifest (`moduleLifecycle.recoveryPolicy`): explicit GM review, validate prerequisites, overdue events require review, no automatic catch-up and no duplicate replay; disabling a module suspends pending events and preserves history and consequences. Exercise it once on paper: the GM selects the F17A encumbrance option without recording the sheet fields, notices the missing prerequisite, stops, records the gap, and either completes the fields or disables the option. Disabling stops future effects; it never reverses history. Where the rules give no step for a case, the GM records a missing-procedure finding and does not invent one.
+The recovery rule: explicit GM review, validate prerequisites, overdue events require review, no automatic catch-up and no duplicate replay; disabling a module suspends pending events and preserves history and consequences. Exercise it once on paper: the GM selects the F17A encumbrance option without recording the sheet fields, notices the missing prerequisite, stops, records the gap, and either completes the fields or disables the option. Disabling stops future effects; it never reverses history. Where the rules give no step for a case, the GM records a missing-procedure finding and does not invent one.
 
 ## 06 · One-page references and era start cards
 

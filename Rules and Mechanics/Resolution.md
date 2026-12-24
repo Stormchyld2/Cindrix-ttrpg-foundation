@@ -354,7 +354,7 @@ R05: Psychological pressure uses existing D100/stress rules, **not** a separate 
 
 ## Required dice
 
-Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §7.2a (owner approved 2026-11-26). **D100 and D20 are the only required dice** in all three eras and every play mode. D100 resolves checks and attacks. D20 resolves harm, table picks or optional independent circumstances, never an automatic second check. No rule may require another die type without explicit owner approval. Earlier D4, D6, D8 and D10 harm dice are superseded.
+Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §7.2a (owner approved 2026-11-26). **D100 and D20 are the only universally required dice**, in every campaign profile and every play mode. Elected modules may require additional approved dice; [Resource Depletion and Availability](Resource%20Depletion%20and%20Availability.md) uses D4 to D12. D100 resolves checks and attacks. D20 resolves harm, table picks or optional independent circumstances, never an automatic second check. No rule may require another die type without explicit owner approval. Earlier D4, D6, D8 and D10 harm dice are superseded.
 
 
 ## R01 — Sensory access and obscured information (OD-32)

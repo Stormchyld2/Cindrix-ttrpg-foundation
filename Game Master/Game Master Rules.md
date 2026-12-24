@@ -19,6 +19,23 @@ These explain the rule; they add none.
 
 Local dates may be given in any [calendar the campaign uses](../Templates/CAMPAIGN-CALENDAR-CONFIGURATION.md). They change what the day is called, not how long anything takes.
 
+## Gamemaster and player authority (F03)
+
+What the GM decides, what the players decide, and what binds everyone is stated once, in [Gamemaster and Player Authority](../Rules%20and%20Mechanics/Game%20Foundations.md#gamemaster-and-player-authority) (owner-approved 2026-12-24). Read it before running a first session. It is required content in every derived game's [Gamemaster Manual](../Governance/PUBLICATION-STANDARDS.md#required-gamemaster-manual-content).
+
+At the table it works with the section above on time, [GM-01](../Rules%20and%20Mechanics/Resolution.md#gm-01--difficulty-and-checks-quick-reference) on when to roll, [GM-02](#gm-02--encounter-danger) on warning of danger, and [F27](../Rules%20and%20Mechanics/Optional%20Rules.md#f27-homebrew-and-extensibility) on house rules.
+
+These examples explain the statement; they add no rule.
+
+1. **Routine.** A trained carpenter hangs a door with the right tools and no hurry. It is done. No roll.
+2. **Impossible.** A character wants to talk a locked vault open with nobody inside to hear. The GM says it cannot work and what the character can see. No roll.
+3. **Uncertain, stakes known.** "You can try the ice. If it goes badly, you get soaked, and the cold will be a real problem." Then the check.
+4. **Hidden information.** The GM knows the guide is lying. The players hear only what their characters could notice, and the GM does not pretend that nothing is wrong if they ask what they can see.
+5. **A private check.** The GM rolls out of sight for a sentry who may hear the party. The sentry hears them, and the GM plays it that way even though it spoils the plan.
+6. **No rule fits.** Someone wants to calm a frightened crowd by singing. Before any dice, the GM uses the nearest procedure, an ordinary social check, and says what success will do. The next time somebody tries it, it works the same way.
+7. **A mistake.** The GM charged an injury penalty twice. "That was wrong. Your roll succeeded." The group corrects it and moves on.
+8. **A ruling that keeps coming back.** After the third crowd, the group agrees to keep the ruling and adds one line under house rules on the campaign agreement. Nobody has to log the rulings that do not matter again.
+
 ## U16 — Recovered complete crafting authority
 
 Use [Crafting](../Rules%20and%20Mechanics/Crafting.md) for the full owner-approved U16 project framework, all seventeen discipline identifiers, workmanship and fixed threshold reference, recipe record requirements, labor/elapsed distinctions, repair, maintenance, salvage, production chains, commercial activity and complexity configurations. The [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md#7-equipment-quality) U16-09 correction governs workmanship terminology. Existing GM project desk procedures, source classifications, declared consequences, eligibility, and playtest requirements remain unchanged; no new numerical mechanics or guaranteed demand, profit, output, or magical/technological capability is introduced. Theater of the Mind and paper tabletop independence remain mandatory.
@@ -26,7 +43,7 @@ Use [Crafting](../Rules%20and%20Mechanics/Crafting.md) for the full owner-approv
 
 ## U01–U15 — recovered rules references
 
-The recovered U01–U15 universal provisions are installed in their owning rules. Use [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md) for the mandatory Theater of the Mind standard; [Combat](../Rules%20and%20Mechanics/Combat.md), [Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Psychology](../Rules%20and%20Mechanics/Psychology.md), [Investigation](../Rules%20and%20Mechanics/Investigation.md), [Social Interaction](../Rules%20and%20Mechanics/Social%20Interaction.md), [Disease](../Rules%20and%20Mechanics/Disease.md) and [Survival](../Rules%20and%20Mechanics/Survival.md) for their full approved scope. Use existing GM-only profiles and adjudication procedures without duplicating or promoting their status. Future extensions require separate owner approval; U20 remains pending.
+The recovered U01–U15 universal provisions are installed in their owning rules. Use [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md) for the mandatory Theater of the Mind standard; [Combat](../Rules%20and%20Mechanics/Combat.md), [Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Psychology](../Rules%20and%20Mechanics/Psychology.md), [Investigation](../Rules%20and%20Mechanics/Investigation.md), [Social Interaction](../Rules%20and%20Mechanics/Social%20Interaction.md), [Disease](../Rules%20and%20Mechanics/Disease.md) and [Survival](../Rules%20and%20Mechanics/Survival.md) for their full approved scope. Use existing GM-only profiles and adjudication procedures without duplicating or promoting their status. Future extensions require separate owner approval.
 
 ## Foundation application — U01–U15
 
@@ -37,7 +54,7 @@ Apply the universal Foundation provisions in the owning Rules and Mechanics file
 
 For an unresolved yes/no circumstance with no ability check or applicable procedure, use the [GM chance roll](../Rules%20and%20Mechanics/Resolution.md#gm-chance-roll). Set the probability first and roll at or under the target. R04 below concerns consequences alongside a D100 check. Never roll both for the same uncertainty.
 
-Status: approved scope, proposed publication guidance. Block 7.1. R04 owns the optional D20: declare independent uncertainty before D100; 1–3 major complication, 4–7 minor complication, 8–17 neutral, 18–20 opportunity. Do not roll for every check or for routine activity. Do not replace D100 outcomes, add automatic injury or award progress twice. A failed check with an opportunity offers a new route, not retroactive success.
+Status: approved scope; approved working GM guidance (U20-D01, 2026-12-24), playtest required. Block 7.1. R04 owns the optional D20: declare independent uncertainty before D100; 1–3 major complication, 4–7 minor complication, 8–17 neutral, 18–20 opportunity. Do not roll for every check or for routine activity. Do not replace D100 outcomes, add automatic injury or award progress twice. A failed check with an opportunity offers a new route, not retroactive success.
 
 | Scene | Independent uncertainty declared | Minor / major complication | Opportunity |
 |---|---|---|---|
@@ -192,9 +209,9 @@ This is the campaign's [world list](../Rules%20and%20Mechanics/World%20Simulatio
 Example: A road repair event restores access; a linked market reopening remains blocked until stock and access prerequisites both hold. Mark the road event done once, and on the market line write what would unblock it. No separate world clock or automatic profile transition.
 
 ## Project and development desk references
-Use the existing development and extended-task trackers; no new form is necessary. For skill advancement (F10), one eligible mark per meaningful scenario or 40 active practice hours, D100 strictly above underlying skill, then D20 quarter-band gain 1–4 capped at 99. Attribute checks require approved monthly evidence including at least 20 active hours and at least 30 days of development (F10B); resolve skill checks before the attribute check and then recalculate derived statistics; consecutive-month nominations are permitted; one eligible attribute per checkpoint, roll above underlying for +1 capped at 100. Competency training uses F09, F10 and MANUAL-CHARTS MC-02–06; CDR grants capacity, not a global eligibility gate. Check the current approved training table and prerequisite equivalency rules before assigning hours.
+Use the existing development and extended-task trackers; no new form is necessary. For skill advancement (F10), one eligible mark per meaningful scenario or 40 active practice hours, D100 strictly above underlying skill, then D20 quarter-band gain 1–4 capped at 99. Attribute checks require approved monthly evidence including at least 20 active hours and at least 30 days of development (F10B); resolve skill checks before the attribute check and then recalculate derived statistics; consecutive-month nominations are permitted; one eligible attribute per checkpoint, roll above underlying for +1 capped at 100. Competency training uses F09, F10 and the [learning charts MC-02 to MC-06](../Rules%20and%20Mechanics/Advancement%20and%20Training.md#manual-learning-and-transition-charts); CDR grants capacity, not a global eligibility gate. Check the current approved training table and prerequisite equivalency rules before assigning hours.
 
-| Craft scale (Design Notes §7.4) | Labor hours | Max workers | Required level |
+| Craft scale ([Construction ladder](../Rules%20and%20Mechanics/Construction.md#1-extension-of-the-approved-ladder), scales 1 to 7) | Labor hours | Max workers | Required level |
 |---:|---:|---:|---|
 | 1 | 2 | 1 | None |
 | 2 | 6 | 1 | I |
@@ -228,7 +245,7 @@ Ask each player what they want to accomplish before the next meaningful date. Es
 
 **Finding work:** An applicant wants a maintenance position. The GM establishes whether there is a vacancy, what the employer needs, and whether the applicant meets required access and qualification conditions. If the employer plainly accepts, record the agreement without a roll. If the employer is uncertain, declare the specific feasible concession and use F16 social resolution or an appropriate demonstrated skill. A successful demonstration does not waive a credential. If the application fails, record the actual result; a different employer, changed terms or further training is a new opportunity, not a repeat of the same check. Record start date, agreed pay and duties. No pay before employment begins. Apply the same approach to resignation, dismissal and career changes.
 
-**Ordinary month:** An employee with established net income $3,800 chooses Modest lifestyle ($2,600) and has a $300 significant car debt payment. The monthly remainder is $900. If their accessible balances began at $2,500 and no other transactions occurred, the combined balance becomes $3,400. Do not charge routine rent, groceries or utilities again. A separate $150 exceptional purchase leaves $3,250. If work ends, change actual income at the applicable review; do not erase skills or grant replacement funds.
+**Ordinary month (illustrative; dollar figures from the contemporary example in F18A, not defaults):** An employee with established net income $3,800 chooses Modest lifestyle ($2,600) and has a $300 significant car debt payment. The monthly remainder is $900. If their accessible balances began at $2,500 and no other transactions occurred, the combined balance becomes $3,400. Do not charge routine rent, groceries or utilities again. A separate $150 exceptional purchase leaves $3,250. If work ends, change actual income at the applicable review; do not erase skills or grant replacement funds.
 
 **Learning and relationships:** A character schedules four active study hours; an agreed family visit interrupts after two hours. Credit two qualifying hours under F10, carry forward the remaining objective, and let the player decide when to resume. Do not award a relationship modifier, free advancement or obligatory stress. A recreation or social gathering may be summarized or use F19D when meaningful uncertainty exists. Retirement and succession follow F07A/F10 and the campaign agreement; consult F28B for the chosen instability threshold, not an assumed universal three-box threshold. No inheritance of skill or CDR.
 
@@ -241,7 +258,7 @@ Ask each player what they want to accomplish before the next meaningful date. Es
 
 **Hiring:** Agree role, duties, wage, availability, duration and termination with an independent NPC using F18 and F16. Approved F23A procedures apply when relevant, subject to playtest. The encounter command limit governs direct scene instruction, not how many people a business can employ. Ordinary employees are not automatically adventure hirelings; their wages are negotiated under F18. Record staff capacity once; staff assigned to an exclusive repair project cannot simultaneously deliver incompatible services.
 
-**Operating month (illustrative only):** A leased repair workshop has installed capacity eight jobs, staffing capacity five, input capacity six and demand six. It can deliver at most five jobs. Assume five were completed and paid at $600 each. Business receipts $3,000; paid inputs $900; rent/utilities $700; staff $600; remaining cash from this interval $800 before other obligations. Owners agree to retain $500 and distribute $300 to a character. The character adds only $300 to personal established income; the business retains $500. The transfer is recorded on both sides with one transaction reference. This is ordinary accounting, not a new income rule or universal price. If one $600 invoice is unpaid, actual receipts are $2,400, remaining cash $200, and the proposed $300 distribution must be reconsidered against accessible reserves and obligations; the unpaid $600 remains a receivable. No guaranteed income.
+**Operating month (illustrative only; use the campaign's own currency and prices):** A leased repair workshop has installed capacity eight jobs, staffing capacity five, input capacity six and demand six. It can deliver at most five jobs. Assume five were completed and paid at $600 each. Business receipts $3,000; paid inputs $900; rent/utilities $700; staff $600; remaining cash from this interval $800 before other obligations. Owners agree to retain $500 and distribute $300 to a character. The character adds only $300 to personal established income; the business retains $500. The transfer is recorded on both sides with one transaction reference. This is ordinary accounting, not a new income rule or universal price. If one $600 invoice is unpaid, actual receipts are $2,400, remaining cash $200, and the proposed $300 distribution must be reconsidered against accessible reserves and obligations; the unpaid $600 remains a receivable. No guaranteed income.
 
 **Credit and trade:** State lender/seller, accepted tender, quantity, agreed price, due dates, actual authority and obligations before exchange. For partial fulfillment, debit and deliver only the agreed actual quantity; record the outstanding commitment separately. For barter record both legs, no assumed universal currency conversion. If a market is unavailable, a high roll cannot manufacture stock. See GM-10.
 
@@ -255,7 +272,7 @@ Unpaid receivables/payables (F18 references) ____ | Stock/project/staff referenc
 For Standard, one summary line is enough when no detailed transactions matter. For Advanced/Simulation, reference the existing transaction and facility records. No new compulsory record or accounting mechanic.
 
 ### Campaign use and profile continuity
-A non-adventure session may end with a fulfilled job, a family visit, a completed repair, an agreed contract, or an unfinished objective. The session close reviews actual consequences and eligible training; no XP or automatic skill award. In Signal Lost and Dead Zone, change access, customers, tender, infrastructure and commitments as established by the world; do not automatically reset ownership, cash, credentials or skills. A cooperative workshop, barter service or community kitchen can use the same procedure with local agreements. The GM can offer a new opportunity but players may decline.
+A non-adventure session may end with a fulfilled job, a family visit, a completed repair, an agreed contract, or an unfinished objective. The session close reviews actual consequences and eligible training; no XP or automatic skill award. Where the campaign changes profile or its markets are disrupted or absent, change access, customers, tender, infrastructure and commitments as established by the world; do not automatically reset ownership, cash, credentials or skills. A cooperative workshop, barter service or community kitchen can use the same procedure with local agreements. The GM can offer a new opportunity but players may decline.
 
 **Acceptance:** Editorial support for OW-1/2; illustrative paper walkthrough only. Human playtesting, print layout and editorial integration of the approved optional F22A business-demand table remain open. No new mechanic, automatic profit or mandatory random event procedure.
 
@@ -266,7 +283,7 @@ Editorial guidance using F19/F19B–D, F15, F26 and existing GM-06/08/09/11. Tra
 - Routine travel and visits: summarize established transport, costs and elapsed time; no check without meaningful uncertainty. Scheduled passenger services use actual declared timetable and fares, not foot speed or a new universal transport rate.
 - Unknown routes: distinguish reported information from verified facts. Let players choose inquiry, inspection, detour, return or postponement. Use one Navigation or other applicable check for a shared uncertainty, with R02 assistance only when contributors materially help.
 - Site visits: establish permissions, actual contents and observable facts. A successful search does not create a resource or waive permission. Use GM-06 for essential findings and independent clue routes; recreational visits need no fabricated essential clue.
-- Hazards: declare warning and meaningful alternatives where feasible, then use the owning F19C/F13/F12B procedure if exposure occurs. Avoid charging a second effect for the same event. F19C remains proposed pending playtest and applicable approval; do not turn weather alone into automatic HP loss.
+- Hazards: declare warning and meaningful alternatives where feasible, then use the owning F19C/F13/F12B procedure if exposure occurs. Avoid charging a second effect for the same event. F19C is owner-approved (2026-12-15), playtest required; do not turn weather alone into automatic HP loss.
 - Optional GM-11 prompts may inspire a local event, but the GM establishes truth and relevance. A quiet journey is a legitimate result. Record only significant changes and use F24 for independent events.
 
 **Worked outing:** Four friends plan a nature walk and a visit to a local museum. An unburdened steady 8 km road walk takes two hours and costs four stamina per traveler under F19B. A known closure is revealed without rolling. They choose an available 4 km road detour, adding one hour and two stamina each. A museum visit lasts one additional hour, so four hours elapse excluding other stops, with six travel stamina spent per traveler. Do not charge museum time as walking exertion; daily rations are assessed once under F20 where relevant. If the group instead goes home, preserve elapsed time and actual costs; no mandatory continuation.
@@ -295,7 +312,7 @@ For a new association, record purpose, willing members, agreed responsibilities,
 ### Standing and independent action
 Use GM-07 for scoped standing and the existing GM-17 faction extension/event ledger. A faction at +2 toward the association receives a verified significant benefit; the GM adjudicates +2, producing +4 toward that audience only. A separate audience remains unchanged. Do not award another increase merely because the associated check succeeded. Optional R03 attitude adjustment only as F16 permits. Hidden motives and standings remain private until observable consequences are disclosed.
 
-If an organization undertakes a project, use the F23 optional progress clock only where tracking it matters. It advances by evidenced milestones, by Universal Progress Tracking, or both, and each accomplishment counts once (U18-07). Declare target and prerequisites using current F23 and [Factions and Followers](../Rules%20and%20Mechanics/Factions%20and%20Followers.md) (historical §8.4) (4 minor, 6 significant, 8 major, 12 regional). A completed clock with a missing prerequisite remains blocked; a clock is not authority, stock, or consent. Advance F11 to the next meaningful event under F24; check access, actual resources and conflicting simultaneous actions before recording effects once. For Standard, a goal, next event and brief outcome suffice; do not simulate every faction or impose an extra faction turn.
+If an organization undertakes a project, use the F23 optional progress clock only where tracking it matters. It advances by evidenced milestones, by Universal Progress Tracking, or both, and each accomplishment counts once (U18-07). Declare target and prerequisites using current F23 and [Factions and Followers](../Rules%20and%20Mechanics/Factions%20and%20Followers.md) (4 minor, 6 significant, 8 major, 12 regional). A completed clock with a missing prerequisite remains blocked; a clock is not authority, stock, or consent. Advance F11 to the next meaningful event under F24; check access, actual resources and conflicting simultaneous actions before recording effects once. For Standard, a goal, next event and brief outcome suffice; do not simulate every faction or impose an extra faction turn.
 
 ### Faction influence and projects at the table (U18-05 to U18-07)
 Apply [Territory and influence](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#territory-and-influence-u18-05) and [Faction projects](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#faction-projects-u18-07).
@@ -318,12 +335,12 @@ Use the existing social card, faction extension, event ledger and property/organ
 Tabletop guidance using F17, F19, F20/F20A (Agriculture), F21, F22/F22A, F23 and F24; no new mechanics. Survival may be a background constraint or the campaign's main purpose. Agriculture, production, repair, public services and community rebuilding are legitimate player goals without compulsory combat or collapse.
 
 ### Resources and subsistence
-Establish the people served, available usable stock, access, declared demand and next review date. Use GM-09 and existing inventory records. Check the active and pending methods in [GM-09 B05](../Rules%20and%20Mechanics/Survival.md#b05) first. While Standard is pending, keep both fractional counters. Once Standard accounting is active, summarize adequately supplied days; when shortages matter, use the current integer-tick lookup and protected stamina rule, not the superseded flat shortage paragraph in F20. Advanced/Simulation use their fractional counters. Record consumption once; a reservation is not consumption. If a party travels or shares stores, do not deduct the same rations again. Separate shelter, access, weather, exertion, disease and pressure under their actual governing procedures rather than automatically stacking harm.
+Establish the people served, available usable stock, access, declared demand and next review date. Use GM-09 and existing inventory records. Check the active and pending methods in [GM-09 B05](../Rules%20and%20Mechanics/Survival.md#b05) first. While Standard is pending, keep both fractional counters. Once Standard accounting is active, summarize adequately supplied days; when shortages matter, use the current whole-day lookup and protected stamina rule, not the superseded flat shortage paragraph in F20. Advanced/Simulation use their fractional counters. Record consumption once; a reservation is not consumption. If a party travels or shares stores, do not deduct the same rations again. Separate shelter, access, weather, exertion, disease and pressure under their actual governing procedures rather than automatically stacking harm.
 
 **Example:** Four characters each need one food and one water abstract ration per day. A shared store opens with 12 food and 12 water units; three adequately supplied days consume 12 of each, leaving zero. If a delivery of four food and four water units arrives before the next review, all four people can meet that day's baseline demand. If delivery does not arrive, the characters may negotiate, seek actual available supplies or revise plans. Apply deprivation to each person's actual allocation, not merely to a total group shortfall. These are fictional game units.
 
 ### Farming, livestock and production
-Ask what the players want to grow, raise, gather, preserve or manufacture. Record actual land/access, season, usable inputs, tools, labor, facilities, skill or competency requirements, minimum elapsed time, and declared output before work begins. Use F20 for agricultural and renewable flows, F21 for processing and projects, and F22 for facility capacity. Establish scenario-specific yields and losses from the fictional circumstances; the existing plan does not yet supply universal crop, herd, harvest or spoilage tables. Do not present illustrative yields as official calibrated values. No resource appears solely because a check succeeds; harvest or production requires actual completion. Routine qualified work may be summarized.
+Ask what the players want to grow, raise, gather, preserve or manufacture. Record actual land/access, season, usable inputs, tools, labor, facilities, skill or competency requirements, minimum elapsed time, and declared output before work begins. Use F20 for agricultural and renewable flows, F21 for processing and projects, and F22 for facility capacity. For crops, use the approved reference production, growing conditions and methods in [Agriculture U17-11 to U17-17](../Rules%20and%20Mechanics/Agriculture.md#u17-11--reference-crop-production); for example, grain gives 547 net rations per cultivated acre in a normal year. The livestock framework in [U17-18](../Rules%20and%20Mechanics/Agriculture.md#u17-18--livestock) is approved, but its [biological figures](../Rules%20and%20Mechanics/Agriculture.md#6-livestock-structure-approved-2026-12-08-biological-figures-proposed) remain Proposed and need calibration. Where neither covers the case, establish yields and losses from the fictional circumstances and do not present them as official calibrated values. No resource appears solely because a check succeeds; harvest or production requires actual completion. Routine qualified work may be summarized.
 
 **Example:** A community garden project has an agreed fictional harvest of eight usable food units once its season, inputs and labor requirements are met. Its store initially contains six food units. Four units are consumed before harvest, leaving two. On actual completion, credit eight, leaving ten; a subsequent established spoilage of one leaves nine. The expected harvest is not stock before completion. If the project is interrupted, carry actual work forward and resolve the declared setback; no free replacement materials. These quantities demonstrate conservation only, not agricultural yield calibration.
 
@@ -349,16 +366,20 @@ Apply [Construction, F22](../Rules%20and%20Mechanics/Construction.md#settlement-
 **Example.** At Stillwater's four-week review, population is 120 and the scale label is "river town". Water demand is 12 units a day and 9 are delivered (75%), so the water rating is 4. No essential service is at 2 or lower and nobody died; a long dispute over grazing was settled, so morale goes from 3 to 4. The GM declares 60 labor-days. The mill takes 25 and the cistern 30, leaving 5. The summary reads: "Short of water but coping, and in better spirits since the grazing settlement." A flood two weeks later prompts an extra review; the grazing settlement is not counted again and no new labor is declared; the interval still has two weeks to run.
 
 ### GM records and profile continuity
-Reuse GM-09 resource ledger, GM-17 property/project/organization records and event ledger, GM-10 market card and GM-08 route worksheet. For a production activity add source/lot reference, required inputs, work and completion date, declared output and actual output/loss. For a facility record installed/staff/input capacity, demand, delivered service and next dependency review. These are optional annotations, not extra ledgers. Standard records only meaningful constraints; Advanced/Simulation may detail season, schedules and resource flows. In Core, ordinary services and suppliers may already meet needs; Signal Lost may disrupt them; Dead Zone may require local production. Never assume collapse, scarcity or institutional failure merely from player preference.
+Reuse GM-09 resource ledger, GM-17 property/project/organization records and event ledger, GM-10 market card and GM-08 route worksheet. For a production activity add source/lot reference, required inputs, work and completion date, declared output and actual output/loss. For a facility record installed/staff/input capacity, demand, delivered service and next dependency review. These are optional annotations, not extra ledgers. Standard records only meaningful constraints; Advanced/Simulation may detail season, schedules and resource flows. Where ordinary markets work, services and suppliers may already meet needs; a disrupted market may interrupt them; with no market, local production may be needed. Scarcity, collapse and institutional failure are campaign conditions, not universal assumptions; never assume them merely from player preference.
 
-**Acceptance:** Desk examples only. F36 human testing, print layout, specialized recipe/yield content remains open; use the approved F22 calibration in [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md) (historical §8.4). No new numerical defaults, agricultural yield table, universal disease procedure or survival resource pool adopted.
+**Acceptance:** Desk examples only. F36 human testing, print layout, specialized recipe/yield content remains open; use the approved F22 calibration in [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md). This guidance adds no numerical default, yield table, disease procedure or survival resource pool; [Agriculture](../Rules%20and%20Mechanics/Agriculture.md), [Disease](../Rules%20and%20Mechanics/Disease.md) and [Survival](../Rules%20and%20Mechanics/Survival.md) own those subjects.
 
 
 ---
 
-# GM-02 — Encounter danger (Proposed)
+<a id="gm-02--encounter-danger-proposed"></a>
 
-Status: **Proposed, playtest required** (drafted under author decision D-P4-01, 2026-12-14). Fictional tabletop guidance. This historical guidance adds no number, roll, rating or balance formula itself; GM-02A below is the later owner-approved optional preparation budget. Use both without changing resolution.
+# GM-02 — Encounter danger
+
+Status: **Approved working GM guidance (U20-D01, 2026-12-24); playtest required.** First drafted under author decision D-P4-01, 2026-12-14. Fictional tabletop guidance. It adds no number, roll, rating or balance formula.
+
+**GM-02 and GM-02A.** GM-02 owns the six questions, the three descriptions and the warning to players; they apply to any scene. [GM-02A](#gm-02a--encounter-generation-and-danger-budgeting-od-30) is an optional, owner-approved preparation budget. It starts from a count and ends in one of GM-02's descriptions. It never lowers a danger that the fiction makes Grave. Neither changes how anything is resolved.
 
 ## Six questions
 
@@ -400,7 +421,9 @@ Do not change dice results or rules in secret. Offer what the fiction supports: 
 
 # GM-11 — Random Tables and Generators
 
-**Status: Proposed GM aid; no new mechanics.** Original tables for the GM, using one D20 each (the same die the game already uses for harm and initiative). Rolls are inspiration: the GM decides what is true. Tables never override a clue route (F15), a standing (F16) or a player's choice.
+**Status: Approved working GM guidance (U20-D01, 2026-12-24), playtest required; no new mechanics.** Original tables for the GM, using one D20 each (the same die the game already uses for harm and initiative). Rolls are inspiration: the GM decides what is true. Tables never override a clue route (F15), a standing (F16) or a player's choice.
+
+The tables are an example set and lean toward a modern setting: phones, radios and vehicles appear among the results. Replace, reword or skip any entry that does not suit the campaign, or use the campaign's own list. No table is required.
 
 ## How to use
 - **Roll when you need a prompt, not when you have an answer.** A result is a seed, not a rule.
@@ -690,630 +713,175 @@ Roll D20 for H-01 to H-20 in Hazards and Animals; use H-21 (disease) or H-22 (da
 
 
 
----
+**GM ONLY — BEGIN**
 
-# MC-06 Learning queue and eligibility flow (Core/GM Handbook) — copied reference
+# GM-13 — Scenario Handouts and Props
 
-Source: [Advancement and Training.md](../Rules%20and%20Mechanics/Advancement%20and%20Training.md) (source lines 2351–2353 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+**Status: Approved working GM guidance (U20-D01, 2026-12-24), playtest required; no new mechanics.** Companion to F15 (clue routes), F26 (adventure design) and GM-11. It says how to make and use handouts and props and gives fill-in templates. All handouts are fictional. Nothing here changes a rule. Handouts are optional: a scenario can be played with spoken description alone.
 
-### MC-06 Learning queue and eligibility flow (Core/GM Handbook)
-Planned → check prior level, prerequisites or scoped equivalency, access, resources, supervision → locked if unmet; otherwise ready → active when slot and time available → assessment pending after hours → completed after assessment and GM approval → award CDR and recalculate capacity. Pause/resume preserves hours. Illustrative queue: 18400 CDR, Core 3 slots; complexity-4 project III 104/160 hours (65%), complexity-2 project II 24/16 is invalid; use 12/16 (75%), complexity-3 project II 8/32 (25%). Queued projects have no credit until active. Use progress bars with numeric labels. No automatic acquisition or spending.
+## 1. Principles
 
----
+- **A handout is a clue, not a puzzle lock.** Every essential conclusion that a handout supports has at least two independent clue routes (F15). A player who loses or misreads one still has another way to the conclusion.
+- **Plain truth, imperfectly told.** Documents are written by people with their own purposes. They may be incomplete, biased or wrong in small ways, but they are never false in a way a careful reader cannot detect.
+- **Player-facing versus GM-only.** Mark each handout. GM-only material (the real cause, hidden motives) never appears on a player-facing page.
+- **Keep it short.** One page, one idea. A long document is a stack of short ones.
+- **Make it readable at the table.** Large type, clear headings, no tiny print. Provide a plain-text version for access needs.
+- **Props are optional.** An object on the table (a key, a map, a letter) adds feel. None is required to play.
 
-Source: [Injuries and Recovery.md](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md) (source lines 153–215 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+## 2. A handout record
 
-# GM-03 — Injury, Dying and Recovery Reference
-**Status:** Working canonical quick reference; numeric calibration remains provisional pending playtest.
+Each handout has this header, kept in the GM's notes (not on the page):
 
-## Injury from penetrating harm
-| Post-protection harm before HP clamp | Injury severity | Directly affected task penalty |
-|---|---|---|
-| 0 | No automatic wound | None |
-| 1 | Minor | No automatic penalty |
-| 2–3 | Moderate | −10 |
-| 4–6 | Severe | −20 |
-| 7+ | Critical | −30 or infeasible where justified |
-
-Classify by **penetrating harm before the current-HP clamp**, not raw damage or the actual HP decrement. Record both values. For example, 5 penetrating harm against 2 remaining HP causes a severe injury and reduces HP by 2. Use only the **highest applicable injury penalty once** on a task (in the Quick Start, Casual and Standard presets, injury, stress and condition penalties together are capped at −30; feasibility is judged on the raw sum first; see GM-01); do not duplicate it through attribute impairment. HP stays between 0 and maximum.
-
-## At zero HP
-| Condition | Procedure |
-|---|---|
-| Zero HP, no severe/critical harm or ongoing life-threatening cause | Stable incapacitated; no ordinary actions |
-| Zero HP following severe/critical harm or established life-threatening cause | Unstable; start with the configured deterioration limit (three boxes by default; F28B: Forgiving four, Unforgiving two) |
-| End of each **subsequent** round while unstable | Mark one box; **do not tick in the initial depletion round** |
-| Configured box limit reached | Death under Standard mortality; apply selected F07A Gentle or No death alternative where enabled |
-| Stabilization attempt, success, failure, critical failure | One procedure: F13 "Saving a fallen teammate"; one trauma kit EQ-056 consumed per attempt, success or failure |
-| Stable at zero | Still incapacitated until eligible HP recovery; consciousness is separate |
-| New harm | May reopen instability; no reset of old boxes until definitive care resolves episode |
-
-Deterioration (Standard example): □ □ □ — Use two, three or four boxes per F28B. Mark at the end of each subsequent unresolved round. No real-world medical timetable is implied.
-
-## Recovery
-| Recovery circumstance | Canonical rate / limit |
-|---|---|
-| Stable, eligible rest, recovery index below 60 | +1 HP per 24 hours |
-| Stable, eligible rest, recovery index 60 or above | +2 HP per 24 hours |
-| Qualified Medicine care, strong or better, adequate resources | +1 additional HP for that 24-hour interval |
-| Medicine standard success | Normal rest recovery only |
-| Medicine failure | No care bonus |
-| Medicine critical failure | Declared fictional setback; no automatic additional injury |
-| Total HP recovery | Maximum **3 HP per day** |
-| Unstable or deteriorating | No HP recovery |
-| Eligible quiet rest | Restore floor(max stamina / 4), minimum 1, per hour |
-| Adequate 8-hour sleep | Restore remaining stamina if no ongoing condition prevents it; **do not double count rest hours** |
-
-Recovery index = floor((2×CON + WIL)/3). One qualified care assessment per 24-hour recovery interval; no repeated bonus farming.
-
-## Injury reassessment
-| Injury | Provisional minimum eligible rest before reassessment |
-|---|---:|
-| Minor | 1 day |
-| Moderate | 3 days |
-| Severe | 7 days |
-| Critical | 14 days |
-
-**Injury penalty ends only when both** current HP is at maximum **and** the minimum eligible rest for the injury's severity has elapsed (A-7). These are **not automatic cures**. Conditions may persist; record function, care, resources and reassessment. Same rates across all profiles, but care availability changes.
-
-## Worked case
-A character with recovery index **65**, stable and eligible to rest, gains **2 HP** after 24 hours. A qualified Medicine check at **strong** success with supplies adds **1 HP**, totaling **3 HP** that day. A second helper cannot add another recovery bonus.
-
-**GM fields:** Character ____ | HP ____/____ | Injury severity ____ | Stability ____ | Boxes marked ____ / configured limit ____ | Care/resource ____ | Next recovery review ____ | Next injury reassessment ____.
-
-## Illness and exposure record (F20A Disease)
-Use the existing D-01–D-12 catalogue; do not copy its disease-specific values here. Record exposure, infection check, incubation end, next resistance interval, intervals remaining, recovery progress and target, active effect, care/supplies and reassessment. For open-ended or settlement-scale entries use their specific end conditions rather than inventing an interval count. Apply the highest injury-type penalty once. Eligible rest restores stress normally under F14; illness can prevent eligibility or affect physical recovery. OD-31 approves fictional GM defaults subject to F36.
-
-Character ____ | Illness ID ____ | Exposure/date ____ | Infection result ____ | Incubation ends ____ | Next interval ____ | Progress ____ / ____ | Effect ____ | Care/supplies ____ | End/review ____.
-
----
-
-Source: [Investigation.md](../Rules%20and%20Mechanics/Investigation.md) (source lines 106–145 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
-
-# GM-06 — Investigation and Evidence GM Tables
-**Status:** Canonical-source-derived aid, no new resolution rules.
-
-## Run an investigation
-| GM decision | Procedure |
-|---|---|
-| Establish truth | Record what happened, who was involved, timeline, motive and locations **privately** |
-| Establish essential conclusion | Provide at least **two independent discovery routes**; prefer three |
-| Obvious accessible evidence | Reveal **without a roll** |
-| Uncertain details | Select Search (observation), Research (records), Forensics (interpretation), or PER (immediate cues) |
-| Failed check | Apply declared time/detail/reliability consequence; **do not erase obvious evidence** |
-| Competing accounts | Record separately; no automatic truth detection |
-| Verification | Corroboration or appropriate method; custody gap creates uncertainty, not automatic falsity |
-| Player inference | Present observations and uncertainty; players decide what they believe |
-| Puzzle obstacle | Supply equivalent accessible route rather than requiring specialized player knowledge |
-
-## Clue routing table
-| Essential conclusion | Route A | Route B | Route C (optional) | Shared bottleneck? |
-|---|---|---|---|---|
-| __________________ | __________ | __________ | __________ | □ Yes □ No |
-| __________________ | __________ | __________ | __________ | □ Yes □ No |
-| __________________ | __________ | __________ | __________ | □ Yes □ No |
-
-**Example (from F15):** A meeting is supported by a witness, a receipt and an independent public record. Missing one route must not eliminate all access to the conclusion.
-
-## Evidence card
 | Field | Entry |
 |---|---|
-| Evidence ID / short description | __________________ |
-| Source / provenance | __________________ |
-| Observed time / discovered time | __________________ |
-| Observation / inference / rumor / verified | __________________ |
-| Reliability and reason | __________________ |
-| Links to other evidence | __________________ |
-| Access and visibility (player/GM) | __________________ |
-| Custody or handling history (if used) | __________________ |
-| Outstanding verification | __________________ |
+| ID and title | E.g. H-1, Toll ledger page |
+| Audience | Player-facing or GM-only |
+| Found where | Location and how |
+| Clue routes it supports | E.g. C1 route A |
+| Reliability | Accurate, partial, biased or misleading, and how |
+| Print notes | Paper, size, aging, redactions |
 
-**Session loop:** question → feasible method → obvious facts → optional uncertain-detail check → elapsed time → evidence/hypothesis update. Standard uses clue cards; Advanced adds custody/competing hypotheses; Simulation may record more detail. Do not expose GM-only truth in player handouts.
+C1 is a conclusion the scenario needs; route A is one way to reach it.
 
----
+## 3. Templates
 
-# Restricted GM reference — Optional Rules
+**Document template** (printed, typed or written by hand)
+```
+[Source: office, person or system]
+[Date and time]
+[Title]
+[Body: 5 to 12 lines]
+[Signature, stamp, or log id]
+```
+**Evidence tag** (for a physical item)
+```
+Item: ____   Found: ____   By: ____   Date: ____   Notes: ____
+```
+**Timeline board** (a blank for players)
+```
+When | What happened | Source | Sure / Not sure
+```
 
-Source: [Optional Rules.md](../Rules%20and%20Mechanics/Optional%20Rules.md) (source lines 723–784 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+## 4. Clue coverage check
 
-**GM ONLY — BEGIN**
+Before play, list each essential conclusion and the ways to reach it.
 
-# Anomaly catalogue — twelve original anomalies (approved direction, 2026-11-25)
-
-Status: **Approved by Jason as the working catalogue.** Original concepts; descriptions may be refined in the Anomaly Compendium. Owning book: Anomaly Compendium. Optional module (F25): the core game is complete without it, and every anomaly has a grounded reading.
-
-## Template (F25 dossier, existing rules only)
-Each entry has: category, observable signs, triggers, effects, limits, discovery routes (at least two independent, F15), counterplay, and **three readings**: *Grounded* (a mundane explanation the GM can choose), *Ambiguous* (evidence supports more than one view; the GM may leave it open), *Optional supernatural* (only if the group opts in). Effects use only Section 4.3 condition penalties (−10/−20/−30), Section 4.4 pressure events (low 5, moderate 10, high 20; one check per distinct event, no repeated farming) and Section 4.2 harm profiles. No new dice, no sanity track, no automatic condition (F25). GM truth stays out of handouts.
-
-| # | Name | Category |
+| Conclusion | Handout routes | Other routes (people, places) |
 |---|---|---|
-| A-01 | The Insistent Memory | Psychological |
-| A-02 | Shared Sleep | Psychological |
-| A-03 | The Answering Line | Technological |
-| A-04 | Ghost Schedule | Technological |
-| A-05 | The Quiet Bloom | Biological |
-| A-06 | Hollow Hive | Biological |
-| A-07 | Whiteout Pocket | Environmental |
-| A-08 | The Long Echo | Environmental |
-| A-09 | Return Visitors | Paranormal |
-| A-10 | The Counting House | Paranormal |
-| A-11 | Borrowed Hours | Cosmic |
-| A-12 | The Wrong Sky | Cosmic |
+| C1 ____ | ____ | ____ |
+| C2 ____ | ____ | ____ |
 
-## Psychological
-**A-01 The Insistent Memory.** *Signs:* several unconnected people recall the same detailed event that no record supports. *Trigger:* exposure to a specific location or object. *Effect:* moderate pressure event on discovering the contradiction; −10 to tasks needing confident recall until resolved. *Limits:* only memory, never behaviour control; affects people who touch the object. *Discovery:* conflicting witness statements; the object traced to a common source. *Counterplay:* remove the object; document and cross-check records. *Grounded:* suggestion and a viral false story. *Ambiguous:* a group belief that has taken on a life of its own. *Supernatural:* the place keeps an imprint.
+Every essential conclusion needs at least two independent routes in play. If a handout is lost, another route must remain. Two copies of the same document are one route.
 
-**A-02 Shared Sleep.** *Signs:* a group dreams the same setting for a week. *Trigger:* shared shelter or proximity. *Effect:* a low pressure event on a genuinely distinct troubling night; unchanged repetition is not a new pressure event. Eligible sleep and quiet rest recover stress normally under F14; exposure may make rest ineligible only under F14's ordinary conditions. *Limits:* ends when the group separates for a few days. *Discovery:* dream journals; a shared environmental cause such as noise or a gas leak. *Counterplay:* change shelter, separate, seek medical review. *Grounded:* shared stressor plus conversation. *Ambiguous:* an unknown environmental trigger. *Supernatural:* a place or presence reaching out.
+## 5. Using handouts at the table
 
-## Technological
-**A-03 The Answering Line.** *Signs:* an out-of-service phone or radio line answers with partial voices. *Trigger:* dialing a specific number or tuning a frequency at night. *Effect:* moderate pressure event the first time; no harm. *Limits:* audio only, certain devices only. *Discovery:* call logs, device teardown, spectrum scan. *Counterplay:* disconnect, trace, shield. *Grounded:* crosstalk and a buffer replaying old calls. *Ambiguous:* an unexplained signal source. *Supernatural:* the dead speaking.
+- **Hand them over when found**, not before. A handout earned is more satisfying than one given.
+- **Let players write on them.** Notes, circles and questions are part of the game.
+- **Do not explain.** If the table misreads something, let it; the correction comes through another route.
+- **Keep a GM copy** with the reliability notes.
+- **Paper is enough.** A plain-text copy may also be shared on a screen if the group likes. Nothing depends on it.
 
-**A-04 Ghost Schedule.** *Signs:* automated systems run tasks nobody scheduled, at the same hour. *Trigger:* one building's control system. *Effect:* resource drain or misdirected machinery; harm only if people stand in the way (4.2 environmental, high). *Limits:* confined to one network. *Discovery:* system logs; maintenance records. *Counterplay:* isolate or reset the system. *Grounded:* an orphan script and a clock fault. *Ambiguous:* tampering by an unknown party. *Supernatural:* a will in the machine.
+## 6. Example (illustrative, any setting)
 
-## Biological
-**A-05 The Quiet Bloom.** *Signs:* an unfamiliar fungus-like growth spreads in damp rooms; people nearby feel lethargic. *Trigger:* extended stay in the affected rooms. *Effect:* −10 to physical tasks after repeated days, and physical recovery is blocked while exposed. Psychological recovery remains governed by F14, with no anomaly-specific restriction. *Limits:* needs humidity; dies in dry conditions. *Discovery:* sample analysis; local medical clustering. *Counterplay:* dry and ventilate, remove material, seek care. *Grounded:* ordinary mold of an unusual species. *Ambiguous:* a novel organism. *Supernatural:* something feeding on the building.
+*The conclusion:* C1, the bridge was closed before the flood, not because of it.
 
-**A-06 Hollow Hive.** *Signs:* an apiary or colony abandons its home overnight with food stores intact. *Trigger:* a nearby specific plant or chemical. *Effect:* resource loss; stings if disturbed (low harm). *Limits:* affects only insect colonies and a few animals. *Discovery:* the site and field notes; a plant survey. *Counterplay:* remove the source, relocate colonies. *Grounded:* collapse from pests or chemicals. *Ambiguous:* an unidentified toxin. *Supernatural:* the colonies fled something unseen.
+*The player page:*
+```
+Toll house, Millford Bridge
+Second day of the thaw
+CLOSED BY ORDER OF THE WARDEN
+Carts turned back: 3. Tolls taken: none.
+Masons sent for. Told them to bring rope.
+River low. Fair weather.
+                            O. Pell, keeper
+```
 
-## Environmental
-**A-07 Whiteout Pocket.** *Signs:* a patch of terrain where fog and sound dampen unpredictably and navigation gear misreads. *Trigger:* entering at certain temperature and wind. *Effect:* getting lost (Navigation at −20), stress if separated. *Limits:* fixed area; ends when conditions change. *Discovery:* local guides; weather and terrain survey. *Counterplay:* markers, rope lines, avoidance. *Grounded:* microclimate and magnetic ore. *Ambiguous:* an unusual atmospheric effect. *Supernatural:* ground that wants visitors.
+*The GM's record:* H-1, Toll ledger page. Player-facing. Found in the toll house, on an open shelf. Supports C1 route A. Reliability: accurate; the keeper does not say why the bridge was closed. Print notes: one small sheet, any paper.
 
-**A-08 The Long Echo.** *Signs:* a valley repeats sounds seconds late and altered. *Trigger:* a loud sound inside the valley. *Effect:* low pressure event; may mask real danger sounds (Search −10). *Limits:* acoustic only. *Discovery:* sound recording and mapping. *Counterplay:* avoid, or use non-sound signals. *Grounded:* terrain acoustics. *Ambiguous:* an unexplained delay. *Supernatural:* the valley remembering.
+*Coverage:* C1 route A is this page. Route B is the mason, who will say when she was sent for. The page can burn and the conclusion is still within reach.
 
-## Paranormal
-**A-09 Return Visitors.** *Signs:* a closed house is entered at night; items are moved, nothing is taken. *Trigger:* an anniversary or a family member's presence. *Effect:* moderate pressure event; no harm. *Limits:* only moves objects, never attacks. *Discovery:* cameras, logs, neighbour accounts. *Counterplay:* secure the house, investigate, talk to family. *Grounded:* a hidden resident or sleepwalker. *Ambiguous:* unexplained motion. *Supernatural:* a lingering presence.
+## 7. Judgment-call register
 
-**A-10 The Counting House.** *Signs:* an archive keeps correct counts of things that should be unknowable. *Trigger:* asking it a count. *Effect:* an information advantage with a declared cost (time, a favor); high pressure event if the count concerns a person. *Limits:* answers numbers only. *Discovery:* records, repeated queries. *Counterplay:* stop using it, destroy records. *Grounded:* an unusually clever filing system. *Ambiguous:* a hidden informant. *Supernatural:* an entity that counts.
+1. The structure of the handout record and the templates.
+2. The decision to give every handout a reliability note.
 
-## Cosmic
-**A-11 Borrowed Hours.** *Signs:* clocks in one building disagree with the outside by exactly one hour, growing daily. *Trigger:* staying inside long enough. *Effect:* confusion and schedule failures; moderate pressure event on realization. *Limits:* returns to normal on leaving. *Discovery:* synchronized clocks and logs. *Counterplay:* leave, use outside timekeeping. *Grounded:* a faulty network time source. *Ambiguous:* unexplained timing drift. *Supernatural:* time bending around the place.
+## 8. Acceptance
 
-**A-12 The Wrong Sky.** *Signs:* observers see the same unfamiliar star pattern for a few minutes on clear nights. *Trigger:* a specific night and location. *Effect:* high pressure event for those who study it; no physical harm. *Limits:* visual only; does not recur on schedule. *Discovery:* photographs, telescope data, sky charts. *Counterplay:* record it, avoid dwelling on it. *Grounded:* an atmospheric or satellite effect. *Ambiguous:* an unidentified object. *Supernatural:* a sky from somewhere else.
-
-**Owner-approved Block 3 reconciliation:** A-02 and A-05 preserve ordinary F14 stress recovery whenever its eligibility requirements are met. Neither causes permanent stress loss; A-05's physical restriction does not modify F14.
-
-## Block 3 production notes (Proposed)
-Open with campaign opt-in, agreed boundaries and grounded/ambiguous/optional supernatural readings (F25). Organize the existing A-01–A-12 dossiers by their six catalogue categories; preserve original concepts. Each dossier separates observable player-facing information from GM truth and records triggers, limits, independent discovery routes, counterplay, exposure and resolution. Link F15, F12/F13, F14 and F24 for their respective procedures rather than reprinting alternate mechanics.
-
-A-02 and A-05 now follow Jason's approved recovery reconciliation: eligible F14 rest recovers stress normally; no automatic or permanent psychological loss. A-05's physical recovery restriction is separate. A-02 repeated exposure requires a distinct event to trigger pressure. Record the interpretation chosen for each campaign without making it universal canon.
+Not playtested (F36).
 
 **GM ONLY — END**
 
 ---
+---
 
-Source: [Psychology.md](../Rules%20and%20Mechanics/Psychology.md) (source lines 136–207 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
+# Rules kept in their own files
 
-# GM-04 — Psychology: Stress, Resilience and Major Events
-**GM desk reference — approved rules.** No additional sanity pool, pressure die, insanity table or forced character behavior.
+Each rule has one home, so a correction is made once. The sections below used to be copied here. They now say what the rule covers and where it is. The old headings are kept so that older references still arrive in the right place. The former text is [archived](../Archive/Superseded%20Material/U20%20GM%20Rules%20and%20Campaign%20Management.md).
 
-## 1. Set up once per character
-**Resilience P = floor((WIL + CON)/2).** Stress starts at **0/100**, unless established history says otherwise. Calculate these thresholds **once**, and only recalculate if P changes:
+In a printed game nobody should have to follow a link: every derived Gamemaster Manual prints the applicable rules in full ([Publication Standards](../Governance/PUBLICATION-STANDARDS.md#one-source-complete-manuals)).
 
-| Strained begins | Pressured begins | Overwhelmed begins |
-|---|---|---|
-| max(1, ceil(P/2)) | max(1, P) | max(1, min(100, P+25)) |
+## MC-06 — Learning queue and eligibility
 
-**Example P=50:** Composed 0–24; Strained 25–49; Pressured 50–74; Overwhelmed 75–100.
+<a id="mc-06-learning-queue-and-eligibility-flow-coregm-handbook--copied-reference"></a><a id="mc-06-learning-queue-and-eligibility-flow-coregm-handbook"></a>The order in which a planned course becomes ready, active, assessed and complete: [Advancement and Training, MC-06](../Rules%20and%20Mechanics/Advancement%20and%20Training.md#mc-06-learning-queue-and-eligibility-flow-coregm-handbook).
 
-## 2. Meaningful pressure event: one WIL check
-**Only distinct consequential events qualify.** No roll for ordinary tension, routine inconvenience or repeated unchanged exposure. Declare stakes and intensity first; use the ordinary D100 WIL rules.
+## GM-03 — Injury, Dying and Recovery Reference
 
-| Event intensity | Low | Moderate | High |
-|---|---:|---:|---:|
-| Stress value | 5 | 10 | 20 |
+Injury severity, what happens at zero HP, recovery rates, reassessment and the illness record: [Injuries and Recovery, GM-03](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#gm-03--injury-dying-and-recovery-reference). The full procedure for helping someone who has fallen is F13, "Saving a fallen teammate", in the same file.
 
-| WIL outcome | Stress gained |
-|---|---|
-| Strong / exceptional / critical success | 0 |
-| Standard success | floor(intensity/2) |
-| Failure | Full intensity |
-| Critical failure | Intensity +5 |
+Parts: <a id="injury-from-penetrating-harm"></a>[Injury from penetrating harm](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#injury-from-penetrating-harm) · <a id="at-zero-hp"></a>[At zero HP](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#at-zero-hp) · <a id="recovery"></a>[Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#recovery-1) · <a id="injury-reassessment"></a>[Injury reassessment](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#injury-reassessment) · <a id="worked-case"></a>[Worked case](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#worked-case) · <a id="illness-and-exposure-record-f20a-disease"></a>[Illness and exposure record (F20A Disease)](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#illness-and-exposure-record-f20a-disease).
 
-Clamp current Stress to **0–100**. Do not add a D20 pressure roll.
+## GM-06 — Investigation and Evidence GM Tables
 
-**Examples by intensity:** F14A (GM guidance) lists worked examples for 5, 10 and 20 to help choose the tier.
+Setting up a case, routing clues so that no essential conclusion depends on one roll, and the evidence card: [Investigation, GM-06](../Rules%20and%20Mechanics/Investigation.md#gm-06--investigation-and-evidence-gm-tables).
 
-## 3. Apply the current band
-| Band | When Stress is… | Relevant-task penalty |
-|---|---|---:|
-| Composed | Below strained threshold | 0 |
-| Strained | At least strained threshold | −5 |
-| Pressured | At least pressured threshold | −10 |
-| Overwhelmed | At least overwhelmed threshold | −20 |
+Parts: <a id="run-an-investigation"></a>[Run an investigation](../Rules%20and%20Mechanics/Investigation.md#run-an-investigation) · <a id="clue-routing-table"></a>[Clue routing table](../Rules%20and%20Mechanics/Investigation.md#clue-routing-table) · <a id="evidence-card"></a>[Evidence card](../Rules%20and%20Mechanics/Investigation.md#evidence-card).
 
-**Use the highest applicable band only, including coincident thresholds.** Penalty applies **only** when pressure materially affects the task; never duplicate the same WIL impairment. Overwhelmed characters retain player choice: pause, continue, seek support, withdraw or another feasible response.
+## Anomalies (F25)
 
-## 4. Major psychological event: optional lasting consequence
-A **singular severe event** or **sustained overwhelmed state** may justify a *player/GM-agreed* persistent fictional condition **in addition to** the existing Stress score. It is not automatic at a number and requires **no second roll**.
+<a id="restricted-gm-reference--optional-rules"></a><a id="anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25"></a>Anomalies are optional and off unless the group chooses them. Everything needed to run one is in [F25](../Rules%20and%20Mechanics/Optional%20Rules.md#f25-anomalies-and-optional-horror): opting in by agreed tone and boundaries, no compulsory supernatural explanation, and existing rules for evidence, pressure and harm.
 
-| Record | GM and player decide |
-|---|---|
-| Event | What happened and why it matters to this character |
-| Specific trigger | Which future circumstances bring it into play |
-| One concrete effect | A relevant functional or social consequence, **not** a second blanket penalty |
-| Character response | What the **player** chooses to do |
-| Support / review | What may help, and the in-world date for reassessment |
+- <a id="template-f25-dossier-existing-rules-only"></a>**Dossier and the three readings** (grounded, ambiguous, supernatural): [template](../Rules%20and%20Mechanics/Optional%20Rules.md#template-f25-dossier-existing-rules-only).
+- <a id="psychological"></a><a id="technological"></a><a id="biological"></a><a id="environmental"></a><a id="paranormal"></a><a id="cosmic"></a><a id="block-3-production-notes-proposed"></a>**Twelve written entries, A-01 to A-12:** these are the source game's own fiction, not Foundation content, and no campaign needs them. They stay intact in [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md#anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25), with their specific rulings, until U21 moves them to the archive (U20-D06). The former copy here is [archived](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/U20%20-%20Setting%20Content.md).
 
-**Examples:** a survivor hesitates to return to one hazardous site; a witness is wary of a particular organization; an investigator asks for a pause before revisiting a distressing case. These are negotiated fictional effects, not diagnoses, compulsory phobias or forced loss of control. Existing checks resolve uncertain actions. Do not stack a second version of an existing stress penalty. Conditions change or clear through agreed reassessment, not arbitrary permanence.
+## GM-04 — Psychology: Stress, Resilience and Major Events
 
-## 5. Recovery table
-| Safe situation | Stress reduction |
-|---|---:|
-| One quiet hour | −5 |
-| Adequate eight-hour sleep | −20 **instead of** hourly recovery for those same hours |
-| Consensual supportive interaction, appropriate skill succeeds | Additional −5, **once daily** |
-| Ongoing acute threat | No recovery |
+Pressure checks, stress bands, major events and recovery: [Psychology, GM-04](../Rules%20and%20Mechanics/Psychology.md#gm-04--psychology-stress-resilience-and-major-events). Players keep control of how their characters respond.
 
-## 6. Fast GM record
-Character ______ | P ______ | Stress ______/100 | Strained at ______ | Pressured at ______ | Overwhelmed at ______
+Parts: <a id="1-set-up-once-per-character"></a>[1. Set up once per character](../Rules%20and%20Mechanics/Psychology.md#1-set-up-once-per-character) · <a id="2-meaningful-pressure-event-one-wil-check"></a>[2. Meaningful pressure event: one WIL check](../Rules%20and%20Mechanics/Psychology.md#2-meaningful-pressure-event-one-wil-check) · <a id="3-apply-the-current-band"></a>[3. Apply the current band](../Rules%20and%20Mechanics/Psychology.md#3-apply-the-current-band) · <a id="4-major-psychological-event-optional-lasting-consequence"></a>[4. Major psychological event: optional lasting consequence](../Rules%20and%20Mechanics/Psychology.md#4-major-psychological-event-optional-lasting-consequence) · <a id="5-recovery-table"></a>[5. Recovery table](../Rules%20and%20Mechanics/Psychology.md#5-recovery-table) · <a id="6-fast-gm-record"></a>[6. Fast GM record](../Rules%20and%20Mechanics/Psychology.md#6-fast-gm-record).
 
-Event / intensity ______ | WIL result ______ | Stress gained ______ | Current band ______ | Does pressure affect this task? □ Yes □ No
+## GM-01 — Difficulty and Checks Quick Reference
 
-**Major event only:** Trigger ______ | One effect ______ | Player response ______ | Support ______ | Review date ______
+When to roll, stating stakes, the difficulty ladder, outcome bands, helping, retrying, extended tasks and required dice: [Resolution, GM-01](../Rules%20and%20Mechanics/Resolution.md#gm-01--difficulty-and-checks-quick-reference). Extended tasks use [Universal Progress Tracking](../Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md): sizes 4, 6, 8 and 12; failure 0, standard and strong success +1, exceptional and critical success +2, assured routine work +1.
 
-**Pacing check:** meaningful distinct event? If no, **skip the WIL roll**. The psychology system is a tool for consequential fiction, not a check for every tense scene.
+Parts: <a id="before-the-roll"></a>[Before the roll](../Rules%20and%20Mechanics/Resolution.md#before-the-roll) · <a id="table-communication-and-reading-results"></a>[Table communication and reading results](../Rules%20and%20Mechanics/Resolution.md#table-communication-and-reading-results) · <a id="difficulty-ladder-r03"></a>[Difficulty ladder (R03)](../Rules%20and%20Mechanics/Resolution.md#difficulty-ladder-r03) · <a id="stacked-penalties-order-and-cap-quick-start-casual-and-standard"></a>[Stacked penalties: order and cap (Quick Start, Casual and Standard)](../Rules%20and%20Mechanics/Resolution.md#stacked-penalties-order-and-cap-quick-start-casual-and-standard) · <a id="competency-bonus-existing-approved-values"></a>[Competency bonus (existing approved values)](../Rules%20and%20Mechanics/Resolution.md#competency-bonus-existing-approved-values) · <a id="d100-outcome-bands-r06"></a>[D100 outcome bands (R06)](../Rules%20and%20Mechanics/Resolution.md#d100-outcome-bands-r06) · <a id="assistance-and-retry-r02"></a>[Assistance and retry (R02)](../Rules%20and%20Mechanics/Resolution.md#assistance-and-retry-r02) · <a id="extended-tasks-consolidated"></a>[Extended tasks (consolidated)](../Rules%20and%20Mechanics/Resolution.md#extended-tasks-consolidated) · <a id="optional-independent-circumstance-d20-r04"></a>[Optional independent circumstance D20 (R04)](../Rules%20and%20Mechanics/Resolution.md#optional-independent-circumstance-d20-r04) · <a id="source-checked-worked-examples"></a>[Source-checked worked examples](../Rules%20and%20Mechanics/Resolution.md#source-checked-worked-examples) · <a id="required-dice"></a>[Required dice](../Rules%20and%20Mechanics/Resolution.md#required-dice).
 
-Illness may prevent rest qualifying; whenever rest qualifies, normal F14 stress recovery applies. See [F20A (Disease)](../Rules%20and%20Mechanics/Disease.md).
+## GM chance roll on one D20
+
+<a id="gm-chance-roll--copied-reference"></a><a id="gm-chance-roll"></a>A yes-or-no circumstance that no character's ability decides and no rule covers: [GM chance roll](../Rules%20and%20Mechanics/Resolution.md#gm-chance-roll). Set the chance first, then roll one D20.
+
+## GM-07 — Social Interaction and Reputation GM Tables
+
+Offers and refusals, standing from −10 to +10, what to keep apart, the NPC card and legal consequences: [Social Interaction, GM-07](../Rules%20and%20Mechanics/Social%20Interaction.md#gm-07--social-interaction-and-reputation-gm-tables). The granular legal values are owner-approved (OD-29), playtest required.
+
+Parts: <a id="adjudicate-social-scenes"></a>[Adjudicate social scenes](../Rules%20and%20Mechanics/Social%20Interaction.md#adjudicate-social-scenes) · <a id="npc-attitude-and-faction-standing-10-to-10"></a>[NPC attitude and faction standing (−10 to +10)](../Rules%20and%20Mechanics/Social%20Interaction.md#npc-attitude-and-faction-standing-10-to-10) · <a id="keep-these-distinct"></a>[Keep these distinct](../Rules%20and%20Mechanics/Social%20Interaction.md#keep-these-distinct) · <a id="npc-social-card"></a>[NPC social card](../Rules%20and%20Mechanics/Social%20Interaction.md#npc-social-card) · <a id="legal-consequences-f16a--procedure-owner-approved-unreviewed-granular-values-proposed-playtest-required"></a>[Legal consequences (F16A — procedure, granular fictional values and owning clarifications owner-approved (OD-29); playtest required)](../Rules%20and%20Mechanics/Social%20Interaction.md#legal-consequences-f16a--procedure-granular-fictional-values-and-owning-clarifications-owner-approved-od-29-playtest-required).
+
+## GM-09 — Survival and Resource Reference
+
+Daily needs, the shortage lookup, the resource ledger, hazards, load and the hazard and illness references: [Survival, GM-09](../Rules%20and%20Mechanics/Survival.md#gm-09--survival-and-resource-reference). Environmental hazards (F19C) are owner-approved, playtest required.
+
+Parts: <a id="daily-baseline-approved"></a>[Daily baseline (approved)](../Rules%20and%20Mechanics/Survival.md#daily-baseline-approved) · <a id="daily-gm-resource-ledger"></a>[Daily GM resource ledger](../Rules%20and%20Mechanics/Survival.md#daily-gm-resource-ledger) · <a id="deprivation-quick-reference--approved-playtest-required"></a>[Deprivation quick reference — approved, playtest required](../Rules%20and%20Mechanics/Survival.md#deprivation-quick-reference--approved-playtest-required) · <a id="b05"></a>[B05](../Rules%20and%20Mechanics/Survival.md#b05) · <a id="environmental-hazard-quick-reference-f19c--source-status-proposed-playtest-required"></a>[Environmental hazard quick reference (F19C — owner-approved 2026-12-15, playtest required)](../Rules%20and%20Mechanics/Survival.md#environmental-hazard-quick-reference-f19c--owner-approved-2026-12-15-playtest-required) · <a id="equipment-and-load-desk-reference-f17"></a>[Equipment and load desk reference (F17)](../Rules%20and%20Mechanics/Survival.md#equipment-and-load-desk-reference-f17) · <a id="hazard-and-animal-catalogue-outline-proposed"></a>[Hazard and animal catalogue outline (Proposed)](../Rules%20and%20Mechanics/Survival.md#hazard-and-animal-catalogue-outline-proposed) · <a id="block-4-catalogue-completion-proposed"></a>[Block 4 catalogue completion (Proposed)](../Rules%20and%20Mechanics/Survival.md#block-4-catalogue-completion-proposed) · <a id="horse-travel-draft-and-pack-transport"></a>[Horse travel, draft and pack transport](../Rules%20and%20Mechanics/Survival.md#horse-travel-draft-and-pack-transport) · <a id="disease-and-illness"></a>[Disease and illness](../Rules%20and%20Mechanics/Survival.md#disease-and-illness) · <a id="blocks-56-applications"></a>[Blocks 5–6 applications](../Rules%20and%20Mechanics/Survival.md#blocks-56-applications).
+
+The twelve disease profiles are in [Disease Profiles](Disease%20Profiles.md); the player procedure is [F20A (Disease)](../Rules%20and%20Mechanics/Disease.md).
+
+## GM-08 — Travel and Exertion Reference
+
+Resolving a journey, the route worksheet, foot travel tables and the vehicle record: [Travel and Environment, GM-08](../Rules%20and%20Mechanics/Travel%20and%20Environment.md#gm-08--travel-and-exertion-reference).
+
+Parts: <a id="travel-resolution"></a>[Travel resolution](../Rules%20and%20Mechanics/Travel%20and%20Environment.md#travel-resolution) · <a id="route-worksheet"></a>[Route worksheet](../Rules%20and%20Mechanics/Travel%20and%20Environment.md#route-worksheet) · <a id="standard-foot-travel-desk-table-f19b"></a>[Standard foot travel desk table (F19B)](../Rules%20and%20Mechanics/Travel%20and%20Environment.md#standard-foot-travel-desk-table-f19b) · <a id="fractional-travel-lookup-f19b-owner-approved"></a>[Fractional travel lookup (F19B, owner-approved)](../Rules%20and%20Mechanics/Travel%20and%20Environment.md#fractional-travel-lookup-f19b-owner-approved) · <a id="vehicle-record-format"></a>[Vehicle record format](../Rules%20and%20Mechanics/Travel%20and%20Environment.md#vehicle-record-format).
 
 ---
 
-Source: [Resolution.md](../Rules%20and%20Mechanics/Resolution.md) (source lines 86–199 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
-
-# GM-01 — Difficulty and Checks Quick Reference
-**Status:** Canonical-source-derived printable GM aid; no new mechanics. Use alongside the complete rules.
-
-## Before the roll
-For an ungoverned circumstance independent of ability, see [GM chance roll](../Rules%20and%20Mechanics/Resolution.md#gm-chance-roll). The steps below cover character checks.
-
-1. Is the attempt feasible? If impossible, explain the barrier; if routine and uncontested, resolve without rolling.
-2. Establish intent, stakes, time and consequences. Choose a **skill** if learned technique matters; otherwise a **full effective attribute** for raw capacity (R01).
-3. Select one inherent difficulty, then distinct situational modifiers and eligible assistance. Apply each source once; clamp final D100 target to **1–99** after summing.
-4. Roll D100. Natural **01** is critical success; **100** is critical failure. A successful opposed action must strictly win the opposition (category, then signed margin); a tie preserves status quo.
-
-## Table communication and reading results
-*Guidance and clarification added 2026-12-15 by owner decision D-10-1. It has no mechanical effect and changes no dice, probability, threshold, penalty, reward, advancement or existing outcome definition.*
-
-**Before the roll.** Ask for the intended outcome and approach. Say what is at stake and any risk the character could perceive. The player may then commit, change the approach, or use a lever the rules already give: help, preparation, more time, a retry that carries a declared cost, or a push. Risks the character could not reasonably perceive may remain hidden. Consequences should follow logically from the established circumstances and applicable rules rather than being introduced arbitrarily after the roll.
-
-**Reading a success.** Failure: the intent is not achieved and a declared consequence applies. Standard: the intent is achieved as stated. Strong: achieved with a small extra benefit in time, quality, subtlety or information. Exceptional: a notable extra benefit. Critical success: an outstanding result. Critical failure: the declared consequence plus a complication. These are fictional benefits. They add no numeric bonus, progress or harm beyond what an owning rule already gives. Where appropriate, these degrees guide the fictional interpretation of the result. Specific subsystem rules take precedence, and additional benefits must not duplicate effects already awarded by those rules.
-
-**Choosing the scale.** No roll for routine or impossible actions. One check (R01) for a single uncertain act. Assisted (R02) when helpers contribute. Extended (Universal Progress Tracking) for sustained work. Opposed checks for contests. Group procedures (F12C) for many participants. Organization and world procedures (F23, F24) for institutions and regions.
-
-## Difficulty ladder (R03)
-| Task difficulty | Target modifier |
-|---|---:|
-| Very easy | +30 |
-| Easy | +20 |
-| Favorable | +10 |
-| Standard | 0 |
-| Challenging | −10 |
-| Difficult | −20 |
-| Severe | −30 |
-| Extreme | −40 |
-
-**Example:** base skill 60 gives targets **90 / 80 / 70 / 60 / 50 / 40 / 30 / 20** across the ladder, before other distinct modifiers.
-
-## Stacked penalties: order and cap (Quick Start, Casual and Standard)
-Advanced and Simulation keep cumulative penalties with no −30 cap (step 2 is skipped; the raw −40 infeasibility test still applies).
-1. **Feasible?** Judge on the raw penalties first: raw sum over −40, or impossible in the fiction, means no roll.
-2. **Cap:** injury (highest once) + stress band (highest once) + conditions, combined no worse than **−30**.
-3. **Difficulty** (R03 ladder) is applied separately, outside the cap.
-4. Add bonuses, clamp 1–99, roll. Example: skill 60 + III (+10), injury −20, pressured −10, condition −10 (raw −40, capped −30), Challenging −10: target 30. Raw −60 is infeasible, not a capped roll.
-
-## Competency bonus (existing approved values)
-| Competency level | Untrained | I | II | III | IV | V |
-|---|---:|---:|---:|---:|---:|---:|
-| Bonus to the D100 target | +0 | +0 | +5 | +10 | +15 | +20 |
-
-Apply only the **highest** applicable competency bonus once per check; never sum overlapping competencies or earlier level totals (historical source: DESIGN-NOTES; B(L)=5×max(0,L−1)). Example: skill 60, Difficult (−20), competency IV (+15) gives a target of 55.
-
-## D100 outcome bands (R06)
-For final target **T**, after clamp: 01 critical success; rolls **02 through floor(T/5)** exceptional; rolls **floor(T/5)+1 through floor(T/2)** strong; remaining rolls through **T** standard; rolls above T through **99** failure; 100 critical failure. Empty ranges do not apply. A higher degree always takes precedence.
-
-| Final target | Critical | Exceptional | Strong | Standard | Failure | Critical failure |
-|---:|---:|---:|---:|---:|---:|---:|
-| 10 | 1% | 1% | 3% | 5% | 89% | 1% |
-| 30 | 1% | 5% | 9% | 15% | 69% | 1% |
-| 50 | 1% | 9% | 15% | 25% | 49% | 1% |
-| 70 | 1% | 13% | 21% | 35% | 29% | 1% |
-| 90 | 1% | 17% | 27% | 45% | 9% | 1% |
-
-## Assistance and retry (R02)
-| Situation | Canonical handling |
-|---|---|
-| One eligible helper | +5 to lead's target |
-| Two eligible helpers | +10 total; **maximum two** |
-| Helper cannot contribute | No bonus |
-| Repeating unchanged failed attempt | Not allowed |
-| Retry with changed circumstances or meaningful cost | May be attempted |
-| Optional push after noncritical failure | Once if plausible; announce additional risk; second failure incurs declared consequence |
-| Critical failure, irreversible action, unchanged opposed contest | No ordinary push |
-
-## Extended tasks (consolidated)
-Standard tracker sizes 4, 6, 8 and 12; failure 0, standard and strong success +1, exceptional and critical success +2, assured routine work +1 without a roll. The full procedure is in [Universal Progress Tracking](../Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md).
-
-## Optional independent circumstance D20 (R04)
-Use only when a **separate** uncertain consequence matters and its categories are declared before rolling; it never overrides the D100 result.
-
-| D20 | Independent outcome |
-|---|---|
-| 1–3 | Major complication |
-| 4–7 | Minor complication |
-| 8–17 | Neutral |
-| 18–20 | Opportunity |
-
-R05: Psychological pressure uses existing D100/stress rules, **not** a separate pressure die.
-
-## Source-checked worked examples
-1. **Raw strength:** STR 65, challenging −10 → target **55**; D100 22 is **strong** (floor(55/2)=27).
-2. **Two helpers:** skill 55, two eligible helpers +10, difficult −20 → target **45**.
-3. **Difficulty only:** skill 60, severe −30 → target **30**; roll 26 is **standard** (strong threshold 15).
-4. **Extended task:** substantial target 6; strong +2, failure 0, exceptional +3, standard +1 → **6** progress in four intervals.
-5. **Target clamp:** raw attribute 95, very easy +30 → target **99**, not 125; natural 100 still critical failure.
-6. **Independent consequence:** repair check succeeds, optional D20 result 5 gives minor complication such as extra spare part consumed; **repair remains successful**.
-
-**Investigation caution (F15):** obvious essential evidence is not withheld by a failed roll. Roll for uncertain interpretation, reliability, timing or additional detail, not whether the plot can proceed.
-
-## Required dice
-
-Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §7.2a (owner approved 2026-11-26). **D100 and D20 are the only required dice** in all three eras and every play mode. D100 resolves checks and attacks. D20 resolves harm, table picks or optional independent circumstances, never an automatic second check. No rule may require another die type without explicit owner approval. Earlier D4, D6, D8 and D10 harm dice are superseded.
-
----
-
-# GM chance roll — copied reference
-
-Source: [Resolution.md](../Rules%20and%20Mechanics/Resolution.md) (source lines 30–47 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
-
-### GM chance roll
-
-In every campaign profile, use this only for an uncertain circumstance governed entirely by probability when no ability check or existing procedure applies. Resolve certain or impossible outcomes directly. If skill or raw capacity matters, use the normal character check. Keep named procedures, including the optional R04 consequence die, in their own scope. Never resolve the same uncertainty twice.
-
-The GM states the event and fixes its probability **before** rolling one D20. The event occurs on a result **less than or equal to the target**. Intermediate integer targets are allowed. Each face is five percentage points. A natural 1 or 20 has no automatic critical effect.
-
-| Likelihood | Target | Probability |
-|---|---:|---:|
-| Very unlikely | 2 | 10% |
-| Unlikely | 5 | 25% |
-| Even chance | 10 | 50% |
-| Likely | 15 | 75% |
-| Very likely | 18 | 90% |
-
-For example, nobody has established whether a former neighbor is at the market today. With no schedule or other procedure, the GM sets the chance at 35% (7). A 7 means present and an 8 means absent. Whether the neighbor will help is a separate question governed by the usual social rules.
-
-No attribute, skill, competency, Resolve or other modifier applies. The roll describes a circumstance. It gives no character a Luck attribute, spendable Luck or reward currency. The optional Resolve rules remain separate.
-
----
-
-Source: [Social Interaction.md](../Rules%20and%20Mechanics/Social%20Interaction.md) (source lines 142–200 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
-
-# GM-07 — Social Interaction and Reputation GM Tables
-**Status:** Canonical-source-derived aid; faction standing −10 to +10 added 2026-11-29; no numeric attitude bonuses by default.
-
-## Adjudicate social scenes
-| GM question | Rule-facing answer |
-|---|---|
-| What does NPC want? | Identify goals, constraints, obligations and relationship |
-| What is player requesting? | State intent, leverage, plausible result and stakes |
-| Would NPC plainly agree? | Resolve without roll |
-| Is concession impossible? | No roll; explain fictional barrier |
-| Is outcome uncertain? | Use appropriate Persuasion, Intimidation, Deception, Leadership or justified attribute |
-| Is NPC actively opposing? | Apply existing opposed D100 checks, R01–R03 |
-| Does success compel belief or reveal truth? | **No**; success achieves feasible declared result only |
-| Can player repeat same failed pitch? | Not without changed circumstances, new leverage or meaningful cost |
-| Who controls player beliefs and choices? | **The player** |
-
-## NPC attitude and faction standing (−10 to +10)
-| Attitude | Standing | GM record |
-|---|---|---|
-| Hostile | −10 to −6 | __________ |
-| Wary | −5 to −2 | __________ |
-| Neutral | −1 to +1 | __________ |
-| Receptive | +2 to +5 | __________ |
-| Supportive | +6 to +10 | __________ |
-
-Start at 0. Move **±1 minor, ±2 significant, ±3 major**, only on an evidenced event; clamp at −10/+10. Always name the audience, place or topic. A band is a cue, not a modifier; optional: Supportive or Hostile may justify one R03 step (+10 or −10).
-
-Attitude changes only when supported by actual events and GM adjudication; **not automatically per successful roll**.
-
-## Keep these distinct
-| Record | Key questions |
-|---|---|
-| Relationship/trust | Between which parties? What has been demonstrated? |
-| Reputation | Which audience, place and topic? Source/date? Rumor or verified deed? |
-| Authority | Who granted it, for what scope, when valid, with what restrictions? |
-| Obligation | Parties, terms, due date and fulfilled/disputed status? |
-| Affiliation | Membership or alignment; not automatic universal trust |
-
-**Example (F16):** A former official may retain expertise and local goodwill after collapse but does not automatically retain lawful authority in a different settlement.
-
-## NPC social card
-Name/ID ____ | Goal ____ | Boundary ____ | Leverage ____ | Attitude ____ | Standing (−10 to +10) toward ____ | Trust ____ | Contextual reputation ____ | Actual authority ____ | Offer/request ____ | Outcome/consequence ____ | Next follow-up ____.
-
-**No universal morality score or global faction score, mind control, or automatic persuasion success against an impossible concession.** F23 owns faction mechanics; F18 owns debts and economic obligations; F24 owns wider world propagation.
-
-## Legal consequences (F16A — procedure owner-approved; unreviewed granular values proposed; playtest required)
-
-Historical heading: OD-29 approves the existing granular fictional values and owning F16A clarifications; playtest required.
-Establish jurisdiction/interest, evidence and severity before selecting a response. Without evidence record suspicion, not automatic arrest. The following references the owner-approved six-step procedure and existing granular working values; see F16A for approval scope and Signal Lost's skipped/delayed-step exception.
-
-| Step | Response | Existing record |
-|---|---|---|
-| 1 | Notice | Standing −1 |
-| 2 | Contact | −1 if uncooperative or evasive |
-| 3 | Penalty | F18 obligation or F17 custody |
-| 4 | Detention | F11 elapsed time |
-| 5 | Charge or judgment | F23 clock: 4/6/8 by significance |
-| 6 | Sanction | Major standing change −3; applicable F10/F24 consequence |
-
-Minor, serious and grave cases typically reach steps 3, 5 and 6 respectively with solid evidence. Context may change severity by one step. Resolve defense and appeals using F16A; do not escalate automatically. Record enforcer/jurisdiction, evidence reference, severity, current step, obligation or clock, and next review on the existing case or campaign record. Apply standing changes once per event. Adapt authority and procedure to the era.
-
----
-
-Source: [Survival.md](../Rules%20and%20Mechanics/Survival.md) (source lines 735–820 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
-
-# GM-09 — Survival and Resource Reference
-**Status:** Deprivation correction and Standard lookup approved 2026-11-30 (Block 2 decision sheet); human playtest required.
-
-## Daily baseline (approved)
-| Resource | Default demand |
-|---|---|
-| Food | **1 ration unit per character per day** |
-| Water | **1 ration unit per character per day** |
-
-GM declares altered demand before the interval when fictional conditions justify it (e.g. heat/exertion or cold/inadequate shelter). A unit is an **abstract game ration**, not a physical medical standard. Do not infer that a retail package equals one ration unit. **Water unit:** one US quart is one water ration unit (planning convention; F20 Block 5 item 7); in Advanced and Simulation load carried water counts 2.1 lb per quart plus the container's empty mass, once (the carry-capacity document section 7 item 3). **Animals:** the F19A section 6 units are subtracted from the same stock, never a second ledger. **Load (Advanced/Simulation):** a package counts once at its catalogue mass; no mass is derived from rations or days of supply (the carry-capacity document section 7 item 3).
-
-## Daily GM resource ledger
-| Day | People | Food demand / supplied | Water demand / supplied | Shelter/exposure | Resource change / note |
-|---|---:|---|---|---|---|
-| ____ | ____ | ____ / ____ | ____ / ____ | ____ | ____ |
-| ____ | ____ | ____ / ____ | ____ / ____ | ____ | ____ |
-| ____ | ____ | ____ / ____ | ____ / ____ | ____ | ____ |
-
-Count inventory **once**: ownership in F17, consumption in F20, production/repair in F21–F22. Identify finite, renewable, recoverable, manufacturable and environmental sources. No automatic replenishment.
-
-## Deprivation quick reference — approved, playtest required
-Use the following thresholds in all modes; Standard uses the whole-day lookup (a category's counted days; half a ration or more counts as supplied; the restated §7.3 rule); Advanced/Simulation use fractional counters.
-
-| Condition | Water shortage counter | Food shortage counter | Effect |
-|---|---:|---:|---|
-| Deprived | 2+ | 4+ | −10 to physical tasks; no HP recovery |
-| Severely deprived | 3+ | 7+ | −20 physical/sustained concentration; no HP recovery or sleep-based stamina recovery; sleep does not qualify for stress recovery |
-| Critical deprivation | 5+ | 21+ | −30 or infeasible; life-threatening condition only when GM establishes and records reason |
-
-**Advanced/Simulation counter method:** Daily add missing fraction of declared demand; fully met day subtracts 0.25 from that category, minimum zero. A fully unmet category costs 5 stamina; partial shortage costs ceil(5 × missing fraction). Shortage stamina remains unrecovered until both counters clear; no double charge for the same day. This is an approved fictional mechanic, not a physiology model. Deprivation penalties use the highest applicable injury-type penalty once; stress remains separate. The first severe deprivation event in an episode is a moderate pressure event under §4.4 (10 stress).
-
-**Other supply use (approved §7.3):** Standard ammunition uses per encounter when fired; medical use per stabilization/daily care; repair use per project.
-
-**Standard shortage lookup:** Standard uses the approved whole-day lookup in the restated §7.3 rule (and 4.2C): count whole days a category went unsupplied (half a ration or more counts as supplied); every four consecutive fully supplied days remove one counted day; thresholds water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day. Keep food and water separate; apply the table above and existing shortage recovery limits. Once both counters clear, ordinary recovery can restore protected shortage stamina loss; it is not automatically refunded. Record each review once.
-
-### B05
-
-**Changing from Advanced or Simulation to Standard · every profile.** At the agreed boundary, check each character separately. Other mechanics change normally. If both food and water shortage are zero, use Standard immediately. Otherwise mark **fractional active, Standard pending**. Keep both counters exactly, even whole values, and keep the next review, protected stamina loss and supply history. Never round a balance, reassess a past day or charge for the switch.
-
-While either counter remains above zero, apply the Advanced/Simulation method to **both** categories, including new shortages. Resolve each daily review once, then test both balances together. Repeated preset changes do not restart recovery, change the balances or create another review. Returning to Advanced or Simulation cancels the pending switch. Re-selecting Standard repeats the same check.
-
-When both balances reach zero with Standard selected, activate Standard at once. Its first counted day is the next eligible review. Do not reuse earlier days for a Standard streak. Outstanding stamina loss remains on the record for ordinary recovery, with no automatic refund.
-
-Character ____ | Date ____ | Active method ____ | Pending method ____ | Food shortage ____ | Water shortage ____ | Fully supplied streaks ____ | Unrecovered shortage stamina ____ | Condition ____ | Next review ____.
-
-**GM boundary:** Use existing injury, stress and environmental harm rules where applicable. No independent dehydration death clock or real-world treatment claims.
-
-## Environmental hazard quick reference (F19C — source status: proposed, playtest required)
-Declare the warning, threatened character, feasible avoidance, applicable harm profile and next consequential exposure interval. Routine avoidance needs no roll. Use a relevant D100 check for uncertain avoidance, or F13 resistance for ongoing internal exposure rather than both for the same event. F12B governs area effects and ongoing Burning. Apply D20 environmental harm without degree bonuses, subtract genuinely applicable protection once, then apply F13 injury severity. Stop the exposure when clear and record the next review on the campaign clock. Weather alone does not cause HP loss; F19B owns exertion and F20 owns ration demand. Use F14 only for a distinct pressure event.
-
-Hazard ID/profile ____ | Warning/avoidance ____ | Exposure interval ____ | Protection ____ | Harm/condition ____ | Next review ____.
-
-## Equipment and load desk reference (F17)
-Use the existing character inventory or shared stores record; track one authoritative item or lot, owner/custodian, location, access, quantity, condition and relevant mass. Reserved stock reduces availability, not physical quantity; consumption or transfer changes stock once. Condition is usable, degraded or unusable; wear is recorded when established, not automatically each day. Use F21 for repair, GM-02/F12A for combat statistics and GM-08/F19B for travel effects.
-
-| Travel load class (F17/F17A approved, playtest required) | Carried mass / carrying reference |
-|---|---|
-| Normal | Up to 1 |
-| Burdened | Above 1 through 1.5 |
-| Heavily burdened | Above 1.5 |
-
-Carrying reference uses F17A effective capacity C′, including its Athletics adjustment and ounce rounding. Base capacity is effective STR × 1.10231 lb. Example STR 50 without Athletics adjustment gives 55 lb 1 oz; 60 lb carried is burdened. F17A also owns the four sheet encumbrance bands and movement restrictions. Include carried containers and contents once; exclude remote stock. Reference is not a hard maximum; adjudicate feasibility and zero reference separately. Apply load consequences once, not as a second travel modifier.
-
-
----
-
-**GM ONLY — BEGIN**
-
-## Hazard and animal catalogue outline (Proposed)
-- Exposure and environmental dangers: introduce the F19C Core procedure by reference. Catalogue H-01–H-06 and H-13–H-18 for weather, terrain, fire, water and movement; H-07–H-12 and H-19–H-22 for contamination, infrastructure, machinery, disease and visibility. Each entry records signs, feasible avoidance, existing harm profile, interval declaration and mitigation. Include suffocation and radiation as F19C references, not new numbered catalogue entries or real-world exposure tables.
-- Animals and livestock: reproduce AN-01–AN-12 as provisional fictional profiles, indexed by behavior and use. Which animals support riding is a campaign configuration with no universal restriction to horses (CF-024); F19A owns mounted, draft and pack travel. Other animals retain existing roles. No new wildlife.
-- Cross-reference F13 exposure, F12B conditions, F20 consumption, F19B exertion and F14 pressure; do not repeat their arithmetic as competing rules. Keep research data separate from fictional game statistics.
-- F36: test whether players can identify hazards and make meaningful choices, and whether catalogue lookup remains quick.
-
-## Block 4 catalogue completion (Proposed)
-### Horse travel, draft and pack transport
-F19A owns gait, animal stamina, load, handling, feed and rest; F19B owns foot speed and exertion. The existing numerical mount profile is the horse's; the universal Foundation does not restrict mounts to horses (CF-024), and no other mount profile is approved (E11, E12). Cattle, dogs and goats/sheep keep their existing draft, pack and herd profiles. Organize entries by riding, pack, draft and herd travel, with a route record and cross-reference to F17 load and F20 supplies. F19A existing values are approved working calibration under OD-29; no new species or travel calibration.
-
-### Disease and illness
-Use the existing D-01–D-12 entries in [Disease Profiles](Disease%20Profiles.md); player procedure is [F20A (Disease)](../Rules%20and%20Mechanics/Disease.md). Catalogue fields: fictional exposure route, potency, contagion difficulty, incubation, interval/count, effect, treatment, prevention and ends/reassessment. Refer to F13 for resistance/harm and recovery, F20 for resources, F24 for settlement events and F14 for stress. No medical guidance or new real-world statistics. The twelve disease profiles are owner-approved; unreviewed granular parameters remain proposed. Under the approved recovery reconciliation, normal F14 stress recovery applies whenever rest qualifies. Sleepless may prevent eligible rest; its proposed halved eight-hour stamina recovery is physical only, not a stress-recovery exception. F36 tests interval pacing, recovery and supply choices. No new diseases, thresholds or effects.
-
-## Blocks 5–6 applications
-Use F19D exploration and regional map guidance for unfamiliar terrain, F10A for work and learning during downtime, and F22A for homes, farms and workshops. F19/F20/F21/F22 retain travel, supplies, production and service ownership. Do not duplicate movement rates or introduce a new regional currency.
-
-**GM ONLY — END**
-
----
-
-Source: [Travel and Environment.md](../Rules%20and%20Mechanics/Travel%20and%20Environment.md) (source lines 439–508 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
-
-# GM-08 — Travel and Exertion Reference
-**Status:** GM procedure and printable worksheet. F19B travel speed and exertion approved 2026-11-30; playtest required. Fuel and exposure use their governing sources or scenario declarations.
-
-## Travel resolution
-| Step | GM decision |
-|---|---|
-| 1. Route | Origin, destination, distance, known/unknown route, alternative paths |
-| 2. Access | Roads, bridges, permissions, terrain, infrastructure and profile |
-| 3. Conditions | Weather, shelter, exposure, load, transport condition |
-| 4. Resources | Time, fuel, food, water, equipment, safe stops |
-| 5. Hazard | Roll **only** when outcome is uncertain and consequential, using R01–R03 |
-| 6. Consequence | Advance actual time; record spent resources, discovered information and changed access |
-
-| Mode | Tracking |
-|---|---|
-| Standard | Narrative travel blocks, significant stops, shortages and hazards |
-| Advanced | Route and supply plan, delays, condition changes |
-| Simulation | Optional weather, load, maintenance and detailed ledger |
-
-**Combat movement is not travel speed.** For a mobile character, movement index M=floor((STR+DEX+CON)/3), and level unobstructed **6-second** movement allowance is max(1,floor(M/5)) metres. Do **not** multiply this into an approved daily overland travel rate.
-
-## Route worksheet
-| Leg | Distance / terrain | Travel mode | Access / weather | Time estimate (GM) | Fuel / supplies | Hazard or change |
-|---|---|---|---|---|---|---|
-| A | ____ | ____ | ____ | ____ | ____ | ____ |
-| B | ____ | ____ | ____ | ____ | ____ | ____ |
-| C | ____ | ____ | ____ | ____ | ____ | ____ |
-
-**Example (F19):** A closed bridge forces a detour. Record revised route, time and consumption; do not require a roll when the closure is already established. A meaningful uncertain hazard uses the normal check.
-
-**Calibration flag:** Speeds and exertion costs (approved by Jason 2026-11-30, playtest required) are in F19B (foot 4 km/h, terrain and pace tables, 8-hour day). Weather/exposure harm and fuel consumption still come from approved source records or GM scenario declarations.
-
-## Standard foot travel desk table (F19B)
-| Terrain/load at steady pace | km/h | km per 8-hour movement day | Stamina/day |
-|---|---:|---:|---:|
-| Road | 4 | 32 | 16 |
-| Trail | 3 | 24 | 16 |
-| Open rough | 2 | 16 | 16 |
-| Difficult | 1 | 8 | 16 |
-| Road, burdened | 3 | 24 | 32 |
-| Road, heavily burdened | 2 | 16 | 48 |
-
-Use F19B for other pace and transport values. Blocked terrain is impassable until cleared. Track actual movement hours separately from stops; charge daily rations once. Record stamina per traveler on the existing route record as needed.
-
-## Fractional travel lookup (F19B, owner-approved)
-| Movement minutes | Steady | Hard | Forced |
-|---:|---:|---:|---:|
-| 15 | 1 | 2 | 3 |
-| 30 | 1 | 3 | 5 |
-| 45 | 2 | 4 | 8 |
-| 60 | 2 | 5 | 10 |
-Unburdened cumulative costs, not additive per row. Apply existing modifiers before rounding; charge only the increase in rounded cumulative expenditure at each checkpoint of a continuous activity. Four 15-minute Steady segments cost 2 total. Stops do not count as movement. At zero stamina stop strenuous travel; F13 recovery unchanged. See F19B for exact accounting and scope.
-
-
----
-
-**GM ONLY — BEGIN**
-
-## Vehicle record format
-Vehicles are equipment (A1) with extra fields. Mass, price and capacity values come from the research layer in the equipment catalogue (still TBR); the gameplay layer below is fictional.
-- Fields: ID, name, category, passengers, cargo mass, **speed band** (slow, ordinary, fast), terrain suitability (road, rough, off-road, water), fuel or power use (units per day of travel, tracked as uses, F20), required skill (Vehicle Operation, or Animal Husbandry for animals), repair scale (B2 project scale), harm profile for collisions (Section 4.2 environmental, D20 harm profile by speed band: slow Low, ordinary Moderate, fast High to Extreme), armor, condition (usable, degraded, unusable).
-- **Cargo and people.** Use the [vehicle cargo capacity table](../Rules%20and%20Mechanics/Travel%20and%20Environment.md#vehicle-cargo-capacity); record the figure in cargo mass, and record any GM exception with its reason (D-P2-11).
-- Travel uses F19 as written, with F19B default speeds; the GM declares the segment terrain before departure.
-- Initial vehicles are the EQ-001+ transport entries (bicycle through riding horse).
-
-
-Approved direction, 2026-11-25. Provisional historical format. See the separate travel calibration for later guidance.
-
-**GM ONLY — END**
-
----
-
-## GM-02A — Encounter generation and danger budgeting (OD-30)
+# GM-02A — Encounter generation and danger budgeting (OD-30)
 
 **Owner-approved working rules, 2026-12-18; F36 calibration required.** GM preparation aid, applicable in every setting. No encounter levels, automatic hostility, rewards per kill, new combat modifiers or guarantee of a fair fight. Existing F11–F14 mechanics govern resolution. GM-02's six questions, danger labels and informed-choice warnings remain controlling; this adds a repeatable starting budget. Existing RT tables remain usable; no second roll for the same event.
 

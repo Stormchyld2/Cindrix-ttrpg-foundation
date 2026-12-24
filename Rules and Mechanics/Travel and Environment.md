@@ -308,7 +308,7 @@ My recommendation is to approve all twenty-five decisions.
 
 Source reviewed: Travel and Environment.md.
 
-The source retrieval was partially truncated during F19D. Its remaining exploration and extended-activity provisions require verification before implementation. The older proposed annotation for F19C must also be reconciled with the later December 15 owner approval.
+The source retrieval was partially truncated during F19D. Its remaining exploration and extended-activity provisions require verification before implementation. The older proposed annotation for F19C was reconciled with the December 15 owner approval in U20 (CF-076).
 
 Additional mounts, magical transportation, dungeon generation and space travel remain development provisions, not completed mechanics.
 
@@ -357,7 +357,7 @@ Standard narrative blocks with declared duration and supply costs; Advanced segm
 F11 advances campaign time, including stops and detours. F17 and F17A determine carried mass, capacity and load class; apply the F19B foot-travel speed factor once, and never to vehicle travel. F20 governs supplies: a completed segment charges only its declared cost, and an interrupted or blocked segment does not charge in advance. Daily food and water demand is not deducted a second time as a travel expense. F19 exertion can reduce stamina to zero but does not become HP damage. Exposure, stress and hazard injury need their own procedures; a weather label causes no damage by itself. Resolve each travel segment and hazard once, and check that a hazard's effect is authorized before applying it. The F19B travel calibration is approved; the detailed F19C hazard procedure is Proposed.
 
 ## Core hazard reference
-F19C supplies the proposed Core environmental hazard procedure; F12/F13 own harm, F12B owns Burning and area effects, F14 owns pressure, F20 owns shortage and F19B owns travel exertion. F19A's existing riding profile is the horse's and the universal Foundation does not restrict riding animals to horses (CF-024); its draft and pack roles remain separate.
+F19C supplies the Core environmental hazard procedure (owner-approved 2026-12-15, playtest required); F12/F13 own harm, F12B owns Burning and area effects, F14 owns pressure, F20 owns shortage and F19B owns travel exertion. F19A's existing riding profile is the horse's and the universal Foundation does not restrict riding animals to horses (CF-024); its draft and pack roles remain separate.
 
 **Exploration application:** F19D provides exploration activities, shared guidance and regional map procedures; F19/F19B remain sole travel-time and exertion authorities.
 

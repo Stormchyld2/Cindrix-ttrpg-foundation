@@ -26,6 +26,8 @@ Each file below was read from the pinned revision with Git (read-only) and store
 | `Archive/Superseded Materials/character-sheet.pdf` | [Archive/Superseded Materials/character-sheet.pdf](Archive/Superseded%20Materials/character-sheet.pdf) | 83ab535 (Blackbox-Protocol-Tabletop) | `6c0391cf91daee7072024918de9e19ae52c71bb4` | 101369 |
 | `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` | [upstream c7802a9/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md](upstream%20c7802a9/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md) | c7802a9 (upstream Blackbox-Protocol) | `a982d808e5309dbde882d01ee005f515bc5726ae` | 135631 |
 
+Later GM-02 and GM-15, from revisions `3d8adcd` and `c7802a9`, are in [Game Master](Game%20Master/README.md) (U20-D08, CF-075, 2026-12-24), with their own provenance table. Two of those four are verbatim extracts of a larger file.
+
 The upstream Blackbox-Protocol revision `c7802a998b21f92d883dadb69f96e56fb7d1db89` is the revision cited by the rule files; the Tabletop revision `83ab535bed0596561356a465d32ea745d43029d5` is the 2026-12-16 baseline copy (EX-001). The baseline's authorization is separately unresolved (OQ-5); the owner's present authorization (2026-12-22) covers recovery and reconciliation and does not backdate any earlier approval.
 
 ## Subject ownership

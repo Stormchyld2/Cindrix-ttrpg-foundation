@@ -8,12 +8,12 @@ Where the campaign uses construction, agricultural production or property/facili
 
 ## U16 — Campaign crafting reference
 
-Use [Crafting](../Rules%20and%20Mechanics/Crafting.md) for the complete owner-approved U16 project requirements when configuring downtime, workshops, manufacturing, commissioned work, repairs or salvage. Preserve exclusive labor, declared minimum elapsed times, facility capacity, one authoritative inventory ledger, supply availability and contractual consent. Existing campaign rules remain in authority; the U16 provision for future magical and advanced technological crafting is not an activated capability. U17 and later packages remain pending.
+Use [Crafting](../Rules%20and%20Mechanics/Crafting.md) for the complete owner-approved U16 project requirements when configuring downtime, workshops, manufacturing, commissioned work, repairs or salvage. Preserve exclusive labor, declared minimum elapsed times, facility capacity, one authoritative inventory ledger, supply availability and contractual consent. Existing campaign rules remain in authority; the U16 provision for future magical and advanced technological crafting is not an activated capability.
 
 
 ## U01–U15 — recovered rules references
 
-Configure game modules using [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md); [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md), [Time and Actions](../Rules%20and%20Mechanics/Time%20and%20Actions.md), [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md), [Travel and Environment](../Rules%20and%20Mechanics/Travel%20and%20Environment.md), [Survival](../Rules%20and%20Mechanics/Survival.md) and [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md) now contain the recovered full package text. Preserve source events, campaign-specific rules and authority classifications. Theater of the Mind only; maps informational. No additional module activation or U20 approval is implied.
+Configure game modules using [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md); [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md), [Time and Actions](../Rules%20and%20Mechanics/Time%20and%20Actions.md), [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md), [Travel and Environment](../Rules%20and%20Mechanics/Travel%20and%20Environment.md), [Survival](../Rules%20and%20Mechanics/Survival.md) and [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md) now contain the recovered full package text. Preserve source events, campaign-specific rules and authority classifications. Theater of the Mind only; maps informational. No additional module activation is implied.
 
 ## Foundation application — U01–U15
 
@@ -22,24 +22,25 @@ Campaigns select a versioned Foundation configuration and active modules, includ
 
 # F26 Adventures and Campaign Design
 
-This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F26, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F26, not compared line by line); approved working GM guidance (U20-D01, 2026-12-24), playtest required, not final publication. Existing shared mechanics remain authoritative.
 
 ## Adventure contract
 Support starter, case file, operation, incident, crisis, expedition, survival scenario, campaign, sandbox, chronicle and toolkit. Template: ID/version, premise, profile/date, audience, duration, tone/boundaries, prerequisites, briefing, locations, NPCs/factions, objectives, essential/optional clues, events, obstacles, alternative approaches, consequences, scaling, handouts and continuation. GM-only truth separate from player materials. No forced plot outcome or mandatory combat.
 ## Preparation and play
 Validate references, feasible entry points, F15 clue redundancy, timeline dependencies, resources and alternative approaches. Mission board presents choices with stakes and deadlines, not forced quests. Resolve using shared mechanics; failed actions alter time/resources/knowledge rather than arbitrary dead ends. Scale by declared fictional circumstances and available resources, not hidden retroactive target changes. Pregen and custom characters use F07 rules; no mandatory occupation. End with consequences, F10 advancement review and F24 world updates.
-## Zero Day teaching sequence
-Delegated instructional outline, not final plot: briefing → accessible evidence → interview → location investigation → optional independent secondary dice example → deduction → meaningful danger/alternative resolution → debrief/advancement. Each stage teaches one core procedure with GM prompts and printable handouts. Essential clues have independent routes; no required solution method. Solo/GM-less future optional, not initial requirement.
+<a id="zero-day-teaching-sequence"></a>
+## Introductory scenario teaching sequence
+An optional outline for a first scenario that teaches play, not a plot: briefing → accessible evidence → interview → location investigation → optional independent secondary dice example → deduction → meaningful danger/alternative resolution → debrief/advancement. Each stage teaches one core procedure with GM prompts and printable handouts ([GM-13](Game%20Master%20Rules.md#gm-13--scenario-handouts-and-props)). Essential clues have independent routes; no required solution method. Solo/GM-less future optional, not initial requirement.
 ## Campaign records
-Session log, objective state, timeline, NPC/faction links, evidence, unresolved consequences, player handouts, continuation hooks and accessibility alternatives. Standard concise scenario; Advanced branching dependencies; Simulation persistent world links. Actual Zero Day plot, pregens, handouts and adventure manuscripts remain production content; F36 tests teaching, solvability and pacing.
+A scenario may keep more than the [minimum session record](#minimum-session-record) where it helps; nothing below is required, and nothing already in that record is written again. Useful additions: objective state, timeline, NPC/faction links, evidence, unresolved consequences, player handouts, continuation hooks and accessibility alternatives. Standard concise scenario; Advanced branching dependencies; Simulation persistent world links. The plot, characters, handouts and manuscript of an actual scenario are supplied by the derived game; F36 tests teaching, solvability and pacing.
 
 **Authority boundaries:** F07 owns character creation, F10 advancement, F11 timeline, F15 evidence, F23 factions and F24 persistent world events. F26 specifies scenario choices and references those systems; it must not implement alternate mechanics, force combat or mandate an occupation. Essential clues require independently reachable routes and a GM response to blocked approaches. GM-only truth and hidden faction objectives remain excluded from player handouts.
 
-At session close, review advancement without automatically awarding XP or competency. Record each action and F24 event once. Carry consequences between sessions. Allow withdrawal without forcing a resolution. In Dead Air, preserve the three independent essential conclusions and alternate clue access.
+At session close, review advancement without automatically awarding XP or competency. Record each action and F24 event once. Carry consequences between sessions. Allow withdrawal without forcing a resolution. Preserve the independent routes to every essential conclusion and alternate clue access.
 
-An unsuccessful roll may change time, trust, resources or exposure but cannot arbitrarily erase all essential discovery routes. The approved Zero Day plot is contemporary, grounded and does not mandate collapse, supernatural explanation, combat or a specific occupation.
+An unsuccessful roll may change time, trust, resources or exposure but cannot arbitrarily erase all essential discovery routes. An introductory scenario does not mandate collapse, a supernatural explanation, combat or a specific occupation.
 
-The proposed playable Dead Air scenario and separated GM-13 handout pages remain subject to F36 playtesting and final publication acceptance. Custom characters remain valid; pregens are not approved by this work.
+A game's introductory scenario and its handouts remain subject to F36 playtesting and final publication acceptance. Custom characters are always valid. The source game's own introductory adventure is kept as [archived reference](../Archive/Blackbox%20Reference/Source%20Recovery/Adventures/Zero%20Day.md); nothing here depends on it.
 
 ## Scenario pacing, history and character-scale storytelling (guidance only)
 
@@ -51,12 +52,12 @@ This section adds no rule, roll, clock or tracker. The suggested approaches are 
 
 **Character-scale storytelling.** Show large developments through their effects on people, households, workplaces and communities, for example through supply, access, rumor, a changed rule or a decision. Character actions may influence wider developments when justified by the established fiction and applicable rules. Consequences arrive through F24 events and existing records. Characters may respond, ignore or leave.
 
-**In-world documents.** Letters, notices, news items and records are handouts under GM-13. Prefer concise handouts with a clear purpose and an appropriate level of detail. Longer or more complex documents may be used where the scenario requires them. Each is written by someone with a purpose and marked player-facing or GM-only.
+**In-world documents.** Letters, notices, news items and records are handouts under [GM-13](Game%20Master%20Rules.md#gm-13--scenario-handouts-and-props). Prefer concise handouts with a clear purpose and an appropriate level of detail. Longer or more complex documents may be used where the scenario requires them. Each is written by someone with a purpose and marked player-facing or GM-only.
 
 **Proportional NPC presentation (guidelines only).** These categories create no statistics, mechanical tiers or resolution procedures. Match detail to narrative importance, and add detail only when play makes an NPC matter. *Background:* a name or role and one line. No separate detailed record is normally needed unless an existing rule or continuing campaign consequence requires one. *Supporting:* motive, one capability and one way out (GM-14 §4); an archetype from the NPC tiers only if a check is needed. *Recurring:* add relationships, standing (F16, F23) and what the NPC wants next. *Major:* a full NPC record with independent objectives (F23, F24). A named NPC who may be harmed in combat has a full record (F12C). Narrative importance does not override existing NPC record requirements, mechanical classifications or applicable resolution procedures. Expand an NPC's record whenever the governing rules require additional information. Promoting an NPC loses nothing already established.
 
 ## Missions and ordinary employment (2026-12-03 approved product direction)
-Support assigned missions, public contracts, targeted/private assignments, group work, personal objectives, ordinary employment and recurring work. GM establishes eligibility, objectives, duration, deadlines, compensation, participants and outcomes; players may apply, accept, decline or negotiate where permitted. Use F11/GM-18 campaign clock and split-party procedure, F17/F18 compensation and F24 consequences. Personal objectives private unless shared; official outcomes and rewards GM-adjudicated. Individual proposed Dead Zone missions remain unapproved.
+Support assigned missions, public contracts, targeted/private assignments, group work, personal objectives, ordinary employment and recurring work. GM establishes eligibility, objectives, duration, deadlines, compensation, participants and outcomes; players may apply, accept, decline or negotiate where permitted. Use F11/GM-18 campaign clock and split-party procedure, F17/F18 compensation and F24 consequences. Personal objectives private unless shared; official outcomes and rewards GM-adjudicated.
 
 ## Open-world campaign creation procedure
 GM-18 operationalizes this foundation through Quick Start and Guided Creation, ongoing continuity and optional worksheet sources. The Shared Workshop walkthrough is instructional, not required canon. Existing rule owners remain authoritative; no mandatory adventure, investigation, combat or collapse. Human and physical print acceptance remain open.
@@ -69,7 +70,7 @@ The creator-approved Collapse Scenario Overlay Framework supplies campaign-speci
 
 # GM-16 — Session Zero procedure and printable worksheet
 
-**Status: Proposed, playtest required.** The approved questions and campaign agreement are owned by [Session Zero](../Rules%20and%20Mechanics/Game%20Foundations.md#f0202-canon-principles-and-session-zero); this paper worksheet covers the table agreement. F03 owns agency, F28 and F28B own modes and dials.
+**Status: Approved working GM guidance (U20-D01, 2026-12-24), playtest required.** Session Zero is recommended, never compulsory; a campaign may start without it. The approved questions and campaign agreement are owned by [Session Zero](../Rules%20and%20Mechanics/Game%20Foundations.md#f0202-canon-principles-and-session-zero); this paper worksheet covers the table agreement. F03 owns agency, F28 and F28B own modes and dials.
 
 ## GM Handbook procedure (P)
 
@@ -83,10 +84,10 @@ Print this section alone; use the reverse or a separate sheet if longer notes ar
 
 | Topic | Questions to settle | Notes |
 |---|---|---|
-| Setting | Which campaign profile to start in, the starting year (default 2026), real or fictional geography, optional collapse scenario | __________ |
+| Setting | Which campaign profile to start in, the starting year or date in the campaign's own calendar, real or fictional geography, optional collapse scenario | __________ |
 | Tone | Grounded, tense, hopeful, dark; how serious or light | __________ |
 | Realism | How strictly to apply injury, shortage and logistics | __________ |
-| Complexity | Standard, Advanced or Simulation; which optional modules to enable | __________ |
+| Complexity | Quick Start, Casual, Standard, Advanced, Simulation or Custom; which optional modules to enable | __________ |
 | Player expectations | Investigation, survival, politics, combat, trade or a mix; how much combat | __________ |
 | Character relationships | How the characters know each other and why they work together; no mandatory party roles | __________ |
 | Content boundaries | Topics to avoid or handle off-screen; safety tools the group uses; consent | __________ |
@@ -109,9 +110,26 @@ Objectives: __________ House rules: __________
 
 Open questions / revisit: __________
 
+**Campaign settings (optional)**
+
+Fill in only the lines this campaign uses and leave the rest blank. If a detail already has its own record, write where it is kept, not the detail itself. Settings can be agreed here or decided by the GM before play; a campaign without a Session Zero can use this block alone, or none of it.
+
+| Setting | This campaign | Where the rule is |
+|---|---|---|
+| Currency or economic unit, and its smallest coin or unit | __________ | [Currency and economic configuration](../Rules%20and%20Mechanics/Campaign%20Profiles.md#currency-and-economic-configuration-cf-032) |
+| Starting funds, or none | __________ | [Starting wealth](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#5-starting-wealth) |
+| Cost of a modest month of living, if the campaign has one | __________ | [Lifestyle and living expenses](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#7-lifestyle-and-living-expenses); used by [GM-12](#3-sizes-p) |
+| Calendar in use (name it; details stay in its template) | __________ | [Campaign Calendar Configuration](../Templates/CAMPAIGN-CALENDAR-CONFIGURATION.md) |
+| Optional modules in use, if not already on the Modes/modules line | __________ | [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md#independent-selections-and-non-preset-controls) |
+| Resource depletion, availability, both or neither; for which supplies | __________ | [Resource Depletion and Availability](../Rules%20and%20Mechanics/Resource%20Depletion%20and%20Availability.md#applicability-and-prerequisites) |
+| Review interval for settlements and factions | __________ | [Settlement review](../Rules%20and%20Mechanics/Construction.md#settlement-condition-and-review-u18-04), [Factions](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#f23-factions-and-organizations) |
+| Change of campaign profile, if any: written conditions, and whether it can be reversed | __________ | [Optional campaign transitions](../Rules%20and%20Mechanics/World%20Simulation.md#optional-campaign-transitions-u19-08) |
+
+*Example, a fantasy campaign:* silver crowns, 12 pence to the crown; 40 crowns each; a modest month costs 60 crowns; the Reckoning of Tides calendar; depletion for lamp oil and arrows only; factions reviewed every four weeks; no change of profile. The other lines stay blank.
+
 ## Judgment-call register
 
-1. (P) Procedure order, read-back and recording unresolved questions; no additional mandatory questions or mechanics.
+1. (P) Procedure order, read-back and recording unresolved questions; no additional mandatory questions or mechanics. The optional Campaign settings block was added by U20-D07.
 2. (P) Printable layout treatment.
 
 ## Acceptance
@@ -126,10 +144,11 @@ When discussing the existing Character continuity question, consult F07A's propo
 
 # GM-14 — First-Session Checklist
 
-Printable single-page aid, for the opening session. **Status: Proposed.** It reproduces no rules and adds no mechanic: each line points to the rule that owns it. Tick the box or fill the blank. Use it after Session Zero ([worksheet](../Rules%20and%20Mechanics/Game%20Foundations.md#f0202-canon-principles-and-session-zero)) and before the first dice.
+Printable single-page aid, for the opening session. **Status: Approved working GM guidance (U20-D01, 2026-12-24), playtest required.** It reproduces no rules and adds no mechanic: each line points to the rule that owns it. Tick the box or fill the blank. Use it after Session Zero, if the group held one ([worksheet](../Rules%20and%20Mechanics/Game%20Foundations.md#f0202-canon-principles-and-session-zero)) and before the first dice.
 
 ## 1. Campaign frame
-- [ ] Profile (Blackbox reference profiles: Blackbox Protocol / Signal Lost / Dead Zone). ______ Start year (default 2026): ______ Place: ______
+- [ ] Campaign profile: ______ Start date: ______ Place: ______ (skip what the campaign agreement already states)
+- [ ] Campaign settings that apply are known: currency, starting funds, calendar, modules, review intervals. Read them from the [Campaign settings block](#gm-16--session-zero-procedure-and-printable-worksheet) or the campaign's own records; do not copy them here.
 - [ ] Complexity preset (F28): Quick Start / Casual / Standard / Advanced / Simulation / Custom. Optional modules on: ______
 - [ ] Tone and lethality dials written on the campaign agreement (F28B): Tone ______ Lethality ______
 - [ ] Resource tier: constrained / ordinary / well-supported
@@ -143,7 +162,7 @@ Check against canonical creation (F07); do not rebuild the sheet here.
 - [ ] After checking derived statistics, confirm general skills show base (half the permanent attribute, rounded down) plus allocated points, none above 85.
 - [ ] Competencies and training slots recorded (F09, CCDD).
 - [ ] Starting equipment: occupational kit and starting inventory (F17, [starting inventory packages](../Rules%20and%20Mechanics/Character%20Creation.md#starting-inventory-packages)) with no free cash conversion.
-- [ ] Starting funds $2,500 split between cash and bank (F18) or a Means rating, never both. Lifestyle chosen (F18A): ______
+- [ ] Starting funds, granted once at the campaign's amount and in its own unit, held as one accessible total in whatever forms the campaign has (F18), or a Means rating, never both. Lifestyle chosen where the campaign uses living costs (F18A): ______
 - [ ] Personal prompts answered if wanted (F07A). Languages recorded.
 - [ ] Reasons for the characters to work together: ______________________
 
@@ -158,17 +177,14 @@ Check against canonical creation (F07); do not rebuild the sheet here.
 - [ ] Three NPCs with motive, one capability and one way out: ______________________
 - [ ] Locations that matter and what is in each: ______________________
 - [ ] Likely difficulties chosen from the R03 ladder (0 standard, −10 challenging, −20 difficult): ______________________
-- [ ] Opposition from NPC archetypes ([NPCs](NPCs.md), GM-05): tier ______ no challenge rating needed; judge danger with [GM-02](Game%20Master%20Rules.md#gm-02--encounter-danger-proposed) (Proposed)
+- [ ] Opposition from NPC archetypes ([NPCs](NPCs.md), GM-05): tier ______ no challenge rating needed; judge danger with [GM-02](Game%20Master%20Rules.md#gm-02--encounter-danger) and, if a count helps, the optional [GM-02A](Game%20Master%20Rules.md#gm-02a--encounter-generation-and-danger-budgeting-od-30) budget
 - [ ] If the players go elsewhere: fallback ______________________
 - [ ] Standard actions card and difficulty ladder to hand (F11A, GM-01)
 
 ## 5. Session close
-- [ ] World facts that changed: ______________________
-- [ ] Resources spent or gained (rations, ammunition, money): ______________________
-- [ ] Conditions and injuries carried forward (F13, F14): ______________________
-- [ ] Practice or training eligibility (F10): ______________________
-- [ ] Faction standing changes with audience and date (F23): ______________________
-- [ ] Next-session hooks (two): ______________________
+- [ ] GM-18's [minimum session record](#minimum-session-record) filled in. That is the only record a session needs.
+
+Prompts, in case something slips by. They are not a second list to write out: world facts that changed; rations, ammunition or money spent or gained; conditions and injuries carried forward (F13, F14); practice or training that qualifies (F10); standing that changed, with whom and when (F23); two hooks for next time.
 
 Human GM trial is still outstanding (F36).
 
@@ -184,10 +200,10 @@ This section adds no rule, number or requirement. Where it differs from an ownin
 | Before the first session | The character sheet, the D100 roll-under check and what attributes, skills and the occupation mean (F07, Resolution R01) | Resolution (R01–R03, GM-01), the First-Session Checklist (GM-14) and one opening situation |
 | Introduced in play | Degrees of success, helping and retrying (R02), gear and money as they come up | Character capabilities and consequences as each check arises; clues (GM-06) |
 | When a situation arises | Injury and recovery (F13), stress (F14), combat (F12), travel, crafting and similar | Encounter danger (GM-02), downtime and activities (F10A, GM-17), world events (F24) |
-| Minimum campaign records (required) | A current character sheet and a note of their own commitments | The shared date and time, changed facts, resources, injuries and conditions, learning evidence, outstanding agreements and next choices, kept as in GM-14 §5 and GM-18 (Ongoing campaign loop, Session continuity). Set up the opening record in campaign preparation and update it at each session close |
+| Minimum campaign record | A current character sheet and a note of their own commitments | The shared date and time, changed facts, resources, injuries and conditions, learning evidence, outstanding agreements and next choices, kept once, as the GM-18 [minimum session record](#minimum-session-record). Set up the opening record in campaign preparation and update it at each session close |
 | Optional or advanced | Optional modules, higher complexity presets, Resolve | Expanded recordkeeping (GM-17 worksheets, detailed Campaign records), advanced campaign management (Advanced and Simulation presets), optional world simulation, homebrew (F27) |
 
-**Entry routes (onboarding, not attribute methods).** *Pregenerated character:* choose one of the approved pregenerated characters; the numbers stay as printed (Player's Handbook 12.13). *Guided creation:* complete F07 with the choices presented step by step, as in the Quick Start and Casual presets (Optional Rules). *Full creation:* complete F07 and the Character Creation Worksheet independently. All routes use the same underlying character rules, budgets and restrictions. Guided and full creation use one of the three approved attribute generation methods. Selecting an existing validated pregenerated character does not require repeating attribute generation.
+**Entry routes (onboarding, not attribute methods).** *Pregenerated character (only where the derived game supplies validated ones):* choose one; its numbers stay as printed. The Foundation supplies none, so without them a group uses one of the other two routes. *Guided creation:* complete F07 with the choices presented step by step, as in the Quick Start and Casual presets (Optional Rules). *Full creation:* complete F07 and the Character Creation Worksheet independently. All routes use the same underlying character rules, budgets and restrictions. Guided and full creation use one of the three approved attribute generation methods. Selecting an existing validated pregenerated character does not require repeating attribute generation.
 
 **Creating characters together.** The group may discuss, in this order: the campaign they want (Session Zero); each character concept in a sentence; what the group can do and what it may lack, as an observation and not a requirement; why these characters work together (F07A group prompt, F10A §7 shared stories); and any boundaries. No party roles, relationships, group bonuses or advancement result. Each player decides their own character.
 
@@ -247,7 +263,7 @@ During play: ask intent and approach; establish feasible stakes and time. Resolv
 
 Pace is the GM's choice: a sentence may cover six seconds or six weeks. It never shortens or lengthens what an activity takes or needs ([GM authority over time advancement](Game%20Master%20Rules.md#gm-authority-over-time-advancement-owner-approved-2026-12-24)).
 
-At close: record actual elapsed date/time, changed facts, resources, outstanding agreements, injuries/conditions and eligible recovery, learning evidence and projects, scoped standing events, and next choices. Review F10 advancement only for qualifying evidence; no automatic XP. Review income/lifestyle/debt only at relevant intervals; use actual receipts for businesses. Preserve unfinished goals and unresolved events. Invite feedback and update the campaign agreement by consent. If a player declines every prepared opportunity, ask for their own next goal rather than manufacturing an attack. If players split, alternate meaningful scenes and reconcile elapsed time.
+<a id="minimum-session-record"></a>**Minimum session record.** At close: record actual elapsed date/time, changed facts, resources, outstanding agreements, injuries/conditions and eligible recovery, learning evidence and projects, scoped standing events, and next choices. This is the one continuity record a session needs; a line for each is enough, a blank is fine where nothing changed, and every other session list in this file is optional. Review F10 advancement only for qualifying evidence; no automatic XP. Review income/lifestyle/debt only at relevant intervals; use actual receipts for businesses. Preserve unfinished goals and unresolved events. Invite feedback and update the campaign agreement by consent. If a player declines every prepared opportunity, ask for their own next goal rather than manufacturing an attack. If players split, alternate meaningful scenes and reconcile elapsed time.
 
 Long campaigns: use F07A retirement/succession and F28B for selected lethality. F10 preserves earned knowledge and actual surviving assets across profiles; F24 handles eligibility and GM authorization, not automatic collapse. Changes of mode or house rules are explicit and recorded, not retroactive. Campaign closure may be a fulfilled objective, agreed retirement, change of focus, or simply a mutually chosen ending.
 
@@ -262,7 +278,7 @@ Long campaigns: use F07A retirement/succession and F28B for selected lethality. 
 Combat, psychological pressure and optional anomalies use their existing references only when relevant. Standard may use a single page of notes; Advanced/Simulation use detailed existing records rather than extra mandatory checks.
 
 ## Session continuity
-Review current clock, unresolved commitments, character state, world events, assets and visibility. Record outcomes with their source; review F10 eligibility and F24 consequences, then save. Do not require closure of optional threads.
+Review current clock, unresolved commitments, character state, world events, assets and visibility. Update the [minimum session record](#minimum-session-record); no separate continuity list is kept. Record outcomes with their source; review F10 eligibility and F24 consequences, then save. Do not require closure of optional threads.
 
 ## Group play and parallel activity — GM desk procedure
 Keep the group together when their goals and actions naturally overlap. Do not require separate schedules, initiative outside encounters, or a formal leader for ordinary group activity. When individual characters temporarily pursue different activities, use F11 §§3, 5–7 and F24 rather than creating a new turn system.
@@ -283,7 +299,7 @@ Campaign setup: profile/date | premise | location | boundaries/options | charact
 Authority: ID | organization | issuer | holder | role | scope | jurisdiction | valid from/to | restrictions | delegation source | revoked | visibility.
 Activity: ID | actor | intent | exclusive/passive | start | expected end | actual end | prerequisites | reservation | progress | status | outcome ID.
 Boundary: instant | due event IDs | affected actors | GM ruling | resource/credit references | next instant.
-Session close: session ID | clock | unresolved activities | evidence/outcomes | advancement review | world changes | next opportunities.
+Session close (an optional layout for the minimum session record, not another record): session ID | clock | unresolved activities | evidence/outcomes | advancement review | world changes | next opportunities.
 
 
 
@@ -333,7 +349,7 @@ At the next session close, record actual date, commitments, stock changes, busin
 | Conditional resources and capacity | no assumed property, paid job or harvest before actual authorization/completion |
 | Support usability | GM-14/16/17/18, GM-06/07/08/09/10; existing records reused |
 
-Desk review only; no live play, complete generated character sheets, or physical print test. F36 independent GM/player trial should run both creation paths, allow refusal and changing goals, verify calendar/records, observe prep and bookkeeping effort, and record unresolved issues. This example is a teaching walkthrough, not the Zero Day adventure or an approved canon location.
+Desk review only; no live play, complete generated character sheets, or physical print test. F36 independent GM/player trial should run both creation paths, allow refusal and changing goals, verify calendar/records, observe prep and bookkeeping effort, and record unresolved issues. This example is a teaching walkthrough, not a published adventure or an approved setting location.
 
 ## Campaign creation route parity and refusal audit
 Quick Start steps 1–5 respectively cover Guided steps 1–3, 4, 5–6 plus relevant scheduled events, 7–9, and 10. Guided separates decisions that experienced GMs may combine. Neither route bypasses actual character legality or table agreement; both produce dated opening facts and an available first activity.
@@ -344,13 +360,13 @@ Alternative branch: all four players decline the workshop, association and garde
 
 # GM-12 — Rewards and Treasure Guidance
 
-**Status: Proposed GM guidance.** Companion to F10 (advancement), F17 (equipment), F18 (economics), F22, F23, F24 and F26, and to GM-10 (finances). Amounts are Proposed and use the approved F18A Modest monthly lifestyle cost ($2,600) as the reference, rather than starting funds. Existing ratios are retained; this is flexible fictional compensation guidance. **Marking.** *(P)* marks a new number or judgment call; the register at the end lists them.
+**Status: Approved working GM guidance (U20-D01, 2026-12-24), playtest and calibration required.** Companion to F10 (advancement), F17 (equipment), F18 (economics), F22, F23, F24 and F26, and to GM-10 (finances). The percentages are adjustable working guidance, applied to the campaign's own cost of one modest month of living (U20-D04). They are not fixed amounts of money. Existing ratios are retained; this is flexible fictional compensation guidance. **Marking.** *(P)* marks a number or judgment call that still needs calibration; the register at the end lists them.
 
 ## 1. Principles
 
 - **There is no experience award.** Advancement is competency-based: it comes from completed learning (F10, CCDD-19), not from kills, treasure or session count. A reward never grants levels, CDR or free skill. A reward can, however, **open a door to learning** (section 4).
 - **Rewards are things the world would plausibly give.** A job pays what the client can pay. An abandoned cache holds what people left. An opponent carries what they would carry (F17), not a treasure hoard. The GM does not generate loot to balance a fight.
-- **Scarcity is the baseline.** In the reference Signal Lost and Dead Zone profiles, goods are worth more than money and a full cache can be life changing. Core settings run on ordinary pay (GM-10, F18).
+- **Fit the campaign's economy.** Scarcity is a campaign condition, not a starting assumption. Where markets are disrupted or absent, goods can be worth more than money and a full cache can be life changing. Where ordinary markets work, jobs run on ordinary pay (F18).
 - **Variety beats volume.** Money, goods, access, information, standing, equipment, assets and learning are all rewards. Give a mix.
 - **Rewards follow stakes and time, not violence.** A dangerous job pays more than a safe one. A job solved by talk pays the same as one solved with force.
 - **No obligation to reward.** Some jobs pay nothing but good will; some pay late; some pay in a favor (F18 obligations).
@@ -370,17 +386,21 @@ Alternative branch: all four players decline the workshop, association and garde
 
 ## 3. Sizes *(P)*
 
-Funds per character for a job, as a share of the F18A $2,600 Modest monthly lifestyle reference (P). The fee also scales with risk, time and the client's means; use this as a range, not a price list.
+**The basis** is the campaign's cost of one modest month of living, in the campaign's own unit. Multiply it by the share below. The result is per character. Round once at the end, the way the campaign rounds its money (otherwise the [Foundation rounding convention](../Rules%20and%20Mechanics/Resolution.md#foundation-wide-rounding-convention-cf-045)). The fee also scales with risk, time and the client's means; use this as a range, not a price list.
 
-| Size | Share | At $2,600 (P) | Typical fit |
+| Size | Share | If a modest month costs 60 crowns | Typical fit |
 |---|---:|---:|---|
-| **Token** | 2% | $52 | A favor, a delivery, a small errand |
-| **Minor** | 5% | $130 | A day's honest work, a modest risk |
-| **Moderate** | 20% | $520 | A session-long job with real risk |
-| **Major** | 60% | $1,560 | A multi-session job, serious danger or high skill |
-| **Exceptional** | 150% | $3,900 | A campaign-changing job, a rare opportunity |
+| **Token** | 2% | 1.2 | A favor, a delivery, a small errand |
+| **Minor** | 5% | 3 | A day's honest work, a modest risk |
+| **Moderate** | 20% | 12 | A session-long job with real risk |
+| **Major** | 60% | 36 | A multi-session job, serious danger or high skill |
+| **Exceptional** | 150% | 90 | A campaign-changing job, a rare opportunity |
 
-**Goods.** Convert by value at the setting's scarcity (GM-10: ×1, ×2 to 5, ×5 to 20). A moderate fee in a scarce setting is a few days of supplies for the group, not a bag of cash.
+The crown figures are an example, before final rounding.
+
+**No monthly living cost?** Use the size words alone and agree goods, services or other compensation that feel right for that size. Do not invent a price, a wage conversion or a lifestyle system to make the percentages work. *Example:* in a valley that trades by barter, the elders offer a Moderate reward: each character gets a mended pair of boots, a week of meals and the use of a mule until the snow. Nobody works out what that is worth in coin.
+
+**Goods.** Value them at the local quote (F18). Only where a market is disrupted, apply that market state's price factor from [F18C](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#2-price), once: goods with a reference value of 100 are worth 200 in a Critical disrupted market. Do not carry a disrupted-market factor into any other market. Where supplies are short, a moderate fee may be a few days of supplies for the group, not a bag of cash.
 
 **Equipment and assets.** Price them from the catalogues and treat them like funds. One notable item per major job is plenty. A rare or unique item needs a reason it exists and a reason the characters do not already own it.
 
@@ -388,7 +408,7 @@ Funds per character for a job, as a share of the F18A $2,600 Modest monthly life
 
 ## 4. Learning as a reward
 
-Advancement is by hours of qualifying learning and assessment (F10, TRAINING-PROGRESSION-REVISION). A reward may be an **opportunity** to train, not progress itself:
+Advancement is by hours of qualifying learning and assessment (F10, [approved training progression](../Rules%20and%20Mechanics/Advancement%20and%20Training.md#approved-training-progression-revision--2026-11-26)). A reward may be an **opportunity** to train, not progress itself:
 
 | Reward | What it gives |
 |---|---|
@@ -413,16 +433,16 @@ For loose finds (RT-08 in GM-11), the GM picks the item from the catalogues, not
 
 ## 7. Judgment-call register
 
-1. (P) Rebase the existing percentages (2%, 5%, 20%, 60%, 150%) on F18A's approved Modest monthly cost of $2,600: $52, $130, $520, $1,560, $3,900. Preserve ratios; these are per-character examples, not guaranteed rates.
+1. (P) The existing percentages (2%, 5%, 20%, 60%, 150%) apply to the campaign's cost of one modest month of living (U20-D04). The ratios are kept; results are per character and are guidance, not guaranteed rates.
 2. Standing as a reward: ±1 or ±2 for ordinary jobs; ±3 for major.
 3. Learning opportunities as rewards, never as free progress.
 4. One notable item per major job.
 
 ## 8. Acceptance
 
-Not playtested; F36 must test whether the sizes feel right against F18A's approved lifestyle ladder.
+Not playtested; F36 must test whether the sizes feel right against the campaign's living costs.
 
-**Calibration note (P):** a Moderate fee of $520 is one fifth of a Modest month. A four-character party receiving that fee each costs the client $2,080; the GM checks the client's means and may instead negotiate a smaller total or noncash benefit. No mandatory payment, automatic wealth increase or change to F18A.
+**Calibration note (P):** a Moderate fee is one fifth of a modest month. If that month costs 60 crowns, a four-character party receiving 12 crowns each costs the client 48; the GM checks the client's means and may instead negotiate a smaller total or noncash benefit. No mandatory payment, automatic wealth increase or change to F18A.
 
 
 ---
@@ -445,10 +465,10 @@ Columns of a mission posting: **Where**, **Client**, **The job**, **Stakes and d
 *The source game's Core world and campaign foundation (public history, regions, organizations, starting locations, recurring cast, mystery architecture, first three sessions) is relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own; the universal procedure is stated in this file.*
 # Collapse Scenario Overlay Framework
 
-Status: creator-approved campaign-design direction, 2026-11-28. Framework name and implementation details are working editorial proposals, not new mechanics. Restored to main 2026-12-03; F02, F24, F26, F27, F28 and F29 remain authoritative.
+Status: creator-approved campaign-design direction, 2026-11-28. Framework name and implementation details are approved working GM guidance (U20-D01, 2026-12-24), playtest required, not new mechanics. Restored to main 2026-12-03; F02, F24, F26, F27 and F28 remain authoritative.
 
 ## Purpose
-The GM can run the same historical world and rules with different independently chosen causes of instability or collapse, years apart, producing distinct campaign histories. No universal collapse cause, mandatory storyline, inevitable threshold or compulsory transition. Whether a selected transition can be reversed is stated by the campaign (U19-08). Core and Signal Lost describe warning signs and potential pressures; Dead Zone supplies a possible starting condition without a definitive origin story.
+The GM can run the same historical world and rules with different independently chosen causes of instability or collapse, years apart, producing distinct campaign histories. No universal collapse cause, mandatory storyline, inevitable threshold or compulsory transition. Whether a selected transition can be reversed is stated by the campaign (U19-08). A campaign may begin before, during or after such a pressure, and need not say what caused it.
 
 ## Layers
 1. Canonical setting: established history, geography, institutions, people, public and restricted knowledge.
@@ -457,7 +477,8 @@ The GM can run the same historical world and rules with different independently 
 4. Campaign world state: consequences arising through existing rules, GM adjudication and character actions; recovery, mitigation and divergence remain possible.
 5. Campaign canon: recorded outcomes unique to that campaign. Never silently write these back into official canon or another campaign.
 
-## GM preparation template (proposed, nonmechanical)
+<a id="gm-preparation-template-proposed-nonmechanical"></a>
+## GM preparation template (nonmechanical)
 - Scenario name and starting profile/date; affected regions and unaffected regions.
 - One or more independent or interacting causes; distinguish known conditions from hypotheses and concealed information.
 - Initial infrastructure, institutional, economic and community conditions; relevant existing world-system references.
@@ -467,20 +488,16 @@ The GM can run the same historical world and rules with different independently 
 - Record subsequent decisions and world-state changes separately from the reusable scenario definition.
 
 ## Illustrative overlays (not canonical events)
-A financial and supply-chain crisis; prolonged environmental pressures; international conflict and trade disruption; public-health and institutional stress; infrastructure maintenance and technological dependency; or combinations. Blackbox involvement may be beneficial, harmful, mixed or absent. Specific actors may exploit pressures without becoming universal villains. No operational disaster recipe or new numerical rule is established by these examples.
+A financial and supply-chain crisis; prolonged environmental pressures; international conflict and trade disruption; public-health and institutional stress; infrastructure maintenance and technological dependency; or combinations. A powerful organization's involvement may be beneficial, harmful, mixed or absent. Specific actors may exploit pressures without becoming universal villains. No operational disaster recipe or new numerical rule is established by these examples.
 
 ## Replay and portability
 The same baseline can support a new campaign with a new overlay, a variant of a previous overlay, or no collapse pressures at all. Preserve the original campaign record. Reuse scenario definitions separately from outcomes, and permit custom GM-created overlays. Use physical worksheets.
 
-## Publication and reconciliation
-Use existing publication scopes, particularly Signal Lost, Dead Zone, Transition Handbook and GM Handbook, without introducing a new mandatory purchase. HW-16 reviews earlier narratives as optional example histories rather than universal outcomes. HW-17 checks information firewalls and HW-18 checks dependencies and continuity. Consult existing rules before proposing procedures or numeric thresholds; avoid duplicate simulation engines. The GM decides whether and when a campaign changes profiles, on conditions the campaign writes ([World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#optional-campaign-transitions-u19-08), U19-08). Dates and conditions are not automatic triggers. The source game's dated chronology, regional thresholds and forward-only order are kept in its archived [Regional Transition Configuration](../Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md). Existing three scenario concepts in 8.3 remain distinct from the four proposed showcase adventures below.
+<a id="publication-and-reconciliation"></a><a id="required-publication-delivery-and-free-showcase--2026-11-28"></a>
+## Using overlays with the existing rules
+Consult existing rules before proposing procedures or numeric thresholds; avoid duplicate simulation engines. Check that GM-only facts stay out of player material, and that dates, dependencies and continuity agree. The GM decides whether and when a campaign changes profiles, on conditions the campaign writes ([World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#optional-campaign-transitions-u19-08), U19-08). Dates and conditions are not automatic triggers. Earlier campaigns are optional example histories, not outcomes that must recur.
 
-## Required publication delivery and free showcase — 2026-11-28
-Creator directs brief player-facing treatment in Player's Handbook and comprehensive GM-facing treatment in GM Handbook, and now requires a free promotional supplement demonstrating replayability. Adopt four playable short campaigns under the working title *Blackbox Protocol: Divergent Futures*, targeting 96–128 illustrated pages. This is the required thirteenth planned publication, additional to the original twelve, not a replacement for Zero Day or a required purchase. See F29's dated addendum; the original branch-only planning restriction is historical; this framework is now consolidated on main without editing the paused handbook manuscript.
-
-Player's Handbook: concise explanation of campaign-specific causes, optional transitions, player agency and replayability; no restricted scenario secrets. GM Handbook: complete overlay preparation, existing-rule references, initial conditions, competing pressures, regional variation, warning signs, institutional responses, mitigation/recovery, campaign record separation, reusable worksheets and worked examples. Transition Handbook retains detailed cross-profile transition guidance; avoid duplicate authoritative procedures.
-
-Showcase design: use a common starting community and recurring NPCs where practical, with independent scenario overlays and no predetermined collapse. Planned four adventures: The Long Winter (environmental and supply pressures); Fractured Nations (diplomatic and trade disruption); The Silent Network (infrastructure dependency and failures); The Price of Continuity (institutional corruption and conflicting Blackbox responses). Each contains a complete playable opening, locations, NPCs, clues, handouts, existing-rule references, branching consequences, GM preparation, recovery options and alternate outcomes. Each can run independently; compare outcomes across replays. Provide printable overlay worksheets and a player-safe introduction. Final title, pagination, licensing terms and release placement remain subject to production review. No new mechanics or completed adventures are claimed.
+No overlay, collapse or transition is required, and no game must publish a scenario supplement. The source game's own publication plan for this framework is [archived](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/U20%20-%20Setting%20Content.md).
 
 **GM ONLY — END**
 
@@ -504,173 +521,26 @@ Approved direction, 2026-11-25. Seed text remains provisional.
 
 ---
 
-**GM ONLY — BEGIN**
-
-*Divergent Futures campaign materials and the official collapse scenarios of the source game are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own; the universal procedure is stated in this file.*
+*The source game's own campaign materials and collapse scenarios are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own; the universal procedure is stated in this file.*
 # GM-10 — Economy, Scarcity and Monthly Finances
-**Status:** Simplified economic method approved 2026-11-26; numeric salary and lifestyle calibration approved in F18A on 2026-11-30; playtest required.
 
-## Starting funds (contemporary US baseline, 2026)
-| Entry | Rule |
-|---|---|
-| Total starting accessible funds | **$2,500** |
-| Physical cash + bank deposits | Must sum to **$2,500**; not separate grants |
-| Extra assets/debts | Require documented background and GM approval |
-| Occupational equipment | Separate; never convert kit to free money |
-| Transition to a disrupted-market or no-market profile | No new $2,500 grant; retain only actual accessible assets |
+Money rules have one home, [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#gm-10--economy-scarcity-and-monthly-finances). They used to be copied here; the former text is [archived](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/U20%20-%20Setting%20Content.md). A published Gamemaster Manual prints the applicable rules in full ([Publication Standards](../Governance/PUBLICATION-STANDARDS.md#one-source-complete-manuals)).
 
-**Example:** $400 physical cash + $2,100 bank = **$2,500 total**.
+**What holds in any campaign.** The campaign sets its currency, prices and starting funds. Starting funds are granted once. Cash and bank are one accessible total. A character uses money or a Means rating, never both. Where monthly accounting is used, the remainder is income minus lifestyle minus significant debt payments, counted once a month. The dollar figures in the owning file are one contemporary configuration, not defaults.
 
-## Once-per-month accounting
-| Field | Amount |
-|---|---:|
-| Net monthly occupational/established income | ____ |
-| One monthly lifestyle expense | − ____ |
-| Significant debt payments | − ____ |
-| **Monthly remainder** | **____** |
-
-**Remainder = net income − lifestyle − significant debt payments.** Ordinary recurring purchases are covered by lifestyle; track exceptional purchases separately. Income stops or changes when the source does. No separate tax, credit-score, household/dependent or missed-payment mini-game in Standard mode.
-
-| Lifestyle tier | Monthly reference cost |
-|---|---|
-| Poverty | **See F18A** |
-| Modest | **See F18A** |
-| Comfortable | **See F18A** |
-| Affluent | **See F18A** |
-| Wealthy | **See F18A** |
-
-**Figures:** F18A gives Poverty $1,400, Modest $2,600, Comfortable $4,200, Affluent $7,500 and Wealthy $15,000 per month, with net-income bands. Approved by Jason 2026-11-30; playtest required.
-
-## Scarcity and access (F18)
-| Market state (Blackbox reference Signal Lost profile) | Price factor |
-|---|---|
-| Surplus | ×0.75 |
-| Normal | ×1.00 |
-| Limited | ×1.25 |
-| Shortage | ×1.50 |
-| Critical | ×2.00 |
-| Unavailable | No ordinary purchase |
-
-These are the approved F18C states (DR-20, 2026-12-09) and apply to markets in a disrupted condition only (the Blackbox reference Signal Lost profile); the earlier ×2–5 and ×5–20 ranges are superseded, and ×3 or ×10 are exceptional crisis options (F18C section 2). the other reference profiles (Core, Dead Zone) use explicit local quotes (F18). Confirm stock, accepted tender, access and agreement before transactions. In Signal Lost, currency works only where accepted. In Dead Zone, barter, labor and local accounting are defaults; no universal exchange rate. Record both sides of barter.
-
-## Optional Means alternative (never combine with cash accounting)
-| Means tier | Label | Reference 2026 USD price tier |
-|---:|---|---|
-| 0 | Destitute / trivial | Under $10 |
-| 1 | Struggling / cheap | $10–50 |
-| 2 | Getting by / moderate | $50–250 |
-| 3 | Comfortable / expensive | $250–1,000 |
-| 4 | Prosperous / major | $1,000–5,000 |
-| 5 | Wealthy / asset | $5,000–50,000 |
-| 6 | Rich / institutional | Over $50,000 |
-
-Below Means: routine; at Means: roughly once monthly without strain; above Means: needs arrangement, savings, credit or sale. Means changes with documented events, not minor purchases. Choose **Means or currency**, never both for the same character.
-
-## Local market card
-Market ____ | Profile/date ____ | Accepted tender ____ | Item ____ | Stock ____ | Market state ____ | Quote ____ | Access ____ | Counterparty ____ | Trade result ____.
-
-## Purchase financing quick reference (F18B)
-Cindrix Financial is available across eligible retailers in a market-priced profile (reference Core). Proposed working defaults, pending explicit numerical ratification and playtest: 10% minimum down, 25% combined debt-to-net-income cap, 10% flat financed charge; affordability after lifestyle and debts required. Add payment once to monthly expenses; remove at payoff. Paper note: asset / payment / remaining installments. No credit score or additional character-sheet section. Notice at one overdue payment, suspend new financing at two, default at three with GM discretion; no automatic seizure or extra interest. See F18B for terms and era rules.
-
-## Exceptional repossession (F18B §7)
-After three currently unpaid monthly installments, the GM may choose REPO on the individual agreement in the character's financial modal; two unpaid installments suspend new financing but do not permit repossession. Confirm actual recovery and use existing custody rules; record REPO history, settle the agreement and stop installments under the owner-approved simple closure default (2026-12-03), or explicitly agree any residual obligation. No automatic seizure or credit score. Future financing requires discretionary GM review; larger down payment, normal approval or refusal are options. History is campaign + character scoped, not player scoped. Fresh campaigns/characters do not inherit it.
-
-## Basic banking quick reference
-Deposit: subtract cash, add bank. Withdraw: subtract bank, add cash. Transfer: debit sender bank and credit recipient bank atomically within campaign. Debit purchases use bank where accepted. Direct deposit already included in monthly accounting. Verify access, authorization and funds; no savings account or extra interest. See F18.
-
-## Unified monthly finance reminder
-Use F18 Unified financial procedure: show planned remainder, post salary once and actual expenses once. Never post remainder again, overdraw or silently use cash. GM handles unpaid obligations. Banking transfers are not income. First installment next regular cycle; outages defer rather than automatically cause default. Two outstanding installments block new financing; three on the specific agreement permit discretionary REPO.
-
-## Optional business demand (approved 2026-11-30)
-Use F22A's optional D20 table only for uncertain customer demand during a meaningful operating period. Established demand needs no roll. Determine available capacity and actual completed and paid transactions, deduct actual expenses once, then record any agreed distribution. Do not confuse receipts, receivables and personal net income. No guaranteed profit or mandatory business simulation. F22A owns the table; use existing property and business records in GM-17.
-
+- **Monthly money:** <a id="starting-funds-contemporary-us-baseline-2026"></a>[Starting funds (contemporary US baseline, 2026)](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#starting-funds-contemporary-us-baseline-2026) · <a id="once-per-month-accounting"></a>[Once-per-month accounting](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#once-per-month-accounting) · <a id="optional-means-alternative-never-combine-with-cash-accounting"></a>[Optional Means alternative (never combine with cash accounting)](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#optional-means-alternative-never-combine-with-cash-accounting) · <a id="unified-monthly-finance-reminder"></a>[Unified monthly finance reminder](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#unified-monthly-finance-reminder).
+- **Markets and prices:** <a id="scarcity-and-access-f18"></a>[Scarcity and access (F18)](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#scarcity-and-access-f18) · <a id="local-market-card"></a>[Local market card](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#local-market-card). Disrupted-market factors apply to disrupted markets only; everywhere else use the local quote.
+- **Credit and banking, if the setting has them:** <a id="purchase-financing-quick-reference-f18b"></a>[Purchase financing quick reference (F18B)](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#purchase-financing-quick-reference-f18b) · <a id="exceptional-repossession-f18b-7"></a>[Exceptional repossession (F18B §7)](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#exceptional-repossession-f18b-7) · <a id="basic-banking-quick-reference"></a>[Basic banking quick reference](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#basic-banking-quick-reference) · <a id="cindrix-financial-purchase-financing-2026-12-03"></a>[Cindrix Financial purchase financing (2026-12-03)](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#cindrix-financial-purchase-financing-2026-12-03) · <a id="repossession-history-and-subsequent-financing"></a>[Repossession history and subsequent financing](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#repossession-history-and-subsequent-financing) · <a id="basic-banking-checkout"></a>[Basic banking checkout](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#basic-banking-checkout) · <a id="unified-financial-transaction-boundary"></a>[Unified financial transaction boundary](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#unified-financial-transaction-boundary). Whoever lends, the terms are agreed and written once, the borrower can afford them, and nothing is seized automatically; the GM decides exceptional cases. The lender and percentages in F18B are one modern configuration and are still Proposed.
+- **Business:** <a id="optional-business-demand-approved-2026-11-30"></a>[Optional business demand (approved 2026-11-30)](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#optional-business-demand-approved-2026-11-30), with the table in [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md) and the records in [GM-17](Game%20Master%20Rules.md#optional-business-interval-record-extension-of-existing-propertyfinance-records).
+- **Modern online marketplace (Proposed; no campaign needs it):** <a id="fictional-marketplace-operations"></a>[Fictional marketplace operations](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#fictional-marketplace-operations) · <a id="checkout-defaults"></a>[Checkout defaults](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#checkout-defaults) · <a id="logistics"></a>[Logistics](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#logistics) · <a id="behavior-by-profile"></a>[Behavior by profile behavior](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#behavior-by-profile-behavior) · <a id="cross-system-reconciliation-addendum"></a>[Cross-system reconciliation addendum](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#cross-system-reconciliation-addendum).
 
 ---
 
-**GM ONLY — BEGIN**
+<a id="restricted-gm-reference--economics-and-trade"></a>**Catalogue aliases.** Where a campaign catalogue lists one item under two identifiers, follow the alias instructions beside the owning record in [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#paper-market-and-household-reconciliation).
 
-## Fictional marketplace operations
+<a id="5-gm-worksheet--copied-reference"></a><a id="5-gm-worksheet"></a>**Market worksheet for a disrupted market (F18C).** [GM worksheet](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#5-gm-worksheet).
 
-Proposed campaign defaults for GM review and F18/F36 calibration. Not playtested. All payments, orders and shipments are fictional.
-
-## Checkout defaults
-All figures below are proposed fictional defaults, configurable per campaign. F18 local quotes and GM overrides prevail. Tax off by default; when enabled use a configurable destination rate, initial sample 6% general merchandise, 0% grocery and medical. These are fictional simplifications, not real tax law. Tax applies to discounted taxable merchandise only, not shipping, under default policy. Round half-up to integer cents once per tax class per seller order. No tax on barter unless GM explicitly defines one.
-
-| Class | Standard fee | Standard delivery | Expedited |
-|---|---:|---|---|
-| Parcel | $5.99 plus $0.40 per lb above 5 lb | 3–5 business days | $12.99 plus $0.75 per lb above 5 lb; 1–2 days |
-| Heavy parcel | $24.99 plus $0.60 per lb above 40 lb | 5–8 business days | GM quote |
-| Freight | $89 plus $0.35 per lb above 70 lb | 7–14 business days | GM quote |
-| Local collection | $0 | 1–3 business days to prepare | Not offered |
-| Controlled collection | $0 | GM approval then 1–3 business days | Not offered |
-
-Round billable parcel weight up to next whole pound, including packing allowance: max(4 oz, ceil(merchandise oz × 0.10)) per shipment; freight packing allowance 5% rounded up. Split by seller and shipping class; controlled and local collection lines are separate. Freight above 500 lb, vehicles, animals and unusual destinations require explicit GM quote or collection; do not calculate a misleading automatic freight fee. Freight availability is not guaranteed. Standard parcel shipping free on eligible seller subtotal of $75 or more after discounts. Cindrix Plus proposed $9.99 per 30 campaign days, free standard parcel shipping on Cindrix Market and $5.99 expedited base fee plus normal weight surcharge; no benefits at other stores. No automatic renewal unless opted in. No stacking shipping discounts. Store pickup is free where GM confirms stock and access.
-
-## Logistics
-Each retailer has a virtual national warehouse network and regional outlets. Initial stock per SKU is a scenario seed, not unlimited inventory. GM assigns region, facility, accessible stock, service coverage, working days and local lead-time modifier. No exact facility locations are canon yet. Standard delivery defaults to upper end of quoted window for deterministic simulation; GM can set exact arrival. Order states: draft, quoted, reserved, paid, processing, dispatched, delivered, collected, cancelled, failed, returned. Collection skips dispatch. Quote expires after one campaign day by default. Validate stock, funds, restrictions, destination, service and consent at confirmation. Record payment and stock reservation together under one unique transaction ID. Confirm only once. On dispatch move reserved stock to shipment; on delivery or collection transfer once to inventory. No inventory transfer at payment. Cancel before dispatch releases stock and refunds payment; after dispatch GM adjudicates loss or return. Default return window 30 campaign days for unused eligible merchandise; consumables opened, controlled goods and special orders require GM review. Refund actual paid merchandise and applicable tax; original shipping refunded only for seller fault by default. No real calendar dependency.
-
-## Behavior by profile
-BP: normal service unless scenario overrides. SL: GM enables only surviving regions, facilities, payment methods and routes; use explicit local quotes, revised stock and delivery estimates. No automatic universal inflation or guaranteed shipping. DZ: storefronts offline by default; browse archived catalogue for reference, not live orders. Local trade uses F18 accepted units and barter; no automatic USD conversion. Existing orders and currency ownership persist as records even when fulfillment or acceptance fails.
-
-## Cross-system reconciliation addendum
-
-F17: catalogue ounces convert to kilograms at 0.028349523125 kg/oz for existing STR×0.5 kg reference; packaging is shipping mass only, unless retained and carried. Commercial condition (new/used/salvaged) is separate from functional condition (usable/degraded/unusable). F18: Means and cash are mutually exclusive; Means purchases require GM adjudication and do not debit a cash wallet. Local quotes override reference prices; Signal Lost prices use the F18C market states, set by the GM from events. DZ barter has no universal USD conversion. Starting occupational kits are not charged to wallets; no duplicate secondary kit. F20: retail package is not a ration/use conversion; require explicit GM or approved resource mapping before consumption, no implicit replenishment. F21: purchase supplies into F17 ledger once; reserve/consume only at declared project stages; no automatic recipe from product name. F22: purchased facility equipment is stock, not installed capacity; require construction, handover, staffing and inputs. No automatic resale at retail price or profitable purchase/resale loop; local quote and consent required. Tax and shipping defaults remain configurable and untested.
-
-## Cindrix Financial purchase financing (2026-12-03)
-
-F18B governs cross-retailer financing and supersedes any implication that checkout must be entirely wallet-funded. Eligible durable purchases only; quote/confirm through the existing transaction and stock flow; down payment and nonfinanced costs from wallet, lender-funded remainder recorded against seller order, no player cash grant. Count each monthly installment once in existing expenses.
-
-## Repossession history and subsequent financing
-
-Under F18B §7, a completed repossession within the active campaign and character requires discretionary GM review of later financed orders even if ordinary affordability passes. No cross-campaign or global player credit flags, no automated surcharge, no impact on cash purchases. Record repossession under F17 custody.
-
-## Basic banking checkout
-
-Use F18 existing physical cash and bank balances for cash/debit purchases and eligible financed down payments. Validate correct balance and authorized access; record once in shared ledger. No extra wallet or duplicate monthly direct deposit.
-
-## Unified financial transaction boundary
-
-F18 Unified financial procedure governs selected cash/bank funding, access, actual receipts/outflows and no duplicate monthly posting. Checkout confirmation is not a second income source or an inventory grant; first financing installment follows next regular cycle per F18B. No silent fallback to inaccessible funds.
-
-F17 owns stock and custody, F18 trade/resale/barter and compensation, F18B financing. No second inventory ledger in finance or marketplace. Shipping/tax/financing defaults remain proposed unless separately approved.
-**GM ONLY — END**
-
----
-
-# Restricted GM reference — Economics and Trade
-
-Source: [Economics and Trade.md](../Rules%20and%20Mechanics/Economics%20and%20Trade.md) (source lines 29–33 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
-
-**GM ONLY — BEGIN**
-
-For the [Dead Zone local references](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
-
-**GM ONLY — END**
-
----
-
-# 5. GM worksheet — copied reference
-
-Source: [Economics and Trade.md](../Rules%20and%20Mechanics/Economics%20and%20Trade.md) (source lines 312–321 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
-
-## 5. GM worksheet
-
-For each market, list the categories that matter in the campaign and fill one row. The state is read from section 1; the limit is read from section 3.
-
-| Market | Category | Route | Local supply | State | Funds held | Note (event that last changed it) |
-|---|---|---|---|---|---|---|
-| | | | | | | |
-
-An override of a state, factor or limit is written in the Note column so it persists.
-
----
-
-# 5. The GM's authority — copied reference
-
-Source: [Inventory Rules.md](../Rules%20and%20Mechanics/Inventory%20Rules.md) (source lines 216–218 at the import baseline). The original Rules and Mechanics text remains controlling; this is a reference copy.
-
-## 5. The GM's authority
-The GM keeps authority over the campaign **within canon**. Where the records are silent the GM may decide a factor, but the decision is written on the settlement record with its source (a rule, the settlement's anchor, a chronology entry or a stated campaign choice), and it must not contradict the approved settlement history or economic anchor. The GM cannot mark an item Active with no evidence on factors 1, 2, 4, 5 and 6, and cannot place an item in a settlement before its founding year.
+<a id="5-the-gms-authority--copied-reference"></a><a id="5-the-gms-authority"></a>**GM authority.** The general statement is [Gamemaster and Player Authority](../Rules%20and%20Mechanics/Game%20Foundations.md#gamemaster-and-player-authority). A separate, narrower rule covers one thing only: deciding whether a local item is available in a settlement's stock ([Inventory Rules, section 5](../Rules%20and%20Mechanics/Inventory%20Rules.md#5-the-gms-authority)). It does not limit any other ruling.
 
 ---
 
