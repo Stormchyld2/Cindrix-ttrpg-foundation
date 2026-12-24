@@ -54,4 +54,6 @@ Calibration, human playtesting, paper-play usability. No spell, class, creature,
 
 ## 7. Commits and read-back
 
-Recorded after the commits (section appended below).
+Commits on main, on top of `543a626`: content, rules, templates, archive, evidence and decision packages (`implement E03 Part 2, E02-M1, E04-M1, E10-M1 and E16-M1`); registers (`46fd8fb`, CF-172 to CF-194, CH-0055, DL-0067, CM-0043, CAN-059 to CAN-062); and this read-back record.
+
+**Fresh-clone read-back** of `46fd8fb` from the GitHub remote: 132 of 132 scripted checks pass; every register entry present; archive originals verbatim in `543a626`; all links in the new and changed files resolve. This is implementation self-verification, not independent verification.
