@@ -190,7 +190,7 @@ The owner approved all seventeen U21 decisions, alternative A for each with Atla
 | U21-D07 | A: **Custom penalty cap.** Custom uses the −30 combined cap unless the campaign records "no penalty cap". Only those two treatments exist. The raw −40 feasibility test is unchanged | CF-085 |
 | U21-D08 | A: **Approved rule differences between presets are named**, and detail that is on by default is distinguished from detail that is only offered | CF-086 |
 | U21-D09 | A: **Tone activates nothing.** No tone, preset or lethality setting switches on anomalies, the circumstance die or any other module | CF-087 |
-| U21-D10 | A: **Everyday actions.** Help, basic Take cover, Use item, Operate or interact, and joining combat are approved working procedures, playtest required. Aim, the dedicated Hide action, the special surprise procedure, Hunker down, Delay and Ready remain Proposed and unused. **Returned for review:** returning to an encounter in the same round, where the original text could be read as a second turn; F11 section 4 controls meanwhile | CF-088 |
+| U21-D10 | A: **Everyday actions.** Help, basic Take cover, Use item, Operate or interact, and joining combat are approved working procedures, playtest required. Aim, the dedicated Hide action, the special surprise procedure, Hunker down, Delay and Ready remain Proposed and unused. **Returned for review, since resolved by CF-097:** returning to an encounter in the same round, where the original text could be read as a second turn; F11 section 4 controls meanwhile | CF-088 |
 | U21-D11 | A: **F18C status split.** Approved: the five price states with Unavailable, their factors, market-state reconciliation and the adjustable 75% merchant rate, only in a market the GM declares disrupted. Proposed: purchase and rationing limits, ×3 and ×10 crisis factors, state-change thresholds and anti-exploit rules | CF-089 |
 | U21-D12 | A: **Whole-day to fractional shortage conversion.** B = max(0, D − 0.25 × R), food and water separately, after the current whole-day review. No refund, retroactive charge or second credit. Playtest required | CF-090 |
 | U21-D13 | A: **One module configuration table** states every module's approval, default, needs, limits, dice, record and result when off. The matrices describe presets and approve nothing. Undeveloped subjects are listed as having no rule | CF-091 |
@@ -201,7 +201,15 @@ The owner approved all seventeen U21 decisions, alternative A for each with Atla
 
 **Status:** implemented in `699988ffb4c31d3717b0dfe9255716cfc5f74dd2` and self-verified ([report](../Validation/Release%20Acceptance/U21%20Evidence/Implementation%20and%20Verification.md)), awaiting Atlas's independent verification and formal owner acceptance. Not closed.
 
-**Limits:** The approval ratifies no Proposed value and no research recommendation. One joining case in F11 4.4 is returned for review. Human playtesting, numerical calibration and paper-play usability remain outstanding. E01 to E18, Phase 4, the recovered GM material and v1.0 certification are not authorized.
+**Limits:** The approval ratifies no Proposed value and no research recommendation. One joining case in F11 4.4 is returned for review (since resolved, CF-097). Human playtesting, numerical calibration and paper-play usability remain outstanding. E01 to E18, Phase 4, the recovered GM material and v1.0 certification are not authorized.
+
+## U21 — combat timing correction (2026-12-24, CF-097 to CF-100)
+
+Owner directive of 2026-12-24 17:12Z, project message `cmsg_013GfAGbJNecXdRpkYR5XX4y1wVBntnKBftn2JaVVsC4GB`. The owner approved Atlas's resolution of the re-entry conflict (CF-097), two timing clarifications (CF-098), all thirteen implementation judgments (CF-099) and the documented shortage conversion behavior (CF-100). This resolves the joining case that the section above returned for review.
+
+> A participant's action budget belongs to the combat round, not to their continuous membership in the encounter. Leaving, returning, becoming aware or changing initiative position does not replenish an action budget within the same round.
+
+**Status:** implemented in `0294f8f073c59f4e8a19d80f8eb723f6030f8cfa` and self-verified ([record](../Validation/Release%20Acceptance/U21%20Evidence/Combat%20Timing%20Correction.md)). U21 still awaits Atlas's independent verification and formal owner acceptance, and is not closed. Aim, the dedicated Hide action, the special surprise procedure, Hunker down, Delay and Ready remain Proposed.
 
 ## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
 
@@ -674,7 +682,7 @@ Retain human reference one food and one water ration daily; 2,000 kcal food conv
 
 ## Remaining work
 
-**Current update (2026-12-24):** U01–U19 are approved and documented (U18 under CF-056, U19 under CF-061 to CF-066, formally accepted under CF-067). U20 is approved and implemented under CF-068 to CF-076 and formally accepted under CF-077. U21 is approved and implemented under CF-079 to CF-096, awaiting independent verification and formal acceptance. E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
+**Current update (2026-12-24):** U01–U19 are approved and documented (U18 under CF-056, U19 under CF-061 to CF-066, formally accepted under CF-067). U20 is approved and implemented under CF-068 to CF-076 and formally accepted under CF-077. U21 is approved and implemented under CF-079 to CF-100, awaiting independent verification and formal acceptance. E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
 
 U16–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
 

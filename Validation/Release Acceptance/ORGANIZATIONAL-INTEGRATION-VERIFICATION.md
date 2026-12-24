@@ -428,3 +428,7 @@ The owner formally accepted U20 on 2026-12-24 (16:33Z), after Atlas's targeted i
 ## 44. U21 implementation (CF-079 to CF-096)
 
 Self-verification by the implementing agent, not independent verification, human playtesting or calibration. The owner approved U21-D01 to U21-D17 with Atlas's refinements on 2026-12-24 (16:52Z). All seventeen are implemented in `699988ffb4c31d3717b0dfe9255716cfc5f74dd2`, on main `37358a5aa2308289a74601acf708fcf2b1d30938`, and all 34 findings are accounted for. 133 original passages are archived and match the pinned source. One joining case is returned to Atlas and the owner. Results, examples, judgments and limits are in the [U21 Implementation and Verification report](U21%20Evidence/Implementation%20and%20Verification.md). Atlas's independent verification, formal owner acceptance, human playtesting, calibration and paper-play usability are outstanding. The E-series has not been started.
+
+## 45. U21 combat timing correction (CF-097 to CF-100)
+
+Self-verification by the implementing agent, not independent verification or human playtesting. The owner resolved the joining case returned in section 44 (2026-12-24, 17:12Z). It is implemented in `0294f8f073c59f4e8a19d80f8eb723f6030f8cfa`. The replaced wording is archived and matches its source; sixteen worked examples respect the action economy. Details are in [Combat Timing Correction](U21%20Evidence/Combat%20Timing%20Correction.md). U21 still awaits Atlas's independent verification and formal owner acceptance.
