@@ -119,6 +119,23 @@ The owner approved the recommended alternative A for all twelve decisions of the
 
 **Limits:** Formal acceptance of U19 is not given; it follows independent verification. Implementation was self-verified only ([report](../Validation/Release%20Acceptance/U19%20Evidence/Implementation%20and%20Verification.md)). No value was calibrated or playtested. U20, U21 and E-series development are not authorized.
 
+## U19 supplement — Calendar standard and GM time advancement (owner approval 2026-12-24, CF-062 to CF-065)
+
+The owner approved the GM time authority rule and its publication requirement and recorded them on main in `c2c276af204ef11c8906f3610c9bc7759189bd70` and `2138c676d47168c8df3cc836171045819fceadf1`. The directive of 2026-12-24 (15:06Z) then approved the rest and authorized the complete implementation. The complete provisions are in the owning documents; this index does not replace them.
+
+| Decision | Approved provision | Owning rule | Status |
+|---|---|---|---|
+| CF-062 | GM authority over time advancement; pace never changes a mechanical duration | [F11](../Rules%20and%20Mechanics/Time%20and%20Actions.md#gm-authority-over-time-advancement-owner-approved-2026-12-24); [Game Master Rules](../Game%20Master/Game%20Master%20Rules.md#gm-authority-over-time-advancement-owner-approved-2026-12-24) | Owner approved |
+| CF-062 | **Mandatory:** every derived game's Gamemaster Manual includes it as an explicit rule | [Publication Standards](../Governance/PUBLICATION-STANDARDS.md#required-gamemaster-manual-content) | Owner approved |
+| CF-063 | Mechanical time is universal, calendar time is setting-specific, real-world playing time is independent of both; standard units; one elapsed clock | [F11, Universal Calendar Standard](../Rules%20and%20Mechanics/Time%20and%20Actions.md#universal-calendar-standard-u19) | Owner approved |
+| CF-063 | Any number of campaign calendars of any structure; reusable template | [Campaign Calendar Configuration](../Templates/CAMPAIGN-CALENDAR-CONFIGURATION.md) | Owner approved; template wording awaits review |
+| CF-064 | A mechanical week defaults to seven elapsed mechanical days, irrespective of the local week; an explicitly authorized override may differ | [F11, Universal Calendar Standard](../Rules%20and%20Mechanics/Time%20and%20Actions.md#universal-calendar-standard-u19) | Owner approved |
+| CF-065 | Blackbox only: the same qualifying indicators stay at or below the threshold for the whole consecutive duration; recovery resets that indicator; a replacement needs its own full duration | [Regional Transition Configuration](../Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md#owner-approved-interpretation-consecutive-durations) | Owner-approved interpretation; not a Foundation rule |
+
+**Retained:** U19-12 for months, seasons and years with prospective conversions; the thirty-day attribute checkpoint minimum; qualifying-activity requirements; configured review intervals and accounting periods.
+
+**Limits:** Formal acceptance of U19 is not given. Atlas is to verify the original and the supplemental implementation. Self-verified only ([report](../Validation/Release%20Acceptance/U19%20Evidence/Calendar%20and%20Time%20Advancement%20Supplement.md)). No value was changed, calibrated or playtested. U20, U21 and the E-series are not authorized.
+
 ## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
 
 Jay approved the entire 33-decision U17 proposal in the current conversation with the explicit instruction: **“i approve and implement completely no summaries”**. The decision is to adopt the universal, modular Foundation system, preserve approved mechanics, reference figures, detailed source records and explicitly provisional/optional classifications, make method and setting profiles configurable, and correct conflicting references. This is a new owner-approved package after the supplied transcript's U16 boundary, not a claim that U17 was recovered from that older transcript. The complete binding rules (not summaries) are inserted directly in the owning documents. This index identifies all 33 full entries, with their formulas, tables, procedures, examples, constraints and prior decisions retained in those files. It is not a replacement for the owning rules.
@@ -590,7 +607,7 @@ Retain human reference one food and one water ration daily; 2,000 kcal food conv
 
 ## Remaining work
 
-**Current update (2026-12-24):** U01–U19 are approved and documented (U18 under CF-056, U19 under CF-061; U19 not yet independently verified or formally accepted); U20, U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
+**Current update (2026-12-24):** U01–U19 are approved and documented (U18 under CF-056, U19 under CF-061 to CF-065; U19 not yet independently verified or formally accepted); U20, U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
 
 U16–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
 
