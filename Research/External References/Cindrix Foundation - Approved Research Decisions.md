@@ -636,3 +636,100 @@ This hierarchy does not authorize a game to silently modify universal rules or r
 Games identify their Foundation version and game-specific extensions identify their Foundation dependencies. Game-specific changes must not silently alter universal mechanics. Foundation enhancements require owner approval. Every new Foundation mechanic receives an index entry; modified mechanics require corresponding index updates. Identify duplicate mechanics during development review. Keep the index synchronized with authoritative documentation. Preserve the Foundation as the universal master and maintain traceability of inherited material. Before scheduled implementation, inspect current README, registers, indexes and authoritative mechanics; identify overlaps, existing equivalent provisions and gaps. Implement only the approved documentation architecture, reconcile rather than duplicate, and verify index coverage, unique identifiers, source links, dependencies, permitted configuration, complexity classifications, statuses, version guidance and reuse workflow. No new gameplay rules, thresholds, mandatory software or unrelated development. Baseline inventory and individual complexity ratings have not been verified or assigned in this discussion. Record implementation and verification evidence separately; no claim of completed implementation or human playtesting.
 
 **Next discussion:** R43–R49, proportionate NPC and encounter design. R51 standardized ability specifications and R71–R72 environmental hazards remain queued. Earlier implemented resource and progress packages are not reopened by this entry.
+
+
+---
+
+## RD-004 — NPC and Encounter Design (R43–R49)
+
+**Owner decision date:** 2026-12-24. **Status:** Owner-approved design direction; awaiting scheduled reconciliation and implementation. Approval of this entry does not authorize changes to authoritative mechanics in this discussion. Existing approved procedures remain operative until reconciled. Examples are illustrative, not setting canon or calibrated rules.
+
+### R43 — Proportionate NPC records
+
+Standardize three documentation tiers, independent of power, competence and threat. Minor NPCs use a name or description, immediate purpose, relevant capabilities and necessary condition information; no full sheet is required (shopkeeper, guard, witness, traveler). Supporting NPCs record identity, motivations, relevant attributes, skills, competencies, equipment, applicable derived statistics, relationships and persistent conditions (recurring merchant, hired companion, investigator, faction representative). Major NPCs use detailed records, including advancement, resources, relationships, capabilities, motivations and persistent state where justified (principal antagonist, permanent companion, faction leader). A full character sheet is required only where mechanical involvement justifies it. Do not require seven fully allocated attributes, occupation or complete competency records for every NPC; retain information necessary for applicable resolution. A powerful dragon can have a compact record while an ordinary recurring merchant may need detailed documentation. NPCs can expand from minor to supporting or major during play, preserving established characteristics, relationships, injuries and outcomes. All tiers use the same underlying resolution engine. Reconcile GM-05, F12C and existing NPC quick-build and archetype procedures; do not replace approved mechanics or create a competing NPC engine.
+
+### R44 — Role-based adversaries
+
+Use optional descriptive encounter roles for preparation and behavior, not mandatory classifications, statistical bonuses, ability packages or separate action economies.
+
+| Role | Primary behavior |
+|---|---|
+| Assault | Directly engages opponents and applies pressure. |
+| Defender | Protects individuals, locations or assets. |
+| Skirmisher | Exploits mobility, openings and vulnerable opponents. |
+| Ranged | Engages opponents from a distance. |
+| Controller | Restricts movement, access or available actions. |
+| Support | Assists, protects, heals or supplies allies. |
+| Commander | Coordinates others and directs collective actions. |
+| Infiltrator | Uses concealment, deception or surprise. |
+| Specialist | Employs distinctive technical, supernatural or environmental capabilities. |
+
+Roles are genre-neutral, may overlap and may change during encounters. They do not grant capabilities an NPC lacks and are independent of documentation tier, competency and threat. A wizard, electronic warfare specialist or drone operator could each fulfill Controller through different capabilities. A short label such as Defender / Commander is sufficient. Resolve all actions using existing mechanics.
+
+### R45 — Grouped adversaries
+
+Provide three optional management approaches: individual (independent action or individual resolution, individual records); coordinated group (common objective, retained identities, shared record with individual exceptions, e.g. patrol or investigator team); collective (interchangeable minor NPCs operating as a functional unit, one collective record, e.g. swarm, undead mob or hostile crowd). Record only applicable group identity/member count, relevant capabilities and roles, shared objective and behavioral guidance, relative position and engagement, shared resources and conditions, leadership and morale, and materially relevant individual exceptions. Do not require duplicate individual and collective records for interchangeable NPCs.
+
+Groups can divide, recombine or release individuals into proportionate NPC records. For example eight guards may split into three protecting an entrance and five pursuing characters without generating eight sheets. Preserve injuries, expenditures and conditions across transitions; grouping never resets mechanical state. Use existing abstract positioning and engagement, with no required grid, miniature placement or formation diagram. Group size does not automatically grant bonuses; use existing assistance and group conflict rules. Collective resolution reduces dice rolling where appropriate. Use common morale principles, not separate group morale mechanics. Grouping reduces administration rather than arbitrarily changing effectiveness. Reconcile F12C, assistance, followers and faction procedures before implementation.
+
+### R46 — Morale and surrender
+
+Morale is willingness to continue pursuing an objective under adverse circumstances, not merely courage. Use event-driven checks, not mandatory checks every round. Potential triggers: significant casualties; leadership loss through death, incapacitation or capture; unexpected overwhelming opposition; exhaustion of ammunition, magical reserves or essential equipment; objective failure; isolation or loss of reinforcement/escape routes; intimidation, supernatural terror or environmental pressure; changing circumstances making continued engagement contrary to interests. Triggers are not automatic rolls; resolve narratively when the appropriate response is obvious.
+
+| Descriptive response | Behavior |
+|---|---|
+| Resolute | Continues pursuing the objective. |
+| Hesitant | Becomes cautious, seeks cover or reassesses. |
+| Disengaging | Attempts organized withdrawal or defensive repositioning. |
+| Breaking | Abandons the objective and prioritizes immediate survival. |
+| Yielding | Surrenders, negotiates or otherwise ceases hostility. |
+
+Responses describe behavior, not new tracked conditions or automatic penalties. Withdrawal can be a rational strategic choice rather than fear. Use existing D100 resolution and psychological pressure procedures, considering applicable leadership, discipline, motivation, loyalty, perceived danger and alternatives through existing capabilities and modifiers. No dedicated morale attribute or resource pool. One collective check for group-wide circumstances; individual checks only for meaningful exceptions. No persistent tracker unless an applicable optional subsystem specifically requires one. Existing conditions govern penalties. Game-specific behavioral exceptions may distinguish animals, trained soldiers, fanatics, programmed constructs, compelled undead and negotiating intelligent adversaries without creating separate morale systems. Reconcile F12C, F14 and R05.
+
+### R47 — Retreat and nonlethal defeat
+
+Defeat is loss of ability or willingness to contest an objective; death is only one possible form. Recognize descriptive encounter outcomes, not new mechanical conditions: objective achieved (purpose accomplished without necessarily defeating opposition); withdrawal (voluntary departure); forced retreat (compelled abandonment of position/objective); surrender (voluntary submission); incapacitation (physical or mental inability to continue); capture (restraint or opposing control); dispersal (collective loses cohesion and ceases functioning as a group); death (existing injury and mortality rules).
+
+Unopposed withdrawal needs no roll when reasonably possible. Contested withdrawal uses existing movement, engagement and opposed resolution. Extended pursuit uses existing pursuit procedures or Universal Progress Tracking where appropriate. Escape is not guaranteed; withdrawal does not automatically grant an extra attack, and existing engagement and reaction rules determine interference. Players and NPCs may declare nonlethal intent to incapacitate, restrain or capture, but intent does not guarantee survival. Method, equipment, capabilities, target characteristics and injury rules determine consequences. No separate nonlethal damage pool; use existing Health, Stamina, conditions and applicable restraint/incapacitation procedures. Surrender does not automatically mean capture: opposing parties may accept, negotiate, demand disarmament, permit departure or attempt restraint. Capture and defeat preserve injuries, equipment, relationships and mechanical state. An encounter ends when meaningful opposition to its immediate objective ceases, not necessarily when all adversaries are eliminated. Apply to combat, pursuit, infiltration, social confrontation and other contested activities, for PCs and NPCs alike. Surviving adversaries may learn, reorganize, change allegiance or return. Reconcile combat, injury, pursuit and psychological pressure rules.
+
+### R48 — Encounter complications
+
+Encounters evolve through meaningful circumstances and consequences, not artificial escalation. Apply to combat, exploration, investigation, negotiation and survival. Optional preparation categories:
+
+| Category | Illustrative complications |
+|---|---|
+| Environmental | Spreading fire, deteriorating weather, reduced visibility. |
+| Structural | Unstable bridge, collapse, obstructed escape route. |
+| Opposition | Reinforcements, changed tactics, faction intervention. |
+| Resource | Equipment failure, dwindling supplies, power interruption. |
+| Time | Departure, closing opportunity, deadline. |
+| Protection | Endangered civilians, ally requiring assistance, threatened asset. |
+| Information | New evidence, disproved assumption, unexpected identity. |
+| Social | Shifting allegiance, deteriorating negotiation, third-party intervention. |
+| Objective | Changed or inaccessible objective, competing priority. |
+
+Three trigger types: established event when established circumstances are met; consequence logically related to participant action or resolution outcome; developing threat reaching a meaningful threshold or completing a progress tracker. Complications require plausible causes, not arbitrary escalation to counter player success. No mandatory complication, dedicated dice or resource pool. Use existing Universal Progress Tracking where justified, with immediate resolution for sudden events that do not require trackers. Illustrative damaged-facility evacuation: objective tracker 3/6, structural failure danger tracker 2/4; completing each triggers its established result. This is not a new rule or canonical scenario. Competing objectives may force meaningful choices, e.g. pursuing an adversary, rescuing civilians or protecting evidence during a fire; allow creative solutions and do not predetermine which must succeed.
+
+Optional compact encounter preparation record: primary and opposing objectives, participants and roles, environmental/situational conditions, potential complications and triggers, applicable secondary objectives, possible resolutions and consequences. Simple encounters may need only a few lines; detail scales with relevance. No mandatory extra bookkeeping. Defer printable encounter preparation aid to Phase 4 Gamemaster Reference Toolkit.
+
+### R49 — Threat assessment
+
+Use contextual descriptive assessment, not a universal numerical Challenge Rating or mandatory encounter balancing. Six dimensions: offensive capability (harm or defeat opposition); resilience (withstand damage, pressure and adverse conditions); mobility (pursuit, escape, repositioning, distance control); action capacity (act, coordinate and respond relative to opposition); special capabilities (unusual abilities, equipment, powers or environmental advantages); counterplay (availability and accessibility of effective responses).
+
+| Threat level | Relative assessment |
+|---|---|
+| Minimal | Little meaningful danger under current circumstances. |
+| Manageable | Meaningful opposition participants are reasonably equipped to overcome. |
+| Significant | Substantial risk requiring sound decisions and appropriate capabilities. |
+| Severe | Serious potential for defeat, major losses or lasting consequences. |
+| Overwhelming | Direct confrontation unlikely to succeed without substantial change in circumstances. |
+
+These are advisory classifications, not modifiers. Assess relative to participants and circumstances, including readiness, numbers, equipment, terrain, visibility, surprise, time pressure, escape routes, secondary objectives and failure consequences. The same guard may be manageable for an equipped experienced group, severe for an injured unarmed individual, significant or severe with patrol support, or minimal if unaware and an alternative route exists. These examples are illustrative, not calibrated ratings. Assess the whole encounter, not only adversary statistics. Equipment, ammunition, injuries and positioning can influence Blackbox threats; knowledge of supernatural weaknesses, protections and environmental opportunities can influence Avendria threats. Allow game-specific guidance.
+
+Provide reasonable opportunities to recognize danger through observation, knowledge, investigation, experience and environmental clues; no requirement to disclose exact statistics or GM classifications. Uncertainty is legitimate; overwhelming threats generally have discoverable warnings where circumstances permit. Support easy, challenging, dangerous, costly and effectively impossible direct confrontations, including encounters better resolved by negotiation, avoidance or preparation. GM presents coherent circumstances and meaningful choices, not guaranteed victory. No mandatory calculations or threat worksheets. Defer compact threat reference to Phase 4 Gamemaster Reference Toolkit.
+
+### Integration and acceptance boundaries
+
+All seven approved directions are a coordinated package. Reconcile authoritative GM-05, F12C, F14, R05, combat, injury, pursuit, assistance, follower, faction, positioning and progress procedures before scheduled implementation; identify existing equivalents and genuine gaps, preserve approved rules, avoid duplicate mechanics, and return unresolved mechanical conflicts or numerical decisions to the owner. Maintain the Mechanical Index and applicable integration documentation when implementation is authorized. Paper-first, genre-neutral, Theater of the Mind, D100/D20 primacy and minimal bookkeeping remain binding. No new numerical thresholds, mandatory trackers, software, grid or independent resolution engines are approved here. No authoritative implementation, independent mechanical verification or human playtesting is claimed. Phase 4 toolkit additions remain deferred.
+
+**Next discussion:** R51 standardized ability specifications, followed by R71–R72 environmental hazards.
