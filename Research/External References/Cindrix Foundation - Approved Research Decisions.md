@@ -2482,3 +2482,260 @@ This gives us considerable design flexibility while protecting one of the most i
 ### Implementation boundary
 
 No new action allowance, ability, reaction trigger or numerical exception is approved. F11/F12 and R51 remain the integration authorities. Preserve provisional status of Ready and Delay.
+
+## RD-012 — R52 — Extraordinary Ability Balance
+
+**Disposition:** Owner-approved Option B — Contextual balance.
+
+This will establish the governing design principles for balancing extraordinary abilities across the Foundation, including:
+
+- Magic and spellcasting.
+- Psychic and psionic abilities.
+- Supernatural species capabilities.
+- Cybernetics and body augmentation.
+- Advanced technological equipment.
+- Divine abilities.
+- Transformation and summoning.
+
+I want to establish a common balance philosophy before we develop those individual modules.
+
+### Available approaches
+
+| Option | Design approach |
+| --- | --- |
+| A — Numerical equivalence | Extraordinary abilities must provide approximately equivalent benefits for equivalent costs. |
+| B — Contextual balance | Balance abilities through their overall utility, requirements, costs, limitations, risks and counterplay. |
+| C — Independent module balance | Each extraordinary ability system establishes its own balance standards without a shared Foundation framework. |
+
+**My recommendation is B — Contextual balance.**
+
+A healing spell, cybernetic arm and psychic perception ability accomplish fundamentally different things. Attempting to make them numerically equivalent would introduce unnecessary complexity and potentially undermine their identities.
+
+However, they should all be evaluated using the same governing principles.
+
+### Universal balance framework
+
+I recommend twelve evaluation dimensions.
+
+| Dimension | Evaluation |
+| --- | --- |
+| Access | Who can acquire the ability? |
+| Investment | What training, advancement or acquisition is required? |
+| Effectiveness | How reliably does it accomplish its purpose? |
+| Magnitude | How substantial is its effect? |
+| Versatility | How many different problems can it solve? |
+| Action economy | What actions and time does it require? |
+| Resource cost | What must be expended? |
+| Sustainability | How frequently can it be used? |
+| Risk | What adverse consequences can arise? |
+| Restrictions | Under what circumstances is it unavailable? |
+| Counterplay | How can opposition resist, mitigate or prevent it? |
+| Opportunity cost | What alternatives must the character sacrifice? |
+
+These are development evaluation criteria, not twelve additional statistics on a character sheet.
+
+### Illustrative comparison
+
+Three abilities, different balance mechanisms:
+
+**Magical healing**
+
+Restores another character's physical condition.
+
+May be constrained by magical resources, training, casting time and treatment limitations.
+
+**Cybernetic strength**
+
+Provides enhanced physical capability.
+
+May be constrained by installation, compatibility, maintenance and equipment condition.
+
+**Psychic perception**
+
+Provides access to otherwise unavailable information.
+
+May be constrained by range, uncertainty, resistance and mental exertion.
+
+None of these illustrative limitations establish approved mechanics. They demonstrate how different abilities can remain balanced without using identical resource systems.
+
+### Recommended governing restrictions
+
+- Ordinary characters must remain meaningful contributors.
+- Extraordinary abilities must not automatically invalidate ordinary skills or competencies.
+- Greater power may require greater investment, restrictions or meaningful trade-offs.
+- Resource costs must be relevant to actual gameplay.
+- Passive abilities require balance evaluation just as active abilities do.
+- Ability combinations must be evaluated for unintended cumulative effects.
+- No unrestricted action generation or resource recovery loops.
+- Counterplay must be appropriate to the ability and setting.
+- No mandatory universal extraordinary ability resource pool.
+- No automatic character-level scaling.
+- Balance must account for noncombat utility as well as combat effectiveness.
+- Games may establish different power expectations through approved profiles.
+- Numerical calibration and playtesting remain mandatory before final mechanical acceptance.
+
+This provides a common development standard without forcing magic, technology and supernatural abilities to behave identically.
+
+**Owner response:** b. carry on with the recommendations for the remaining
+
+### Delegated decision boundary
+
+The following five entries are newly authored detailed design recommendations under the owner's explicit delegation, not verbatim transcripts of earlier discussions. They establish design direction only. No authoritative mechanical implementation, numerical calibration, new ability catalogue or setting canon is authorized. Existing approved rules control until the applicable expansion package is reconciled, approved and implemented. Review against the full current baseline remains required.
+
+## RD-013 — R53 — Configurable Magic Paradigms
+
+**Disposition:** Adopt shared magical architecture with independently selectable paradigms; FEX-05–11 development dependency.
+
+### Purpose and alternatives
+
+A universal fixed spell list and resource model would impose setting assumptions on games that may have no magic or very different magical traditions. Fully independent engines would duplicate resolution, time, learning and effect handling. The recommended middle approach uses a shared effect contract and existing Foundation mechanics while allowing distinct acquisition, casting, limitations and fictional permissions.
+
+### Design specification
+
+1. Magic is optional. A game with no magical module has no magical character fields, resources, checks or additional GM obligations.
+2. A game profile identifies which magical paradigms exist, who may access them, and which effects are permitted. The Foundation defines interfaces, not cosmology, schools, deities or setting-specific spells.
+3. Illustrative paradigms include learned/formulaic casting, innate expression, granted or covenant-based power, ritual practice and improvisational magic. These are examples, not mandatory classes or a closed taxonomy. A game may combine them or define another approved paradigm.
+4. Each paradigm specifies its fictional permission, acquisition route, applicable skills and competencies, prerequisites, learning and advancement, available effect categories, casting procedure, costs, recovery, failure consequences, maintenance, resistance and termination.
+5. Learned magic uses existing training and qualification architecture where applicable. Innate access is not automatic mastery; granted access is not automatic competence. Any exception to learning or acquisition must be explicitly specified.
+6. An effect uses the R51 authoritative ability specification, including action timing, target, range, area, duration, outcome, interactions and dependencies. A paradigm can supply common defaults by reference, without duplicating them in every ability.
+7. Routine, impossible and uncertain magical tasks use the ordinary Foundation resolution distinctions. Where uncertainty requires a check, use the existing D100 framework unless an explicitly approved exception applies. Do not require an extra casting roll solely because an effect is magical.
+8. Magical resource arrangements may be fixed pools, consumable materials, charges, time, fatigue, obligations or another approved limitation. None is a mandatory universal mana system. Resource tracking must be proportionate under DP07 and may reuse RDA only where appropriate.
+9. Rituals, enchantment, sustained effects, counteracting, summoning and transformation reference their own approved procedures when selected. Their availability does not follow automatically from enabling basic spellcasting.
+10. Multiple paradigms may coexist. Define whether they share skills, training credit, resource pools, effect compatibility or access restrictions. Never assume that two paradigms grant duplicate bonuses, interchangeable resources or free cross-training.
+11. Improvisational magic, if selected, requires a bounded effect permission and cost procedure before play; it is not permission to invent unlimited effects during resolution. Explicit spells and improvisation may share effect contracts.
+12. Balance each paradigm using R52, including noncombat utility, recovery, action economy and opportunity cost. The ordinary character remains a meaningful contributor.
+
+### Paper play and examples
+
+Record only the selected paradigm, applicable skills, available abilities and actual resources or restrictions on a character's sheet. Common rules belong in a single reference; an ability card is optional Phase 4 material. A learned ward and a granted ward may use the same defensive reaction and duration while having different acquisition and costs. An innate flame effect does not automatically confer fire resistance. A ritual requiring hours uses F11 and applicable extended-work rules rather than repeated combat rounds. These are illustrative, not approved spells.
+
+### Verification and boundaries
+
+Test a no-magic profile, a single paradigm, multiple paradigms with shared and separate resources, unauthorized effects, interrupted casting, cross-training, stacking, and the absence of extra bookkeeping for nonusers. Specific magical skills, costs, spell lists, acquisition rates, effect magnitudes and cosmologies remain deferred to FEX development and owner approval.
+
+## RD-014 — R55 — Counteracting Effects
+
+**Disposition:** Adopt compatibility-first, competence-based counteracting with explicitly defined effect potency; FEX-11 dependency.
+
+### Purpose and alternatives
+
+A single universal dispel roll against every effect would ignore differences between a spell, a poison, a machine and a physical barrier. A separate counteracting engine for each source would duplicate ordinary resolution. Use a shared decision procedure with effect-specific eligibility and resistance.
+
+### Design specification
+
+1. Counteracting means an authorized attempt to prevent, interrupt, suppress, remove or neutralize an effect. These outcomes are distinct: interruption prevents completion, suppression temporarily disables operation, removal ends an existing effect, and neutralization addresses its active cause where the effect permits.
+2. An effect's R51 record identifies whether it can be counteracted, by what methods, at which stages, with what prerequisites, and what successful or unsuccessful counteraction does.
+3. Establish compatibility before rolling. A mundane tool may interrupt a physical source but cannot automatically dispel a supernatural effect. A magical countermeasure does not automatically neutralize technology or poison.
+4. Operator competence is the relevant skill, competency and applicable ordinary modifiers. Effect potency is the resistance or magnitude of the effect as defined by its approved specification. They are not interchangeable and do not create an automatic extra attribute or universal potency statistic.
+5. If counteraction is routine and feasible, resolve it without a roll. If impossible, no roll. If uncertain, use ordinary D100 resolution. Active opposition uses the existing opposed procedure when the effect authorizes it; passive resistance uses the specified difficulty or other approved existing resistance procedure.
+6. A source's competence is not automatically rolled again after an effect has been established. Use the effect's recorded resistance or authorized active maintenance defense. Do not count the same source competence as both an opposing check and a duplicate difficulty penalty.
+7. Declare the target, intended outcome, method, timing, action cost and foreseeable consequences before resolving. Reactive counteraction consumes the authorized reaction; a main-action countermeasure does not become a free interrupt. R42 governs exceptions.
+8. Resolve a successful counteraction according to the effect's outcome contract. Suppression retains the original duration unless expressly stated otherwise; it does not automatically pause time, refund resources or reset maintenance. Removal does not automatically reverse harm or other completed consequences.
+9. A failed attempt consumes applicable time and resources; additional consequences require the ordinary resolution rules or an explicit effect contract. Repeated attempts require changed circumstances or authorized retry costs. No unlimited rerolls.
+10. Multiple effects on a target remain distinct. Counteracting one does not remove unrelated conditions or sources. An area countermeasure may affect multiple compatible effects only when expressly defined.
+11. A continuing physical cause, sustained effect or bound entity may require source removal rather than a check against its consequence. Existing treatment, repair, hazard mitigation and interruption rules remain authoritative.
+12. No universal counterspell resource, potency ladder, automatic cancellation hierarchy or new dice system is adopted.
+
+### Examples and verification
+
+An active defensive ward may be interrupted during casting only by an eligible reaction. A completed ward might be suppressed by an authorized countermeasure, then resume for its remaining duration. Disconnecting power from a device stops operation only if its design permits; it does not undo prior damage. Treating poison follows F13/F20A rather than a generic magical dispel unless an approved ability specifically provides that treatment.
+
+Verify incompatible methods, routine source removal, active opposed checks and ties, passive resistance, reaction exhaustion, multiple effects, suppression expiry, interrupted maintenance, completed harm, and retries. Numerical potency, resistance thresholds, costs and timing exceptions require FEX-11 approval.
+
+## RD-015 — R56 — Summoning and Binding
+
+**Disposition:** Adopt a shared entity lifecycle with distinct autonomy, control and persistence contracts; FEX-12 dependency.
+
+### Purpose
+
+Summoning creates or establishes an entity's presence; binding establishes an authorized constraint, obligation or control relationship. Neither automatically implies the other. A summoned ally may remain autonomous; a bound entity may already exist. Use the existing NPC, follower, action, resource and effect architecture rather than a separate universal minion engine.
+
+### Design specification
+
+1. Define the entity's identity or category, source, arrival method, location, feasible environment, duration, access prerequisites and resource costs. Distinguish calling an existing entity, manifesting a temporary entity and creating a persistent entity where a game supports those concepts.
+2. Establish arrival success and failure under the R51 effect contract. An unsuccessful summoning does not automatically create a hostile entity or other complication unless specified.
+3. Specify autonomy separately from control. Illustrative modes are independent cooperation, negotiated obligation, limited directed service and explicitly constrained control. These are descriptive design options, not universal states or mandatory categories.
+4. Specify what commands are permitted, who may issue them, communication requirements, range, timing, conflicting instructions, refusal conditions and the consequences of lost contact. A summoned entity is not automatically omniscient or obedient.
+5. Use existing NPC record tiers and group procedures (R43–45) where appropriate. Record identity, capabilities, condition, relevant resources, objective, control relationship and duration once. Use full records only where justified.
+6. Each entity uses the applicable approved action economy. A summoner does not gain extra personal actions merely because another entity exists. Commanding, coordinating and controlling multiple entities must have explicitly defined costs or limitations where required. No unlimited free attacks or recursive summoning chains.
+7. Specify whether the entity acts independently, on its own initiative or through an approved controlled procedure. Do not assume a free turn, shared reaction, or automatic initiative exception.
+8. Distinguish one-time summoning costs, maintenance, binding costs and entity operating resources. Use existing time and resource procedures. Specify when upkeep is due, what happens when it is missed, and whether interruption ends control, presence or both.
+9. Binding specifies scope, duration, obligations, restrictions, resistance, release conditions and whether consent or negotiation is required by the game. It does not automatically erase identity, knowledge, motivation or agency.
+10. Persistence is explicit: temporary presence expires under its contract; persistent entities continue to exist according to their established nature. Ending control is not necessarily dismissal. Dismissal is not necessarily destruction.
+11. Termination must address voluntary dismissal, duration expiry, failed maintenance, summoner incapacitation, loss of binding, entity incapacitation or destruction, and applicable counteraction. Resolve each under the effect contract rather than assuming a single outcome.
+12. Specify what happens to equipment, carried objects, injuries, resources and obligations on departure or return. No automatic duplication, free resupply, healing or removal of persistent consequences through repeated summoning.
+13. Existing follower/hireling, faction and morale rules apply when relevant to an autonomous or negotiated relationship; they are not automatically imposed on a mindless temporary manifestation.
+14. Apply R52 to the total contribution of the entity, its duration, independent actions, utility, command burden and repeatability. Multiple-entity limits and costs require explicit calibration.
+
+### Paper play and examples
+
+A temporary guardian may have a compact NPC record and a single duration reference. An independent summoned guide may negotiate service and retain its own objectives. A binding might end while the entity remains present. These examples define no actual entities or powers. A group of interchangeable manifestations may use an approved collective record only if individual exceptions and resources remain traceable.
+
+### Verification and boundaries
+
+Test failed arrival, incompatible environment, autonomous refusal, conflicting commands, exhausted actions, multiple entities, recursive summoning attempts, upkeep interruption, loss of controller, dismissal versus release, persistent injury and equipment transfer. Specific summoning methods, entity statistics, control limits, duration, upkeep, consent rules and binding resistance remain for game profiles and FEX-12 approval. No universal entity catalogue or new action allowance is established.
+
+## RD-016 — R57 — Transformation
+
+**Disposition:** Adopt explicit capability substitution and continuous character state; FEX-13 dependency.
+
+### Purpose
+
+Transformation changes a character's form or functional capabilities without automatically creating a new character or resetting their history. A universal replacement sheet or blanket attribute swap would create duplication and exploit risks. Use an approved form specification and preserve the existing character record.
+
+### Design specification
+
+1. Define the transformation's source, prerequisites, eligible forms, activation, action and resource costs, duration, maintenance, interruption and reversion under R51.
+2. Each form identifies retained, replaced, unavailable and newly granted capabilities. Do not assume all transformations alter every attribute, skill, sense or movement mode.
+3. Preserve identity, memories, learned knowledge, relationships, advancement and qualifications unless a specific approved effect changes them. A retained competency does not guarantee physical ability to perform its task.
+4. Physical attributes, senses, movement, natural attacks, size, manipulation, speech, respiration and other physiology change only as the form specifies. Derived values follow the authorized effective attributes and applicable existing formulas. Do not add both replaced and replacement values.
+5. Distinguish form-specific capabilities from learned competence. A form may provide wings without granting trained aerial expertise. Existing skills apply where feasible; any granted competency or substitute resolution must be explicit.
+6. Equipment disposition is defined: retained and usable, retained but unusable, removed, stored or otherwise handled by an approved effect. No duplicate equipment, automatic resizing or free retrieval without authorization. Track actual possession once.
+7. Maintain injury, Health, Stamina, stress, conditions, resource expenditure and ongoing effects through transformation and reversion. A changed maximum does not automatically refill a resource. Existing clamp and recovery rules remain authoritative where applicable.
+8. If physiology changes make a condition irrelevant, distinguish temporary nonapplication from removal. A condition resumes when applicable unless actually resolved. A form-specific immunity does not automatically cure an existing injury or disease.
+9. Where forms use materially different Health or resource architectures, require an explicit continuity mapping before adoption. Do not invent a universal conversion ratio or assume separate refillable pools.
+10. Specify whether an effect can be sustained, suppressed, counteracted or interrupted, and what occurs on incapacitation or death. Reversion does not automatically restore consciousness, stabilize injury or prevent mortality.
+11. Reversion requires a feasible location and defined handling of environmental incompatibility, occupied space and equipment. Use theater-of-the-mind positioning; no mandatory grid. Resolve consequences through existing hazard and injury procedures where applicable.
+12. Multiple transformations require explicit compatibility, precedence and termination rules. No stacking of mutually exclusive forms, repeated activation for resource gain, or indefinite duration extension unless approved.
+13. Use existing F11 timing, F13/F14 state, F17 equipment, F19/F20 environment, R42 actions and R55 counteracting. FEX-02–04 and FEX-17 own applicable physiology, size and resistance interfaces.
+14. Balance the complete capability package using R52, including mobility, infiltration, social access, utility, combat, duration, recovery and opportunity cost.
+
+### Paper play and examples
+
+Use a compact form reference containing only changed capabilities and applicable limitations; the original sheet remains authoritative for retained state. A flying form may replace movement and manipulation but retain learned knowledge. An injured character does not heal merely by changing form and reverting. A form unable to use a carried tool does not gain a duplicate tool on return. These are illustrative, not approved forms.
+
+### Verification and boundaries
+
+Test repeated transformation/reversion at reduced Health and Stamina, changed maxima, ongoing injury and disease, equipment retention, incompatible forms, interrupted maintenance, forced reversion, environmental exposure, unavailable manipulation and multiple effects. Specific form statistics, injury mapping across incompatible physiologies, duration, costs and exceptional recovery require FEX-13 approval.
+
+## RD-017 — R83 — Optional Retrospective Preparation
+
+**Disposition:** Adopt a narrowly bounded, opt-in retrospective preparation procedure; disabled by default.
+
+### Purpose and alternatives
+
+Strict prospective planning is suitable for survival and logistics-focused games but can bog down a session when players must enumerate every ordinary precaution. Unrestricted flashbacks can erase scarcity, contradict established events or remove consequences. The recommended approach permits plausible previously unrecorded preparation only where the campaign explicitly enables it.
+
+### Design specification
+
+1. Select the option at Session Zero using the existing campaign configuration. It is off by default. A game may exclude it entirely or limit it to particular campaign styles.
+2. Retrospective preparation establishes an earlier plausible action that has not already been resolved or contradicted. It does not rewrite history, reverse a failed check, undo injury, erase a consumed resource or change an established fact.
+3. A player states what was prepared, when, by whom, with what means, and why it was feasible at the time. The GM checks established knowledge, opportunity, location, time, equipment, resources, skills and access.
+4. No preparation may depend on information the character did not possess or could not reasonably anticipate at the earlier time. Ordinary precautions may be plausible without specific foreknowledge.
+5. Known inventory, stock, resource depletion, availability, ownership and prior transactions remain authoritative. Do not retrospectively create unavailable items, duplicate assets or spend resources already committed elsewhere.
+6. The earlier action must fit the actual campaign clock and existing exclusive-work restrictions. It cannot insert hours of labor into a period already occupied by incompatible activity or advance the current clock a second time.
+7. Resolve routine feasible preparation without a roll; impossible or contradictory preparation is denied. Uncertain preparation uses the ordinary relevant D100 check, prerequisites, time and costs. No dedicated flashback currency or automatic success.
+8. Apply actual costs and consequences once. Where the earlier action would have changed already resolved events or required unresolved intermediate consequences, do not use retrospective preparation to bypass them. Use prospective play or an existing continuity correction process instead.
+9. Preparation does not grant extra current-turn actions, movement or reactions. Using the prepared item or arrangement still follows its ordinary action cost.
+10. The option cannot bypass training, crafting labor, travel, mandatory assessments, binding agreements, social consent or established scarcity. A claim that another person agreed to help requires established agreement or an authorized resolution that does not contradict prior events.
+11. GM adjudication must be consistent and explain the reason for rejection. The option is not a means to penalize players for failing to predict every eventuality.
+12. Record only the resulting actual item, expenditure, arrangement or relevant historical fact in its existing record. No separate flashback ledger or mandatory tracker.
+13. The procedure does not authorize retrospective changes to campaign canon or GM-classified information. Existing established facts remain controlling.
+
+### Examples
+
+An investigator may have made a routine copy of a document they previously possessed, if access, time and materials were available and no established event contradicts it. A traveler cannot retrospectively purchase water from a settlement known to have none, or claim a supply already consumed. A character cannot retrospectively spend a reaction to prevent an injury that has already resolved. A party may establish an ordinary prior meeting arrangement only if the participants, communication and opportunity were plausible. These are examples, not automatic entitlements.
+
+### Verification and boundaries
+
+Test a disabled profile, plausible routine preparation, uncertain preparation, contradictory inventory, elapsed-time overlap, unavailable knowledge, previously failed action, already resolved harm, social consent, scarcity, and duplicate expenditure. Reconcile with F07, F11, F17, F24, F26, GM-16, RDA and UPT before implementation. No new currency, numerical limit or universal flashback subsystem is approved.
