@@ -111,4 +111,4 @@ Independent verification by Atlas; the owner's acceptance; calibration of any va
 
 ## 9. Read-back
 
-Recorded in the Development Register after the fresh-clone read-back of the final commit.
+Implementation commit `a2d01b0564394b03d049db876d93a35b220a0b6f` (on `3e7cf3b`, which added only a Phase 4 research note). A fresh clone of `main` at that commit was read back: the rule file, the archive entry and this record are byte-identical to the working tree, and the 49 scripted checks pass on the clone (all eighteen decisions and four clarifications cited, arithmetic, archive hashes against `9edf2c0`). This read-back is self-verification, not independent verification.
