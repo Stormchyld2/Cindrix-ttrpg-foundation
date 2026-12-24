@@ -74,7 +74,7 @@ Required corrections, as directed:
 
 **Classification.** The Proposed label on the now approved F23 provision is reconciled throughout the applicable documentation.
 
-**Limits:** No new numerical mechanic, calibration or playtest result. U19 is not authorized. Human playtesting, calibration and paper-play usability requirements remain outstanding. The entire U18 package is not represented as independently verified; Atlas's remaining targeted verification follows ([evidence](../Validation/Release%20Acceptance/U18%20Evidence/Closeout%20Corrections.md)).
+**Limits:** No new numerical mechanic, calibration or playtest result. U19 is not authorized. Human playtesting, calibration and paper-play usability requirements remain outstanding. The entire U18 package is not represented as independently verified; see the [closeout evidence](../Validation/Release%20Acceptance/U18%20Evidence/Closeout%20Corrections.md). Atlas's targeted independent verification at `602eab1` passed and confirmed four implementation readings (CF-058, [report](../Validation/Release%20Acceptance/U18%20Evidence/Atlas%20Independent%20Verification%20Report.md)).
 
 ## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
 

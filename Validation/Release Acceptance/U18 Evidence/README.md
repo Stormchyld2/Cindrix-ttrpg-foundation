@@ -1,6 +1,6 @@
 # U18 Evidence: Settlements, Factions and Followers
 
-Baseline reconciliation for U18 under the owner's authorization of 2026-12-24 (CF-055). All checking here is **desk verification by the implementing agent (self-verification)**. It is not independent verification, human playtesting or calibration. **This document is the baseline as it stood before the decisions.** The owner approved all eight decisions on 2026-12-24 and they are implemented (CF-056); see [Implementation and Verification](Implementation%20and%20Verification.md). The later owner approvals and corrections (CF-057), including approval of the F23 splits and mergers provision listed below as Proposed, are in [Closeout Corrections](Closeout%20Corrections.md).
+Baseline reconciliation for U18 under the owner's authorization of 2026-12-24 (CF-055). All checking here is **desk verification by the implementing agent (self-verification)**. It is not independent verification, human playtesting or calibration. **This document is the baseline as it stood before the decisions.** The owner approved all eight decisions on 2026-12-24 and they are implemented (CF-056); see [Implementation and Verification](Implementation%20and%20Verification.md). The later owner approvals and corrections (CF-057), including approval of the F23 splits and mergers provision listed below as Proposed, are in [Closeout Corrections](Closeout%20Corrections.md). Atlas's targeted independent verification (PASS, CF-058) is in the [Atlas report](Atlas%20Independent%20Verification%20Report.md).
 
 ## 1. Checkpoint
 

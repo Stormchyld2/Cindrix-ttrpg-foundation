@@ -8,8 +8,8 @@ Evidence for the U18 targeted closeout (CF-057, owner directive 2026-12-24 14:03
 |---|---|
 | Self-verification of this closeout by the implementing agent | Performed; sections 4 and 5 |
 | Atlas's initial independent findings on U18 | Exist, as stated by the owner; recorded in section 2 only as far as the directive conveys them |
-| Atlas's remaining targeted independent verification | **Pending** |
-| Independent verification of the entire U18 package | **Not performed and not claimed** |
+| Atlas's targeted independent verification of the U18 implementation and this closeout | **PASS** at `602eab1`, 2026-12-24, within the limits stated in the [Atlas report](Atlas%20Independent%20Verification%20Report.md) (CF-058) |
+| Broader independent verification (every self-check, or Foundation-wide) | **Not performed and not claimed** |
 | Numerical calibration, human playtesting, paper-play usability | **Not performed**; all requirements remain outstanding |
 
 ## 2. Atlas's initial independent findings
@@ -22,7 +22,7 @@ The owner's directive refers to Atlas's initial independent findings. Atlas's ow
 | Continuity provisions incomplete | Confirmed. Dissolution was named, but nothing said what happens to assets, obligations or projects when no successor exists, and ownership was not separated from custody | Section 3, row 7 |
 | Approved F23 provision labelled Proposed | Confirmed in Factions and Followers, the Canon Register and the Owner Approval Register | Section 3, row 4 |
 
-If Atlas's report is supplied, this section should be completed from it.
+The initial findings report itself has still not been supplied. Atlas's later verification report, which covers the corrected state, is recorded in full in the [Atlas report](Atlas%20Independent%20Verification%20Report.md).
 
 ## 3. Coverage and evidence locations
 
@@ -38,7 +38,7 @@ If Atlas's report is supplied, this section should be completed from it.
 
 The 32 changed lines are archived whole, with SHA-256, in [U18 Closeout Corrections](../../../Archive/Superseded%20Material/U18%20Closeout%20Corrections.md). All eight U18 decisions stand unchanged.
 
-**Implementation readings,** for the owner or Atlas to correct:
+**Implementation readings.** Atlas confirmed readings 1 to 4 ([Atlas report](Atlas%20Independent%20Verification%20Report.md), CF-058); reading 5 is not among the four listed in that report:
 
 1. The "applicable review boundary" is the scheduled end of the interval for which labor was declared. An extra review prompted by an event is not a boundary. Otherwise extra reviews would create or destroy labor.
 2. A settlement or other community may hold standing, because the approved examples already use Lowmarket that way. No new scale or value follows.
@@ -79,6 +79,5 @@ Text comparison against the baseline and hand calculation. Self-verification onl
 
 ## 6. Outstanding
 
-- Atlas's remaining targeted independent verification of the corrections above.
 - Human playtesting, calibration and paper-play usability of all U18 provisions, including every F23A number, morale at short intervals and faction project speed.
-- Formal closure of U18, which is the owner's decision. U19 is not authorized and has not been started.
+- Formal acceptance and closure of U18, which is the owner's decision. Atlas recommends acceptance within the approved scope. U19 is not authorized and has not been started.
