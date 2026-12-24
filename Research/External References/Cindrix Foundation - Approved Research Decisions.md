@@ -2246,3 +2246,44 @@ Maintain evidence matrix of owning rule/version, approval, boundary checks, inte
 ### Closure boundaries
 
 All 62 automatic topics have a documented disposition. This pass examined owning-file content and selected evidence, not every individual rule, catalogue row or historical approval. No final compatibility audit, numerical calibration, independent verification or human playtest performed. Existing design records are not replaced. R04, R05, R26, R30, R36 and R41 specifically require careful rule-level reconciliation; any substantive conflict is escalated under DP-09. U20 implementation is visible in the current index but independent acceptance is pending there. Do not change authoritative mechanics until separately authorized.
+
+## RD-008 — R24 — Overexertion
+
+**Disposition:** Owner-approved design, awaiting scheduled implementation and numerical calibration.
+
+**Source:** Injuries and Recovery, F13 — Stamina and fatigue. Zero Stamina prevents strenuous activity; depletion does not automatically cause HP loss; stress is separate; existing recovery requirements apply.
+
+### Available approaches
+
+| Option | Design approach |
+| --- | --- |
+| A — Hard endurance limit | Retain existing rules. Zero Stamina prevents further strenuous activity without exception. |
+| B — Controlled emergency exertion | Preserve the existing default, but permit an optional, tightly restricted emergency exertion mechanic. |
+| C — Health substitution | Allow characters to expend Health when insufficient Stamina remains. |
+
+**My recommendation is B — Controlled emergency exertion.**
+
+This would allow a game to support exceptional moments without making exhaustion meaningless.
+
+For example, an exhausted character might attempt to pull an injured companion out of a burning building. That is very different from repeatedly exceeding their endurance to finish routine construction work faster.
+
+I would establish the following design restrictions:
+
+- Optional module, disabled by default.
+- Reserved for immediate, consequential circumstances.
+- Player voluntarily accepts the foreseeable risk.
+- Existing D100 resolution and action costs apply.
+- No guaranteed success.
+- No automatic conversion of Health into Stamina.
+- No bypassing incapacitation or physical impossibility.
+- No additional resource pool or permanent tracking requirement.
+- Consequences and recovery use existing mechanics.
+- Numerical costs and usage limitations require calibration before implementation.
+
+This would also give Blackbox Protocol and Avendria's Legacy the freedom to adopt different approaches to exceptional exertion without changing the universal baseline.
+
+**Owner response:** b
+
+### Implementation boundary
+
+All ten restrictions above are approved. No new cost, frequency limit, harm value or exception to incapacitation is established. Reconcile F13, F11, F19/F20 and F14 before implementation; future extraordinary modules may use the interface only with explicit approved costs. No authoritative mechanics changed.
