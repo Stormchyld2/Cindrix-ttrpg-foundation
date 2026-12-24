@@ -17,7 +17,7 @@ Controlling standard: [Rules Development Standards](../Governance/RULES-DEVELOPM
 - **5. Concept:** <!-- Narrative only. -->
 - **6. Allocation share:** <!-- Primary or a named secondary share of the existing 100 background points; none for a specialization. Never a second share. -->
 - **7. Skill and competency grants:** <!-- Existing creation procedure and validation. No competency through a label. -->
-- **8. Ability grants and unlock routes:** <!-- For each ability record: identifier, existing training route, competency prerequisite, and learned or membership-dependent. If neither is stated the ability is treated as learned. -->
+- **8. Ability grants and unlock routes:** <!-- For each ability record: identifier, existing training route, competency prerequisite, and learned or membership-dependent. **Required: an unclassified grant is incomplete and unavailable; never assume learned from silence.** -->
 - **9. Prerequisites:**
 - **10. Obligations:** <!-- Optional. If any: what it is, who judges it, what unmet means, which membership-dependent abilities it suspends. Never removes learned skills; refunds nothing. -->
 - **11. Interactions:** <!-- Occupation coexistence, other classes, species, restrictions. -->

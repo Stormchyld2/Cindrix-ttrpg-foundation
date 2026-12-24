@@ -60,7 +60,7 @@ Casting is the E03 sequence ([Abilities and Talents section 5](Abilities%20and%2
 1. **Gates.** The five gates are met (the spell exists, the caster is eligible, has acquired it, may activate it, and the effect is feasible: awareness, an available action, resources, target, range, environment).
 2. **Declare** the spell and target, at the action cost the record names. **No casting action category is created and no spell gives an extra action or reaction** (Time and Actions; Abilities and Talents section 6). A defensive spell that uses a reaction uses **the one existing reaction** and is declared before the roll.
 3. **Pay the cost** the record names (section 7). A failed cost payment means the spell is not cast.
-4. **Resolve the uncertainty with the ordinary distinctions.** A routine task is resolved directly; an impossible one fails; an uncertain one uses **the existing D100 check** for the governing skill or attribute. **No extra casting roll is required solely because an effect is magical.** One check per activation.
+4. **Resolve with the one governing resolution procedure of the activation** (Abilities and Talents section 5). A routine task is resolved directly; an impossible one fails; otherwise the activation uses **the single procedure the record names**, as its owning rule defines it: the existing D100 check for the governing skill or attribute, an **opposed check**, a **resistance check** (step 5), **harm resolution** under the existing harm rules, or an **extended-work procedure** where the work is extended. All of these are preserved unchanged. **No redundant casting check** is added solely because an effect is magical, and one activation never resolves the same result by two procedures.
 5. **Resistance**, if the effect requires it, by the procedure the record states (section 8).
 6. **Apply the effect** through the rule that owns it (harm, conditions, protection, information). Protection counts **inside the cap of 3** and only against the harm it protects against.
 7. **Record** any sustained effect, cost or condition on the sheet (section 14).
@@ -120,7 +120,7 @@ Only the selected paradigm, the applicable skills, the available spell records a
 *[game value] marks something a game would supply.*
 
 1. **No magic.** The game has no paradigm; no magical field, resource or check exists.
-2. **One learned paradigm.** Cost type: consumed materials. A spell is learned by a training project at a stated competency level. Casting: one D100 check; materials spent when cast.
+2. **One learned paradigm.** Cost type: consumed materials. A spell is learned by a training project at a stated competency level. Casting: the one governing procedure the record names (here a D100 check); materials spent when cast.
 3. **Two paradigms, shared and separate.** A learned and a granted ward use the same reaction and duration; they have different acquisition and costs; they do not share a resource unless their Sharing fields say so.
 4. **Interrupted casting.** The caster takes harm before the effect resolves; the interruption rule applies, the cost follows the paradigm's statement, and no other spell is lost.
 5. **Healing.** A healing effect restores HP; the character's injury remains.
@@ -130,7 +130,7 @@ Only the selected paradigm, the applicable skills, the available spell records a
 
 1. A no-magic game has no magical fields.
 2. A spell is one ability record.
-3. Casting never adds an action or reaction, and never adds a casting roll solely for being magical.
+3. Casting never adds an action or reaction, and never adds a casting check solely for being magical; each activation has one governing resolution procedure.
 4. Protection from a spell stays inside the cap of 3.
 5. A non-harm effect needing resistance and lacking the three statements is unavailable.
 6. A healing effect leaves the injury.

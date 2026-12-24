@@ -60,7 +60,7 @@ One short record per class, subclass or specialization. **It adds no field to an
 | 5 | Concept | One or two sentences. Narrative only |
 | 6 | Allocation share | Which share of the 100 points it takes (primary or a named secondary), or none for a specialization |
 | 7 | Skill and competency grants | The skills and competencies the share is spent on, using the existing creation procedure and validation. **No automatic competency acquisition through a label** |
-| 8 | Ability grants and unlock routes | For each ability record the class may grant: its identifier, the existing training route and competency prerequisite that unlocks it (section 6), and whether it is **learned** or **membership-dependent** (section 7.3) |
+| 8 | Ability grants and unlock routes | For each ability record the class may grant: its identifier, the existing training route and competency prerequisite that unlocks it (section 6), and whether it is **learned** or **membership-dependent** (section 7.3). **Required: a grant with no classification is incomplete and unavailable** |
 | 9 | Prerequisites | Existing prerequisites for entry (skills, competencies, qualification, species where a game says so) |
 | 10 | Obligations | Optional; section 8. "None" is allowed |
 | 11 | Interactions | Occupation coexistence, other classes, species, restrictions |
@@ -91,7 +91,7 @@ Two classes held together **share the one 100-point allocation**: each takes a s
 | **Learned** | The character **keeps it.** It was acquired through training and does not depend on continuing membership |
 | **Membership-dependent** | It depends on **continuing membership, affiliation or obligation.** That dependence is a **continuing activation requirement** ([Abilities and Talents section 12.3](Abilities%20and%20Talents.md#123-continuing-requirements-and-temporary-inability)): use is **suspended** while the requirement is unmet. It is **not erased and not refunded**, and use resumes if the requirement is restored. Resources and duration are not reset |
 
-**If a record states neither, the ability is treated as learned.** Nothing is deleted or refunded in either case.
+**Every class-granted ability must be classified explicitly.** A grant in field 8 that does not state whether it is learned or membership-dependent is **incomplete and unavailable for play until it is classified.** **Learned status is never assumed from silence.** Nothing is deleted or refunded in either case.
 
 ## 8. Obligations (E02-M1-D03)
 
@@ -128,6 +128,7 @@ A character's sheet shows, only where the module is used: the class (and subclas
 5. A subclass does not duplicate its parent's grants.
 6. Disabling talents or disadvantages leaves class-granted abilities valid.
 7. A game with no classes has no class fields.
+8. A class-granted ability with no learned or membership-dependent classification is unavailable until classified; silence never makes it learned.
 
 ## 14. Open items
 

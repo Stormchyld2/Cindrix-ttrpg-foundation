@@ -489,3 +489,142 @@ Active replacement (verbatim):
 ~~~~~~
 Counts (24 Roadmap Phase 4 types): covered by an imported template 11 (Worldbuilding, Mechanical development, Skills and competencies, Factions, Settlements, Equipment and items, Historical events, Geography, Locations, Significant characters, and Creatures and adversaries for lore); newly completed 6 (Cultures, Religions, Cosmology, Species, Kingdoms and nations, Classes and subclasses); partially covered 3 (Weapons and armor, NPC statistics, Spells and abilities); outstanding and mechanically dependent 4 (Species mechanical profiles, Crafting recipes, Environmental hazards, Encounters). 11 + 6 + 3 + 4 = 24. Outstanding or partial in all: 7.
 ~~~~~~
+
+---
+
+# Part 2 of this file: corrections to the Wave 2 and Wave 3 implementation (owner correction of 2026-12-24 23:39Z, CF-195)
+
+Passages replaced by the three targeted corrections, archived byte for byte with SHA-256. Provenance: revision `81b9e7e` (the originals are verbatim and complete as of that revision). The SHA-256 is of each original (UTF-8, lines joined by a newline, no trailing newline). **No active authority.**
+
+## Entry 27: Rules and Mechanics/Classes and Specializations.md
+
+- Controlling decision: CF-195 (owner correction 2026-12-24 23:39Z)
+- Reason: Owner correction 1 of 2026-12-24 23:39Z (CF-195): every class-granted ability is explicitly classified as learned or membership-dependent; an unclassified grant is incomplete and unavailable; learned status is never assumed from silence. Replaces judgment J2
+- Replacement authority: the same file
+- SHA-256 of the original: `2b5542a603c2275e86691212539d518c843b2c988e329ff1be3c0971370a73dd`
+
+Original text (verbatim):
+
+~~~~~~
+| 8 | Ability grants and unlock routes | For each ability record the class may grant: its identifier, the existing training route and competency prerequisite that unlocks it (section 6), and whether it is **learned** or **membership-dependent** (section 7.3) |
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+| 8 | Ability grants and unlock routes | For each ability record the class may grant: its identifier, the existing training route and competency prerequisite that unlocks it (section 6), and whether it is **learned** or **membership-dependent** (section 7.3). **Required: a grant with no classification is incomplete and unavailable** |
+~~~~~~
+
+## Entry 28: Rules and Mechanics/Classes and Specializations.md
+
+- Controlling decision: CF-195 (owner correction 2026-12-24 23:39Z)
+- Reason: Owner correction 1 of 2026-12-24 23:39Z (CF-195): every class-granted ability is explicitly classified as learned or membership-dependent; an unclassified grant is incomplete and unavailable; learned status is never assumed from silence. Replaces judgment J2
+- Replacement authority: the same file
+- SHA-256 of the original: `052abf76fb390006ae3b07ba9d3594c2973860f668af997dea9be03501ab42af`
+
+Original text (verbatim):
+
+~~~~~~
+**If a record states neither, the ability is treated as learned.** Nothing is deleted or refunded in either case.
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+**Every class-granted ability must be classified explicitly.** A grant in field 8 that does not state whether it is learned or membership-dependent is **incomplete and unavailable for play until it is classified.** **Learned status is never assumed from silence.** Nothing is deleted or refunded in either case.
+~~~~~~
+
+## Entry 29: Rules and Mechanics/Magic.md
+
+- Controlling decision: CF-195 (owner correction 2026-12-24 23:39Z)
+- Reason: Owner correction 2 (CF-195): "one check per activation" replaced by the approved "one governing resolution procedure per activation", preserving opposed checks, resistance checks, harm resolution and extended-work procedures
+- Replacement authority: the same file
+- SHA-256 of the original: `0235bd2039a5856f1695056b243aedace1032aa1164d722a8c717e181d016e2b`
+
+Original text (verbatim):
+
+~~~~~~
+4. **Resolve the uncertainty with the ordinary distinctions.** A routine task is resolved directly; an impossible one fails; an uncertain one uses **the existing D100 check** for the governing skill or attribute. **No extra casting roll is required solely because an effect is magical.** One check per activation.
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+4. **Resolve with the one governing resolution procedure of the activation** (Abilities and Talents section 5). A routine task is resolved directly; an impossible one fails; otherwise the activation uses **the single procedure the record names**, as its owning rule defines it: the existing D100 check for the governing skill or attribute, an **opposed check**, a **resistance check** (step 5), **harm resolution** under the existing harm rules, or an **extended-work procedure** where the work is extended. All of these are preserved unchanged. **No redundant casting check** is added solely because an effect is magical, and one activation never resolves the same result by two procedures.
+~~~~~~
+
+## Entry 30: Rules and Mechanics/Magic.md
+
+- Controlling decision: CF-195 (owner correction 2026-12-24 23:39Z)
+- Reason: Owner correction 2 (CF-195): "one check per activation" replaced by the approved "one governing resolution procedure per activation", preserving opposed checks, resistance checks, harm resolution and extended-work procedures
+- Replacement authority: the same file
+- SHA-256 of the original: `9d3b132962fc8854b9abe42c39ec968d9bcdbd42075e26f0bbed8d80ddfbdbde`
+
+Original text (verbatim):
+
+~~~~~~
+2. **One learned paradigm.** Cost type: consumed materials. A spell is learned by a training project at a stated competency level. Casting: one D100 check; materials spent when cast.
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+2. **One learned paradigm.** Cost type: consumed materials. A spell is learned by a training project at a stated competency level. Casting: the one governing procedure the record names (here a D100 check); materials spent when cast.
+~~~~~~
+
+## Entry 31: Rules and Mechanics/Magic.md
+
+- Controlling decision: CF-195 (owner correction 2026-12-24 23:39Z)
+- Reason: Owner correction 2 (CF-195): "one check per activation" replaced by the approved "one governing resolution procedure per activation", preserving opposed checks, resistance checks, harm resolution and extended-work procedures
+- Replacement authority: the same file
+- SHA-256 of the original: `41bd7625cd538de99eceed1d43448d714995635dcd6649c23f293dfec5f2fc0a`
+
+Original text (verbatim):
+
+~~~~~~
+3. Casting never adds an action or reaction, and never adds a casting roll solely for being magical.
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+3. Casting never adds an action or reaction, and never adds a casting check solely for being magical; each activation has one governing resolution procedure.
+~~~~~~
+
+## Entry 32: Game Master/NPCs.md
+
+- Controlling decision: CF-195 (owner correction 2026-12-24 23:39Z)
+- Reason: Owner correction 3 (CF-195): splitting, combining or extracting members never multiplies a collective's actions in the current round; collective and coordinated allowances distinguished
+- Replacement authority: the same file
+- SHA-256 of the original: `97666385c13a82b06cf57fb007a59970bb976349768a3f9e73cc2baf5791a62d`
+
+Original text (verbatim):
+
+~~~~~~
+Existing quick builds are unchanged. A tiny creature, a swarm, a construct and a leader with followers can each be written. A group that splits keeps injuries and gains no Health. A leader gets no extra turn. No morale statistic exists. Players are shown observable facts only. The durability guidance of E17 is not applied here.
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+Existing quick builds are unchanged. A tiny creature, a swarm, a construct and a leader with followers can each be written. A group that splits keeps injuries, gains no Health, and gains no action in the current round (collective allowance and coordinated allowances kept apart). A leader gets no extra turn. No morale statistic exists. Players are shown observable facts only. The durability guidance of E17 is not applied here.
+~~~~~~
+
+## Entry 33: Templates/CLASS.md
+
+- Controlling decision: CF-195 (owner correction 2026-12-24 23:39Z)
+- Reason: Owner correction 1 (CF-195), template prompt aligned with the rule
+- Replacement authority: the same file
+- SHA-256 of the original: `8e3c945834e2d526eff0c0d46471145e9c765c64fd1af3f9ad90300b9dd5be82`
+
+Original text (verbatim):
+
+~~~~~~
+- **8. Ability grants and unlock routes:** <!-- For each ability record: identifier, existing training route, competency prerequisite, and learned or membership-dependent. If neither is stated the ability is treated as learned. -->
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+- **8. Ability grants and unlock routes:** <!-- For each ability record: identifier, existing training route, competency prerequisite, and learned or membership-dependent. **Required: an unclassified grant is incomplete and unavailable; never assume learned from silence.** -->
+~~~~~~

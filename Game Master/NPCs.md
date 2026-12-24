@@ -469,6 +469,17 @@ Grouping is **optional**. Three approaches exist, and a record states which it i
 - **No action is multiplied.** Each resulting part acts with the creatures it actually has; splitting a collective never gives the sum more actions than its members had, and a coordinated group still has one action and one reaction per creature (Time and Actions).
 - A record that splits into parts keeps the parent's identifiers for traceability; a part that merges back brings its current state with it.
 
+**Actions when a group splits, combines or loses a member (current round).** The two kinds of group have different allowances and the difference is kept:
+
+| | Collective entity | Coordinated group of independent creatures |
+|---|---|---|
+| Allowance | **One collective allowance for the whole record**: what the F12C group record already has (one initiative slot; one check per distinct target; the target's single reaction against each check). It is **not** the sum of its members | **Each creature keeps its own** one action, movement and reaction under Time and Actions |
+| If it splits during the round | The parts **share what remains unspent** of the collective's allowance for that round; none receives a fresh allowance. From the next round each resulting record acts on its own slot with its own allowance | Nothing changes: a creature that has acted this round has acted, and one that has not still may |
+| If it combines during the round | The combined record has only the **remaining** allowance of its parts; none is gained | Nothing changes for any creature's action or reaction |
+| If a member is extracted | The member **acts individually from the next round**; this round it has no action of its own beyond what the collective's remaining allowance already covered, and the collective's allowance is neither increased nor refreshed | The creature simply stops being counted in the group; its own allowance for this round is unchanged |
+
+F12C and Time and Actions are unchanged: splitting, combining or extracting members **never multiplies the collective's available actions during the current round**, never grants a reaction, and never gives a second turn.
+
 ## E10.5 Morale (E10-M1-D01, RD-004 topic 46, binding clarification 7)
 
 **No morale statistic, no morale tracker, and no mandatory check each round.** Morale is **event-driven.**
@@ -518,7 +529,7 @@ Escape is **never guaranteed**. A group split by withdrawal keeps its injuries (
 
 ## E10.8 Scenario tests that must remain true
 
-Existing quick builds are unchanged. A tiny creature, a swarm, a construct and a leader with followers can each be written. A group that splits keeps injuries and gains no Health. A leader gets no extra turn. No morale statistic exists. Players are shown observable facts only. The durability guidance of E17 is not applied here.
+Existing quick builds are unchanged. A tiny creature, a swarm, a construct and a leader with followers can each be written. A group that splits keeps injuries, gains no Health, and gains no action in the current round (collective allowance and coordinated allowances kept apart). A leader gets no extra turn. No morale statistic exists. Players are shown observable facts only. The durability guidance of E17 is not applied here.
 
 ## E10.9 Open items
 

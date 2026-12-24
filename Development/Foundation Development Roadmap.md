@@ -941,3 +941,7 @@ The owner formally accepted E01 (Species, Ancestry and Physiology), including bo
 ### Waves 2 and 3 implemented — 2026-12-24 (23:20Z authorization)
 
 The owner approved Option A for all 22 consolidated decisions with nine binding clarifications and authorized E03-M2, E02-M1, E04-M1, E10-M1 and E16-M1 (CF-172 to CF-194). All five were implemented in dependency order and self-verified. They await Atlas's consolidated independent verification and the owner's acceptance. On acceptance, every authorized Wave 4 package whose dependencies are satisfied is released; no separate Wave 3 closure audit is required.
+
+### Waves 2 and 3 corrected; Wave 4 approved — 2026-12-24 (23:39Z)
+
+Atlas's review at `81b9e7e` passed the Wave 2 and 3 architecture subject to three targeted corrections, now applied (CF-195). The owner approved Option A for all 22 Wave 4 decisions with binding clarifications 10 to 15 (CF-196 to CF-217). Wave 4 implementation starts, in dependency order, only after Atlas verifies the corrections and the owner formally accepts the prerequisite milestones.
