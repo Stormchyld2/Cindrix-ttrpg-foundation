@@ -79,11 +79,20 @@ The recommended starter screen is four interchangeable sheets: general play/core
 
 Reference sheets are derived publication aids, not independent mechanical authority. Identify the owning rules, applicable game and ruleset revision; update affected sheets when approved mechanics change. The Foundation owns generic templates and standards; derived games own populated sheets and setting artwork. Provide a complete printable reference binder, individual downloadable sheets and a recommended screen configuration. Free distribution is a recommendation for later owner review, not an approved commercial decision. No dedicated software or physical screen manufacturing is required.
 
+#### Assigned recovered material (owner, 2026-12-24, CF-078)
+
+The owner assigned these pieces of the [recovered GM-02 and GM-15](../Archive/Blackbox%20Reference/Source%20Recovery/Game%20Master/README.md) to this entry, within its existing toolkit and publication preparation scope. The originals stay intact. Assignment is not authorization to implement.
+
+- Complete example of play. It must be updated to current approved mechanics before publication.
+- One-page combat round sequence.
+- Copyable encounter, check and extended-task records.
+- "Decide whether and what to roll" table, including the worked retry example.
+
 - **Expected benefits and trade-offs:** Reusable across games, quicker GM consultation, dry-erase-compatible tracking and flexible paper-first play; requires readability, completeness, rules parity and print-fit checks.
 - **Dependencies and prerequisites:** Approved applicable mechanics, module selection, authoritative terminology and reference data; Phase 4 template development.
 - **Reason for deferral:** Mechanical remediation and remaining universal and expansion packages take priority; premature layouts risk rework.
 - **Review trigger or milestone:** Phase 4 — Standardized Templates.
-- **Related authoritative records:** [Foundation Development Roadmap](Foundation%20Development%20Roadmap.md); [Templates](../Templates/README.md).
-- **Owner disposition and date:** Jay approved recording the comprehensive toolkit for Phase 4 on 2026-12-22.
+- **Related authoritative records:** [Foundation Development Roadmap](Foundation%20Development%20Roadmap.md); [Templates](../Templates/README.md); [U20 acceptance record](../Validation/Release%20Acceptance/U20%20Evidence/Atlas%20Verification%20and%20Owner%20Acceptance.md).
+- **Owner disposition and date:** Jay approved recording the comprehensive toolkit for Phase 4 on 2026-12-22. The owner assigned the recovered material above on 2026-12-24 (CF-078); status unchanged.
 - **Implementation assignment reference:** None yet. Do not begin implementation during remediation.
 

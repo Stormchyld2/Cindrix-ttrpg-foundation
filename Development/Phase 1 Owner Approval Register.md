@@ -167,6 +167,14 @@ The owner approved all eight U20 decisions as revised by Atlas and authorized co
 
 **Limits:** "U20 is authorized for implementation, not formal acceptance." Implemented in `ecd43c971dc7554297dc8031d421a974ed31f6f7` and self-verified only ([report](../Validation/Release%20Acceptance/U20%20Evidence/Implementation%20and%20Verification.md)). The approval does not ratify unrelated Proposed mechanics, setting numbers, catalogue entries, financing percentages or research. Human playtesting, numerical calibration and paper-play usability remain outstanding. U21, the E-series and the Phase 4 toolkit are not authorized.
 
+## U20 — formal owner acceptance (2026-12-24, CF-077 and CF-078)
+
+The owner formally accepts U20 — GM Rules and Campaign Management, following Atlas's targeted independent verification at `52edc679b731643682aad52217f634482c0fc044` (owner directive 16:33Z). U20 is closed within its authorized scope. The acceptance covers U20-D01 to U20-D08, all 27 findings including the explicitly deferred portions, and [all twelve implementation judgments](../Validation/Release%20Acceptance/U20%20Evidence/Implementation%20and%20Verification.md#11-implementation-judgments). It replaces the statement in the section above that acceptance is pending.
+
+Recovered GM-02 and GM-15 material: opponent durability guidance goes to E17, subject to evaluation and owner approval; the example of play, combat round sequence, copyable records and "decide whether and what to roll" table go to Phase 4 ([record](../Validation/Release%20Acceptance/U20%20Evidence/Atlas%20Verification%20and%20Owner%20Acceptance.md#3-recovered-material-where-each-piece-goes)). None is activated.
+
+**Limits:** No mechanical change. Atlas verified the archived text but did not recompute all 118 SHA-256 checksums; Claude's 41 scripted checks remain self-verification. Human playtesting, numerical calibration and paper-play usability remain outstanding. Acceptance of U20 is not full Foundation release acceptance. U21 dependencies are preserved; U21 and the E-series are not authorized.
+
 ## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
 
 Jay approved the entire 33-decision U17 proposal in the current conversation with the explicit instruction: **“i approve and implement completely no summaries”**. The decision is to adopt the universal, modular Foundation system, preserve approved mechanics, reference figures, detailed source records and explicitly provisional/optional classifications, make method and setting profiles configurable, and correct conflicting references. This is a new owner-approved package after the supplied transcript's U16 boundary, not a claim that U17 was recovered from that older transcript. The complete binding rules (not summaries) are inserted directly in the owning documents. This index identifies all 33 full entries, with their formulas, tables, procedures, examples, constraints and prior decisions retained in those files. It is not a replacement for the owning rules.
@@ -638,7 +646,7 @@ Retain human reference one food and one water ration daily; 2,000 kcal food conv
 
 ## Remaining work
 
-**Current update (2026-12-24):** U01–U19 are approved and documented (U18 under CF-056, U19 under CF-061 to CF-066, formally accepted under CF-067). U20 is approved, implemented and self-verified (CF-068 to CF-076), not yet accepted. U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
+**Current update (2026-12-24):** U01–U19 are approved and documented (U18 under CF-056, U19 under CF-061 to CF-066, formally accepted under CF-067). U20 is approved and implemented under CF-068 to CF-076 and formally accepted under CF-077. U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
 
 U16–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
 

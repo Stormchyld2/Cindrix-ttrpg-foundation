@@ -1,5 +1,7 @@
 # U20 Implementation and Verification
 
+> **U20 was formally accepted by the owner on 2026-12-24 (CF-077), after Atlas's targeted independent verification at `52edc67`.** See [Atlas's Independent Verification and Formal Owner Acceptance](Atlas%20Verification%20and%20Owner%20Acceptance.md). Statements below that acceptance or independent verification is pending describe the position before that.
+
 GM Rules and Campaign Management. Date: 2026-12-24.
 
 ## 1. Status
