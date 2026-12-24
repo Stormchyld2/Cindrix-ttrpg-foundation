@@ -393,6 +393,8 @@ E01 can be written without any other E-package. It must leave these subjects alo
 
 **Dependency update (owner clarification to D08, 2026-12-24).** The statement above that E01 "can be written without any other E-package" is superseded for innate abilities. E01 is developed as two internal milestones with no new package identifier: **E01-M1** (the species profile core: D01 to D07, D09 to D18 without innate abilities) can be written without any other E package; **E01-M2** (innate abilities, D08) must be written in the E03 ability format and follows E03-M1. E01 implementation is gated by formal owner acceptance of Wave 0 and completion of E03 Part 1 (E03-M1).
 
+**Dependency amendment (CF-163, owner directive 2026-12-24 19:52Z).** The two-milestone statement above is amended to the approved requirement that E01 implementation follows E03 Part 1 acceptance. **E01-M1** now needs E03-M1 as well as Wave 0 acceptance; the earlier statement that E01-M1 "can be written without any other E package" is superseded and kept above for traceability. **E01-M1 scope** is D01 to D07 and D09 to D18, which includes **D17** (species recorded at creation, record fields) and **D18** (the new rules file `Species and Physiology.md`, the F10 to F13 corrections and the revision date). **E01-M2** is D08 (innate abilities in the E03 ability format) and also needs E03-M1. No mechanic is implemented by this amendment.
+
 ## 9. Proposed acceptance criteria
 
 1. With the module off, every existing creation example gives the same result, and no record gains a compulsory field.

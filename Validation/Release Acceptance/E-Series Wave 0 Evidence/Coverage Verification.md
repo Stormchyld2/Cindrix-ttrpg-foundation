@@ -118,6 +118,24 @@ Recorded under the owner's directive of 2026-12-24 19:40Z. Documentation only. N
 
 Self-verification only; independent Atlas verification is pending.
 
+## Addendum: documentation reconciliation after Atlas's targeted review (2026-12-24, CH-0046, CF-163)
+
+Four inconsistencies corrected under the owner's directive of 2026-12-24 19:52Z, superseded wording preserved (plan section 9, Amendment record; marked notes in the E01 and E03 packages). Documentation only. Wave 1 not started; Wave 0 not closed.
+
+| Check | Result | Detail |
+|---|---|---|
+| 1a. Graph: E01-M1 and E01-M2 both need E03-M1; E03-M1 needs nothing from E01; E01-M1 is in a later wave than E03-M1 | PASS | E03-M1 wave 1, E01-M1 wave 2 |
+| 1b. Plan milestone row E01-M1: needs E03-M1, scope D01 to D07 and D09 to D18 including D17 and D18 | PASS |  |
+| 1c. Plan waves: wave 1 is E03-M1 alone and E01-M1 is in wave 2 | PASS |  |
+| 1d. E01 package dependency amendment records the same requirement and scope | PASS |  |
+| 1e. Superseded wording preserved in the plan amendment record | PASS |  |
+| 1f. E03 package: parallel E01-M1 statement amended, wording preserved | PASS |  |
+| 2. E03 section 12 exclusion reconciled with clarification 6, wording preserved | PASS |  |
+| 3. E03 verification covers AC01 through AC31 | PASS |  |
+| 4. FEX-17 acceptance reconciled with E01-D10 and E03-D11; old wording preserved | PASS |  |
+| No em-dashes in the amended text | PASS |  |
+
+The earlier coverage checks (18), E01 checks (13) and E03 checks (17) were re-run after the changes. The milestone table still equals the dependency graph and the topological sort finds no cycle (30 E milestones, 7 supplementary groups, 10 waves). Self-verification only; Atlas's final targeted verification is pending.
 
 ## Read-back
 

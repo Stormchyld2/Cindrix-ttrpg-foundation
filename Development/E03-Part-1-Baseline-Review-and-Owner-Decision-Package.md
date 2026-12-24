@@ -149,7 +149,7 @@ No file defines an ability, a talent, a trait with a mechanical effect, an activ
 | DP-04, 05, 07, 08, 09, 10 | Disclosure; causal accumulation; purpose-driven tracking; shared architecture; controlled exceptions; contextual balance | Explicit owner approval | Design constraints throughout. **DP-08 is the governing sentence:** "Use common interfaces for activation, action costs, targeting, resolution, duration, maintenance, interruption, resistance and termination ... do not require separate resolution engines or identical mechanics." |
 | Planning Decisions 3, 4, 5, 11 | Framework first inside E03; provisional numbers with a few neutral worked examples; compatibility check once in wave 1; disadvantages | Approved (1 to 5, 2026-12-24 18:43Z); 11 is E03-M2 | D01, D18. Decision 11 is not touched |
 | E01-D08, D10, D13 and clarifications | Innate abilities conform to the E03 framework; one resistance procedure inside cap 3; per-mode movement exceptions | Approved 2026-12-24 19:07Z, accepted CF-141 | D06, D11, section 9 |
-| FEX-05, FEX-11, FEX-17 | Abilities; sustained effects and counteraction; resistance, immunity, vulnerability | Register entries; acceptance tests in the plan | Acceptance criteria AC01 to AC26 |
+| FEX-05, FEX-11, FEX-17 | Abilities; sustained effects and counteraction; resistance, immunity, vulnerability | Register entries; acceptance tests in the plan | Acceptance criteria AC01 to AC26 **[Amended by CF-163: acceptance criteria AC01 through AC31.]** |
 
 ---
 
@@ -547,7 +547,7 @@ All eighteen recommend option A. The options are alternatives to the **recommend
 
 | Package and milestone | Part 1 supplies | Part 1 must not do | Needs back |
 |---|---|---|---|
-| E01-M2 innate abilities | Record, innate gate, stacking and exception rules | Choose species abilities | Nothing. E01-M1 can proceed in parallel |
+| E01-M2 innate abilities | Record, innate gate, stacking and exception rules | Choose species abilities | Nothing. E01-M1 can proceed in parallel **[Superseded in part by CF-163: E01-M1 also follows E03 Part 1 acceptance, so it cannot proceed in parallel; E01-M2 needs E03-M1 and E01-M1.]** |
 | E02-M1 classes | Access and unlock contract; "refer to abilities by record" | Set class eligibility or cost (Decision 10) | Class grant list |
 | E03-M2 talents and traits | Definition of ability; record | Decide trait, talent, advantage or disadvantage words (Decision 11) | Naming decision |
 | E04-M1 magic | Record; counteraction; sustained lifecycle; shared effect contract (RD-013 item 6) | Define paradigms, spells, learning, resources | Capacity of sustained effects (D09); cost amounts (D07) |
@@ -563,7 +563,7 @@ All eighteen recommend option A. The options are alternatives to the **recommend
 
 ### 9.3 Ordering
 
-The plan puts E03-M1 in wave 1 with no dependency on any other E milestone, and it is the prerequisite of E01-M2, E02-M1, E03-M2, E04-M1, E06-M1, E07-M1, E08-M1, E09-M1, E09-M2, E10-M2, E14-M2 and E15-M1. This review finds **no circular dependency** (the E01 and E03 loop is already broken by E01-M2). It does find **one soft same-wave link** (BF06): Part 1 cites the E01-D10 decision, and the link to the E01 file is completed afterwards. It also finds that **three downstream gaps will fall to the first modules that need them**: cost amounts (D07, E04), sustained-effect capacity (D09, E04), and a mental-effect resistance procedure (D11, E07). Part 1 should list these as open items so they are not forgotten.
+The plan puts E03-M1 in wave 1 with no dependency on any other E milestone, and it is the prerequisite of E01-M2, E02-M1, E03-M2, E04-M1, E06-M1, E07-M1, E08-M1, E09-M1, E09-M2, E10-M2, E14-M2 and E15-M1. This review finds **no circular dependency** (the E01 and E03 loop is already broken by E01-M2). It does find **one soft same-wave link** (BF06): Part 1 cites the E01-D10 decision, and the link to the E01 file is completed afterwards. It also finds that **three downstream gaps will fall to the first modules that need them**: cost amounts (D07, E04), sustained-effect capacity (D09, E04), and a mental-effect resistance procedure (D11, E07). Part 1 should list these as open items so they are not forgotten. **[Amended by CF-163: E03-M1 is also the prerequisite of E01-M1, because E01 implementation follows E03 Part 1 acceptance; E01-M1 moves to wave 2.]**
 
 ---
 
@@ -718,16 +718,16 @@ AC01 to AC26 above are the twenty-six original criteria, preserved. The followin
 |---|---|---|
 | 1 | Recheck the baseline against current `main`; list what changed since `0251f02` | Short note |
 | 2 | Archive anything to be replaced, byte for byte with SHA-256 | Archive entries |
-| 3 | **Core topic check (D18):** fifteen topics, how abilities touch each; report any conflict as a decision | Short report to owner before rules are written **[Reconciled by owner clarification 6: all fifteen topics are evaluated in full against approved scope before any new rule is written; the touchpoint review is not the check.]** |
+| 3 | **Core topic check (D18):** fifteen topics, how abilities touch each; report any conflict as a decision | Short report to owner before rules are written **[Reconciled by owner clarification 6: all fifteen topics are evaluated in full against approved scope before any new rule is written; the touchpoint review is not the check.]** **[Step 3 is a full fifteen-topic check, as clarified above; it precedes step 4, writing the rules.]** |
 | 4 | Write the Part 1 rules in `Rules and Mechanics/Abilities and Talents.md`, following the owner's decisions exactly | Rule text |
 | 5 | Write `Templates/ABILITY.md` on the Individual Rule header with the 25 fields and the Interactions checklist | Template |
 | 6 | Add the module row and correct the listed stale cross-references only (module table row E01-E10, MI-010 and a new row, Template Inventory, Character Creation stage 13 pointer, Combat future-module pointers) | Cross-references |
 | 7 | Add the neutral worked examples (section 10) as marked non-normative | Examples |
 | 8 | Register entries: decision, change, development log, master and canon registers, with new CF, CH, DL and CM numbers; update the Integration Guide | Registers |
-| 9 | Verification: scripted checks for AC01 to AC26, link check, a fresh-clone read-back | Evidence file |
+| 9 | Verification: scripted checks for AC01 to AC26, link check, a fresh-clone read-back | Evidence file **[Amended by CF-163: verification covers AC01 through AC31, the twenty-six original criteria and the five supplementary criteria AC27 to AC31 in section 11A.]** |
 | 10 | Stop. Atlas independently verifies; the owner accepts | Report |
 
-**Excluded.** E01 implementation; Part 2 (talents, traits, advantages, disadvantages); any ability, spell, power or catalogue; any numerical value; any action exception; any Stamina spending schedule; sustained-effect capacity numbers; printable ability cards or sheet layouts (Phase 4); software; reopening any U-series decision; Foundation v1.0 certification; the unrelated fourteen-of-fifteen portions of the core topic check beyond how abilities touch them.
+**Excluded.** E01 implementation; Part 2 (talents, traits, advantages, disadvantages); any ability, spell, power or catalogue; any numerical value; any action exception; any Stamina spending schedule; sustained-effect capacity numbers; printable ability cards or sheet layouts (Phase 4); software; reopening any U-series decision; Foundation v1.0 certification; the unrelated fourteen-of-fifteen portions of the core topic check beyond how abilities touch them. **[Reconciled with binding owner clarification 6 (D18) by CF-163: the exclusion of "the unrelated fourteen-of-fifteen portions of the core topic check beyond how abilities touch them" is superseded. The complete fifteen-topic compatibility check, every topic evaluated against its approved scope, is an included first step (step 3) and must precede any new mechanical rule. The wording is retained for traceability.]**
 
 **Files expected to change at implementation:** one new rule file, one new template, one evidence file, and the cross-reference rows listed above. Expected: no change to F11, F12, F13, F14 or Resolution text.
 

@@ -76,7 +76,7 @@ The repository defines FEX-41 (RD-030) and nothing from FEX-01 to FEX-40. The ow
 
 | Package | Direction | Procedure | Numbers | Readiness | Must follow |
 |---|---|---|---|---|---|
-| E01 Species, ancestry, physiology | Yes | Partial | Human only | Partly specified | Decisions 1 to 5 (approved); E01-M2 after E03-M1 |
+| E01 Species, ancestry, physiology | Yes | Partial | Human only | Partly specified | Decisions 1 to 5 (approved); E01 follows E03 Part 1 acceptance (E01-M1 and E01-M2 after E03-M1) |
 | E02 Classes, subclasses, specializations | Yes | Partial | None | Partly specified | E03 framework |
 | E03 Talents, traits, advantages, disadvantages | Yes | Strong for abilities, none for disadvantages | One creation advantage | Strong | Decisions 1 to 5 |
 | E04 Magic and spellcasting | Yes | Strong | None | Strong | E03 framework |
@@ -107,12 +107,12 @@ Each package below covers the ten points in the assignment brief. "Owner decisio
 | Research | RD-031 area 7 (aging and life stages); RD-016 item 13 names physiology, size and resistance interfaces; FEX-02 and 03 in full, FEX-04 for size, FEX-17 for the single resistance rule |
 | Reusable mechanics | F06 formulas; F07 stages 3 and 7; F07A age trade; F13 health; F17 load; F20 needs; F12 armor; area-effect profile steps |
 | Missing | Mechanical species profile; size categories and their effects; harm resistance, immunity and vulnerability; natural armor and attacks; non-walking movement; senses; lifespan mapping; mixed ancestry; non-living physiology |
-| Dependencies | E01-M1 needs no other E package. Innate abilities (E01-M2) need the E03 ability framework (E03-M1) and must be written in its format: E01 says which abilities a species has, E03 says how they work, and there is no separate species ability subsystem (E01-D08, owner clarification). Supplies E08, E10, E11, E12 and E15 |
+| Dependencies | E01 implementation follows acceptance of E03 Part 1 (E03-M1) (CF-135, CF-163). E01-M1 (species profile core, D01 to D07 and D09 to D18, including D17 and D18) and E01-M2 (innate abilities, D08, written in the E03 ability format) therefore both need E03-M1: E01 says which abilities a species has, E03 says how they work, and there is no separate species ability subsystem (E01-D08, owner clarification). Supplies E08, E10, E11, E12 and E15 |
 | Configuration | Which species exist, their profiles, whether ancestry matters, playable life stages |
 | Procedures | Player: choose species at stage 3, apply the profile, revalidate. GM: author a profile, check its budget, handle needs only when they matter |
 | Examples and tests | Human reference reproduces today's results exactly; a small, a large, a non-breathing and a non-aging species; a no-species game; species change of age bands. Culture is never derived from species (RD-031 area 2) |
 | Owner decisions | 6 (harm and armor), 7 (size and durability), 8 (species budget), 9 (life stages) |
-| Readiness | **Partly specified.** Start in wave 1. Proposed file: `Species and Physiology.md` |
+| Readiness | **Partly specified.** Start in wave 2, after E03 Part 1 is accepted. Proposed file: `Species and Physiology.md` |
 
 E01 also corrects the known "Human characters only" wording in F07B, which U21 left for this package.
 
@@ -491,7 +491,7 @@ The owner supplied the register on 24 December. It gives each entry an id, a cat
 | 14 | Alternate planes and dimensional travel | E04 for the ability; transport record in Travel and Environment; locations in E18 | Travel table row; direction approved in U14-15, mechanics not developed | RD-024; E04; E18 | Passage with and without the ability; arrival hazards; return; no map |
 | 15 | Psychic and psionic abilities | E07 | None | E03, E04 | E07's tests |
 | 16 | Supernatural corruption and exposure | E09; exposure through the hazard record | Psychology §7 keeps it apart from stress; F19C hazards | E03; RD-006 | Exposure counted once; never forces a player's choice; optional |
-| 17 | Extraordinary resistance, immunity and vulnerability | Shared. E01 owns the single rule; E04, E14 and E16 apply it | Armor 0 to 3, cap 3 (Combat §5) | E01 decision D10 | Nothing stacks past 3; immunity only where an exposure cannot arise |
+| 17 | Extraordinary resistance, immunity and vulnerability | Shared. E01 owns the single rule; E04, E14 and E16 apply it | Armor 0 to 3, cap 3 (Combat §5) | E01 decision D10 | Nothing stacks past 3; immunity only where an exposure cannot arise **[Reconciled with E01-D10 and E03-D11 (CF-163): harm protection from every source counts inside the cap of 3 and nothing stacks past 3; resistance checks decide whether an effect affects a target, and the cap is not applied to them; exceptional immunity is also allowed through a specifically approved module or profile, with no unrestricted stacking, no additional numerical value and no duplicate resistance system. The wording "immunity only where an exposure cannot arise" is retained above for traceability and is not the complete rule.]** |
 | 18 | Cybernetics and body augmentation | E15 | Prosthetics (Injuries §9); Inventory §10 | E01, E03, E14 | E15's tests |
 | 19 | Implant compatibility, condition and maintenance | E15, with F21 repair | None | E14, E16 | An incompatible pair refused; upkeep counted once |
 | 20 | Advanced protective fields and energy shields | E14 defines; E16 balances | Combat table row "future technology module" | E01 cap; E16 | A shield plus armor never exceeds 3 |
@@ -598,7 +598,7 @@ The architecture is sound: one core engine, optional modules, and games that sup
 | Loop | Break |
 |---|---|
 | E02 needs abilities; abilities need class access | E03-M1 defines access first. E02-M1 refers to abilities by record. Caster classes are tested in the integration pass |
-| E01, E08 and E10 each need bodies and forms | E01-M1 owns bodies; E10-M1 builds creatures; E08 borrows a creature or form record. E01 innate abilities (E01-M2) wait for the E03 framework (E03-M1), so E01 and E03 do not depend on each other in a circle |
+| E01, E08 and E10 each need bodies and forms | E01-M1 owns bodies; E10-M1 builds creatures; E08 borrows a creature or form record. E01 follows acceptance of E03 Part 1 (E03-M1), and E03-M1 needs nothing from E01, so E01 and E03 do not depend on each other in a circle |
 | E05 enchants items; E16 balances enchanted items | E16-M1 sets item limits; E05-M2 adds enchantment; E16-M2 integrates advanced equipment and enchantment |
 | E08 and E11 both control creatures | The control rule is written once in E08-M1 and used by E11-M1 |
 | E06 and FEX-41 | E06 needs only "a source with stated terms". Religion is one possible source |
@@ -756,37 +756,37 @@ Every package is authorized separately. Packages are developed through **interna
 
 | Milestone | Content | Needs | Wave | Decisions |
 |---|---|---|---|---|
-| E01-M1 | Species profile core: interface for game-defined species and ancestry, attribute interplay, size, needs, movement, senses, the single resistance rule, life stages (E01 decisions D01 to D16 without innate abilities) | Wave 0 | 1 | E01 package decisions; 6, 8, 9 |
 | E03-M1 | Ability framework: ability record, activation and access gates, sustained effects, interruption, counteracting, balance questions (RD-005, 011, 012, 014, 019, 021); profile validation (RD-018); core topic check | Wave 0 | 1 | None |
-| E01-M2 | Innate abilities of species, written in the E03 ability format | E01-M1, E03-M1 | 2 | None |
-| E02-M1 | Classes, subclasses and specializations | E01-M1, E03-M1 | 2 | 10 |
+| E01-M1 | Species profile core: interface for game-defined species and ancestry, attribute interplay, size, needs, movement, senses, the single resistance rule, life stages, the creation record and the rules file with its small corrections (E01 decisions D01 to D07 and D09 to D18, including D17 and D18; D08 innate abilities belong to E01-M2). Follows acceptance of E03 Part 1 (E03-M1) | E03-M1 | 2 | E01 package decisions; 6, 8, 9 |
 | E03-M2 | Talents, traits, advantages and disadvantages | E03-M1 | 2 | 11 |
-| E04-M1 | Magic paradigm record, casting, learning, resistance | E01-M1, E03-M1 | 2 | None |
-| E10-M1 | Creature and adversary record, quick builds within current limits, groups, morale | E01-M1 | 2 | None |
-| E16-M1 | Equipment method, item limits, shields, records (part 1) | E01-M1 | 2 | None |
-| E04-M2 | Supernatural travel (FEX-14) | E04-M1 | 3 | None |
-| E05-M1 | Rituals | E04-M1 | 3 | None |
-| E06-M1 | Divine and supernatural abilities | E03-M1, E04-M1 | 3 | 12 |
-| E07-M1 | Psychic abilities | E03-M1, E04-M1 | 3 | None |
-| E08-M1 | Shared control rule and entity contract | E01-M1, E03-M1, E10-M1 | 3 | 13, 14 |
-| E09-M1 | Alchemy | E03-M1, E16-M1 | 3 | None |
-| E09-M2 | Curses and corruption | E03-M1, E04-M1 | 3 | None |
-| E10-M2 | Creature special abilities and extraordinary scaling above 100 | E03-M1, E10-M1 | 3 | 7 |
-| E14-M1 | Technology levels, device record, power and shared reserves | E01-M1, E16-M1 | 3 | None |
-| E17-M1 | Encounter generation and threat assessment, main version | E10-M1 | 3 | 17, 18 |
-| E05-M2 | Enchantment | E05-M1, E16-M1 | 4 | None |
-| E08-M2 | Summoning, binding and transformation methods | E01-M1, E04-M1, E08-M1 | 4 | None |
-| E11-M1 | Mounts, familiars and companions | E08-M1, E10-M1 | 4 | None |
-| E12-Mb | Part b: environment profiles for water, air, vacuum and zero gravity | E01-M1, E14-M1 | 4 | None |
-| E14-M2 | Robots and AI as records, virtual scenes, protective fields, device-assisted checks | E03-M1, E08-M1, E10-M1, E14-M1 | 4 | None |
-| E15-M1 | Cybernetics and augmentation | E01-M1, E03-M1, E14-M1, E16-M1 | 4 | None |
-| E18-M1 | Adventure, dungeon and campaign design, first version | E17-M1 | 4 | None |
-| E12-Ma | Part a: mounted and vehicle combat | E11-M1, E16-M1 | 5 | 15 |
-| E16-M2 | Part 2: advanced equipment and enchantment integration | E05-M2, E14-M1, E16-M1 | 5 | None |
-| E12-Mc | Part c: large vessels and spacecraft | E12-Ma, E12-Mb, E14-M1 | 6 | None |
-| E13-M1 | Mass combat and siege warfare | E10-M1, E12-Ma, E12-Mc, E16-M1 | 7 | 16 |
-| E17-M2 | Final threat check across every capability milestone | E17-M1, E03-M1, E01-M1, E03-M2, E01-M2, E02-M1, E10-M1, E16-M1, E04-M1, E04-M2, E05-M1, E06-M1, E07-M1, E08-M1, E09-M1, E09-M2, E10-M2, E14-M1, E05-M2, E08-M2, E11-M1, E14-M2, E15-M1, E12-Mb, E12-Ma, E16-M2, E12-Mc, E13-M1 | 8 | None |
-| E18-M2 | Adventure, dungeon and campaign design, final version | E18-M1, E17-M2 | 9 | None |
+| E01-M2 | Innate abilities of species, written in the E03 ability format | E01-M1, E03-M1 | 3 | None |
+| E02-M1 | Classes, subclasses and specializations | E01-M1, E03-M1 | 3 | 10 |
+| E04-M1 | Magic paradigm record, casting, learning, resistance | E01-M1, E03-M1 | 3 | None |
+| E10-M1 | Creature and adversary record, quick builds within current limits, groups, morale | E01-M1 | 3 | None |
+| E16-M1 | Equipment method, item limits, shields, records (part 1) | E01-M1 | 3 | None |
+| E04-M2 | Supernatural travel (FEX-14) | E04-M1 | 4 | None |
+| E05-M1 | Rituals | E04-M1 | 4 | None |
+| E06-M1 | Divine and supernatural abilities | E03-M1, E04-M1 | 4 | 12 |
+| E07-M1 | Psychic abilities | E03-M1, E04-M1 | 4 | None |
+| E08-M1 | Shared control rule and entity contract | E01-M1, E03-M1, E10-M1 | 4 | 13, 14 |
+| E09-M1 | Alchemy | E03-M1, E16-M1 | 4 | None |
+| E09-M2 | Curses and corruption | E03-M1, E04-M1 | 4 | None |
+| E10-M2 | Creature special abilities and extraordinary scaling above 100 | E03-M1, E10-M1 | 4 | 7 |
+| E14-M1 | Technology levels, device record, power and shared reserves | E01-M1, E16-M1 | 4 | None |
+| E17-M1 | Encounter generation and threat assessment, main version | E10-M1 | 4 | 17, 18 |
+| E05-M2 | Enchantment | E05-M1, E16-M1 | 5 | None |
+| E08-M2 | Summoning, binding and transformation methods | E01-M1, E04-M1, E08-M1 | 5 | None |
+| E11-M1 | Mounts, familiars and companions | E08-M1, E10-M1 | 5 | None |
+| E12-Mb | Part b: environment profiles for water, air, vacuum and zero gravity | E01-M1, E14-M1 | 5 | None |
+| E14-M2 | Robots and AI as records, virtual scenes, protective fields, device-assisted checks | E03-M1, E08-M1, E10-M1, E14-M1 | 5 | None |
+| E15-M1 | Cybernetics and augmentation | E01-M1, E03-M1, E14-M1, E16-M1 | 5 | None |
+| E18-M1 | Adventure, dungeon and campaign design, first version | E17-M1 | 5 | None |
+| E12-Ma | Part a: mounted and vehicle combat | E11-M1, E16-M1 | 6 | 15 |
+| E16-M2 | Part 2: advanced equipment and enchantment integration | E05-M2, E14-M1, E16-M1 | 6 | None |
+| E12-Mc | Part c: large vessels and spacecraft | E12-Ma, E12-Mb, E14-M1 | 7 | None |
+| E13-M1 | Mass combat and siege warfare | E10-M1, E12-Ma, E12-Mc, E16-M1 | 8 | 16 |
+| E17-M2 | Final threat check across every capability milestone | E17-M1, E03-M1, E01-M1, E03-M2, E01-M2, E02-M1, E10-M1, E16-M1, E04-M1, E04-M2, E05-M1, E06-M1, E07-M1, E08-M1, E09-M1, E09-M2, E10-M2, E14-M1, E05-M2, E08-M2, E11-M1, E14-M2, E15-M1, E12-Mb, E12-Ma, E16-M2, E12-Mc, E13-M1 | 9 | None |
+| E18-M2 | Adventure, dungeon and campaign design, final version | E18-M1, E17-M2 | 10 | None |
 
 ### Waves
 
@@ -794,15 +794,16 @@ Wave 0 is the approved planning step: Decisions 1 to 5 (CF-105 to CF-109), the F
 
 | Wave | Milestones | Finishes when |
 |---|---|---|
-| 1 | E01-M1, E03-M1 | The framework and the species core are accepted. **Nothing in wave 2 starts earlier** |
-| 2 | E01-M2, E02-M1, E03-M2, E04-M1, E10-M1, E16-M1 | One species with an innate ability, one class, one creature, one spell and one item pass their tests |
-| 3 | E04-M2, E05-M1, E06-M1, E07-M1, E08-M1, E09-M1, E09-M2, E10-M2, E14-M1, E17-M1 | Extraordinary modules, the technology base and the threat vocabulary pass their combined tests |
-| 4 | E05-M2, E08-M2, E11-M1, E12-Mb, E14-M2, E15-M1, E18-M1 | Enchantment, forms, companions, devices, implants and environments share one resource and one action rule |
-| 5 | E12-Ma, E16-M2 | Mounted and vehicle combat, and advanced equipment with enchantment, are integrated |
-| 6 | E12-Mc | Large vessels and spacecraft are playable on paper |
-| 7 | E13-M1 | Mass conflict and siege reuse the force rules without a second engine |
-| 8 | E17-M2 | Every capability milestone has been checked for threat and balance |
-| 9 | E18-M2 | The last package; then the integration pass across all packages (section 10, line 1) |
+| 1 | E03-M1 | The framework (E03 Part 1) is accepted. **Nothing in wave 2 starts earlier, including E01** |
+| 2 | E01-M1, E03-M2 | The species core is accepted (E01-M1), and talents are written |
+| 3 | E01-M2, E02-M1, E04-M1, E10-M1, E16-M1 | One species with an innate ability, one class, one creature, one spell and one item pass their tests |
+| 4 | E04-M2, E05-M1, E06-M1, E07-M1, E08-M1, E09-M1, E09-M2, E10-M2, E14-M1, E17-M1 | Extraordinary modules, the technology base and the threat vocabulary pass their combined tests |
+| 5 | E05-M2, E08-M2, E11-M1, E12-Mb, E14-M2, E15-M1, E18-M1 | Enchantment, forms, companions, devices, implants and environments share one resource and one action rule |
+| 6 | E12-Ma, E16-M2 | Mounted and vehicle combat, and advanced equipment with enchantment, are integrated |
+| 7 | E12-Mc | Large vessels and spacecraft are playable on paper |
+| 8 | E13-M1 | Mass conflict and siege reuse the force rules without a second engine |
+| 9 | E17-M2 | Every capability milestone has been checked for threat and balance |
+| 10 | E18-M2 | The last package; then the integration pass across all packages (section 10, line 1) |
 
 **Supplementary track (Decision 2), in RD-031's groups.** It is required Foundation v1.0 development scope. Groups can start after wave 0 unless a prerequisite is named.
 
@@ -820,9 +821,28 @@ Wave 0 is the approved planning step: Decisions 1 to 5 (CF-105 to CF-109), the F
 
 **Phase 4 deferrals preserved.** RD-025 to RD-029 (R50, R81, R84, R86, R87); the Gamemaster Reference Toolkit and the PL-001 items; the Rules Reference and GM Screen application and its rules library design (958de7b, 5174fac, e7f0dfe, f78cd8d); and printable character-sheet templates, which wait until after E01 to E18 (0699dde). None expands the mechanical scope of E01 to E18.
 
-**Critical path:** E01-M1, E10-M1, E08-M1, E11-M1, E12-Ma, E12-Mc, E13-M1, E17-M2, E18-M2 (nine waves). Delay in the two wave 1 milestones delays everything.
+**Critical path:** E03-M1, E01-M1, E10-M1, E08-M1, E11-M1, E12-Ma, E12-Mc, E13-M1, E17-M2, E18-M2 (ten waves). Delay in E03-M1 delays everything, because E01 and every other capability milestone follow it.
 
-**First assignment recommended, once the owner authorizes Wave 1:** E03-M1 with the core topic check, together with E01-M1.
+**First assignment recommended, once the owner authorizes Wave 1:** E03-M1 (E03 Part 1) with the fifteen-topic core compatibility check as its first step. E01-M1 follows E03 Part 1 acceptance and is not started with it.
+
+### Amendment record (CF-163): superseded wording preserved
+
+Owner directive 2026-12-24 19:52Z, after Atlas's targeted review at `2f134f8`. The approved requirement is that E01 implementation follows E03 Part 1 acceptance. The wording replaced above is kept here for traceability. It has no active authority.
+
+| Place | Superseded wording |
+|---|---|
+| E01-M1 milestone row | `\| E01-M1 \| Species profile core: interface for game-defined species and ancestry, attribute interplay, size, needs, movement, senses, the single resistance rule, life stages (E01 decisions D01 to D16 without innate abilities) \| Wave 0 \| 1 \| E01 package decisions; 6, 8, 9 \|` |
+| Wave 1 row | `\| 1 \| E01-M1, E03-M1 \| The framework and the species core are accepted. **Nothing in wave 2 starts earlier** \|` |
+| Wave 2 row | `\| 2 \| E01-M2, E02-M1, E03-M2, E04-M1, E10-M1, E16-M1 \| One species with an innate ability, one class, one creature, one spell and one item pass their tests \|` |
+| E01 package dependencies | `\| Dependencies \| E01-M1 needs no other E package. Innate abilities (E01-M2) need the E03 ability framework (E03-M1) and must be written in its format: E01 says which abilities a species has, E03 says how they work, and there is no separate species ability subsystem (E01-D08, owner clarification). Supplies E08, E10, E11, E12 and E15 \|` |
+| Readiness matrix, E01 | "Decisions 1 to 5 (approved); E01-M2 after E03-M1" |
+| E01 readiness | "Start in wave 1." |
+| Circular dependency row | `\| E01, E08 and E10 each need bodies and forms \| E01-M1 owns bodies; E10-M1 builds creatures; E08 borrows a creature or form record. E01 innate abilities (E01-M2) wait for the E03 framework (E03-M1), so E01 and E03 do not depend on each other in a circle \|` |
+| Critical path | `**Critical path:** E01-M1, E10-M1, E08-M1, E11-M1, E12-Ma, E12-Mc, E13-M1, E17-M2, E18-M2 (nine waves). Delay in the two wave 1 milestones delays everything.` |
+| First assignment | `**First assignment recommended, once the owner authorizes Wave 1:** E03-M1 with the core topic check, together with E01-M1.` |
+| FEX-17 acceptance wording | "Nothing stacks past 3; immunity only where an exposure cannot arise" (kept inside the row, now reconciled) |
+
+Effect: E01-M1 now needs E03-M1, so E01-M1 moves from wave 1 to wave 2, later milestones move by one wave where they depend on E01-M1, and the critical path is ten waves. The topological check was re-run on the amended graph and found no cycle. No new package and no new number was introduced.
 
 ### How each package should run
 
