@@ -114,3 +114,7 @@ Owner requires Markdown (.md) and JSON (.json) files for documents and persisten
 ## Explicit prohibition on SQL — 2026-12-24
 
 Owner explicitly prohibits SQL of any kind in the Rules Reference Foundation and derived digital companions. No SQLite, FTS5, SQL database engine, SQL-backed search index, SQL cache, SQL ORM or SQL-dependent storage component, including disposable or embedded indexes. This supersedes all earlier SQL/SQLite/FTS5 candidates and closes the SQL-based derived-index option. Use Markdown and JSON for persistent documents and data, and evaluate non-SQL in-memory search with rebuildable JSON indexes. Dependency evaluation must check for SQL-backed components. Exact non-SQL search implementation remains open. No software implementation authorized.
+
+## YAML format clarification — 2026-12-24
+
+Owner confirms YAML (.yaml/.yml) is acceptable alongside Markdown and JSON. This supersedes the earlier exclusion of YAML; Markdown remains the authoritative document format, JSON remains the selected structured application storage format, and YAML is permitted for structured metadata/configuration where appropriate. Exact JSON/YAML ownership and schema conventions remain open; avoid duplicate authoritative data. The absolute prohibition on SQL, including embedded databases and derived indexes, remains unchanged. No software implementation authorized.
