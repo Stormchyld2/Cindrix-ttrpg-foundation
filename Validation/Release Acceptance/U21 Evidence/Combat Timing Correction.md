@@ -1,5 +1,7 @@
 # U21 Combat Timing Correction
 
+> **Later the same day:** Atlas completed independent verification at `3c76dd4` and confirmed both readings in section 4 (CF-102). See [Final Reconciliation and Independent Verification](Final%20Reconciliation%20and%20Independent%20Verification.md). The text below records the position before that.
+
 ## 1. Status
 
 The owner's directive of 2026-12-24 (17:12Z) resolves the joining conflict that U21 returned for review, adds two timing clarifications, and accepts the thirteen implementation judgments and the shortage conversion as implemented. Records: CF-097 to CF-100, CH-0039, DL-0050, CM-0026.
