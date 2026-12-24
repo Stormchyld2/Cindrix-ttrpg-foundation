@@ -2287,3 +2287,57 @@ This would also give Blackbox Protocol and Avendria's Legacy the freedom to adop
 ### Implementation boundary
 
 All ten restrictions above are approved. No new cost, frequency limit, harm value or exception to incapacitation is established. Reconcile F13, F11, F19/F20 and F14 before implementation; future extraordinary modules may use the interface only with explicit approved costs. No authoritative mechanics changed.
+
+## RD-009 — R29 — Injury and Death Spirals
+
+**Disposition:** Owner-approved controlled feedback; retain existing mechanics, pending compatibility audit and playtesting.
+
+A death spiral occurs when injuries reduce a character's effectiveness, making further injuries increasingly likely and progressively reducing their ability to survive.
+
+Some degree of this is desirable for realistic, consequential gameplay. Too much can make continued participation practically impossible after a single injury.
+
+### Existing Foundation mechanics
+
+F13 already establishes the following injury penalties:
+
+| Injury severity | Penetrating harm | Penalty |
+| --- | --- | --- |
+| Minor | 1 | None |
+| Moderate | 2–3 | −10 |
+| Severe | 4–6 | −20 |
+| Critical | 7+ | −30 or infeasible |
+
+Only the highest applicable injury penalty applies. At zero Health, incapacitation and the existing deterioration procedures govern.
+
+This is already a reasonable foundation for controlled injury feedback.
+
+### Available approaches
+
+| Option | Design approach |
+| --- | --- |
+| A — Minimal feedback | Reduce injury penalties to preserve character effectiveness. |
+| B — Controlled feedback | Retain consequential injury penalties while preventing redundant and unjustified cumulative impairments. |
+| C — Full cumulative feedback | Allow individual injuries and associated impairments to accumulate extensively. |
+
+**My recommendation is B — Controlled feedback.**
+
+I would retain the existing injury values without modification and establish the following integration principles:
+
+- Only the highest relevant injury penalty applies.
+- Independent conditions may combine under existing modifier rules.
+- Multiple descriptions of the same impairment do not create additional penalties.
+- Injury severity does not automatically escalate simply because a character continues acting.
+- Further deterioration requires an established cause or existing mechanical trigger.
+- Withdrawal, surrender, protection and medical assistance remain meaningful options.
+- Recovery follows existing treatment, rest and reassessment requirements.
+- Optional lingering injuries remain governed by F13A.
+- No new injury pools, mandatory trackers or additional dice.
+- Numerical balance is evaluated through playtesting rather than speculative adjustments.
+
+This preserves the danger and tension we want in Blackbox and Avendria without creating an unnecessarily punitive universal system.
+
+**Owner response:** b
+
+### Implementation boundary
+
+Preserve F13/F13A and existing R03 limits; reconcile R05/R26 research recommendations and R24 optional exertion before implementation. No numerical changes or new mechanics authorized by this decision.
