@@ -1,0 +1,54 @@
+# Cindrix Rules Reference and GM Screen — Working Design
+
+**Date:** 2026-12-24
+**Status:** Owner-agreed working design direction for continued research and discussion. Not a software implementation authorization, final specification, public SRD licensing decision, or new mechanical rule.
+**Relationship:** Extend the existing Phase 4 Gamemaster Reference Toolkit initiative; do not establish a competing development package. Foundation remains paper-first.
+
+## Purpose and scope
+
+Provide a simple interactive rules lookup tool for developers and GMs, together with customizable digital and printable GM screens. Developers can consult mechanics while developing games; GMs can consult the same rules while preparing sessions or running play. Session preparation means reference lookup, not a separate content-authoring workspace.
+
+The application has three principal areas: Rules Reference, GM Screen, and Settings. Exclude campaign management, adventure builders, encounter generators, virtual tabletop functionality, automated combat, character management, and independent mechanical resolution engines.
+
+## Rules Reference
+
+Provide searchable authoritative rules, mechanics, procedures, tables, examples and cross-references. Support lookup by title, terminology and stable rule identifier where available. Show source and revision, applicable game and modules, and approval status where appropriate. Development users may consult clearly labeled working material; GM-facing references must not silently include proposed or superseded mechanics. Preserve player/GM audience boundaries.
+
+The Foundation and derived-game repositories remain authoritative. Reference content is derived from versioned sources rather than maintained as a competing rules database. Full rules remain accessible from condensed references. Public SRD publication and licensing are separate decisions.
+
+## GM Screen
+
+Present selected reference sections in a clean, readable digital screen. Configuration controls belong in Settings rather than cluttering the screen. The screen may support scrolling, expandable tables and links to complete rules. Provide a print/export PDF command using the current saved screen configuration.
+
+Digital and printed screens are two output formats of one configuration. They share selected content and arrangement intent, not necessarily identical visual formatting: digital views may scroll or expand; print views require fixed dimensions, readable typography and appropriate pagination.
+
+## Settings
+
+Centralize active game and ruleset version, applicable modules, panel count, reference section selection and arrangement, saved configurations, paper size, orientation, print formatting and display preferences (including light/dark modes). Changes to a configuration should apply to both digital and print outputs. Provide curated game-specific defaults and allow GM customization. The earlier three-panel physical screen with US Letter inserts is a supported use case, not a mandatory universal layout. Support A4 as well.
+
+## Reference material and output
+
+Use three content layers: universal Foundation rules, activated optional module references, and derived-game-specific rules and terminology. Genre alone must not determine applicability: use the selected game and its actual rules configuration.
+
+Manually author and verify condensed reference material against authoritative mechanics. Do not automatically summarize complex rules and treat the result as authoritative. Automatically filter applicable sections, assemble selected references, format pages and generate printable PDFs; allow manual layout adjustments. Curate default game-specific configurations manually. Track source and revision automatically where supported. Reuse verified sections across games when applicable and reverify affected references when rules change.
+
+## Architectural constraints
+
+- One authoritative rules source per rule; no duplicate mechanical authority.
+- Offline access is a design requirement for gameplay lookup; paper rules and printed aids must remain sufficient without software.
+- Keep software outside the tabletop Foundation repository when separately authorized.
+- Do not expose GM-only content in player-facing outputs.
+- Keep bookkeeping minimal; no compulsory digital workflow.
+- No new mechanics or changes to approved mechanics are authorized by this design.
+
+## Development timing and open research
+
+Document and refine the concept now. Defer software implementation and final reference population until the relevant Foundation mechanics are stable and verified. Coordinate printable reference material with the existing Phase 4 toolkit. Do not divert E01–E18 development.
+
+Open for discussion: exact application technology, source indexing format, update and offline distribution workflow, permission model, print layout implementation, and how derived games supply reference content. No technology stack, public licensing terms, implementation schedule or additional feature scope is selected here.
+
+## Future acceptance considerations
+
+Demonstrate lookup against authoritative source revisions; correct filtering for different game configurations; exclusion of inactive modules and unauthorized material; one saved configuration driving both digital and printable outputs; readable US Letter and A4 outputs; offline gameplay lookup; and continued usability of the paper game without the application.
+
+This working document is the starting point for subsequent owner discussion, not a claim that any software or printable material has been implemented.
