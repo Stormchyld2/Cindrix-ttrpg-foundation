@@ -1747,373 +1747,497 @@ The owner has delegated routine nonconflicting design recommendations and reques
 
 Owner authorization: process the 62 automatic recommendations using Instant only, under DP-01–20. This is a source-informed design disposition pass, not an exhaustive compatibility audit or mechanical implementation. Existing full RD-001–006 material remains intact and controlling. The new specifications below are delegated recommendations, not transcripts. Reviewed current owning files through GitHub; section locators identify evidence, not blanket approval of all content. Existing proposed/provisional values retain status. No Codex. Retain means existing approach recommended unchanged, Reconcile means detailed integration/guidance recommendation requiring later rule-level audit, Existing design means earlier full approval retained without rewriting it. No new numerical values or authoritative rules authorized.
 
-### R01 — Retain
+### R01 — Meaningful dice rolls
+
+**Disposition:** Retain.
 
 **Source:** Resolution U03 procedure; UPT §1.
 
 Before rolling establish intent, feasibility, governing capability and stakes. Routine feasible actions succeed without a roll; impossible actions cannot be made possible by rolling. Uncertain consequential actions use existing checks. Do not require a roll merely because a skill exists. Example: a qualified worker with tools performs routine maintenance without a check; uncertain diagnosis may require one. Audit GM examples for unnecessary checks.
 
-### R02 — Retain
+### R02 — Single-roll efficiency
+
+**Disposition:** Retain.
 
 **Source:** Resolution U03; UPT §3; GM-17.
 
 One check resolves the declared uncertainty and its existing outcome band. Separate checks remain legitimate for distinct uncertainty, such as independent circumstance D20 or resistance, not a second attempt to determine the same success. Do not remove mandatory harm, quality or opposition procedures. Audit repeated checks for duplicate purpose.
 
-### R03 — Retain
+### R03 — Graduated outcomes
+
+**Disposition:** Retain.
 
 **Source:** Resolution U03 degrees and R06; UPT §3.
 
 Use existing outcome bands and owning-rule consequences. Standard and strong progress remain +1, exceptional and critical +2 under UPT; failure zero. Do not extrapolate progress increments to other rules. Preserve critical consequences and numerical thresholds; examples must identify the actual governing band.
 
-### R04 — Reconcile
+### R04 — Opposed resolution
+
+**Disposition:** Reconcile.
 
 **Source:** Resolution R01–R06; Combat F12.
 
 For opposed actions identify each participant's intent, feasible outcome and applicable existing comparison procedure. Preserve domain-specific ties, mutual failure and defense rules; do not invent universal tie-breakers. If neither achieves intent, retain established state unless an existing consequence applies. Audit each opposed procedure; conflicting tie or probability changes require owner review.
 
-### R05 — Reconcile
+### R05 — Modifier stacking
+
+**Disposition:** Reconcile.
 
 **Source:** Resolution R03; F12B; F13; F14.
 
 Apply each distinct modifier once, using existing preset caps, ordering and final bounds. Highest-only injury and stress rules remain authoritative; independent impairments may combine only under existing stacking rules. Identify source and affected task, not merely condition label. Example dehydration-derived fatigue cannot be charged twice for the same impairment. Numerical changes escalate.
 
-### R06 — Retain
+### R06 — Cooperation
+
+**Disposition:** Retain.
 
 **Source:** Resolution R02; UPT §5.
 
 Use existing assistance eligibility and limits. One lead check for assisted work; independent qualified workers on divisible work contribute separately to one shared tracker. No duplicate credit or extra helper bonus for the same labor. Distinguish crews governed by F23A from individual assistance. Audit ordinary and extended examples.
 
-### R07 — Reconcile
+### R07 — Risk versus effectiveness
+
+**Disposition:** Reconcile.
 
 **Source:** Resolution R04; UPT §7; GM-17.
 
 State risk and intended effect separately before resolution. Use existing independent circumstance or danger procedure only for genuinely independent uncertainty. Success may coexist with a declared unrelated delay; failure need not trigger danger automatically. Do not add a risk rating, mandatory die or new outcome table.
 
-### R08 — Retain
+### R08 — Consequential failure
+
+**Disposition:** Retain.
 
 **Source:** Investigation F15; Resolution R02; GM-17.
 
 Apply contextual failure under DP-03. Essential conclusions retain independent discovery routes; a failed check does not award the intended result. Preserve accumulated progress unless causally damaged. A missed attack may simply miss; retry requires existing changed circumstances or cost. Audit examples for automatic complications or blocked essential clues.
 
-### R09 — Retain
+### R09 — Resolution granularity
+
+**Disposition:** Retain.
 
 **Source:** UPT §1; F11 scales; GM-17.
 
 Choose routine, single check or existing extended procedure according to meaningful uncertainty and scope. Do not track each minor step of routine work. Existing labor or training records take precedence over duplicate UPT trackers. Increase detail only when choices or consequences warrant it.
 
-### R10 — Reconcile
+### R10 — Common rules and exceptions
+
+**Disposition:** Reconcile.
 
 **Source:** Game Foundations U01; Optional Rules F27; Integration Guide.
 
 Use DP-09 hierarchy: reuse, configure, extend, documented exception, new mechanic last. Record affected rule, scope, trigger, rationale and interactions. Example respiration exception applies only to eligible creature, not all survival. No silent universal override; maintain index and approval history.
 
-### R11 — Retain
+### R11 — Universal progress tracking
+
+**Disposition:** Retain.
 
 **Source:** UPT §§1–3 CF-051–054.
 
 Keep approved 4/6/8/12 sizes, existing progress increments and ordinary-task exclusion. No second implementation. Human calibration remains pending.
 
-### R12 — Retain
+### R12 — Independent progress and danger
+
+**Disposition:** Retain.
 
 **Source:** UPT §7 CF-051–054.
 
 Independent danger only when meaningful; reuse existing alert, pressure or deterioration record. Declare triggers and consequences; simultaneous completion and danger follow existing causal procedure. No mandatory second tracker.
 
-### R13 — Reconcile
+### R13 — Competing objectives
+
+**Disposition:** Reconcile.
 
 **Source:** UPT §§4,7; F24 competing events.
 
 For genuinely competing independent objectives use each existing authoritative progress record, with declared intervals, prerequisites and deadline. Record shared accomplishments once; apply each completed interval and resolve simultaneous outcomes using existing F11/F24 order and causal feasibility. Example two groups repairing competing access routes may both finish; neither automatically cancels the other unless established stakes require it. Exclusive simultaneous victory or unresolved tie rules escalate rather than invent a new race mechanic.
 
-### R14 — Retain
+### R14 — Progress deterioration
+
+**Disposition:** Retain.
 
 **Source:** UPT §6.
 
 Retain progress through breaks and sessions; suspend when inputs missing. Remove only causally affected work, not automatic failure loss. Existing time-sensitive consequences govern.
 
-### R15 — Retain
+### R15 — Milestones
+
+**Disposition:** Retain.
 
 **Source:** UPT §§6,9.
 
 Optional meaningful milestones grant only their declared result; no mandatory extra tracker or duplicated progress. Keep existing stage and labor requirements.
 
-### R16 — Retain
+### R16 — Interconnected subsystems
+
+**Disposition:** Retain.
 
 **Source:** UPT §§1,5,9.
 
 Use one authoritative record per accomplishment. Link related projects rather than copying progress; prerequisites and downstream effects apply once. Existing labor, training and specialized investigation measures remain authoritative.
 
-### R17 — Retain
+### R17 — Time and work intervals
+
+**Disposition:** Retain.
 
 **Source:** UPT §§2,4; F11.
 
 Keep scope, difficulty, interval and accumulated work independent. Use elapsed clock and qualifying labor separately; no free work from calendar advancement. Preserve existing mandatory assessments.
 
-### R18 — Retain
+### R18 — Stepped resource dice
+
+**Disposition:** Retain.
 
 **Source:** RDA Part 1 CF-048–050.
 
 Keep D12→D10→D8→D6→D4→depleted, approved 1–2 threshold subject calibration, qualifying intervals and replenishment procedure. No new values or implementation. Expected 20 checks is arithmetic not balance evidence.
 
-### R19 — Retain
+### R19 — Hierarchical condition tables
+
+**Disposition:** Retain.
 
 **Source:** RDA Part 2 and reference tables.
 
 Keep D20 initial severity selection and table-defined secondary column. Percentages mean normal stock, not purchase probability. Routine variation only under approved time and session-prep gates; no mid-shopping reset.
 
-### R20 — Retain
+### R20 — Persistent condition transitions
+
+**Disposition:** Retain.
 
 **Source:** RDA §§2.3–2.7; F24.
 
 Preserve severity until causal transition; ordinary variation does not reroll severity. Apply actual stock events once and retain ownership. Refresh toward target, never erase recorded stock.
 
-### R21 — Reconcile
+### R21 — Appropriate resource tracking
+
+**Disposition:** Reconcile.
 
 **Source:** RDA terms; Inventory F17.
 
 Apply DP-07: exact units when consequential, fixed capacity when defined, aggregate stock for bulk, optional dice for uncertain reserves. Choose one record for same stock; known zero cannot be supplied by abstraction. Fixed capacity is not a new universal resource pool; module defines actual capacity and recovery.
 
-### R22 — Retain
+### R22 — Competence versus readiness
+
+**Disposition:** Retain.
 
 **Source:** F13 stamina; F14 pressure; Skills F09.
 
 Learned capability remains separate from temporary readiness. Apply existing effective attributes and relevant penalties, not permanent skill loss for fatigue. Rest restores eligible readiness, not competence. Persistent injury follows owning rule.
 
-### R23 — Reconcile
+### R23 — Recovery versus safety
+
+**Disposition:** Reconcile.
 
 **Source:** F13 recovery; F20 deprivation; F14 recovery.
 
 Distinguish eligibility to recover, actual rest or treatment interval and environmental safety. Unsafe location does not automatically prohibit every treatment; apply actual exposure, interruption and supply restrictions. No duplicate rest credit. Example sheltered rest with inadequate water remains subject to deprivation restrictions. Audit each recovery gate without adding blanket safety requirement.
 
-### R25 — Reconcile
+### R25 — Reliability versus sustainability
+
+**Disposition:** Reconcile.
 
 **Source:** RDA; F13; F21.
 
 Evaluate immediate effectiveness separately from repeated-use sustainability. Use existing action, supply, stamina, time and maintenance costs; do not invent universal exhaustion or cooldown. A device can be effective but unusable when its actual power is exhausted. Numerical ability balance remains R52.
 
-### R26 — Reconcile
+### R26 — Condition interactions
+
+**Disposition:** Reconcile.
 
 **Source:** F12B; F13/F13A; F14; F20A.
 
 Create interaction references by cause, affected activity, owning penalty and duration. Apply highest applicable injury/illness penalty once; stress highest band only; distinct conditions follow R03. Do not duplicate deprivation impairment as a second fatigue penalty unless existing rule establishes independent effect. Any conflict with approved numerical rules escalates.
 
-### R27 — Reconcile
+### R27 — Afflictions
+
+**Disposition:** Reconcile.
 
 **Source:** Disease U09/F20A; F13 toxins.
 
 Use existing affliction record for exposure, resistance, onset, intervals, effects, treatment and termination. Distinguish immediate poison harm from progressive illness; do not force every affliction into stages. Reuse epidemic clock only at settlement scale. Preserve profile-specific treatment and proposed status; future supernatural afflictions extend this interface.
 
-### R28 — Reconcile
+### R28 — Fatigue and carrying capacity
+
+**Disposition:** Reconcile.
 
 **Source:** F17/F17A; F13 stamina; F19 travel.
 
 Load is recorded once; effective capacity and exertion use owning rules. Do not create a second fatigue inventory slot system. Apply existing encumbrance bands and stamina costs only in applicable configurations; zero stamina restrictions remain F13. Proposed load provisions are not promoted.
 
-### R30 — Reconcile
+### R30 — Meaningful learning
+
+**Disposition:** Reconcile.
 
 **Source:** F10 general advancement; U06.
 
 Recognize meaningful scenario experience whether success or failure when genuine learning occurred. Preserve one mark per skill per meaningful scenario and existing eligibility, hours and assessment requirements; no repeated manufactured checks or duplicate scenario/hour credit. Example failed diagnosis followed by understanding may qualify under existing rules; repeating unchanged attempts does not. If current eligibility explicitly requires success, escalate rather than override.
 
-### R31 — Reconcile
+### R31 — Remedial training
+
+**Disposition:** Reconcile.
 
 **Source:** F10/F10A; competency assessment records.
 
 Use identified weaknesses to choose existing study, practice, supervision or reassessment activities. Record actual qualifying time and prerequisites; failed assessment does not grant competency or automatic bonus. No separate remedial XP or discount. Instructor feedback is guidance, not advancement credit itself.
 
-### R33 — Reconcile
+### R33 — Competency documentation
+
+**Disposition:** Reconcile.
 
 **Source:** U05 Competencies; Skills templates.
 
 Record stable ID, governing skill, application scope, complexity, levels, prerequisites, tools/resources, qualifying practice, assessment, supported tasks, limits and related competencies. Link shared progression tables rather than duplicating values. Preserve 550 inherited records and statuses; individual completeness audit remains required.
 
-### R34 — Reconcile
+### R34 — Expertise separation
+
+**Disposition:** Reconcile.
 
 **Source:** Skills resolve by task; Competencies U05.
 
 Distinguish operation, maintenance, repair and theory by actual task and qualification. Operating equipment does not automatically authorize repair; theory may inform diagnosis without granting practical proficiency. Reuse existing skill/competency scope and approved equivalencies; no new mandatory skill categories.
 
-### R35 — Retain
+### R35 — Cross-disciplinary expertise
+
+**Disposition:** Retain.
 
 **Source:** Competencies professional applications; F10 equivalency.
 
 Relevant expertise may assist through existing assistance or documented equivalency; second application requires its own training or approved equivalency, prerequisites and assessment. No duplicate CDR, PCP or training credit. Do not stack competency bonuses beyond highest applicable.
 
-### R36 — Reconcile
+### R36 — Language proficiency
+
+**Disposition:** Reconcile.
 
 **Source:** Competencies professional language records G-099/G-100.
 
 Distinguish spoken understanding, spoken expression, literacy and professional application where existing records support them. Partial comprehension follows recorded proficiency and context, not automatic full translation. Preserve approved minimum ratings and split applications; no new numerical fluency scale. Audit actual language procedures before implementation.
 
-### R37 — Retain
+### R37 — Character identity
+
+**Disposition:** Retain.
 
 **Source:** Character Creation U04/F07; F10A.
 
 Record concept, history, motivations, traits, connections, present purpose and goals in existing character records. Narrative identity grants no automatic mechanical advantage; use authorized creation benefits. Do not require all optional narrative fields or introduce trait currency.
 
-### R39 — Existing design
+### R39 — Character and module complexity
+
+**Disposition:** Existing design.
 
 **Source:** RD-003; Mechanical Index; Integration Guide.
 
 Preserve low/moderate/high operational complexity independently for player, GM and integration. Initial subsystem index exists; individual-rule coverage and core/optional classification remain outstanding. Do not confuse complexity with power or competency difficulty. Full RD-003 remains controlling.
 
-### R41 — Reconcile
+### R41 — Theater-of-the-mind positioning
+
+**Disposition:** Reconcile.
 
 **Source:** F11/F12 binding TotM amendment.
 
 Use narrative positions, existing distance bands, reach, engagement and movement budgets. Declare relevant obstacles, access and protective positioning; resolve contested movement using existing actions. No grid, mandatory tokens or new interception reaction. Reaction changes reserved R42. Audit examples for consistent distance and action usage.
 
-### R43 — Existing design
+### R43 — Proportionate NPC records
+
+**Disposition:** Existing design.
 
 **Source:** RD-004; GM-05/F12C.
 
 Retain full approved minor/supporting/major record specification. Reconcile existing novice/competent/expert capability tiers separately from documentation burden; expand records preserving state. No promotion of proposed group rules.
 
-### R44 — Existing design
+### R44 — Role-based adversaries
+
+**Disposition:** Existing design.
 
 **Source:** RD-004; NPCs GM-05A.
 
 Retain nine descriptive roles and all approved examples; roles guide behavior, not bonuses, classes or action economy. Multiple roles and changes remain permissible. Integrate only after compatibility review.
 
-### R45 — Existing design
+### R45 — Grouped adversaries
+
+**Disposition:** Existing design.
 
 **Source:** RD-004; F12C.
 
 Retain individual/coordinated/collective representation, shared record and individual exceptions. Splits and merges preserve injuries, resources and count. Existing group mechanics and approval statuses must be reconciled before implementation.
 
-### R46 — Existing design
+### R46 — Morale and surrender
+
+**Disposition:** Existing design.
 
 **Source:** RD-004; F14/F16/F12C.
 
 Retain event-driven morale and five descriptive responses, no mandatory pool or repeated check. Use existing pressure and social procedures where uncertain; one group check when appropriate. No automatic penalties.
 
-### R47 — Existing design
+### R47 — Retreat and nonlethal defeat
+
+**Disposition:** Existing design.
 
 **Source:** RD-004; F12/F13/F11.
 
 Retain defeat alternatives, contested withdrawal under existing movement, nonlethal intent not guaranteed, surrender distinct from capture. No new harm pool or free attack. Preserve state and existing pursuit rules.
 
-### R48 — Existing design
+### R48 — Encounter complications
+
+**Disposition:** Existing design.
 
 **Source:** RD-004; UPT §7; F24.
 
 Retain nine complication categories and causal triggers; use existing danger or event records, no arbitrary escalation to negate success. Preserve secondary objectives and creative solutions. Phase 4 aids deferred.
 
-### R49 — Existing design
+### R49 — Threat assessment
+
+**Disposition:** Existing design.
 
 **Source:** RD-004; F12; GM-05.
 
 Retain six threat dimensions and five contextual advisory levels, no challenge rating or mandatory scaling. Communicate discoverable warning signs under DP-04. Preserve full approved examples and counterplay guidance.
 
-### R51 — Existing design
+### R51 — Standardized ability specifications
+
+**Disposition:** Existing design.
 
 **Source:** RD-005; U05 templates.
 
 Retain full 25-field ability specification, five activation classifications, interaction and termination requirements. Authoritative development record and compact reference are same ability. No new engine or cooldown. Template implementation deferred.
 
-### R60 — Retain
+### R60 — Quantity versus condition
+
+**Disposition:** Retain.
 
 **Source:** F17 item/stock model; RDA terms.
 
 Quantity and physical condition are distinct. Empty device remains owned; damaged full container retains stock unless causal loss. Record only relevant dimensions once; repair does not replenish and replenishment does not repair.
 
-### R61 — Reconcile
+### R61 — Item lifecycle
+
+**Disposition:** Reconcile.
 
 **Source:** F17; F21; F18.
 
 Use one item/lot identity across acquisition, identification, access, activation, use, maintenance, repair, transfer, loss and replacement. Apply only applicable stages; no mandatory lifecycle tracker. Transfer changes custody/ownership as appropriate without duplication. Repair targets existing instance; manufacture creates new lot.
 
-### R63 — Retain
+### R63 — Crafting requirements
+
+**Disposition:** Retain.
 
 **Source:** F21 project contract; UPT §9.
 
 Declare recipe/version, output, competencies, tools, workspace, materials, substitutions, labor, elapsed minimum, capacity, difficulty, quality, maintenance and waste. Existing routine Standard or one meaningful check applies. No UPT bypass of labor or materials; preserve workmanship thresholds.
 
-### R64 — Reconcile
+### R64 — Component failure
+
+**Disposition:** Reconcile.
 
 **Source:** F17 condition; F21 repair; F22C.
 
 Describe affected function and actual damage, distinguish impaired, unusable and destroyed where existing records support it. Track components only when decisions depend on them. Repair restores affected function under existing procedure, not automatic quality improvement. No new universal damage scale; numerical component effects require module review.
 
-### R65 — Reconcile
+### R65 — Shared assets and ownership
+
+**Disposition:** Reconcile.
 
 **Source:** F17 item/stock; F22A–G.
 
 Distinguish title, possession, recognized claim, permission, actual access and responsibility. Shared assets have one authoritative record; users reference it. Reservations cannot exceed capacity, transfer cannot duplicate stock, ownership does not guarantee usability. Preserve legal and faction authority rules.
 
-### R66 — Retain
+### R66 — Optional abstract inventory
+
+**Disposition:** Retain.
 
 **Source:** F17 modes; F28.4; RDA.
 
 Use existing grouped kits and applicable inventory detail presets. Track individual consequential items, aggregate ordinary supplies, optional RDA only for eligible reserves. Switching detail preserves actual stock, ownership and load; no free refill or second ledger.
 
-### R69 — Reconcile
+### R69 — Exploration procedures
+
+**Disposition:** Reconcile.
 
 **Source:** F19D; F15; F11; GM OW-3.
 
 Establish objective, route or area, activity, relevant access, time and exposure. Routine movement needs no per-distance check; meaningful search uses existing interval and resolution. Stop-consuming activities advance actual time. Record discoveries and changed state once; no mandatory exploration turn engine.
 
-### R70 — Reconcile
+### R70 — Exploration events
+
+**Disposition:** Reconcile.
 
 **Source:** F19D; F24; GM-17.
 
 Use causal events or existing declared independent chance procedures for encounters, signs, environmental change, discoveries, losses and quiet periods. No compulsory event roll every interval. Quiet time still advances clock and consumption where applicable. Record actual event once in owning record; preserve warning and response opportunity where feasible.
 
-### R71 — Existing design
+### R71 — Environmental hazard specifications
+
+**Disposition:** Existing design.
 
 **Source:** RD-006; F19C/F19C.1.
 
 Retain full hazard classifications, 21-field specification, warning/detection/exposure/mitigation and recovery requirements. Existing hazard values and statuses remain; no new damage engine. Reconcile actual catalogue before implementation.
 
-### R72 — Existing design
+### R72 — Continuing hazards
+
+**Disposition:** Existing design.
 
 **Source:** RD-006; F19C; UPT §7; F24.
 
 Retain immediate, recurring and developing hazard distinctions, actual exposure intervals, causal termination and persistent consequences. Reuse existing alert, condition or scheduled event rather than duplicate tracker. No automatic harm merely from tracker existence.
 
-### R73 — Reconcile
+### R73 — Observation and visibility
+
+**Disposition:** Reconcile.
 
 **Source:** Resolution OD-32 sensory access; F15; F19.
 
 Determine actual sensory access before check: light, obscuration, range, sense, equipment and barriers. Impossible perception cannot succeed by rolling; use existing modifiers for uncertain accessible information. Reveal what character can assess, not hidden stats. Nonhuman senses remain future module configuration.
 
-### R74 — Retain
+### R74 — Travel pace and responsibilities
+
+**Disposition:** Retain.
 
 **Source:** F19 route model; F11; F20.
 
 Declare route, distance, mode, terrain, weather, pace, load, supplies and responsibilities. Use actual elapsed time including stops and detours; no double charge of exertion or daily ration. Assign feasible observation/navigation duties without overlapping exclusive work. Existing travel calibration remains pending playtest.
 
-### R75 — Retain
+### R75 — Essential needs and deprivation
+
+**Disposition:** Retain.
 
 **Source:** F20 current deprivation reference; F13.
 
 Use existing food/water/rest/shelter requirements and selected accounting mode. Record actual unmet needs and recovery restrictions; preserve thresholds and four fully supplied days rule. No automatic HP loss or universal mortality countdown. Species-specific exceptions require approved module.
 
-### R79 — Reconcile
+### R79 — Social plausibility
+
+**Disposition:** Reconcile.
 
 **Source:** F16 social resolution; GM-07.
 
 Before checking establish request, willingness, capacity, motivation, authority, evidence, leverage and feasible concession. Impossible agreement cannot be compelled by ordinary success. Apply existing social outcomes and standing records; refusal or counteroffer may follow circumstances. No new universal persuasion points.
 
-### R80 — Retain
+### R80 — Session Zero configuration
+
+**Disposition:** Retain.
 
 **Source:** Campaign Management GM-16; MI-034 CF-068/074.
 
 Use existing optional Session Zero settings block for tone, expectations, safety, character constraints and applicable modules. Do not make Session Zero compulsory. Record selected configuration and boundaries; changes follow existing campaign procedure. U20 independent acceptance remains pending at reviewed index.
 
-### R82 — Reconcile
+### R82 — Efficient adventure preparation
+
+**Disposition:** Reconcile.
 
 **Source:** F26 preparation; GM-14/17.
 
 Prepare stakes, participants, relevant locations, evidence routes, foreseeable threats and consequences, not predetermined player actions. Use concise records and existing procedures; detail only consequential material. Retain player planning as play; no retrospective preparation assumption (R83). Introductory examples should teach actual selected mechanics.
 
-### R85 — Retain
+### R85 — Shared campaign records
+
+**Disposition:** Retain.
 
 **Source:** F26 campaign records; GM-17 shared ledger; F24.
 
 Maintain one authoritative record for each party asset, faction, settlement, project and event. Shared campaign ledger references changed record rather than copying it. Separate GM-only truth from player knowledge; preserve state at session close. No new mandatory master spreadsheet.
 
-### R88 — Reconcile
+### R88 — Mechanical verification
+
+**Disposition:** Reconcile.
 
 **Source:** Mechanical Index; UPT/RDA verification references; F11 acceptance.
 
