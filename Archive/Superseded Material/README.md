@@ -20,6 +20,7 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 - [U21 Combat Timing Correction](U21%20Combat%20Timing%20Correction.md): the joining and returning wording and its status lines (6 entries) replaced under CF-097 and CF-098, archived intact in the same way.
 - [U21 Final Editorial Reconciliation](U21%20Final%20Editorial%20Reconciliation.md): stale Time and Actions summary wording (3 entries) corrected under CF-101, archived intact in the same way.
 - [Wave 0 F22C and F22F Label Reconciliation](Wave%200%20F22C%20and%20F22F%20Label%20Reconciliation.md): three classification labels (F22C status paragraph, Game Foundations rows for F22C and F22F) corrected under CF-137, archived intact in the same way.
+- [E03 Part 1 Cross-Reference Corrections](E03%20Part%201%20Cross-Reference%20Corrections.md): the module-table row E01-E10, Mechanical Index MI-010, Template Inventory counts and row, the Character Creation stage 13 row, two Combat future-module sentences and one Integration Guide example (10 entries) replaced under E03-D17 and the owner's implementation directive of 2026-12-24 20:48Z (CF-165), archived intact in the same way.
 
 ## Subject ownership
 

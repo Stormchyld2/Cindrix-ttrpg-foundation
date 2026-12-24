@@ -192,7 +192,7 @@ The eighteen-stage sequence is a proposed expansion, not an existing approved ru
 | 10 Personal skills | Allocated points |
 | 11 Competencies | Eligible starting training |
 | 12 Specialization | Optional subclass or specialization |
-| 13 Abilities | Optional traits, talents and abilities |
+| 13 Abilities | Optional traits, talents and abilities. Abilities follow [Abilities and Talents](Abilities%20and%20Talents.md) when that module is on; talents and traits belong to its Part 2, not yet developed |
 | 14 Qualifications | Optional languages and credentials |
 | 15 Dossier | History, motivations, relationships and advantage |
 | 16 Resources | Funds, equipment and assets |

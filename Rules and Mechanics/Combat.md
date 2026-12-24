@@ -156,7 +156,7 @@ Retain the existing defensive reaction and armor framework.
 
 The existing armor rating remains 0–3, with applicable stacked armor capped at 3.
 
-However, future modules must explicitly define how additional protection interacts with this cap. We should not automatically allow magical barriers, natural armor and technological shields to stack without limits.
+However, future modules must explicitly define how additional protection interacts with this cap. We should not automatically allow magical barriers, natural armor and technological shields to stack without limits. *(Pointer: [Abilities and Talents, section 10](Abilities%20and%20Talents.md) states how an ability's protection counts inside the cap. No protection rule is changed.)*
 
 ### 6. Harm types
 
@@ -192,7 +192,7 @@ Retain the existing condition framework and its stacking and feasibility rules.
 | Helpless | Frightened |
 | Unconscious | Transformed |
 
-Future conditions must have explicitly defined causes, effects, durations, removal requirements and stacking behavior.
+Future conditions must have explicitly defined causes, effects, durations, removal requirements and stacking behavior. *(Pointer: [Abilities and Talents, sections 5 and 9](Abilities%20and%20Talents.md) carries this requirement to ability-imposed conditions. No condition rule is changed.)*
 
 We should avoid duplicating existing conditions merely because a different setting introduces a new cause.
 

@@ -1,0 +1,458 @@
+# Abilities and Talents
+
+**Status of this file.** Part 1, the Universal Ability Framework (E03-M1), is **implemented and self-verified on 2026-12-24, awaiting Atlas's independent verification and the owner's formal acceptance. It is not accepted and not closed.** Part 2 (talents, traits, advantages and disadvantages, E03-M2) is **not developed**: this file says nothing about it beyond the boundary stated under Part 2. Approval authority for Part 1: owner decisions E03-D01 to E03-D18 (Option A each) with the six binding clarifications, recorded as CF-143 to CF-161, as amended by CF-163 and CF-164, and the owner's implementation directive of 2026-12-24 20:48Z (CF-165). The full approved decision package is [E03 Part 1: Baseline Review and Owner Decision Package](../Development/E03-Part-1-Baseline-Review-and-Owner-Decision-Package.md); where this file and the package differ, the package's binding clarifications govern and the difference is a defect to report.
+
+**What this file is.** One optional framework that defines **how an ability is specified, gated, activated, resolved, sustained, interrupted, stacked, resisted, countered, balanced and recorded**. It does not define what any ability does. It contains **no ability, no catalogue, no numerical value, no die, no resource pool, no action allowance, no cooldown and no new statistic.** Every effect is applied through the rule that already owns it. The governing principle is that of the approved ability research decision (RD-005): **standardize how abilities are defined, not what abilities are capable of doing.**
+
+**Classification.** Framework: owner-approved decisions (E03-D01 to D18). Calibration and human playtesting are **outstanding** and mandatory before final mechanical acceptance. Nothing here approves an ability, an action exception, a Stamina spending amount, a sustained-effect capacity, a non-harm resistance procedure or any number.
+
+**Citation convention.** Resolution rules are written "Resolution R01" to "Resolution R06". Research topics are always written with their prefix ("research topic R42") or by decision number (RD-011), never as a bare number, because the numbers 01 to 06 with an R already name three different things in this repository (the Resolution rules, a set of research topics and a Resolution section on sensory access).
+
+---
+
+# Part 1. Universal Ability Framework (E03-M1)
+
+## 1. What Part 1 owns, and what it does not (E03-D01)
+
+Part 1 owns: what an ability is; the ability record; the gates that govern access; the one sequence for using an ability; how an ability records its action cost and any exception; how costs are named; duration, maintenance, interruption and termination; stacking and overlap; the named resistance procedure; counteraction; the balance checklist; the minimal character and GM entries; how profiles and presets treat abilities; and the open items that downstream modules inherit.
+
+Part 1 does **not** own, and must not design: magic, psychic, divine, technological, cybernetic or any other domain mechanics; species abilities (E01); class grants (E02); talents, traits, advantages and disadvantages (Part 2); any specific ability, spell, power or catalogue; any numerical value; any action exception; any Stamina spending schedule; any sustained-effect capacity number; printable ability cards or sheet layouts (Phase 4).
+
+**Neighbouring formats stay separate and unchanged.** The anomaly dossier (F25, GM-only phenomena), the hazard record (E17) and the disease profile (F20A) describe things that happen to characters, not capabilities of characters. An ability that causes an affliction hands off to the exposure and disease rules.
+
+**Examples** in section 16 are illustrations. They are marked non-normative, approve nothing and contain no numerical value other than numbers that already exist in the rules they cite. "[game value]" marks something a game would supply.
+
+## 2. Module status and switching (E03-D02)
+
+The framework is an **elective module, off by default, available in every preset.** Switching it on never changes a preset's name. A game that uses only ordinary talents switches it on and nothing else.
+
+- With the module off, a game has **no ability field, roll, resource track or reference material** imposed on any player. The core attribute and resolution architecture is unchanged.
+- The module is listed in the [module configuration table](Optional%20Rules.md#module-configuration-table) as **E03-ABIL**: Elective; owning rule this file; approval "Approved decisions (E03-D01 to D18); calibration and playtest outstanding".
+- The module row never implies that any ability exists. A game that switches the module on supplies its own abilities, or draws them from a domain module once one is approved.
+- Presets change **record detail only**. The same ability is itemized more finely in Advanced and Simulation and more briefly in Quick Start, Casual and Standard. Outcomes, eligibility and rewards do not change with detail ([F11 section 7](Time%20and%20Actions.md#7-modes)).
+
+## 3. What an ability is, and when a record is required (E03-D03)
+
+An **ability** is a capability that creates an effect, an access gate or an exception beyond ordinary use of the rules, and is written as a record (section 4).
+
+**Not abilities.** Skills, competencies, the standard actions of [F11A](Time%20and%20Actions.md#f11a--standard-actions) and ordinary equipment use are not abilities and need no record. A character who uses a skill, a competency or an item as the rules already describe is not using an ability.
+
+**When a record is required.** A record is required only where an ability adds something the ordinary rules do not already give. An ability that is nothing more than ordinary use of a skill needs none.
+
+**Category is a label.** The Category field names a kind of ability (for example innate, learned, granted, item-borne, occupational, magical, psychic, species, technological, equipment, supernatural, ritual, or a game's own kind). It is not a separate system and it grants nothing.
+
+**Words kept apart.** Part 1 uses only "ability" and the Category field. *Trait* keeps its F07A meaning (personality, no modifiers); *advantage* keeps its F07 stage 15 meaning (one primary advantage, no combat bonus); *edge* is the optional Resolve rule; *condition* means a state under F12B, an item's condition under F17, or nothing else; *profile* means a campaign, harm, species or economic profile; *resistance* means a CON exposure check, natural protection under the species rules (E01-D10) or Resilience in Psychology; *recovery* in the record means a requirement before an ability can be used again, not F13 recovery. Part 2 decides whether talent, trait, advantage and disadvantage each mean a different kind of ability. Part 1 gives none of those words a new meaning.
+
+## 4. The ability record (E03-D04, RD-005)
+
+### 4.1 The twenty-five fields
+
+One authoritative record per ability. The fields are the twenty-five approved by RD-005, **unchanged**, in this order. The groups are for reading only and are not extra fields.
+
+| Group | Fields |
+|---|---|
+| Identity | Ability ID; Name; Category; Description; Examples |
+| Access | Prerequisites; Acquisition |
+| Use | Activation; Trigger; Action cost; Resource cost; Target; Range; Area of effect |
+| Resolution | Resolution; Effect; Outcome variations; Scaling |
+| Lifecycle | Duration; Maintenance; Termination; Recovery |
+| Interfaces | Restrictions; Interactions; Dependencies |
+
+| # | Field | Purpose |
+|---:|---|---|
+| 1 | Ability ID | Stable, unique reference. Follows the stable namespaced identifier convention of F27 (layer resolution and homebrew records). The Foundation supplies no ability identifiers |
+| 2 | Name | Name of the ability |
+| 3 | Category | Type of ability (a label, section 3) |
+| 4 | Description | What the ability represents |
+| 5 | Prerequisites | Required skills, competencies, training, traits or other qualifications |
+| 6 | Acquisition | How the ability is obtained or learned |
+| 7 | Activation | How and when the ability is initiated (section 4.3) |
+| 8 | Trigger | Circumstances that permit activation |
+| 9 | Action cost | Required actions under existing time and action rules |
+| 10 | Resource cost | Applicable resources consumed or committed |
+| 11 | Target | Who or what can be affected |
+| 12 | Range | Applicable distance or positioning restrictions |
+| 13 | Area of effect | Extent of the effect, if applicable |
+| 14 | Resolution | Required checks and applicable modifiers |
+| 15 | Effect | What happens when the ability is used |
+| 16 | Outcome variations | Applicable success, failure and other resolution outcomes |
+| 17 | Duration | How long the effect remains active |
+| 18 | Maintenance | Requirements for sustaining the effect |
+| 19 | Termination | Circumstances that end the effect |
+| 20 | Recovery | Requirements before the ability can be used again |
+| 21 | Restrictions | Limitations, immunities and exceptions |
+| 22 | Interactions | How the ability interacts with other mechanics and abilities |
+| 23 | Scaling | How applicable advancement or proficiency changes its capabilities |
+| 24 | Dependencies | References to existing authoritative mechanics |
+| 25 | Examples | Illustrations where clarification is beneficial |
+
+**Not every ability needs every field.** An inapplicable field is **marked inapplicable in the development record** and **omitted from the table reference** (section 4.4). No field is added, renamed or removed. A mandatory field for irrelevant information is not required.
+
+### 4.2 Required content inside existing fields
+
+Where the content applies, these statements go **inside** the fields named. They are not additional fields.
+
+| Field | What it must state when applicable |
+|---|---|
+| Category | A label (section 3). One of the research categories or a game's own |
+| Prerequisites, Acquisition | The five gates of section 12; the existing training, unlock or creation route; any **continuing activation requirement**, kept apart from permanent acquisition |
+| Activation | One or more of the five classifications (section 4.3) |
+| Trigger | The qualifying event; where the effect falls relative to it (**before** it, **in place of** it or **after** it); the awareness the user needs |
+| Action cost | The F11 allowance used (main action, movement, reaction, incidental, or none) **or** an **action exception**: the rule overridden, its scope, trigger, duration, restrictions, interactions and the owner approval reference (section 6) |
+| Resource cost | The actual owner of the resource (operator or asset), the consumption boundary and the existing tracking method. Charged once (section 7) |
+| Target, Range, Area of effect | Existing abstract bands only: engaged, near, far, out of reach; Contained, Wide, Massive. No grid |
+| Resolution | Routine, uncertain or impossible; the skill or the full effective attribute (Resolution R01); active opposition or a passive step on the Resolution R03 ladder; the **one governing resolution procedure** for the activation (section 5) |
+| Effect | The owning-rule procedure applied: harm profile and D20 harm (F12), area effect (F12B), exposure (F13), stress event (F14), a condition from F12B or a new condition defined with all five elements (section 9.3), a temporary Modifier (Attributes), recovery (F13), an item state (F17). **Which penalty channel is used** when the effect imposes a penalty: a condition, or a temporary attribute Modifier (section 9.4) |
+| Outcome variations | Which degrees change the result. Fictional benefits only, unless the owning rule gives a number |
+| Duration | Instantaneous; until the end of a stated turn; a number of rounds; declared elapsed time; or until a defined event. No new unit (section 8) |
+| Maintenance | Who, what attention, what action, what resource, what interval; and, where the ability sustains an effect, its **capacity and compatibility** (section 8.4) |
+| Termination | What ends it: incapacitation, equipment loss, separation, depletion, counteraction and voluntary cessation, as relevant |
+| Recovery | Only where an ability genuinely needs one. There is no universal cooldown |
+| Restrictions | Limitations, exceptions (each naming the rule it overrides) and immunities, which follow section 10.4 |
+| Interactions | The **eight interaction questions** (section 9.1), **plus** the named resistance procedure (section 10) and the counteraction statement (section 11) |
+| Dependencies | Stable identifiers of the authoritative mechanics the ability uses |
+
+[Templates/ABILITY.md](../Templates/ABILITY.md) carries these statements as a checklist. Interactions is the busiest field. If playtesting shows it overloaded, the owner may add fields by a separate decision. Part 1 adds none.
+
+**Development metadata is not a field.** Approval classification, version, balance-review result and owner approval reference sit where governance already puts them: the rule header of the [Individual Rule template](../Templates/INDIVIDUAL-RULE.md) and the registers. The ability record itself stays at twenty-five fields.
+
+### 4.3 The five activation classifications
+
+Activation takes one or more of these descriptive labels. An ability may combine them; for example an actively initiated protective effect may also be sustained.
+
+| Classification | Description |
+|---|---|
+| Passive | Functions continuously while its applicable requirements are satisfied |
+| Active | Deliberately initiated by the character |
+| Reactive | Initiated in response to a qualifying event |
+| Triggered | Occurs automatically when specified conditions are satisfied |
+| Sustained | Requires continued maintenance after activation |
+
+**These labels add nothing.** They grant no additional action, create no action category and no new action economy, add no die, no cooldown and no resource, and do not independently determine any cost (RD-005, RD-011). A Reactive ability is not a new kind of action: it uses the round's reaction (section 6).
+
+### 4.4 Development record and table reference
+
+There is one authoritative ability and two presentations of it. They are never merged and never counted as one.
+
+- **Development record.** The complete, authoritative specification: all applicable fields, plus the balance-review result and approval references held in the rule header.
+- **Table reference.** The compact play-time form: ability name, activation, cost, target and range, resolution, effect, duration, applicable restrictions, **plus any qualification needed to resolve the ability correctly**. It is a view of the same ability, not a second version. If the table reference and the development record ever differ, the development record governs and the difference is a defect.
+
+A character sheet, an optional ability card (Phase 4, deferred) or a GM reference presents the table reference. Players are never required to carry the development record.
+
+## 5. Using an ability: one sequence (E03-D05)
+
+This reuses [F11 section 3](Time%20and%20Actions.md#3-resolution-procedure) and the six steps of [Combat section 1](Combat.md#1-universal-combat-resolution). It adds no step to either and creates no separate ability resolution engine.
+
+1. **Gates.** The ability exists in the profile; the character is eligible, has acquired it and is permitted to activate it; and the intent is feasible. Meeting one gate does not satisfy another (section 12).
+2. **Declare.** Intent, target, timing, action cost, resources and any foreseeable consequence are stated before uncertainty is resolved.
+3. **Validate.** Awareness, action availability, resources, target, range and environment are checked. An impossible action does not become possible by rolling.
+4. **Resolve.** Routine: no roll. Impossible: no roll. Uncertain: the **one governing resolution procedure for the activation** (below). Degrees come from Resolution R06.
+5. **Apply.** The effect is applied through the owning rule. Consequences and costs are applied once.
+6. **Run.** If the effect persists: onset, active duration, maintenance, suspension, termination and recovery, in whichever of those stages the ability uses (section 8).
+7. **End.** Termination removes the continuing effect and its authorized modifiers. Completed harm, expenditure and obligations persist.
+
+**One governing resolution procedure per activation (clarification 1).** Each activation has exactly one governing resolution procedure: an ordinary D100 check under Resolution R01 against a passive step of the Resolution R03 ladder, or an opposed check where the target actively opposes. The components that belong to the owning procedure still apply: an opposed check, the D20 harm roll for a harmful effect, the independent resistance check where an owning rule requires one for a distinct uncertainty (research topic R02 allows a separate check for distinct uncertainty, never for the same one), and the checks of an extended task under [Universal Progress Tracking](Universal%20Progress%20Tracking.md). **No ability adds an activation check merely because its effect is extraordinary**, and no ability requires a second roll for being an ability.
+
+**Two limits that apply to every ability, in every genre.**
+
+1. **No essential clue is made unnecessary.** An ability never removes the independent routes to an essential conclusion that [Investigation](Investigation.md) requires, and information abilities have defined limits rather than automatically revealing every answer.
+2. **No compelled decision or belief.** An ability never compels a player's decision and never compels belief. Success achieves a feasible declared result only; the player controls the character's beliefs and choices ([Social Interaction](Social%20Interaction.md): no mind control). Supernatural influence needs its own explicit rules and limitations, brought by the module that wants it.
+
+**Effects the owning rules cannot yet express.** A harm kind not in the list of [Combat section 6](Combat.md#6-harm-types), or a new condition, is defined by the ability's module. A new condition must have an **explicitly defined cause, effect, duration, removal requirement and stacking behavior** ([Combat section 7](Combat.md#7-combat-conditions)). An ability never creates a new damage die, HP scale or recovery rate. A harmful ability may use the F12 procedure, which "can resolve ... offensive spells and other applicable abilities" (Combat section 1).
+
+## 6. Action economy and action exceptions (E03-D06, RD-011)
+
+[F11](Time%20and%20Actions.md#4-encounter-action-economy) remains the authoritative owner of action timing and allowances. Its budget is the universal default: one main action, one movement allowance and one reaction per round; the main action may become a second movement, never a reaction; no banking.
+
+- An ability states in **Action cost** which F11 allowance it uses (main action, movement, reaction, incidental or none) and in **Activation** and **Trigger** when it may start.
+- A **Reactive** ability uses the round's one reaction and **competes with Defend**. If the user has used the reaction this round, the ability cannot be used. A character who cannot react (for example one that is Dazed, or unaware of the trigger) cannot use it.
+- A **Triggered** effect gives **no action**. A reaction **cannot generate further reactions**. A reaction cannot create a recursive chain.
+- An **interruption** states in **Trigger** whether it occurs **before**, **in place of** or **after** the triggering event.
+- **Incidental** activity never circumvents an ordinary action cost. F11A *Use item* sets the default cost of an item-borne ability: incidental if the use is incidental, movement to draw or switch, main action to retrieve from a pack or to use anything complex, unless the equipment entry or the GM states another cost.
+- A **joiner or returner** is governed by [F11 section 4.4](Time%20and%20Actions.md#44-joining-and-leaving-mid-encounter): the round owns the budget; joining or returning grants no reaction or restored action.
+- **Sustained** effects state their maintenance requirements (section 8).
+- **Ready, Delay, Aim, the dedicated Hide action, Hunker down and the special surprise procedure are Proposed and used in no preset. No ability may depend on them.**
+
+**Action exceptions.** An action exception is written in the **Action cost** field with: the rule overridden, scope, trigger, duration, restrictions and interactions, and the owner approval reference. Each exception needs **individual owner approval and balance verification** (RD-011). **Part 1 approves no exception.** No additional universal action category, mandatory tracker or die exists. Until an exception is approved, the framework cannot express something such as "enhanced reflexes". That is intended. E01-D11 (natural attacks add no action) and E01-D13 (per-mode movement exceptions) will use this same record.
+
+## 7. Costs and resource consumption (E03-D07, RD-012, RD-013, RD-022)
+
+An ability's **Resource cost** names the actual owner of each cost, from **existing resources only**.
+
+- A cost may be **action or time** (F11); **Stamina** (F13); a **count or condition of an item or consumable** ([Inventory Rules](Inventory%20Rules.md) F17, [Resource Depletion and Availability](Resource%20Depletion%20and%20Availability.md)); **materials**; or an **obligation** that a module defines.
+- The record says **who owns the resource** (the operator or the asset, RD-022), **when it is charged** (the consumption boundary) and **how it is tracked** (exact, fixed, abstract or dice tracking under RDA, in the proportion the purpose needs). A cost is **charged once**; the same resource is not charged both as activation and as maintenance unless the two costs are explicitly distinct.
+- Operator resources and equipment resources are distinct: a successful operator check does not supply missing fuel or charges, and a powered device does not confer training. A shared reserve is recorded once at the supplying asset. Several operators do not multiply a device's consumption unless their actual use does.
+- **No universal ability pool, no concentration pool, no "ability points", no mandatory mana system.** The optional Resolve module (F28A) is not an ability pool and is not used by Part 1.
+- **Stamina as a cost is allowed only in amounts that a module brings and the owner approves. Part 1 supplies none**, so no ability may cost Stamina until a module's amounts are approved. The emergency exertion design (RD-008) is unaffected and unimplemented.
+- Resource conversion and recharge need a defined source and cost; no self-sustaining loop and no automatic refill on transfer.
+
+## 8. Duration, sustained effects, maintenance and interruption (E03-D08, E03-D09, RD-021)
+
+### 8.1 The lifecycle
+
+An ability uses only the stages it needs, in existing time units: **preparation, activation, onset, active duration, maintenance, suspension, termination and recovery.** Instantaneous, persisting independently, continuously maintained and "until a defined event" are descriptive contracts, not action categories. A persistent effect does not automatically require maintenance.
+
+**Duration** is stated as instantaneous; until the end of a stated turn; a number of rounds; declared elapsed time ([F11 section 1 to 3](Time%20and%20Actions.md#1-shared-clock)); or until a defined event. An effect that lasts "for the scene" uses F11's declared duration, and the GM decides how long a scene lasts. **Start, expiry and next upkeep are recorded only if needed**, against the campaign clock or the encounter round. There is no duplicate countdown for the same effect.
+
+### 8.2 Maintenance
+
+**Maintenance** is stated by actor, required attention, action cost, resource, interval, range, equipment and other continuing prerequisites. Maintenance grants no free action and cannot overlap incompatible exclusive activities ([F11 section 5](Time%20and%20Actions.md#5-concurrent-activity-and-interruptions)): one actor cannot allocate overlapping exclusive active work. Upkeep is charged once, at its defined boundary. A maintenance roll is required **only where real uncertainty exists** (ordinary D100 resolution); routine maintenance needs no repeated checks merely because time passes. There is no universal concentration rule and no concentration pool.
+
+### 8.3 Interruption, suspension, termination
+
+- The record defines its **interruption triggers** and whether each suspends operation, ends maintenance, terminates the effect or prevents completion. Injury or distraction does not automatically interrupt every ability; use the ability's explicit requirements and existing conditions.
+- A **suspended** effect keeps its recorded state and **original expiry** unless the record explicitly pauses duration. Resumption must satisfy prerequisites and costs; there is no automatic reset or extension.
+- The record states the effect of **incapacitation, unconsciousness, equipment loss, range separation, resource depletion, counteraction and voluntary cessation** where relevant.
+- **Termination removes only the continuing effect and its authorized modifiers.** Completed harm, expenditure, obligations and independent consequences persist. Recovery or cooldown is distinct and is specified only if applicable.
+- **Extended activation.** An ability whose use is extended work (a ritual of several intervals, for example) uses [Universal Progress Tracking](Universal%20Progress%20Tracking.md) with its sizes, intervals and awards. No ability tracker exists. A separate danger tracker is added only where a genuinely independent developing threat warrants one.
+
+### 8.4 Capacity of sustained effects (clarification 2)
+
+**No universal numerical sustained-effect limit exists.** **Every ability or domain module that sustains an effect must state its maintenance requirements, capacity and compatibility before the ability is available for play.** **Silence never implies unlimited simultaneous sustained effects.** F11 section 5 (one actor cannot give overlapping exclusive active attention) remains the reused exclusive-activity rule, but it is **not** a fallback that makes an ability available when its record is silent. A record that sustains an effect and states no capacity is **incomplete and is not available for play.** No separate maintenance engine exists. The first domain module that sustains effects (expected E04) is the first test of its capacity statement; playtesting must test it.
+
+## 9. Stacking and overlap (E03-D10, RD-005)
+
+### 9.1 The eight interaction questions
+
+There is **no blanket stacking rule** (RD-005). Every ability answers these eight questions in **Interactions**, or marks each inapplicable. An ability that leaves one unanswered is **incomplete**.
+
+1. Can multiple instances of the same effect coexist?
+2. Can different abilities producing similar effects coexist?
+3. Does reactivation refresh, replace or extend an existing effect?
+4. Can the ability be interrupted?
+5. Does incapacitation terminate it?
+6. Can it be dispelled, disabled or otherwise counteracted?
+7. Can it affect the same target repeatedly?
+8. Does it interact with existing conditions or resource restrictions?
+
+### 9.2 Existing limits come first (clarification 3)
+
+**Existing stacking restrictions take precedence over any ability.** They are cited, not restated or changed: the same condition never stacks with itself, and distinct conditions combine under Resolution R03 ([F12B](Combat.md#1-conditions)); the highest injury penalty and the highest stress band each count once, and combined injury, stress and condition penalties are capped at −30 in Quick Start, Casual and Standard ([Resolution GM-01](Resolution.md#stacked-penalties-order-and-cap-quick-start-casual-and-standard), U21-D07 for Custom); protective rating counts inside the cap of 3 (section 10.4); assistance is capped at +10; the highest applicable competency bonus counts once, never summed; a temporary attribute effect is counted once in the Modifier ([Attributes](Attributes.md)); the final target is clamped 1 to 99 after summing.
+
+**Binding requirements for every ability:**
+
+- **Every applicable ability explicitly defines its own stacking behavior.** An unspecified interaction **does not permit accumulation**: silence grants no stacking and no extra benefit.
+- **Combinations are evaluated collectively as well as individually** (section 13), including passive abilities.
+- **Unrestricted action generation, resource loops and duplicate application of the same benefit remain prohibited.**
+- **The 1 to 99 resolution clamp is not evidence of mechanical balance** and is never cited as such.
+- **No new universal numerical modifier cap is approved or created.**
+
+### 9.3 New conditions
+
+A condition not in the existing list is defined by the ability's module with cause, effect, duration, removal requirement and stacking behavior (Combat section 7), and is not a duplicate of an existing condition merely because a setting introduces a new cause. Supernatural conditions that genuinely restrict a character's capabilities carry explicit resistance, duration and removal ([Psychology section 8](Psychology.md#8-persistent-psychological-conditions)), and do not duplicate penalties already applied for the same impairment (Psychology section 7).
+
+### 9.4 Penalty channels
+
+When an ability imposes a penalty, **the record states which channel it uses**, because the existing rules treat them separately. As a **condition** it takes part in the injury, stress and condition combination and, where in force, the −30 cap. As a **temporary attribute Modifier** it follows Attributes (counted once, temporary effects change only the Modifier, never Base) and is not one of the capped three. Neither channel may be used to apply the same impairment twice, and the combination is assessed collectively (section 9.2). This statement changes no rule and no number; it records what the compatibility check found ([Core Compatibility Check](../Validation/Release%20Acceptance/E03%20Evidence/Core%20Compatibility%20Check.md), observation O1).
+
+## 10. Resistance, immunity, vulnerability and protection (E03-D11, RD-014, E01-D10)
+
+### 10.1 Two different things
+
+**Resistance checks** decide **whether an effect successfully affects a target.** **Harm protection** reduces **applicable harm** through the existing protection procedure, including its cap of 3. The cap of 3 applies **only to harm protection** and is **not** applied to unrelated resistance checks (clarification 4).
+
+### 10.2 The record names an existing resistance procedure
+
+**Interactions** states which existing procedure applies, or that none is needed because the effect is harmless or cooperative:
+
+| Procedure | Where it applies | Owner |
+|---|---|---|
+| The defender's reaction against an attack (D100 opposed, declared before the roll) | An ability that makes an attack | [Combat section 1](Combat.md#1-universal-combat-resolution) |
+| DEX evasion as a reaction | An area effect | [F12B area effects](Combat.md#8-area-effects) |
+| The CON resistance check | An exposure (poison-like, affliction-like) | [F13 exposure](Injuries%20and%20Recovery.md) |
+| The WIL pressure check | A stress or pressure event | [Psychology](Psychology.md) |
+| An opposed check under Resolution R01 and R06 | Active opposition | [Resolution](Resolution.md) |
+| A passive difficulty on the Resolution R03 ladder | A passive resistance step (RD-014 item 5) | [Resolution R03](Resolution.md#r03-difficulty-and-modifier-handling) |
+| None | The effect is harmless or cooperative | |
+
+### 10.3 When no existing procedure fits
+
+A single-target effect that is not an attack, an area effect, an exposure or a pressure event (for example an effect that imposes an impairment on one target without an attack roll) has **no approved resistance procedure** (finding BF05). **The owning module must propose an explicit procedure for owner approval before introducing that effect. The framework forbids silent invention.** A broadly reusable procedure, once approved, is added to this section as an **approved extension** rather than duplicated across downstream modules. Part 1 approves none. Until one is approved, such an effect is **not available for play**. "No mind control" ([Social Interaction](Social%20Interaction.md)) stays: any mental or information effect brings its own limits (E04 and E07).
+
+### 10.4 Protection, immunity and vulnerability (E01-D10)
+
+Protection from harm is the single procedure approved in E01-D10: a **rating of 0 to 3 for a named kind of harm**, counted **inside the cap of 3** together with armor and any other protection, counting only against the kind of harm it protects against; **vulnerability raises the harm profile one step**; and **exceptional immunity** exists only through a specifically approved module or profile, with no unrestricted stacking, additional numerical value or duplicate resistance system. Protection from any ability counts inside the cap of 3. Combat section 5 requires future modules to define how additional protection interacts with the cap; magical barriers, natural armor and technological shields never stack without it.
+
+**Sequencing note (BF06).** E01-D10 is an approved decision; the E01 rule file does not yet exist. This section cites the decision and the existing cap now. The link to the E01 rule file is added when E01-M1 exists. Until then the decision text governs.
+
+## 11. Counteracting, suppression and dispelling (E03-D12, RD-014)
+
+1. **Counteracting** is an authorized attempt to prevent, interrupt, suppress, remove or neutralize an effect. Four outcomes are distinct: **interruption** prevents completion; **suppression** temporarily disables operation; **removal** ends an existing effect; **neutralization** addresses its active cause where the effect permits.
+2. The effect's record (in **Interactions**) says whether it can be counteracted, by which methods, at which stages, with what prerequisites, and what successful and unsuccessful counteraction do.
+3. **Compatibility is decided before rolling.** A mundane tool may interrupt a physical source but cannot automatically dispel a supernatural effect; a magical countermeasure does not automatically neutralize technology or poison.
+4. **Operator competence** (skill, competency, ordinary modifiers) and **effect potency** (the resistance or magnitude the approved record gives it) are separate and never double-counted; the same competence is not both an opposing check and a duplicate difficulty penalty. **Potency is stated on the existing Resolution R03 ladder** (a passive step) or as active opposition under Resolution R01; there is no potency scale, no universal potency statistic and no automatic extra attribute. The choice of ladder step or opposed check is provisional and for calibration.
+5. Routine counteraction needs no roll; impossible needs none; uncertain uses one ordinary D100 resolution, opposed when the effect authorizes active opposition and passive otherwise.
+6. **Declare** the target, intended outcome, method, timing, action cost and foreseeable consequences before resolving. A **reactive counteraction uses the authorized reaction**; a main-action countermeasure is not a free interrupt.
+7. **Suppression keeps the original duration** unless the record states otherwise; it does not pause time, refund resources or reset maintenance. **Removal does not undo completed harm** or other completed consequences.
+8. A **failed attempt costs its time and resources.** No retry without changed circumstances or an authorized retry cost (Resolution R02). No unlimited rerolls.
+9. Multiple effects on a target remain distinct; counteracting one does not remove unrelated conditions or sources. An area countermeasure affects several compatible effects only where expressly defined. A continuing physical cause, sustained effect or bound entity may require source removal rather than a check against its consequence; treatment, repair, hazard mitigation and interruption rules stay authoritative.
+10. **No universal counterspell resource, no potency scale, no automatic cancellation hierarchy and no new dice system exists.**
+
+## 12. Access, acquisition and prerequisites (E03-D13, RD-018, RD-019)
+
+### 12.1 Five distinct gates
+
+1. The ability **exists in the game's profile.**
+2. The character is **eligible to acquire** it.
+3. The character **has acquired** it.
+4. The character is **permitted to activate** it (continuing requirements, equipment, affiliation, permission).
+5. The intended effect is **feasible** (awareness, action, resources, target, range, environment).
+
+**Meeting one gate does not satisfy another.** Each ability names its acquisition route and prerequisites in **Prerequisites** and **Acquisition**. A restriction states whether it applies to acquisition, activation, maintenance, target eligibility or effect operation, and is not duplicated at several stages without distinct consequences. Exceptions identify the rule overridden, scope, precedence and duration.
+
+### 12.2 Acquisition uses the existing rules
+
+Acquisition uses the existing creation allocation ([Character Creation](Character%20Creation.md) stage 13, "Optional traits, talents and abilities", Configurable), advancement and unlock rules ([Advancement and Training](Advancement%20and%20Training.md), including class abilities and supernatural development; [Competencies](Competencies.md) class interface: not every ability is a five-level competency) and the competency level or separate training the record names. **Part 1 adds no creation budget.** A class, species, occupation or affiliation grants only what it explicitly authorizes; no competence is implied. Learning is **credited once**; no duplicate credit.
+
+**No** eligibility score, permission currency, ability ledger, separate ability advancement track or new currency exists. CDR is not a currency.
+
+### 12.3 Continuing requirements and temporary inability
+
+**Permanent acquisition prerequisites are kept apart from continuing activation requirements.** Losing a focus, tool, power source or compatible installed equipment stops use without erasing what is learned. **Temporary inability to activate is not loss of the ability. Regaining access does not refund resources or reset duration.** Cross-module access implies no interchangeable resources, automatic cross-training or stacking.
+
+### 12.4 Duplicate acquisition
+
+A second source of the same ability gives access to the same record, not a second ability. The record states whether a second source changes anything (section 9). Whether an ability continues when an item-borne source is destroyed is stated in **Prerequisites**; the item rules handle the item. Equipment extensions for enchanted, cybernetic and advanced items remain "proposed equipment extensions, not approved item mechanics" ([Inventory Rules section 10](Inventory%20Rules.md)); an item-borne ability waits on the item properties of E14 and E16 for anything beyond the record.
+
+## 13. Balance review (E03-D14, RD-012)
+
+The twelve evaluation dimensions are a **development checklist for every ability**, not character statistics and not a score: **Access** (who can acquire it), **Investment** (training, advancement or acquisition required), **Effectiveness** (how reliably it works), **Magnitude** (how substantial the effect), **Versatility** (how many problems it solves), **Action economy** (actions and time), **Resource cost** (what is expended), **Sustainability** (how frequently it can be used), **Risk** (adverse consequences), **Restrictions** (when it is unavailable), **Counterplay** (how opposition can resist, mitigate or prevent it) and **Opportunity cost** (alternatives sacrificed).
+
+The review result is development metadata (section 4.2), not a record field and not a number. **Balance is contextual** (RD-012 Option B); no numerical equivalence or balance score exists.
+
+**The thirteen restrictions are acceptance rules.** Ordinary characters must remain meaningful contributors. Extraordinary abilities must not automatically invalidate ordinary skills or competencies. Greater power may require greater investment, restrictions or meaningful trade-offs. Resource costs must be relevant to actual gameplay. **Passive abilities require balance evaluation just as active abilities do. Ability combinations must be evaluated for unintended cumulative effects.** No unrestricted action generation or resource recovery loops. Counterplay must be appropriate to the ability and setting. **No mandatory universal extraordinary ability resource pool.** **No automatic character-level scaling.** Balance must account for noncombat utility as well as combat effectiveness. Games may establish different power expectations through approved profiles. **Numerical calibration and human playtesting remain mandatory before final mechanical acceptance.** Passing the checklist does not accept a downstream package.
+
+## 14. Records on character sheets and for the GM (E03-D15)
+
+**Character record, per ability held:** its name or identifier, its source, and the state that actually matters in play (active, suspended, start, expiry, next upkeep) **when it matters**, plus the table reference (section 4.4). **No new sheet page, no per-ability tracker, no required field when the module is off.** Resource state is recorded **once**, where the resource lives (the item, the character or the campaign clock). The GM holds the development records by reference. Acquisition and ongoing restrictions are recorded once on the character or relevant asset record.
+
+Per [Universal Character Sheet Architecture](../Characters/Universal%20Character%20Sheet%20Architecture.md), each module owns its record fields and the sheet records and presents; it never calculates. The printable layout waits, as that architecture requires, until after E01 to E18. Ability cards are optional Phase 4 material (RD-005) and are not designed here.
+
+## 15. Profiles, presets and module changes (E03-D16, RD-018)
+
+- **Profile validation.** A game profile lists which abilities exist. Dependencies must resolve before an ability is enabled: if an included ability requires an excluded skill, resource or module, the profile gives an **approved alternative or excludes the ability**. Nothing is silently granted or substituted. A **missing dependency is refused**, and an excluded ability **cannot be acquired** merely because it exists in the master catalogue. Existence in a setting is not availability to a character, and RDA governs scarcity, not existence.
+- **Profile changes mid-campaign** preserve earned qualifications, possessions and running effects; present feasibility is judged separately from retained knowledge. No second creation budget, automatic loss of earned competence or free adaptation.
+- **Disabling the module (clarification 5).** Disabling preserves **acquired knowledge, possessions, historical consequences and necessary state records.** **Preservation of state does not authorize continuing mechanical benefits** from a disabled module. The existing module continuity rule applies and is cited, not changed ([Optional Rules, module changes and event continuity](Optional%20Rules.md#module-configuration-table)): disabling suspends future scheduled effects without erasing identity, visibility or history; re-enabling does not resume them automatically and the GM approves and confirms prerequisites. **Re-enabling does not restore expired effects, refund resources or reset durations**; overdue or invalid effects are reviewed rather than replayed.
+- **Presets** change record detail only, never outcomes (section 2).
+
+## 16. Examples (non-normative)
+
+Illustrations only. **Not approved abilities, not game content, and not rules.** They contain no numerical value other than numbers that already exist in the rules they cite. A game that uses an example writes its own record and brings it for approval.
+
+### 16.1 Four compact records across genres
+
+**A. Interposing guard (reactive).**
+
+| Field | Entry |
+|---|---|
+| Activation | Reactive |
+| Trigger | An attack the user is aware of, against the user or a character within reach. Used before the attack is resolved |
+| Action cost | The reaction. If the user has already used it this round, the ability cannot be used |
+| Resolution | Uncertain; the one governing procedure is a D100 on the stated skill |
+| Effect | On success, protection of [game value] against the named harm kind for that one attack, counted inside the cap of 3 |
+| Duration | The one attack |
+| Interactions | Same effect twice: does not stack. Interruptible: no. Counteractable: no. Target hit again: a new use needs the reaction again. Resistance: not applicable (defensive) |
+
+*Shows:* a reactive ability competes with Defend (section 6), states its timing against the trigger, uses the cap of 3 (section 10.4) and has one governing procedure (section 5).
+
+**B. Servo-assisted lift (technological or augmented).**
+
+| Field | Entry |
+|---|---|
+| Activation | Active, while powered |
+| Prerequisites | A compatible installed augmentation; power available |
+| Acquisition | Installed; use needs no additional training beyond the lift's governing skill |
+| Action cost | The same action the lift would cost unaided |
+| Resource cost | Power from the augmentation's own reserve (owned by the asset, not the character) |
+| Effect | A temporary Modifier to the stated attribute for the declared task only (penalty channel: attribute Modifier, counted once) |
+| Termination | Power depleted; augmentation disabled |
+| Recovery | The reserve recharges by the equipment's own rule |
+
+*Shows:* operator capability and device power are separate (section 7); losing power stops use without losing the ability (section 12.3).
+
+**C. Read the room (information effect).**
+
+| Field | Entry |
+|---|---|
+| Activation | Active |
+| Action cost | Main action |
+| Target, Range | One being, within near |
+| Resolution | Uncertain; one governing opposed check against the target's relevant skill, or a passive step if the target is unaware |
+| Effect | The user learns a general emotional state. Never thoughts, never certainty, never a fact an essential clue depends on |
+| Outcome variations | A strong or better degree adds a small extra detail (fictional benefit only) |
+
+*Shows:* an information effect keeps its limits (section 5) and does not replace an independent route to the essential conclusion.
+
+**D. Field improviser (nonmagical talent).**
+
+| Field | Entry |
+|---|---|
+| Activation | Active |
+| Prerequisites | A stated competency level in repair work |
+| Action cost | The cost the repair would normally take; no exception |
+| Effect | A repair made without the usual tools carries a stated fictional limit instead of a penalty. It never grants materials or time |
+| Dependencies | F21 repair; F17 condition |
+
+*Shows:* a game with no magic uses the same record and unlock rules, with the module on and everything else off (section 2).
+
+### 16.2 Two further examples
+
+**E. Corrosive spit (extraordinary creature).** Active; uses the creature's main action. An ordinary attack check against the target's defense; on a hit the harm profile applies as for any attack, and a stated condition rider follows F12B (cause, effect, duration, removal; the same condition never stacks with itself). Armor counts only if it protects against that harm kind. A creature immune to the effect is immune only under an approved profile (E01-D10). *Shows:* a creature-sized record using existing attack and condition rules and no new dice.
+
+**F. Sanctuary blessing (sustained).** Sustained; the maintainer must stay conscious, within near of the protected, and spend a stated attention. A second source of the same blessing does not stack with the first. Suppression by an authorized counteraction keeps the original expiry. If the maintainer is incapacitated the record says whether it ends or is suspended. The record states its capacity and compatibility, or it is not available for play (section 8.4). *Shows:* the lifecycle, stacking, counteraction and the capacity statement.
+
+### 16.3 Fit tests for other domains (sentences that must remain true)
+
+| Domain | Sentence |
+|---|---|
+| Summoning | The summoner gains no extra personal action because another being exists; the being takes its own turn |
+| Transformation | Form changes capabilities, not identity; HP and Stamina continue and a changed maximum refills nothing |
+| Ritual | Collaborative work uses Universal Progress Tracking and Resolution R02 assistance, not a new tracker |
+| Psychic | An information effect never fully reveals the truth and never overrides player choice |
+| Divine | Access comes from a source with stated terms, not from a belief system the Foundation requires |
+
+### 16.4 Scenario tests
+
+| Scenario | Expected result |
+|---|---|
+| Reaction already used | A reactive ability cannot be used; no exception applies unless one is approved |
+| Duplicate acquisition | A second source gives access to the same record; the record says whether anything changes |
+| Lost prerequisite, then restored | The ability is not lost; activation is blocked while the requirement is missing; resources and expiry are not refunded when access returns |
+| Two similar effects | Existing stacking limits apply; silence grants no accumulation; a record that has not answered is incomplete |
+| Non-magical game, talents only | Module on, no magical fields; no pool, no mana, no extra rolls |
+| Module switched off mid-campaign | Future scheduled effects suspend; identity, knowledge and history keep; no continuing benefit; re-enabling needs GM confirmation and restores no expired effect |
+| Suppression then expiry | Suppressed effect keeps its original expiry; it does not pause unless stated |
+| Maintainer incapacitated | The record's stated termination or suspension applies |
+| A condition with no existing name | The module defines cause, effect, duration, removal and stacking |
+| Sustaining record with no capacity statement | Incomplete; not available for play |
+| Single-target non-harm effect, no approved procedure | Not available for play until an owner-approved procedure exists |
+| Item-borne ability, item destroyed | Item rules handle the item; whether the ability exists apart from it is stated in Prerequisites |
+
+---
+
+# Part 2. Talents, traits, advantages and disadvantages (E03-M2)
+
+**Not developed.** Part 2 is a separate package (E03-M2) and is not authorized by the Part 1 approval. It will decide what the words talent, trait, advantage and disadvantage mean as kinds of ability, and its own mechanics. Until then, F10's "trait" (personality) and F07's "advantage" keep their present meaning (section 3).
+
+---
+
+# Open items inherited by downstream packages
+
+Recorded on approval (package section 15); **not resolved by Part 1** and not to be assumed resolved by any later package.
+
+| # | Requirement | Owner of the work |
+|---|---|---|
+| 1 | **Stamina expenditure.** No approved Stamina spending amount exists. A module may make an ability cost Stamina only in amounts it brings and the owner approves (section 7) | The first domain module that needs one (expected E04) |
+| 2 | **Sustained-effect capacity.** Each domain module states maintenance, capacity and compatibility before its abilities are available; playtesting must test them (section 8.4) | Each domain module; E04-M1 first |
+| 3 | **Non-harm resistance procedures.** A single-target effect that is not an attack, area effect, exposure or pressure event has no approved procedure. The owning module proposes one for owner approval; a broadly reusable one is added to section 10 by approved extension | Each owning module (E07-M1 for mental effects); owner approval |
+| 4 | **Stacking definitions and combination review.** Each ability defines its stacking; combinations are reviewed collectively; calibration and playtesting remain mandatory (sections 9 and 13) | Each domain module; E17-M2 final check |
+| 5 | **Module continuity wording.** The continuity rule in Optional Rules is cited, not changed (section 15) | Done in Part 1; stands |
+| 6 | **Fifteen-topic core compatibility check.** Performed before any rule was written: no genuine conflict ([record](../Validation/Release%20Acceptance/E03%20Evidence/Core%20Compatibility%20Check.md)) | Done; awaits Atlas's independent verification |
+| 7 | **E01 link.** E01-D10 and Combat section 5 are cited now; the link to the E01 rule file is added when E01-M1 exists (section 10.4) | E01-M1 |
+| 8 | **Action exceptions, trait wording, calibration and playtesting** remain with the downstream packages and the closing calibration and playtest work (FEX-40) | E03-M2, domain modules |
+
+---
+
+# Acceptance reference
+
+Acceptance criteria AC01 to AC31 (the twenty-six original criteria and the five supplementary criteria of section 11A of the package) are stated in the [package](../Development/E03-Part-1-Baseline-Review-and-Owner-Decision-Package.md#11-acceptance-criteria). Where a criterion carries a clarification, the clarified reading governs. Evidence of their desk verification is in [E03 Implementation and Verification](../Validation/Release%20Acceptance/E03%20Evidence/Implementation%20and%20Verification.md). Desk verification is not independent verification, calibration or human playtesting, and none of those has been performed.
