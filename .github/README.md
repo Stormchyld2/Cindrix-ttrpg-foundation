@@ -1,32 +1,48 @@
-# .github
+# Cindrix TTRPG Foundation
 
-## Purpose
+**Build the foundation once. Build each game upon it.**
 
-Repository governance and proportionate validation checks: the location for repository configuration such as issue and pull-request templates and automated checks.
+The Cindrix TTRPG Foundation is the authoritative, genre-neutral mechanical and organizational framework for Cindrix Games tabletop roleplaying games. It provides a reusable foundation for developing distinct games without rebuilding their underlying systems.
 
-## Intended contents
+## Design principles
 
-- Currently only this README. The repository has no workflows, no issue or pull-request templates and no template configuration. GitHub template status is deliberately disabled until the owner accepts the completed Foundation v1.0 release.
+- Paper tabletop first: dice, pencils, character sheets and printed rules suffice.
+- D100 primary resolution and D20 supporting mechanics; additional dice only in applicable approved procedures.
+- Theater of the Mind: no mandatory tactical grids, miniatures or software.
+- Universal mechanics with selectable modules and game-specific configuration.
+- Meaningful gameplay complexity with minimal bookkeeping.
+- Owner-approved development, source preservation and evidence-based verification.
 
-## Subject ownership
+## Start here
 
-Development and Governance owns repository configuration and proportionate validation checks.
+| Resource | Purpose |
+|---|---|
+| [Foundation overview](../README.md) | Detailed repository orientation, governance and current status |
+| [Foundation Integration Guide](../Development/Foundation%20Integration%20Guide.md) | How to select, configure, reuse and extend mechanics |
+| [Mechanical Index](../Development/MECHANICAL-INDEX.md) | Existing systems, rule references, dependencies and integration points |
+| [Rules and Mechanics](../Rules%20and%20Mechanics/README.md) | Authoritative rules and optional modules |
+| [Foundation Development Roadmap](../Development/Foundation%20Development%20Roadmap.md) | Development scope and milestones |
+| [Development records](../Development/README.md) | Decisions, checkpoints and verification status |
+| [AGENTS.md](../AGENTS.md) | Governing collaboration and development instructions |
 
-## Authoritative source boundaries
+## Building a game on the Foundation
 
-Automated checks are supporting evidence only and never establish substantive completeness. No software deliverable is a dependency of the paper tabletop rules. Configuration changes follow the change procedure in Decision Management.
+Each derived game inherits the organizational framework and applicable universal mechanics, selects optional modules, and supplies its own setting, catalogues and approved configuration.
 
-## Applicable governance
+Before creating a new mechanic, consult the Mechanical Index and follow the reuse hierarchy:
 
-- [Audit and Validation Protocols](../Governance/AUDIT-AND-VALIDATION-PROTOCOLS.md)
-- [AGENTS.md](../AGENTS.md)
-- [Repository Standards](../Governance/REPOSITORY-STANDARDS.md)
+**Reuse → Configure → Extend → Propose a universal enhancement → Create a genuinely game-specific mechanic.**
 
-## Relationships with other directories
+Stop at the first adequate approach. The Foundation remains the universal master; game-specific extensions must not silently alter it. See the Integration Guide for the full workflow, complexity assessments and version management.
 
-- [Validation](../Validation/README.md): where verification evidence is recorded.
-- [Template Maintenance](../Governance/TEMPLATE-MAINTENANCE.md): defines when template status may be enabled.
+## Development status
 
-## Development scope
+The inherited organizational framework is accepted at v1.0. The mechanical Foundation remains in development; no mechanical v1.0 release has been accepted. Verification, calibration and human playtesting remain distinct requirements. GitHub template activation is deliberately deferred until owner acceptance.
 
-Both: the Foundation provides the structure and each derived game populates it as needed.
+Consult the [current development checkpoint](../Development/DEVELOPMENT-REGISTER.md) and [roadmap](../Development/Foundation%20Development%20Roadmap.md) for current package status rather than treating this introduction as a separate status register.
+
+## Repository governance
+
+The [root README](../README.md) provides detailed internal orientation. [GitHub configuration documentation](CONFIGURATION.md) preserves the repository configuration scope, governance and validation boundaries. Automated checks are supporting evidence, not proof of substantive completeness.
+
+**Build it right. Build it to last.**
