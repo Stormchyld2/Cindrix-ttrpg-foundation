@@ -901,3 +901,9 @@ Recorded under the owner's Phase 2 Wave 0 documentation assignment (CF-105 to CF
 - E01-D01 to E01-D18 are approved, Option A each, with four owner clarifications: innate abilities follow the E03 shared ability framework (D08); needs are normal, modified or nonapplicable, with game-defined alternatives (D09); one resistance procedure inside the cap of 3, with exceptional immunity only through specifically approved modules or profiles (D10); existing movement allowances are defaults with approved per-mode exceptions (D13). Recorded as CF-117 to CF-135 ([E01 package](E01-Baseline-Review-and-Owner-Decision-Package.md)).
 - IS-011 is classified nonblocking, with RD-001 and RD-002 left unresolved (CF-136). IS-021 was reviewed against source evidence and three classification labels were reconciled with originals archived (CF-137).
 - **E01 implementation is not authorized.** It remains gated by formal owner acceptance of Wave 0 and completion of E03 Part 1 (E03-M1). The Wave 0 dependency sequence is unchanged. Wave 1 has not started.
+
+### Final Wave 0 owner rulings — 2026-12-24 (19:25Z)
+
+- DR-05 and DR-10 are reaffirmed strictly within their original approval boundaries (CF-138). IS-011 stays nonblocking (CF-139). FEX-37 and FEX-38 stay scheduled closing work (CF-140).
+- The E01 decision documentation (all eighteen decisions, four clarifications) is formally accepted (CF-141). E01 and E03 are not implemented.
+- Wave 0 closure is authorized only after Atlas's independent verification (CF-142). **That verification has not been supplied, so Wave 0 is open.** Wave 1 has not started.
