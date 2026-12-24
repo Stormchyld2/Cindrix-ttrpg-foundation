@@ -945,3 +945,7 @@ The owner approved Option A for all 22 consolidated decisions with nine binding 
 ### Waves 2 and 3 corrected; Wave 4 approved — 2026-12-24 (23:39Z)
 
 Atlas's review at `81b9e7e` passed the Wave 2 and 3 architecture subject to three targeted corrections, now applied (CF-195). The owner approved Option A for all 22 Wave 4 decisions with binding clarifications 10 to 15 (CF-196 to CF-217). Wave 4 implementation starts, in dependency order, only after Atlas verifies the corrections and the owner formally accepts the prerequisite milestones.
+
+### Waves 2 and 3 accepted; Wave 4 released — 2026-12-24 (23:45Z)
+
+Atlas independently verified the three corrections at `c246b0e`. The owner formally accepted E03-M2, E02-M1, E04-M1, E10-M1 and E16-M1 (CF-218) and released all ten Wave 4 milestones for continuous implementation in dependency order. Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.

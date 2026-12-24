@@ -75,3 +75,7 @@ No number, die, pool, currency, action category or action exception was added by
 Correction commit `ef462c1` (corrections, archive entries 27 to 33, evidence, CF-195 to CF-217, CH-0056, DL-0068, CM-0044, the Wave 4 package copied to Development with its approval banner), plus this read-back record.
 
 **Fresh-clone read-back** of `ef462c1` from the GitHub remote: 194 of 194 scripted checks pass (the earlier 132 plus the three corrections, the 22 Wave 4 decision records, clarifications 10 to 15 in CF-195, and a check that no Wave 4 rule file exists). Archive originals verbatim in `543a626` (entries 1 to 26) and `81b9e7e` (entries 27 to 33) with matching hashes; all links resolve. Self-verification only. **Wave 4 is approved and not started.**
+
+## 10. Acceptance (CF-218)
+
+Atlas independently verified the three corrections at `c246b0e` (pass; no further remediation). On 2026-12-24 23:45Z the owner formally accepted E03-M2, E02-M1, E04-M1, E10-M1 and E16-M1 (CF-218) and released Wave 4. Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding. No rule text changed by the acceptance record.
