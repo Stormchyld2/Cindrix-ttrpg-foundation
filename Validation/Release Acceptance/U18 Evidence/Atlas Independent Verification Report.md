@@ -58,6 +58,6 @@ Do not claim broader independent verification, change mechanics or begin U19 wit
 
 ## 2. Recording note
 
-- The four confirmed readings are readings 1 to 4 in [Closeout Corrections](Closeout%20Corrections.md#3-coverage-and-evidence-locations). The report does not list reading 5 (the order used when there is no successor) among them, although finding 5 covers the no-successor procedure generally.
-- Atlas's recommendation to accept U18 is a recommendation. Formal acceptance or closure is the owner's decision and is not recorded here as given.
+- The four confirmed readings are readings 1 to 4 in [Closeout Corrections](Closeout%20Corrections.md#3-coverage-and-evidence-locations). The report does not list reading 5 (the order used when there is no successor) among them, although finding 5 covers the no-successor procedure generally. Atlas confirmed it afterwards, as reported by the owner (CF-059): (1) ownership; (2) valid agreement; (3) competent authority; (4) disputed status until legitimately resolved.
+- Atlas's recommendation to accept U18 is a recommendation. The owner gave formal acceptance separately, later the same day (CF-059).
 - This is a record only. No rule, value or procedure was changed, and the two older IS-006 links are neither repaired nor new.

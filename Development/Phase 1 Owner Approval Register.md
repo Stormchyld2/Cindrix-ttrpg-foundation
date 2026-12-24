@@ -76,6 +76,19 @@ Required corrections, as directed:
 
 **Limits:** No new numerical mechanic, calibration or playtest result. U19 is not authorized. Human playtesting, calibration and paper-play usability requirements remain outstanding. The entire U18 package is not represented as independently verified; see the [closeout evidence](../Validation/Release%20Acceptance/U18%20Evidence/Closeout%20Corrections.md). Atlas's targeted independent verification at `602eab1` passed and confirmed four implementation readings (CF-058, [report](../Validation/Release%20Acceptance/U18%20Evidence/Atlas%20Independent%20Verification%20Report.md)).
 
+### U18 — formal owner acceptance (2026-12-24, CF-059)
+
+The owner formally accepts U18 — Settlements, Factions and Followers — as mechanically complete within its approved scope (owner directive 14:13Z).
+
+Atlas additionally confirms, as reported by the owner, the existing [dissolution procedure where no successor exists](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#succession-splits-mergers-and-dissolution), in this order of precedence:
+
+1. Ownership.
+2. Valid agreement.
+3. Competent authority.
+4. Disputed status until legitimately resolved.
+
+No mechanical changes are required. Human playtesting, numerical calibration and paper-play usability requirements remain outstanding. Mechanical acceptance is not full Foundation release acceptance. U18 is not reopened, and U19 is not authorized.
+
 ## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
 
 Jay approved the entire 33-decision U17 proposal in the current conversation with the explicit instruction: **“i approve and implement completely no summaries”**. The decision is to adopt the universal, modular Foundation system, preserve approved mechanics, reference figures, detailed source records and explicitly provisional/optional classifications, make method and setting profiles configurable, and correct conflicting references. This is a new owner-approved package after the supplied transcript's U16 boundary, not a claim that U17 was recovered from that older transcript. The complete binding rules (not summaries) are inserted directly in the owning documents. This index identifies all 33 full entries, with their formulas, tables, procedures, examples, constraints and prior decisions retained in those files. It is not a replacement for the owning rules.
