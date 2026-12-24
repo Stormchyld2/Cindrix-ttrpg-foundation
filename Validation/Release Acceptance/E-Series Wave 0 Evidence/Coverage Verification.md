@@ -1,0 +1,65 @@
+# E-Series Wave 0 Coverage Verification
+
+**Evidence record | 2026-12-24 | Status: self-verified; independent Atlas verification and owner acceptance pending**
+
+Records the traceability checks run for the Phase 2 Wave 0 documentation assignment (CF-105 to CF-116, CH-0042). This is desk verification by the author of the documents. It is not independent verification and not playtesting. It claims no Foundation v1.0 readiness.
+
+## What Wave 0 recorded
+
+| Item | Location |
+|---|---|
+| Decisions 1 to 5 with alternatives, consequences and approval history | [Decision Register](../../../Development/DECISION-REGISTER.md), CF-105 to CF-109 |
+| Complete FEX-01 to FEX-41 register and the twenty RD-031 areas, verbatim | [Expansion Register](../../../Research/External%20References/Cindrix%20Foundation%20-%20Expansion%20Register%20FEX-01%20to%20FEX-41.md), CF-110 |
+| FEX-32, FEX-33, FEX-34 placement; E12 parts and E14 scope; dependency corrections; RD-031 count correction; supplementary track and closing work | CF-111 to CF-115 |
+| Complete E01 to E18 Development Plan and Readiness Assessment | [Plan](../../../Development/E01-E18%20Development%20Plan%20and%20Readiness%20Assessment.md), CF-116 |
+| Unresolved discrepancies and nine accepted-rule findings | [Issue Register](../../../Development/ISSUE-REGISTER.md), IS-011 to IS-021 |
+
+## Coverage results
+
+Script checks run on the repository files after writing, comparing them against the register as typed by the owner (the single source for the FEX titles and the twenty areas) and against the milestone dependency graph.
+
+| Check | Result | Detail |
+|---|---|---|
+| Register file table: 41 rows, ids in order, categories and titles equal the typed source | PASS | 41 rows |
+| Register file verbatim block: 41 tab-separated lines equal the table | PASS | 41 lines |
+| Register file RD-031 areas: 20 rows equal the typed source | PASS | 20 rows |
+| Plan FEX-01 to FEX-40 table: 40 rows, titles equal the register | PASS | 40 rows |
+| Plan FEX-41 section present | PASS |  |
+| Plan RD-031: 20 areas in the placement table and in the dependency table | PASS | 20 and 20 rows |
+| RD-031 coverage summary reconciled: 15 extension + 3 wholly E + 1 shared + 1 module = 20; six of fifteen also in an E package or mostly satisfied | PASS | **Result:** three areas belong wholly to E packages (7, 13, 17), one is shared among them (14), one is a separate module... |
+| Plan research topics: R01 to R88 each placed exactly once | PASS | 88 placements, 88 distinct |
+| Plan packages: E01 to E18 each have a specification block, in order | PASS | 18 blocks |
+| Plan packages: each block has a ten-row point table | PASS | 18 blocks |
+| Plan research decisions RD-003 to RD-031 all present (RD-026 to RD-028 under range text) | PASS | [] |
+| Plan: no RD-001 or RD-002 identifier assigned (only the discrepancy statement and ranges) | PASS |  |
+| Milestone table equals the dependency graph (needs and waves); topological sort finds no cycle | PASS | 31 E milestones plus 7 supplementary groups, 9 waves |
+| No additional numbered E package (identifiers E01 to E18 only) | PASS |  |
+| No em-dashes in plan or register file | PASS |  |
+| Plan has no first-person or second-person voice | PASS |  |
+| Plan: nine accepted-rule findings (IS-012 to IS-020) | PASS |  |
+| Plan: Decisions 1 to 18 present | PASS |  |
+
+## Accounting
+
+- **41 FEX entries:** all in the register file in order with categories and titles equal to the typed source; FEX-01 to FEX-40 each have a row in the plan, FEX-41 has its own section. None renumbered, merged or omitted. Placement totals for FEX-01 to FEX-40: 1 mostly satisfied (FEX-01), 30 in E packages (some shared), 3 supplementary (FEX-32, 33, 34), 6 closing work (FEX-35 to 40).
+- **20 RD-031 areas:** 15 extend accepted rules, 3 belong wholly to E packages (7, 13, 17), 1 is shared (14), 1 is a separate module (15). The earlier summary said five of the fifteen also have a part in an E package or are mostly satisfied; the individual entries (8, 12, 16, 9, 10, 18) give six, and the summary is corrected (CF-114).
+- **88 research topics:** R01 to R88 each placed once, including the five Phase 4 deferrals.
+- **18 E packages:** E01 to E18, each with its ten-point specification. No package was added; internal milestones carry the dependency fixes.
+- **Milestones:** 31 E milestones and 7 supplementary groups; nine dependency waves; no cycle.
+
+## Unresolved discrepancies
+
+1. **RD-001 and RD-002 numbering (IS-011).** The Approved Research Decisions file has no section so labelled. No identifier was assigned. The owner must supply documentary evidence or a ruling.
+2. **Conflicting Proposed and Approved labels (IS-021; FEX-37, FEX-38).** Recorded, not reconciled; that is closing work for the owner's review.
+3. **Nine accepted-rule findings (IS-012 to IS-020).** Recorded for the named packages; no rule changed.
+
+## Limits
+
+- Self-verification only. Atlas has not verified Wave 0.
+- No research, calibration, playtesting or verification requirement is closed. FEX-35 to FEX-40 remain open.
+- Wave 1 has not started.
+- Link and byte-for-byte read-back results are recorded in the commit read-back section below.
+
+## Read-back
+
+(Appended after the fresh-clone read-back of the committed files.)
