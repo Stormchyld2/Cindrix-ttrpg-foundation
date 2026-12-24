@@ -2341,3 +2341,69 @@ This preserves the danger and tension we want in Blackbox and Avendria without c
 ### Implementation boundary
 
 Preserve F13/F13A and existing R03 limits; reconcile R05/R26 research recommendations and R24 optional exertion before implementation. No numerical changes or new mechanics authorized by this decision.
+
+## RD-010 — R32 — Starting Competence Presets
+
+**Disposition:** Owner-approved configurable starting experience; numerical budgets and balance verification pending.
+
+This concerns how we support campaigns where characters begin at different levels of experience without compromising our skill-based advancement system.
+
+### Existing Foundation coverage
+
+Our current character creation rules already provide:
+
+- Three attribute generation methods.
+- A standard final attribute budget of 350.
+- Occupational skill and competency grants.
+- Personal skill and competency budgets.
+- Configurable creation profiles.
+- Prerequisite and grant validation.
+
+We therefore have most of the architecture needed.
+
+### Available approaches
+
+| Option | Design approach |
+| --- | --- |
+| A — Standard creation only | All characters begin with the same creation configuration, regardless of campaign experience level. |
+| B — Configurable starting experience | Allow campaigns to select approved starting experience configurations using existing creation budgets and validation. |
+| C — Direct competence presets | Assign predetermined skill ratings and competency levels based on an experience tier. |
+
+**My recommendation is B — Configurable starting experience.**
+
+Rather than creating another character generation system, we extend the existing configuration architecture.
+
+Illustrative configurations could include:
+
+| Starting experience | Intended character |
+| --- | --- |
+| Novice | Apprentice, recruit or inexperienced adventurer |
+| Standard | Established occupational practitioner |
+| Experienced | Veteran professional or seasoned adventurer |
+| Expert | Highly accomplished specialist |
+
+These are descriptive starting configurations, not character levels or advancement ranks.
+
+### Recommended restrictions
+
+- Standard character creation remains the default.
+- Games may define additional approved starting configurations.
+- Existing attribute generation methods remain available.
+- Skill and competency grants use established creation procedures.
+- Existing prerequisites and qualification requirements remain applicable.
+- No duplicate grants or unrestricted maximum skill ratings.
+- No automatic competency acquisition through an experience label.
+- No second creation budget for existing characters.
+- Subsequent advancement follows the normal Foundation rules.
+- Pregenerated characters use the same validation requirements.
+- Numerical budgets require separate approval and balance verification.
+
+This would be particularly useful for one-shots, experienced-character campaigns, replacement characters and games where the narrative assumes an established professional background.
+
+We would gain flexibility without introducing a level-based progression system.
+
+**Owner response:** b
+
+### Implementation boundary
+
+F07/F07.1/F07.2, existing skills, competency prerequisites, advancement and profile validation remain authoritative. The four names are illustrative, not mandatory presets. No new budgets or grants approved.
