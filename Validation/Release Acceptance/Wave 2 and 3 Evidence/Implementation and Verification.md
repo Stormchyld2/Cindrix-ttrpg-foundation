@@ -72,4 +72,6 @@ No number, die, pool, currency, action category or action exception was added by
 
 ## 9. Correction commits and read-back
 
-Recorded after the correction commits.
+Correction commit `ef462c1` (corrections, archive entries 27 to 33, evidence, CF-195 to CF-217, CH-0056, DL-0068, CM-0044, the Wave 4 package copied to Development with its approval banner), plus this read-back record.
+
+**Fresh-clone read-back** of `ef462c1` from the GitHub remote: 194 of 194 scripted checks pass (the earlier 132 plus the three corrections, the 22 Wave 4 decision records, clarifications 10 to 15 in CF-195, and a check that no Wave 4 rule file exists). Archive originals verbatim in `543a626` (entries 1 to 26) and `81b9e7e` (entries 27 to 33) with matching hashes; all links resolve. Self-verification only. **Wave 4 is approved and not started.**
