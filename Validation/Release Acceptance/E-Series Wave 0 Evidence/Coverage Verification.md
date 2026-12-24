@@ -135,7 +135,11 @@ Four inconsistencies corrected under the owner's directive of 2026-12-24 19:52Z,
 | 4. FEX-17 acceptance reconciled with E01-D10 and E03-D11; old wording preserved | PASS |  |
 | No em-dashes in the amended text | PASS |  |
 
-The earlier coverage checks (18), E01 checks (13) and E03 checks (17) were re-run after the changes. The milestone table still equals the dependency graph and the topological sort finds no cycle (30 E milestones, 7 supplementary groups, 10 waves). Self-verification only; Atlas's final targeted verification is pending.
+The earlier coverage checks (18), E01 checks (13) and E03 checks (17) were re-run after the changes. The milestone table still equals the dependency graph and the topological sort finds no cycle (30 E milestones **[corrected to 31 by CF-164: the earlier count omitted E18-M2 because a check pattern allowed only one-digit wave numbers; the pattern is fixed and 31 E milestones are present]**, 7 supplementary groups, 10 waves). Self-verification only; Atlas's final targeted verification is pending.
+
+## Addendum: Atlas's independent verification and Wave 0 closure (2026-12-24, CF-164, CH-0047)
+
+Atlas completed final targeted independent verification at main commit `9b44fa2` and reported that the four documentation corrections of CF-163 pass and that the authoritative milestone graph contains 31 E milestones across ten implementation waves with no circular dependency. The owner recorded that verification and formally closed Wave 0 under CF-142 on 2026-12-24 at 20:46Z. This is Atlas's verification as reported by the owner; the author's own checks above remain self-verification. Wave 1 has not started, E03 and E01 are not implemented, and calibration, playtesting and the remaining verification requirements stay open.
 
 ## Read-back
 

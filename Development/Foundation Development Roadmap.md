@@ -917,3 +917,7 @@ Recorded under the owner's Phase 2 Wave 0 documentation assignment (CF-105 to CF
 ### Documentation reconciliation after Atlas's review — 2026-12-24 (19:52Z directive)
 
 - E01 implementation follows E03 Part 1 acceptance: E01-M1 now needs E03-M1 and moves to wave 2, and E01-M1's scope includes D17 and D18. The critical path is ten waves. The E03 section 12 exclusions are reconciled with the complete fifteen-topic check, E03 verification covers AC01 through AC31, and the FEX-17 acceptance wording is reconciled with E01-D10 and E03-D11 (CF-163). Superseded wording is preserved. No mechanic or number changed, Wave 1 has not started and Wave 0 stays open.
+
+### Wave 0 closed — 2026-12-24 (20:46Z)
+
+Atlas's final targeted independent verification at `9b44fa2` is recorded (31 E milestones, ten waves, no cycle, four corrections pass), and the owner formally closed Wave 0 under CF-142 (CF-164). Wave 1 begins with E03-M1 alone, and E01-M1 follows E03 Part 1 acceptance. **Wave 1 has not started. E03 and E01 are not implemented and each needs a separate owner authorization.** No mechanic or number is approved and no Foundation v1.0 claim is made.
