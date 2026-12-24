@@ -14,6 +14,7 @@ Records of owner decisions, development progress, findings, changes and provenan
 - [CANON-REGISTER](CANON-REGISTER.md): subject ownership and section-level approval classification.
 - [TERMINOLOGY-REGISTER](TERMINOLOGY-REGISTER.md): terms; the glossary itself is in Game Foundations.
 - [E01-E18 Development Plan and Readiness Assessment](E01-E18%20Development%20Plan%20and%20Readiness%20Assessment.md): planning record for E01 to E18 and the supplementary track (Wave 0, CF-116); approves no mechanic.
+- [E01 Baseline Review and Owner Decision Package](E01-Baseline-Review-and-Owner-Decision-Package.md): E01-D01 to D18 approved (Option A, CF-117 to CF-135) with four owner clarifications; decisions only, E01 not implemented.
 - [ISSUE-REGISTER](ISSUE-REGISTER.md): open and closed findings (IS series).
 - [CHANGE-REGISTER](CHANGE-REGISTER.md): substantive changes and impact assessments.
 - [EXTRACTION-REGISTER](EXTRACTION-REGISTER.md): extractions into this repository, source pins and authorization evidence.
