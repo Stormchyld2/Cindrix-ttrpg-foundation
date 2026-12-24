@@ -1,5 +1,7 @@
 # U19 Supplement: Calendar Standard and GM Time Advancement
 
+> **U19 was formally accepted by the owner on 2026-12-24 (CF-067), after Atlas's independent verification at `f7b0cba`.** See [Atlas's Independent Verification and Formal Owner Acceptance](Atlas%20Verification%20and%20Owner%20Acceptance.md). Statements below that acceptance or Atlas's confirmation is pending describe the position before that.
+
 This is a supplement to U19. It records what the owner approved and authorized on 2026-12-24 (15:06Z): the GM time authority rule (CF-062), the Universal Calendar Standard (CF-063), the mechanical week (CF-064) and the Blackbox consecutive-duration interpretation (CF-065). The original U19 evidence is kept as written in [Implementation and Verification](Implementation%20and%20Verification.md). CF-064 and CF-065 settle the two interpretations left open in its section 3, points 5 and 6.
 
 > **Corrected after Atlas's review (CF-066).** The template's conversion steps left out the anchor's time of day. The checks in section 7 used only anchors at the start of a day, so they did not show it. The steps are corrected, and examples 1 to 7, 9 and 10 now state the calendar they use. See [Atlas Review and Targeted Corrections](Atlas%20Review%20and%20Targeted%20Corrections.md).

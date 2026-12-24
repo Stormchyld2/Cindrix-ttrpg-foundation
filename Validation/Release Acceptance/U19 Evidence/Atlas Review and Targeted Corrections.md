@@ -1,5 +1,7 @@
 # U19: Atlas Review and Targeted Corrections
 
+> **U19 was formally accepted by the owner on 2026-12-24 (CF-067), after Atlas's independent verification at `f7b0cba`.** See [Atlas's Independent Verification and Formal Owner Acceptance](Atlas%20Verification%20and%20Owner%20Acceptance.md). Statements below that acceptance or Atlas's confirmation is pending describe the position before that.
+
 Recorded 2026-12-24 (CF-066) under the owner's directive of 15:50Z. Section 1 records Atlas's review as the owner reported it. Sections 2 to 5 are the implementing agent's account of the corrections.
 
 | Kind of assurance | Status |

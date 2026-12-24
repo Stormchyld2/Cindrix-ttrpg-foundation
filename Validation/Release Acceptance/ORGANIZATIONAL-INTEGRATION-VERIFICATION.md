@@ -412,3 +412,7 @@ Self-verification by the implementing agent, not independent verification, human
 ## 40. U19: Atlas's targeted verification and corrections (CF-066)
 
 Atlas independently reviewed U19 and its supplement at `c787cfb2efa567b5f564208d7bc994286bd58259`, as reported by the owner: 74 of 74 archived source passages match their pinned originals, the GM time authority rule is verbatim and the Gamemaster Manual requirement is present. Three corrections were identified. They are implemented in `83d8b2b8b49f6fc9637c5e86ba102d86a6f114d8` and self-verified by the implementing agent, not independently verified. Details are in [Atlas Review and Targeted Corrections](U19%20Evidence/Atlas%20Review%20and%20Targeted%20Corrections.md). U19 is not formally accepted. Human playtesting, calibration and paper-play usability are outstanding. U20 has not been started.
+
+## 41. U19 formal owner acceptance (CF-067)
+
+The owner formally accepted U19 on 2026-12-24 (15:57Z), after Atlas's targeted independent verification at `f7b0cba50f0cf0fca388070b2b2246eacefe8e99`. Atlas confirmed the three corrections. Atlas did not rerun the 18,000 randomized conversion tests or compare the 23 newly archived lines with their originals; those remain self-verification. Details are in [Atlas's Independent Verification and Formal Owner Acceptance](U19%20Evidence/Atlas%20Verification%20and%20Owner%20Acceptance.md). Human playtesting, numerical calibration and paper-play usability are outstanding. This is not Foundation release acceptance. U20 has not been started.

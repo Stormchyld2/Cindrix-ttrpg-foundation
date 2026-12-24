@@ -142,6 +142,14 @@ The owner reported Atlas's independent review at `c787cfb` (74 of 74 archived so
 
 **Limits:** No new mechanic. Approved durations, values and classifications are unchanged. Formal acceptance of U19 is not given. Human playtesting, calibration and paper-play usability remain outstanding. U20 is not authorized.
 
+## U19 — formal owner acceptance (2026-12-24, CF-067)
+
+The owner formally accepts U19 — Persistent World Simulation and Events, following Atlas's targeted independent verification at `f7b0cba50f0cf0fca388070b2b2246eacefe8e99` (owner directive 15:57Z). U19 is closed. The acceptance covers U19-01 to U19-12, the calendar and time supplement (CF-062 to CF-065), the three targeted corrections (CF-066) and [all nine implementation judgments](../Validation/Release%20Acceptance/U19%20Evidence/Atlas%20Verification%20and%20Owner%20Acceptance.md#the-nine-implementation-judgments), including the calendar template. It replaces the statements in the three U19 sections above that acceptance, Atlas's confirmation or template review is pending.
+
+The [mandatory Gamemaster Manual rule](../Governance/PUBLICATION-STANDARDS.md#required-gamemaster-manual-content) on GM authority over time advancement stands.
+
+**Limits:** No mechanical change. Human playtesting, numerical calibration and paper-play usability remain outstanding. Acceptance of U19 is not full Foundation release acceptance. U20, U21 and the E-series are not authorized.
+
 ## U17 — Construction, Agriculture, Property and Facilities (owner approval 2026-12-20)
 
 Jay approved the entire 33-decision U17 proposal in the current conversation with the explicit instruction: **“i approve and implement completely no summaries”**. The decision is to adopt the universal, modular Foundation system, preserve approved mechanics, reference figures, detailed source records and explicitly provisional/optional classifications, make method and setting profiles configurable, and correct conflicting references. This is a new owner-approved package after the supplied transcript's U16 boundary, not a claim that U17 was recovered from that older transcript. The complete binding rules (not summaries) are inserted directly in the owning documents. This index identifies all 33 full entries, with their formulas, tables, procedures, examples, constraints and prior decisions retained in those files. It is not a replacement for the owning rules.
@@ -613,7 +621,7 @@ Retain human reference one food and one water ration daily; 2,000 kcal food conv
 
 ## Remaining work
 
-**Current update (2026-12-24):** U01–U19 are approved and documented (U18 under CF-056, U19 under CF-061 to CF-066; U19 corrections await Atlas's confirmation, and U19 is not formally accepted); U20, U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
+**Current update (2026-12-24):** U01–U19 are approved and documented (U18 under CF-056, U19 under CF-061 to CF-066, formally accepted under CF-067); U20, U21 and E01–E18 remain pending. The original pre-U16 remaining-work entry is retained below solely as a historical status record.
 
 U16–U21 not approved in this sequence. Detailed source reconciliation and implementation verification required. U01 and U04 decision numbering in this consolidated record is a summary reconstruction; consult original approval conversation before implementation. U06 complexity 6/5 training-hour inversion remains flagged, not silently corrected. Preserve all source-specific defaults and unresolved items.
 

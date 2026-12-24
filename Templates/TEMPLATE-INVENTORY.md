@@ -36,7 +36,7 @@ Approval and verification status: the imported templates were accepted with fram
 | [RELIGION-OR-DIVINE-TRADITION](RELIGION-OR-DIVINE-TRADITION.md) | Religions | Created under CF-010 | None: lore only; mechanical dependencies are references | Scope authorized by CF-010; wording awaits owner review; structurally self-verified only |
 | [SPECIES](SPECIES.md) | Species | Created under CF-017 | None: narrative and worldbuilding only; no attributes, modifiers, abilities or balancing values. Species mechanics remain E01 | Scope authorized by CF-017; wording awaits owner review; structurally self-verified only |
 | [KINGDOMS-AND-NATIONS](KINGDOMS-AND-NATIONS.md) | Kingdoms and nations | Created under CF-017 | None: lore only; genre-neutral, any political system | Scope authorized by CF-017; wording awaits owner review; structurally self-verified only |
-| [CAMPAIGN-CALENDAR-CONFIGURATION](CAMPAIGN-CALENDAR-CONFIGURATION.md) | None (not a listed Phase 4 type) | Created under CF-063 | Time and Actions F11; World Simulation F24 | Scope authorized by CF-063; wording awaits owner review; exercised on paper with the U19 calendar examples; self-verified only |
+| [CAMPAIGN-CALENDAR-CONFIGURATION](CAMPAIGN-CALENDAR-CONFIGURATION.md) | None (not a listed Phase 4 type) | Created under CF-063 | Time and Actions F11; World Simulation F24 | Scope authorized by CF-063; accepted with U19 (CF-067); exercised on paper with the U19 calendar examples; conversion steps independently verified by Atlas; not playtested |
 
 ## Roadmap Phase 4 coverage (24 types)
 
