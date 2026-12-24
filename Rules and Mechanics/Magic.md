@@ -1,6 +1,6 @@
 # Magic and Spellcasting
 
-**Status of this file.** The E04 milestone E04-M1 (magic paradigm record, casting, learning and resistance) is **implemented and self-verified on 2026-12-24, awaiting Atlas's independent verification and the owner's formal acceptance. It is not accepted and not closed.** Approval authority: owner decisions E04-M1-D01 to D04 (Option A each) of the [Wave 3 package](../Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md), binding clarifications 5 and 6, and the approved research decisions RD-013 (configurable magic paradigms), RD-014 (counteracting), RD-021 (maintenance) and RD-022 (operator and equipment resources), approved 2026-12-24 23:20Z and recorded as CF-172. Dependencies met: E01-M1 and E03-M1 (both accepted).
+**Status of this file.** The E04 milestone E04-M1 (magic paradigm record, casting, learning and resistance) was implemented 2026-12-24, independently verified by Atlas (corrections at `c246b0e`) and **formally accepted by the owner (CF-218)**. The milestone E04-M2 (supernatural travel, sections 17 to 19) is **implemented and self-verified on 2026-12-24 under CF-196 (E04-M2-D01); its independent verification and acceptance are outstanding.** Approval authority: owner decisions E04-M1-D01 to D04 (Option A each) of the [Wave 3 package](../Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md), binding clarifications 5 and 6, and the approved research decisions RD-013 (configurable magic paradigms), RD-014 (counteracting), RD-021 (maintenance) and RD-022 (operator and equipment resources), approved 2026-12-24 23:20Z and recorded as CF-172. Dependencies met: E01-M1 and E03-M1 (both accepted).
 
 **What this file is.** One optional module that says **how a game defines a magical paradigm, how a spell is learned, cast, paid for, resisted, sustained and ended**. It defines **no paradigm, no spell, no school, no cosmology, no skill list, no cost amount and no number.** The Foundation defines interfaces; each game says which paradigms and spells exist. The only numbers in this file are existing rules it cites.
 
@@ -143,6 +143,71 @@ Only the selected paradigm, the applicable skills, the available spell records a
 | # | Item | Owner |
 |---|---|---|
 | 1 | Every paradigm, spell, cost amount, skill, resource system and exception is written by a game and approved there | Games; owner |
-| 2 | Supernatural travel (FEX-14) | E04-M2 |
+| 2 | Supernatural travel (FEX-14): done, sections 17 to 19 (E04-M2) | Done |
 | 3 | Rituals, enchantment, divine and psychic abilities, summoning, curses | E05 to E09 |
 | 4 | Calibration and playtesting | Closing calibration and playtest work (FEX-40) |
+
+---
+
+## 17. Supernatural travel (E04-M2-D01)
+
+**Authority.** Owner decision E04-M2-D01 (Option A), CF-196, within the Wave 4 approval CF-195, released 2026-12-24 (CF-218). It adds **no distance table, no range number, no charge and no new action.** Dependency met: E04-M1 (accepted).
+
+**What this covers.** An ability by which a character, a creature or a group is **moved between places by something other than ordinary movement**: a portal, a teleport, magical flight, a crossing between realms or any other supernatural transit. Travel and Environment lists "Magical transportation" and "Dimensional travel" as transportation modules and requires that **new transportation methods have their own approved profiles** ([Travel and Environment section 5](Travel%20and%20Environment.md)). **The ability record of this section is that profile.** Existing transportation profiles are unchanged.
+
+### 17.1 The record: a travel outcome stated in Effect
+
+The travel ability is an **E03 ability record** ([Abilities and Talents](Abilities%20and%20Talents.md)). Its **Effect** field states the **travel outcome**:
+
+| The Effect states | Content |
+|---|---|
+| **Where the traveller ends** | The destination or the rule that picks it (a known place, a marked place, a linked place, a named plane) |
+| **Who and what travels** | The traveller and, by name, **passengers and load** (carried objects, followers, a mount). Anyone or anything not named does not travel |
+| **Arrival conditions** | The state the traveller arrives in: where exactly, what has been left behind, what exposure or condition the arrival involves, and what the arrival costs in time (if any) |
+| **What is not removed** | Any part of the journey the ability does not remove |
+
+The record also states, in the existing fields, its **Action cost**, **Resource cost** (section 7), **Range** and **Target** where they apply, its **Interruption** entry (Abilities and Talents section 8.3) and its **resistance statements** when an unwilling target is moved (section 8).
+
+### 17.2 Limits
+
+1. **No extra action and no free movement.** Using the ability takes the action its record names. It gives no additional movement, no extra reaction and no bypass of any rule the record does not name.
+2. **Nothing is removed unless the record says so.** **Time, supplies, hazards and exposure follow [Travel and Environment](Travel%20and%20Environment.md) for any part of the journey the record does not remove.** An ability that removes the distance but not the arrival does not remove the arrival's hazards.
+3. **A destination must be known or reachable by the record's stated rule.** An ability may not choose a destination its record does not allow, and an unknown or unreachable place is a failed use under the record's failure statement.
+4. **Failure and interruption** use the record's **interruption entry** and the **GM complication rule** (a cost in time, trust or resources, never a lost path, section 5). A failed use never strands a traveller without a way forward.
+5. **Passengers and load are limited by the record.** Assisted load is counted **once** under [Time and Actions](Time%20and%20Actions.md); a passenger who acts on their own turn is an individual, and a controlled being counts toward the command limit (Summoning and Transformation).
+6. **Resources and cost.** Stamina, materials, charges or other costs follow section 7; no amount is approved here. A travel effect that needs a sustained maintenance states its capacity and compatibility before it is available (Abilities and Talents section 8.4).
+7. **Protection and resistance.** Moving an unwilling target is a non-harm effect: it states the **procedure, governing attribute and outcome determination** of the shared resistance procedure ([Abilities and Talents section 10.5](Abilities%20and%20Talents.md#105-the-shared-resistance-procedure-approved-extension-cf-172-binding-clarification-6)), not interchangeable at the GM's discretion. Harm caused by a failed or hostile crossing is harm under the existing harm rules, and protection stays inside the cap of 3.
+
+### 17.3 Examples (non-normative; they approve nothing)
+
+*[game value] marks something a game would supply.*
+
+1. **A short blink.** Effect: the caster ends at a place they can see; no passengers; no arrival condition. Action cost: [game value] action. The journey it replaces is a few steps; nothing else is removed.
+2. **A gate to a known place.** Effect: named travellers and their carried load end at a marked place. The overland journey is removed; **supplies and hazards at the far end are not**. The arrival follows Travel and Environment.
+3. **A crossing between realms.** Effect: travellers arrive in a named realm at a stated threshold; exposure on arrival is stated in the record. **No distance exists to calculate;** the record's rule picks the destination.
+4. **Interrupted use.** The caster is harmed before the effect resolves; the interruption entry applies and nobody has moved.
+
+### 17.4 Scenario tests that must remain true
+
+1. The travel ability gives **no extra action and no free movement**.
+2. Anything the record does not remove is **not** removed: supplies, hazards and exposure follow Travel and Environment.
+3. A passenger or load not named does **not** travel; assisted load is counted once.
+4. A failed or interrupted use never strands the traveller without a way forward.
+5. No distance table, range number or charge appears in this file.
+6. A game with no supernatural travel has **no travel field** and no extra obligation.
+
+## 18. Interfaces of E04-M2
+
+| Rule | Interface |
+|---|---|
+| [Travel and Environment](Travel%20and%20Environment.md) | Journey, time, supplies, hazards; the travel record is the approved profile its section 5 requires |
+| [Time and Actions](Time%20and%20Actions.md) | Action cost; assisted load counted once; no extra action |
+| [Abilities and Talents](Abilities%20and%20Talents.md) | The ability record; interruption (8.3); capacity (8.4); resistance (10.5) |
+| [Summoning and Transformation](Summoning%20and%20Transformation.md) | A controlled being that travels counts toward the command limit |
+
+## 19. Open items of E04-M2
+
+| # | Item | Owner |
+|---|---|---|
+| 1 | Every portal, destination, passenger limit and arrival condition is written by a game and approved there | Games; owner |
+| 2 | Calibration and playtesting | Closing calibration and playtest work (FEX-40) |

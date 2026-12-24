@@ -2,7 +2,7 @@
 
 Complete inventory of standardized development templates (Foundation Development Roadmap, Phase 4; decision CF-010). It identifies imported templates, newly completed templates, outstanding templates, governing dependencies and approval and verification status.
 
-**The complete standardized template requirement is NOT fulfilled.** Twenty-five templates exist (sixteen imported, nine newly completed). Of the 24 template types listed in Roadmap Phase 4, 7 remain outstanding or only partially covered because they depend on unfinished mechanical packages. The Roadmap's Phase 4 requirement stays open until their governing mechanics are completed and approved.
+**The complete standardized template requirement is NOT fulfilled.** Twenty-eight templates exist (sixteen imported, twelve newly completed). Of the 24 template types listed in Roadmap Phase 4, 6 remain outstanding or only partially covered because they depend on unfinished mechanical packages. The Roadmap's Phase 4 requirement stays open until their governing mechanics are completed and approved.
 
 Approval and verification status: the imported templates were accepted with framework v1.0 as part of the framework's own acceptance (a desk-based acceptance; no game was developed from them). None has been exercised in a Cindrix game, and no independent verification of any template within Cindrix has been performed.
 
@@ -27,7 +27,7 @@ Approval and verification status: the imported templates were accepted with fram
 | [PHASE-CLOSURE-REPORT](PHASE-CLOSURE-REPORT.md) | Governance record | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 | [PUBLICATION-READINESS-REPORT](PUBLICATION-READINESS-REPORT.md) | Governance record | Imported with framework v1.0; required Gamemaster Manual check added 2026-12-24 (CF-062) and extended to eight subjects with a completeness check (CF-069, CF-072), so no longer identical to the source. The original is unchanged in Archive/Template History | Publication Standards | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 
-## Newly completed templates (9)
+## Newly completed templates (12)
 
 | Template | Roadmap Phase 4 type | Status | Governing dependencies | Approval and verification |
 |---|---|---|---|---|
@@ -40,6 +40,9 @@ Approval and verification status: the imported templates were accepted with fram
 | [ABILITY](ABILITY.md) | Spells and abilities (the ability record only; partial) | Created under the E03 Part 1 implementation (CF-165), built on the Individual Rule header | Abilities and Talents (E03 Part 1); RD-005 | Scope authorized by CF-165; self-verified only; not exercised on paper play; independent verification and owner acceptance pending |
 | [CLASS](CLASS.md) | Classes and subclasses | Created under the E02-M1 implementation (CF-172), built on the Individual Rule header | Classes and Specializations (E02-M1) | Scope authorized by CF-172; self-verified only; not exercised on paper play; independent verification and owner acceptance outstanding |
 | [PARADIGM](PARADIGM.md) | Spells and abilities (the magic paradigm record only; partial) | Created under the E04-M1 implementation (CF-172), built on the Individual Rule header | Magic (E04-M1); Abilities and Talents | Scope authorized by CF-172; self-verified only; not exercised on paper play; independent verification and owner acceptance outstanding |
+| [ENTITY-CONTRACT](ENTITY-CONTRACT.md) | Spells and abilities (the entity contract record only; partial) | Created under the E08-M1 implementation (CF-196 to CF-217, released CF-218) | Summoning and Transformation (E08-M1); NPCs E10.1 and E10.4 | Scope authorized by CF-195; self-verified only; not exercised on paper play; independent verification and owner acceptance outstanding |
+| [DEVICE](DEVICE.md) | Equipment and items (the device and power record only; partial) | Created under the E14-M1 implementation (CF-213, CF-214) | Technology (E14-M1); Inventory Rules; Abilities and Talents | Scope authorized by CF-195; self-verified only; not exercised on paper play; independent verification and owner acceptance outstanding |
+| [ENCOUNTER](ENCOUNTER.md) | Encounters | Created under the E17-M1 implementation (CF-215 to CF-217) | Game Master Rules E17-M1; GM-02 and GM-02A | Scope authorized by CF-195; self-verified only; not exercised on paper play; independent verification and owner acceptance outstanding |
 
 ## Roadmap Phase 4 coverage (24 types)
 
@@ -54,7 +57,7 @@ Approval and verification status: the imported templates were accepted with fram
 | Religions | Newly completed | RELIGION-OR-DIVINE-TRADITION | — |
 | Skills and competencies | Covered | SKILL-OR-COMPETENCY | — |
 | Kingdoms and nations | Newly completed | KINGDOMS-AND-NATIONS | — |
-| Spells and abilities | **Partially covered**: the ability record and the magic paradigm record are covered; individual spells, powers and rituals remain outstanding | ABILITY; PARADIGM | E04 to E09 (magic, rituals, supernatural and psychic abilities, summoning, alchemy) supply the abilities themselves |
+| Spells and abilities | **Partially covered**: the ability record and the magic paradigm record are covered; individual spells, powers and rituals remain outstanding | ABILITY; PARADIGM; ENTITY-CONTRACT | E04 to E09 (magic, rituals, supernatural and psychic abilities, summoning, alchemy) supply the abilities themselves |
 | Factions | Covered | ORGANIZATION-OR-FACTION | — |
 | Weapons and armor | **Partially covered**: non-statistical records only; statistics outstanding | EQUIPMENT-CATEGORY | Equipment mechanics and E16 Equipment creation and balancing; missing catalogues (IS-002) |
 | Settlements | Covered (as a region or location record) | SETTING-OR-REGION | — |
@@ -66,10 +69,10 @@ Approval and verification status: the imported templates were accepted with fram
 | Cosmology | Newly completed | COSMOLOGY-OR-MYTHOLOGY | — |
 | Environmental hazards | **Outstanding** (mechanically dependent) | — | Hazard definitions missing (IS-001); Survival (U15) |
 | Locations | Covered | SETTING-OR-REGION | — |
-| Encounters | **Outstanding** (mechanically dependent) | — | E17 Encounter generation and threat assessment |
+| Encounters | Newly completed (rule and record written, E17-M1; the final threat check is E17-M2) | ENCOUNTER | — |
 | Significant characters | Covered | NPC-OR-CREATURE | — |
 | NPC statistics | **Partially covered** | NPC-OR-CREATURE | NPC mechanics in Game Master/NPCs.md; verification pending |
 
-Counts (24 Roadmap Phase 4 types): covered by an imported template 11 (Worldbuilding, Mechanical development, Skills and competencies, Factions, Settlements, Equipment and items, Historical events, Geography, Locations, Significant characters, and Creatures and adversaries for lore); newly completed 6 (Cultures, Religions, Cosmology, Species, Kingdoms and nations, Classes and subclasses); partially covered 3 (Weapons and armor, NPC statistics, Spells and abilities); outstanding and mechanically dependent 4 (Species mechanical profiles, Crafting recipes, Environmental hazards, Encounters). 11 + 6 + 3 + 4 = 24. Outstanding or partial in all: 7.
+Counts (24 Roadmap Phase 4 types): covered by an imported template 11 (Worldbuilding, Mechanical development, Skills and competencies, Factions, Settlements, Equipment and items, Historical events, Geography, Locations, Significant characters, and Creatures and adversaries for lore); newly completed 7 (Cultures, Religions, Cosmology, Species, Kingdoms and nations, Classes and subclasses, Encounters); partially covered 3 (Weapons and armor, NPC statistics, Spells and abilities); outstanding and mechanically dependent 3 (Species mechanical profiles, Crafting recipes, Environmental hazards). 11 + 7 + 3 + 3 = 24. Outstanding or partial in all: 6.
 
 Templates dependent on unfinished mechanical packages remain outstanding until their governing mechanics are approved; no mechanic is invented to complete a template.

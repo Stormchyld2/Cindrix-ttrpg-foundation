@@ -412,7 +412,7 @@ Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protoc
 
 # E10-M1 — Creature and adversary record, groups and morale
 
-**Status.** E10-M1 is **implemented and self-verified on 2026-12-24, awaiting Atlas's independent verification and the owner's formal acceptance. It is not accepted.** Authority: owner decisions E10-M1-D01 to D03 (Option A each) of the [Wave 3 package](../Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md), binding clarifications 7 and 8, and the approved research decision RD-004 (topics 43 to 47), approved 2026-12-24 23:20Z and recorded as CF-172. It extends GM-05, GM-05A and F12C above: **it replaces none of them and changes no number in them.** Dependency met: E01-M1 (accepted). Scaling of attributes above 100 belongs to E10-M2 and is **not** developed here. Calibration and playtesting are outstanding.
+**Status.** E10-M1 was implemented 2026-12-24, independently verified by Atlas (corrections at `c246b0e`) and **formally accepted by the owner (CF-218)**. E10-M2 (special abilities and scaling above 100, sections E10.10 to E10.15) is **implemented and self-verified on 2026-12-24 under CF-211 and CF-212; its independent verification and acceptance are outstanding.** Authority: owner decisions E10-M1-D01 to D03 (Option A each) of the [Wave 3 package](../Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md), binding clarifications 7 and 8, and the approved research decision RD-004 (topics 43 to 47), approved 2026-12-24 23:20Z and recorded as CF-172. It extends GM-05, GM-05A and F12C above: **it replaces none of them and changes no number in them.** Dependency met: E01-M1 (accepted). Scaling of attributes above 100 belongs to E10-M2 and is **not** developed here. Calibration and playtesting are outstanding.
 
 **Principles.** One resolution engine. **Documentation tier never determines combat strength.** No new die, pool, level, statistic, tracker, action category or action exception. Players see only observable facts.
 
@@ -536,6 +536,63 @@ Existing quick builds are unchanged. A tiny creature, a swarm, a construct and a
 | # | Item | Owner |
 |---|---|---|
 | 1 | Creature catalogues, special abilities and any exception | Games; owner |
-| 2 | Attributes above 100, scaling and the size multiplier question (plan Decision 7) | E10-M2 |
+| 2 | Attributes above 100, scaling and the size multiplier question (plan Decision 7): done, E10-M2 sections E10.10 to E10.15 | Done |
 | 3 | Threat assessment vocabulary and encounter generation | E17-M1 |
 | 4 | Calibration and playtesting of the morale mapping | Closing calibration and playtest work (FEX-40) |
+
+---
+
+# E10-M2 — Creature special abilities and attributes above 100
+
+**Authority.** Owner decisions E10-M2-D01 and D02 (Option A each, CF-211 and CF-212) and binding clarification 12, within the Wave 4 approval CF-195, released 2026-12-24 (CF-218); plan Decision 7 and FEX-04. Dependencies met: E03-M1 and E10-M1 (accepted). It adds **no die, formula, fifth harm profile, size bonus, size multiplier, creature ceiling number, action category or action exception**; every number is inside an existing formula.
+
+## E10.10 Attributes above 100 are for creature records only (E10-M2-D01)
+
+A **creature record** may state an attribute **above 100**. **Player-character limits stay exactly as approved** (creation and advancement ceilings are unchanged; no ceiling above 100 is available to a character, [Species and Physiology](../Rules%20and%20Mechanics/Species%20and%20Physiology.md)). **No creature ceiling number is approved**, and **no second formula exists**: the existing formulas apply unchanged to a creature, including Health = max(1, floor((STR + CON) / 10)) and every other derived-statistic formula of the NPC derived-stats table (GM-05).
+
+## E10.11 Four different things (binding clarification 12)
+
+A creature record keeps these apart, because a very large number behaves differently in each:
+
+| Thing | Meaning | Rule |
+|---|---|---|
+| **Raw attribute** | The **Base** of an attribute as the record states it (it may exceed 100 in a creature record) | Permanent; set by the record ([Attributes](../Rules%20and%20Mechanics/Attributes.md)) |
+| **Attribute modifier** | The temporary **Modifier** (net adjustment from conditions and effects, stacking restrictions first) | Added to Base to give the **Effective** attribute; counts each effect once; **no new cap on the modifier** |
+| **Derived statistic** | A statistic computed from **Effective** attributes by the existing formulas (Health, Stamina, Resilience, Initiative, Movement index, carry, Recovery) | Computed by the existing formula; **no universal cap** |
+| **Final D100 resolution target** | The number a D100 check rolls under, built from the Effective attribute or the skill base (floor(Base / 2)) plus the applicable competency and distinct modifiers | **Clamped to 1 through 99 under Resolution**: a target never exceeds 99 whatever the raw attribute. The existing outcome bands, natural 01 and 100 and the opposed-check order (degree, then margin) are unchanged |
+
+So a creature with a raw STR of 140 has a derived Health from its formula and a physical-check target of 99 at most; its raw value matters for formulas and for being plausibly stronger than a 100-STR opponent, **not** for pushing a D100 check past the ceiling.
+
+**Contextual review (no universal creature ceiling).** For each creature record with a raw attribute above 100, the designer or GM **reviews the exceptional derived statistics in context** (does this Health, movement or carry make the creature behave as intended in the scenes it will meet, with the protection cap and the harm profiles unchanged) and records the result as a **statement, never a number**. No universal creature ceiling is introduced; a derived value that proves unmanageable is changed by changing the record, not by a new rule.
+
+## E10.12 Special abilities and extreme harm (E10-M2-D02)
+
+1. **Creature special abilities are E03 ability records** ([Abilities and Talents](../Rules%20and%20Mechanics/Abilities%20and%20Talents.md)), **balance-reviewed** under section 13 of that file. They are not profile lines (a feature written as an ability record is not also a profile line).
+2. **Natural attacks use the four existing harm profiles** (Low, Moderate, High, Extreme). **No fifth harm profile and no size bonus** exist.
+3. **Harm beyond Extreme, or an action exception, needs an owner-approved exception in the profile.** None is approved here.
+4. **An elite takes no extra action or reaction** (E10-M1-D02). A creature's several attacks are the existing natural attacks, each an attack and never an extra action.
+5. **Protection stays inside the cap of 3**; a creature's natural protection is the one rule of E01 ([Species and Physiology section 9](../Rules%20and%20Mechanics/Species%20and%20Physiology.md#9-natural-armor-resistance-immunity-and-vulnerability-e01-d10-owner-clarification)); resistance checks and harm protection stay kept apart.
+6. **Size** is the ordinary E01 size; it grants no multiplier and no bonus of its own.
+
+## E10.13 Examples (non-normative; they approve nothing)
+
+1. **A giant.** STR 140, CON 120 in its record. Health by the existing formula; a lifting check has a target of 99 at most; its blows use the Extreme harm profile; no fifth profile and no size bonus. The designer notes in a statement that its Health suits the scenes it meets.
+2. **A creature with a special ability.** An E03 record with a stated duration, maintenance, resistance statements; reviewed under the twelve questions.
+3. **A request for harm beyond Extreme.** Refused unless the profile carries an owner-approved exception.
+
+## E10.14 Scenario tests that must remain true
+
+1. Player-character limits are unchanged and no formula changed.
+2. A final D100 target never exceeds 99, whatever the raw attribute.
+3. Raw attribute, modifier, derived statistic and final target are kept apart.
+4. No creature ceiling number and no size multiplier exist.
+5. Natural attacks use the four harm profiles; no fifth profile.
+6. A leader gets no extra action; special abilities are E03 records.
+
+## E10.15 Open items
+
+| # | Item | Owner |
+|---|---|---|
+| 1 | Every creature, attribute above 100 and special ability is written by a game and approved there | Games; owner |
+| 2 | A numerical creature ceiling is not approved | Owner |
+| 3 | Calibration and playtesting of exceptional derived values | Closing calibration and playtest work (FEX-40) |

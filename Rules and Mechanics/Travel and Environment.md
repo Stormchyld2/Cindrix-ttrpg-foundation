@@ -132,7 +132,7 @@ The Foundation should support multiple transportation methods through standardiz
 | Space transportation | Spacecraft and orbital travel |
 | Dimensional travel | Supernatural realms and planar passages |
 
-Existing calibrated transportation profiles remain intact. New transportation methods require their own approved profiles.
+Existing calibrated transportation profiles remain intact. New transportation methods require their own approved profiles. *(E04-M2, 2026-12-24: supernatural travel written as an ability record states its travel outcome in its Effect and creates no transportation profile; see [Magic section 17](Magic.md#17-supernatural-travel-e04-m2-d01).)*
 
 ### 6. Mounts and animal transportation
 

@@ -949,3 +949,7 @@ Atlas's review at `81b9e7e` passed the Wave 2 and 3 architecture subject to thre
 ### Waves 2 and 3 accepted; Wave 4 released — 2026-12-24 (23:45Z)
 
 Atlas independently verified the three corrections at `c246b0e`. The owner formally accepted E03-M2, E02-M1, E04-M1, E10-M1 and E16-M1 (CF-218) and released all ten Wave 4 milestones for continuous implementation in dependency order. Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.
+
+### Wave 4 implemented — 2026-12-24
+
+All ten Wave 4 milestones (E04-M2, E05-M1, E06-M1, E07-M1, E08-M1, E09-M1, E09-M2, E10-M2, E14-M1 and E17-M1) were implemented under CF-195 to CF-217 and self-verified (CH-0058, DL-0070, CM-0046). They await Atlas's independent verification and the owner's formal acceptance. Calibration, human playtesting and paper-play usability remain outstanding. Nothing for Wave 5 has been developed.

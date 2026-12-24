@@ -404,6 +404,8 @@ One useful check uses existing values: base harm (up to 4), plus the harm profil
 
 The words are a GM note, not a label on opponents. A scene can change description as resources are spent or preparation pays off.
 
+*(E17-M1, CF-215: the five threat words of [E17-M1](#e17-m1--threat-assessment-and-the-encounter-record-main-version) now extend these three descriptions: Manageable stays Manageable, Serious is read as Significant and Grave as Severe, and Minimal and Overwhelming are set by judgment. The descriptions above are unchanged.)*
+
 ## Telling the players
 
 Before characters commit to a Serious or Grave course, tell them what their characters can perceive or reasonably know:
@@ -920,3 +922,98 @@ Use established scene/initiative rules; no duplicate time, resource or reward ch
 **Encounter worksheet:** scene ID | time/window | location and context | chance target/roll or chosen event | seed | objective/motive | warning | party P/A | opponent actions/B | danger flags/final band | exit/alternatives | governing resolution | outcome and event IDs.
 
 Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/46ddcc41ba676cdf3f78d9ea7015c11f6630ed33), owner-authorized universal synchronization, 2026-12-18; F36 pending.
+
+---
+
+# E17-M1 — Threat assessment and the encounter record (main version)
+
+**Status.** E17-M1 is **implemented and self-verified on 2026-12-24; independent verification and the owner's formal acceptance are outstanding. It is not accepted.** Authority: owner decisions E17-M1-D01 to D03 (Option A each, CF-215 to CF-217), binding clarifications 14 and 15, within the Wave 4 approval CF-195, released 2026-12-24 (CF-218); plan Decisions 17 and 18; the approved research decision RD-004 (topics 48 and 49). Dependency met: E10-M1 (accepted). **The final threat check across every capability milestone is E17-M2** and is not developed here.
+
+**What this is.** GM guidance. It adds **no number, roll, rating, modifier, challenge rating or balance formula.** It extends GM-02 and GM-02A, which stay controlling and unchanged: their six questions, informed-choice warnings and the optional budget keep their results.
+
+## E17.1 The six dimensions are prompts (E17-M1-D03)
+
+To understand **why** something is dangerous, a GM may ask six questions about an adversary, a group, a hazard, a large creature or a vehicle, and answer them **in plain words**:
+
+| Prompt | Ask |
+|---|---|
+| **Offensive capability** | Can it inflict harm or otherwise defeat the opposition, and how? |
+| **Resilience** | Can it withstand damage, pressure and adverse conditions? |
+| **Mobility** | Can it pursue, escape, reposition or control distance? |
+| **Action capacity** | Can it act, coordinate and respond relative to the opposition? |
+| **Special capabilities** | Does it have unusual abilities, equipment, powers or environmental advantages? |
+| **Counterplay** | What effective responses exist and how accessible are they? |
+
+**They produce no score, rating, sum or challenge rating.** The answers are words ("hits hard, slow, no way to follow through a door"), written beside the encounter. For a **group**, answer once for the group and note an individual exception; for a **special ability**, answer from the ability record (Abilities and Talents), not from a number; for a **large creature or a vehicle**, answer from its record, not from size alone.
+
+## E17.2 Five threat words (E17-M1-D01)
+
+The five words of RD-004 describe the danger **relative to the participants and circumstances**. They are **advisory descriptions, not modifiers**, and a threat label gives **no bonus, penalty or action**.
+
+| Word | Meaning |
+|---|---|
+| **Minimal** | Little meaningful danger under current circumstances |
+| **Manageable** | Meaningful opposition the participants are reasonably equipped to overcome |
+| **Significant** | Substantial risk requiring sound decisions and appropriate capabilities |
+| **Severe** | Serious potential for defeat, major losses or lasting consequences |
+| **Overwhelming** | Direct confrontation is unlikely to succeed without a substantial change in circumstances |
+
+**Mapping from GM-02 and GM-02A.** **Manageable** stays Manageable. **Serious** becomes **Significant.** **Grave** becomes **Severe.** **Minimal** and **Overwhelming** are set **by judgment, never by a calculation.** Every existing GM-02A example keeps its result under the mapped word (the budget itself is not changed and does not produce Minimal or Overwhelming). GM-02A never lowers a danger that the fiction makes Severe.
+
+## E17.3 Threat is contextual (binding clarification 14)
+
+**A threat classification is contextual and never a permanent rating of a creature.** The same adversary is Manageable in one scene and Severe in another because the circumstances differ, not the statistics. **No creature, record or catalogue carries a fixed threat word.** Where a note is kept, it names the circumstances it was assessed under.
+
+**Assess the whole encounter.** Consider, with the six prompts: **the characters** (readiness, numbers, conditions, injuries); **equipment** (protection, weapons, ammunition, tools); **the environment** (terrain, visibility, weather, hazards); **objectives** (including secondary objectives and what failure costs); **resources** (stock, time, help); and **circumstances** (surprise, time pressure, escape routes, whether others are being protected).
+
+## E17.4 Durability guidance (E17-M1-D02, binding clarification 15)
+
+The **recovered durability guidance** is retained as **optional GM preparation advice beside GM-02A**, always using **current HP**:
+
+- A participant at about **3 to 5** HP suggests lower-harm threats and credible exit choices.
+- At about **6 to 10** HP, ordinary mixed threats adjusted to circumstances.
+- At **11 or more** HP, more danger may be supported **if** skills, protection and circumstances justify it.
+
+These are the existing recovered values (preserved in the archive); they are **advice, not rules, not eligibility, not roll modifiers and not a calculation**. **Current Health alone never determines overall threat.** Always also consider **protection, abilities, vulnerabilities, recovery and environmental circumstances**; an unprotected 3-HP participant facing an environmental harm roll of 12 reaches zero, while an 8-HP participant does not, but both may suffer severe injury by penetrating harm. **No new mandatory calculation and no numerical threat rating** exist.
+
+## E17.5 The encounter record and how encounters are built
+
+**GM-02A is unchanged** as the optional generation and budgeting aid. E17-M1 adds one **encounter record**, recorded only where it helps:
+
+| Record | Content |
+|---|---|
+| **Situation and purpose** | Setting, time segment, objective |
+| **Dimensions** | The six prompts, answered in words (E17.1) |
+| **Threat word and circumstances** | The word and the circumstances it was assessed under (E17.3) |
+| **Warning** | What the players can perceive or reasonably know |
+| **Complications** | Optional (below) |
+| **Exits** | A nonviolent resolution, withdrawal or other way out |
+
+**Complications** (RD-004, topic 48) are **optional, causally grounded** in the situation and **integrated with existing mechanics and [Universal Progress Tracking](../Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md)**; a complication is not a random penalty and creates no new roll type.
+
+**Threat communication.** Players should have reasonable chances to recognize danger through observation, knowledge, investigation and established environmental clues. This **does not require revealing exact statistics** or announcing the threat word. **Overwhelming** threats should generally have **discoverable warning signs** where circumstances permit. Uncertainty remains legitimate. Do not reveal GM-only facts to give a warning (GM-02).
+
+**Reuse, not restatement.** Group morale, withdrawal and nonlethal defeat use [E10-M1](NPCs.md#e105-morale-e10-m1-d01-rd-004-topic-46-binding-clarification-7) and are **not restated here**; group handling uses E10.4; special abilities are balance-reviewed under Abilities and Talents section 13; a hazard uses the hazard record.
+
+## E17.6 Examples (non-normative; they approve nothing)
+
+1. **An armed guard against an experienced, equipped group.** Manageable. **The same guard against an injured, unarmed individual:** Severe. **Supported by a coordinated patrol:** Significant or Severe. **Unaware of the characters, who have another route:** potentially Minimal. The guard's record did not change.
+2. **A GM-02A result "Serious".** Read as Significant; a single actor able to drop a party member from current HP in one hit is still Severe (the existing Grave rule).
+3. **A large creature.** The prompts are answered from its record; the creature is not given a word; the scene is.
+4. **A low-HP party.** The advice leans to credible exits; but protection, recovery and the environment decide, not the HP alone.
+
+## E17.7 Scenario tests that must remain true
+
+1. The six prompts produce no score and no challenge rating.
+2. A threat word gives no modifier and is never a permanent creature rating.
+3. Every GM-02A example keeps its result under the mapped word.
+4. Current HP alone never decides a threat.
+5. No numerical threat rating or mandatory calculation exists.
+6. Morale and withdrawal are used from E10-M1 and not restated.
+
+## E17.8 Open items
+
+| # | Item | Owner |
+|---|---|---|
+| 1 | The final threat check across every capability milestone | E17-M2 |
+| 2 | Calibration and playtesting of the guidance | Closing calibration and playtest work (FEX-40) |
