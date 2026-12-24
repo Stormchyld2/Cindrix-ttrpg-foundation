@@ -80,7 +80,7 @@ Every equipment definition should support the following fields where applicable.
 | Mass and bulk | Carrying requirements |
 | Quantity and unit | Inventory accounting |
 | Condition | Current usability |
-| Durability | Applicable wear rules |
+| Durability | Applicable wear rules (existing condition states; the proposed 1 to 5 scale is retired, [Equipment Design section 8](Equipment%20Design.md#8-condition-wear-and-durability-e16-m1-d01)) |
 | Governing skill | Equipment operation |
 | Competencies | Specialized use |
 | Requirements | Physical, professional or supernatural |

@@ -204,7 +204,7 @@ Repair retains the original item's identity. Manufacturing creates a new item. S
 
 Maintenance does not automatically improve original workmanship.
 
-The proposed durability and repairability ratings of 1–5 remain proposed until separately calibrated and approved.
+The proposed durability and repairability ratings of 1–5 are retired by owner decision E16-M1-D01 (CF-172); wear and damage use the existing condition states and repair steps ([Equipment Design section 8](Equipment%20Design.md#8-condition-wear-and-durability-e16-m1-d01)). The original text is preserved in the superseded-material archive.
 
 ### 8. Material processing and manufacturing
 
@@ -433,7 +433,7 @@ Reference targets for the Blackbox reference profiles (a campaign sets its own):
 - Reference profile Dead Zone: full post-collapse crafting supplement, traditional and low-power workshops, material processing, apprenticeships, production chains, settlement industries and regional merchant trade. Corporate survival remains undecided per corporate guide.
 
 ## Equipment and repair mapping
-Candidate durability and repairability ratings 1–5 for applicable durable items; separate current functional condition, commercial condition and performance. Durability only affects explicit significant wear events, not routine skill bonuses. Repairability informs declared project feasibility, tools, labor and parts; no universal repair discount. Quality 1–5 and complexity 1–5 are optional proposed descriptors, not automatic bonuses. Consumables may have null ratings. Existing usable/degraded/unusable rules preserved. Numerical reliability target and modifier proposal require explicit calibration; no automatic wear checks after every use. Repair updates existing instance; salvage consumes or retires source once and credits declared recovered materials once.
+Durability and repairability ratings 1–5 are retired (E16-M1-D01, CF-172; see Equipment Design section 8); separate current functional condition, commercial condition and performance. Durability only affects explicit significant wear events, not routine skill bonuses. Repairability informs declared project feasibility, tools, labor and parts; no universal repair discount. Quality 1–5 and complexity 1–5 are optional proposed descriptors, not automatic bonuses. Consumables may have null ratings. Existing usable/degraded/unusable rules preserved. Numerical reliability target and modifier proposal require explicit calibration; no automatic wear checks after every use. Repair updates existing instance; salvage consumes or retires source once and credits declared recovered materials once.
 
 ## Supplier contracts
 Potential buyers are proposals, not guaranteed buyers. Corporate supplier portal is future standalone marketplace feature. Contract ID, buyer, supplier, approved recipe/output, quantity, unit payment, minimum acceptance criteria, delivery location/deadline, materials responsibility, inspection, rejection/rework terms, payment timing and status. Use F18 quotes, consent and integer currency; no guaranteed demand or automatic retail-price resale. F21 project reserves materials and labor; delivery transfers accepted goods once; payment occurs once on agreed terms. Means mode uses GM adjudication instead of cash ledger. Gross margin = accepted revenue minus materials, freight, fees and other declared costs; labor opportunity cost and overhead separately recorded. SL contracts require functioning local buyer; DZ local barter or scrip, no universal USD rate.
@@ -444,13 +444,13 @@ Stable recipe ID/version, discipline, profile feasibility, output EQ/SKU or mate
 ## Work sequence
 1. Resolve actual competency IDs and prerequisite/qualification gates for all 17 disciplines; audit adjacent occupation routes and missing coverage before adding any competency.
 2. Define material/component schema and map existing EQ records; identify missing safe household goods and workshop inputs without duplicating SKUs.
-3. Calibrate durability/repairability and repair project requirements; classify all applicable equipment and reconcile product variants.
+3. Calibrate repair project requirements (the 1–5 durability and repairability ratings are retired, CF-172); classify all applicable equipment and reconcile product variants.
 4. Author 50 recipes for the Core reference profile and supplier acceptance profiles; validate input/output units, costs, labor and non-guaranteed margins.
 5. Add 100 Signal Lost and 250 Dead Zone reference-profile recipes; check profile feasibility, substitutions, salvage yields and facility constraints.
 6. Validate cross-system transactions, project interruptions, repair identity, stock conservation, supplier rejection and settlement capacity; record Claude-assisted tests separately from human playtests.
 7. Integrate the compendiums of the Blackbox reference profiles (Core, Signal Lost, Dead Zone) and Equipment/Survival compendiums; publication integration remains pending.
 
-Open decisions: exact competency mappings, durability calibration, material catalogue, actual recipes and prices, supplier acceptance thresholds, corporate survival, and publication chapter placement. No recipes or new mechanical bonuses are authorized by this mapping alone.
+Open decisions: exact competency mappings, material catalogue, actual recipes and prices, supplier acceptance thresholds, corporate survival, and publication chapter placement. No recipes or new mechanical bonuses are authorized by this mapping alone.
 
 
 ---

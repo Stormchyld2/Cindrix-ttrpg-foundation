@@ -20,7 +20,7 @@ Mark an inapplicable field "Inapplicable: reason" in the development record. Omi
 
 - **1. Ability ID:** <!-- Stable namespaced identifier (F27). -->
 - **2. Name:**
-- **3. Category:** <!-- A label only. -->
+- **3. Category:** <!-- A label only. Part 2 labels: Talent (a chosen or granted ability) and Disadvantage (an ability whose effect is a limitation; Trigger and Termination are then required). Trait and advantage are not ability categories unless written as a talent. -->
 - **4. Description:**
 - **25. Examples:** <!-- Illustrations where clarification is beneficial. -->
 
@@ -76,7 +76,7 @@ Answer every item or mark it inapplicable with a reason. A record that leaves on
 
 **Stacking.** The ability's own stacking behavior: <!-- Existing stacking restrictions take precedence. Silence grants no accumulation. Combinations assessed collectively. No unrestricted action generation, resource loop or duplicate application of the same benefit. -->
 
-**Resistance.** The existing procedure that decides whether the effect affects a target: <!-- Attack reaction (F12); DEX evasion for an area effect (F12B); CON exposure check (F13); WIL pressure check (F14); opposed check (Resolution R01); passive step on the Resolution R03 ladder; or none because harmless or cooperative. Harmless or cooperative effects need none. Only a non-harm effect that requires resistance and has no adequate approved procedure is unavailable: the owning module must propose one for owner approval first. -->
+**Resistance (state all three; section 10.5).** The **procedure** (opposed, passive on a named R03 ladder difficulty, or none), the **governing attribute** (CON, WIL, DEX or another existing attribute an existing rule already uses) and the **outcome determination**. The GM may not change them in play. The existing procedure that decides whether the effect affects a target: <!-- Attack reaction (F12); DEX evasion for an area effect (F12B); CON exposure check (F13); WIL pressure check (F14); opposed check (Resolution R01); passive step on the Resolution R03 ladder; or none because harmless or cooperative. Harmless or cooperative effects need none. Only a non-harm effect that requires resistance and has no adequate approved procedure is unavailable: the owning module must propose one for owner approval first. -->
 
 **Harm protection.** Protection counts inside the cap of 3, only against harm: <!-- Not applicable, or the kind of harm. -->
 

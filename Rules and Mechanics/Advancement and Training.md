@@ -193,7 +193,7 @@ A soldier might become a physician. A rogue might pursue arcane studies. An Unbo
 
 Previously earned skills and competencies remain intact. Changing occupation or class does not grant another complete starting package.
 
-Class-specific transitions, multiclass development and associated obligations will be addressed in E02.
+Class-specific transitions, multiclass development and associated obligations are addressed in [Classes and Specializations](Classes%20and%20Specializations.md) (E02-M1).
 
 ### 9. Adaptation and downtime
 

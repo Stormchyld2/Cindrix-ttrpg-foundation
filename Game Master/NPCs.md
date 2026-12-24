@@ -406,3 +406,125 @@ Derive HP, stamina, resilience, initiative, movement and recovery by F06/common 
 **Worked check:** medium creature with Close Combat target 55, one viable attack, counts 2 budget weight; ordinary D100, damage under F12, no separate creature die.
 
 Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/46ddcc41ba676cdf3f78d9ea7015c11f6630ed33), owner-authorized universal synchronization, 2026-12-18; F36 pending.
+
+
+---
+
+# E10-M1 — Creature and adversary record, groups and morale
+
+**Status.** E10-M1 is **implemented and self-verified on 2026-12-24, awaiting Atlas's independent verification and the owner's formal acceptance. It is not accepted.** Authority: owner decisions E10-M1-D01 to D03 (Option A each) of the [Wave 3 package](../Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md), binding clarifications 7 and 8, and the approved research decision RD-004 (topics 43 to 47), approved 2026-12-24 23:20Z and recorded as CF-172. It extends GM-05, GM-05A and F12C above: **it replaces none of them and changes no number in them.** Dependency met: E01-M1 (accepted). Scaling of attributes above 100 belongs to E10-M2 and is **not** developed here. Calibration and playtesting are outstanding.
+
+**Principles.** One resolution engine. **Documentation tier never determines combat strength.** No new die, pool, level, statistic, tracker, action category or action exception. Players see only observable facts.
+
+## E10.1 Record tiers (RD-004, topic 43)
+
+| Tier | Existing basis | Bookkeeping |
+|---|---|---|
+| **Minor** | The minor NPC of F12C section 1 (one-hit rule) | Name or description, immediate purpose, relevant capabilities, any necessary condition. No full sheet |
+| **Supporting** | An existing archetype and tier record (GM-05) or a GM-05A quick build | Identity, motives, relevant attributes, skills, equipment, applicable derived statistics, relationships, persistent conditions |
+| **Major** | A full character record where its mechanical involvement justifies it | Full record, resources, relationships, persistent state |
+
+Records are **expandable during play**: a minor NPC who becomes important is developed into a supporting or major record **without discarding established characteristics, relationships, injuries or outcomes.** Not every NPC needs seven fully allocated attributes or an occupation; record only what is relevant. An ancient predator may have a compact record and an ordinary merchant a detailed one.
+
+## E10.2 The creature record
+
+A creature is built with the **existing quick builds** (GM-05A: General adult, Small elusive, Medium active and Large powerful templates, and the animal records AN-01 to AN-12) within **current limits**, and its **species, size and physiology are the E01 profile** ([Species and Physiology](../Rules%20and%20Mechanics/Species%20and%20Physiology.md)) where a game defines one. The record states, only where relevant:
+
+| Item | Content |
+|---|---|
+| Concept and role | What it is; one of the nine descriptive roles of section E10.3 if used |
+| Tier | Section E10.1 |
+| Attributes and derived statistics | By the existing formulas (Health, Stamina, Resilience, Initiative, Movement, Recovery) |
+| Natural attacks | Under the E01 natural-attack rule: an attack, **never an extra action** |
+| Protection | Natural protection under the one E01 rule, **inside the cap of 3** |
+| Special abilities | **E03 ability records**, not profile lines |
+| Behavior and motives | What it wants; how it responds to danger |
+| Morale notes | Section E10.5, only where it differs from the default |
+| Withdrawal and defeat | Section E10.6 |
+
+**Constructs and other non-living creatures** use the same record with an E01 physiology profile; no separate rule exists. **Creature catalogues belong to games**; none is supplied.
+
+**A strong single opponent (E10-M1-D02).** An elite or leader is built from the same record: higher attributes **within the current limits**, an E03 special ability where it needs one, and bodyguards or followers as a group. It takes **no extra action, no extra reaction and no action exception**; anything requiring attributes above 100 waits for E10-M2.
+
+## E10.3 Roles (optional aid; RD-004, topic 44)
+
+Nine descriptive roles help the GM decide behavior: **Assault, Defender, Skirmisher, Ranged, Controller, Support, Commander, Infiltrator and Specialist.** A role describes **behavior and function, not statistics**, confers **no bonus** and is optional. A creature may change role during an encounter.
+
+## E10.4 Groups (E10-M1-D03, RD-004 topic 45, binding clarification 8)
+
+Grouping is **optional**. Three approaches exist, and a record states which it is:
+
+| Approach | What it is | Record |
+|---|---|---|
+| **Individual** | Creatures acting independently | Individual records |
+| **Coordinated group** | **Independent creatures** working toward a common objective who **keep their own identities, injuries and capabilities** | A shared group record plus individual exceptions |
+| **Collective entity** | **Interchangeable** minor creatures operating as **one functional unit** (a swarm, a flock, a crowd of identical minor NPCs) | **One** collective record |
+
+**A collective entity is resolved under the existing F12C group rules** (section 2 above): one check per distinct target, hits by degree, one-hit attrition, area effects, suppression. A collective record covers a group of the size F12C already allows; a larger mass is **several collective records**, or a force under F12C section 4. **No new swarm damage rule, no new size and no bonus for size alone** exist. A coordinated group gets **no group bonus** either; existing assistance and group-conflict rules apply.
+
+**Splitting and combining (binding clarification 8).** Groups may divide and recombine, and an individual may be extracted. Whatever happens:
+
+- **Injuries, losses and remaining capabilities carry over exactly.** A creature or collective that took harm keeps it. Members already removed stay removed.
+- **No Health is restored** by splitting, combining, extracting or re-forming.
+- **No action is multiplied.** Each resulting part acts with the creatures it actually has; splitting a collective never gives the sum more actions than its members had, and a coordinated group still has one action and one reaction per creature (Time and Actions).
+- A record that splits into parts keeps the parent's identifiers for traceability; a part that merges back brings its current state with it.
+
+## E10.5 Morale (E10-M1-D01, RD-004 topic 46, binding clarification 7)
+
+**No morale statistic, no morale tracker, and no mandatory check each round.** Morale is **event-driven.**
+
+**Triggers.** Significant casualties; loss of leadership (a commander killed, incapacitated or captured); overwhelming opposition; resource exhaustion; failure of the objective; isolation; psychological pressure; changing circumstances. Where the response is **obvious from the fiction, the GM decides it narratively** and no roll is made.
+
+**Whose Willpower governs.**
+
+| Who is resolving | The check uses |
+|---|---|
+| A **collective entity** | The **collective record's WIL** (its members are interchangeable) |
+| A **coordinated group** | The **lead member's WIL**: the commander if present; otherwise the member the GM named as the group's lead when the group's record was made. If the lead is lost, the next named member leads, and leadership loss is itself a trigger |
+| A **named, major or otherwise individually tracked creature** | **Its own WIL**, independently of any group |
+| A creature the GM keeps individual inside a group | Its own WIL where appropriate; the rest of the group follows the lead's result |
+
+**The check.** One **D100** check per trigger, for the group or the individual, using the existing **psychological pressure procedure** ([Resolution R05](../Rules%20and%20Mechanics/Resolution.md), [Psychology](../Rules%20and%20Mechanics/Psychology.md)) with the difficulty the GM sets on the **Resolution R03 ladder** from the severity of the trigger. **Group-level checks are the default; individuals may resolve independently where appropriate.**
+
+**How existing outcomes map to the five responses.** The five responses are descriptive only and apply no penalty by themselves (existing conditions do).
+
+| Result of the check | Response |
+|---|---|
+| Critical success, exceptional success | **Resolute**: continues pursuing the objective |
+| Strong success, standard success | **Hesitant**: becomes cautious, seeks cover or reassesses |
+| Failure | **Disengaging**: attempts an organized withdrawal or defensive repositioning |
+| Critical failure | **Breaking**: abandons the objective and prioritizes survival; **Yielding** instead (surrenders, negotiates or ceases hostile action) where no escape is reasonably possible |
+
+A game may state **creature-specific behavioral exceptions** in the record (a construct that never flees, a creature that fights to the end). Such an exception is a **statement of behavior**, not a numeric value or action exception.
+
+## E10.6 Withdrawal, retreat and nonlethal defeat (RD-004, topic 47)
+
+Retreat and nonlethal defeat are **legitimate outcomes.** Death is **one** possible outcome, resolved only under the existing injury and mortality rules, never a default. Recognised outcomes: objective achieved, withdrawal, forced retreat, surrender, incapacitation, capture, dispersal of a collective, and death.
+
+| Circumstance | Resolution |
+|---|---|
+| **Unopposed withdrawal** | No roll when departure is reasonably possible |
+| **Contested withdrawal** | The existing movement, engagement and opposed resolution rules |
+| **Extended pursuit** | The existing pursuit procedures or [Universal Progress Tracking](../Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md) |
+
+Escape is **never guaranteed**. A group split by withdrawal keeps its injuries (section E10.4).
+
+## E10.7 Examples (non-normative; they approve nothing)
+
+1. **Swarm.** One collective record resolved under F12C; reduced by one-hit attrition; if it splits into two collectives, each keeps its remaining members and neither regains any.
+2. **Leader with followers.** A commander (supporting tier) with a coordinated group. The commander falls; leadership loss triggers one group morale check on the next named lead's WIL; a standard success gives Hesitant.
+3. **Construct.** Same record with an E01 physiology profile; its record states it never yields.
+4. **Very large creature.** Within current limits only; above 100 waits for E10-M2.
+
+## E10.8 Scenario tests that must remain true
+
+Existing quick builds are unchanged. A tiny creature, a swarm, a construct and a leader with followers can each be written. A group that splits keeps injuries and gains no Health. A leader gets no extra turn. No morale statistic exists. Players are shown observable facts only. The durability guidance of E17 is not applied here.
+
+## E10.9 Open items
+
+| # | Item | Owner |
+|---|---|---|
+| 1 | Creature catalogues, special abilities and any exception | Games; owner |
+| 2 | Attributes above 100, scaling and the size multiplier question (plan Decision 7) | E10-M2 |
+| 3 | Threat assessment vocabulary and encounter generation | E17-M1 |
+| 4 | Calibration and playtesting of the morale mapping | Closing calibration and playtest work (FEX-40) |

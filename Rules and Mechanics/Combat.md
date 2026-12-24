@@ -149,8 +149,8 @@ Retain the existing defensive reaction and armor framework.
 | Close combat defense | Applicable Close Combat check |
 | Armor | Applicable harm reduction |
 | Cover | Existing situational modifiers |
-| Shield defense | Future equipment-specific implementation |
-| Magical barriers | Future magic module |
+| Shield defense | Equipment-specific: [Equipment Design section 5](Equipment%20Design.md#5-shields-e16-m1-d02-binding-clarification-9) (E16-M1); active use consumes the one existing reaction; protection stays inside the cap of 3 |
+| Magical barriers | Magic module: [Magic](Magic.md) (E04-M1); protection stays inside the cap of 3 |
 | Natural armor | Future species and creature modules |
 | Energy shields | Future technology module |
 

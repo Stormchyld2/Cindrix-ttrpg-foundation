@@ -1,6 +1,6 @@
 # Abilities and Talents
 
-**Status of this file.** Part 1, the Universal Ability Framework (E03-M1), is **implemented and self-verified on 2026-12-24, awaiting Atlas's independent verification and the owner's formal acceptance. It is not accepted and not closed.** Part 2 (talents, traits, advantages and disadvantages, E03-M2) is **not developed**: this file says nothing about it beyond the boundary stated under Part 2. Approval authority for Part 1: owner decisions E03-D01 to E03-D18 (Option A each) with the six binding clarifications, recorded as CF-143 to CF-161, as amended by CF-163 and CF-164, and the owner's implementation directive of 2026-12-24 20:48Z (CF-165). The full approved decision package is [E03 Part 1: Baseline Review and Owner Decision Package](../Development/E03-Part-1-Baseline-Review-and-Owner-Decision-Package.md); where this file and the package differ, the package's binding clarifications govern and the difference is a defect to report.
+**Status of this file.** Part 1, the Universal Ability Framework (E03-M1), is **implemented and self-verified on 2026-12-24, awaiting Atlas's independent verification and the owner's formal acceptance. It is not accepted and not closed.** Part 2 (talents, traits, advantages and disadvantages, E03-M2) is **implemented and self-verified on 2026-12-24 under CF-172** (sections 17 to 23), with the shared resistance procedure of section 10.5; independent verification and acceptance of Part 2 are outstanding. Approval authority for Part 1: owner decisions E03-D01 to E03-D18 (Option A each) with the six binding clarifications, recorded as CF-143 to CF-161, as amended by CF-163 and CF-164, and the owner's implementation directive of 2026-12-24 20:48Z (CF-165). The full approved decision package is [E03 Part 1: Baseline Review and Owner Decision Package](../Development/E03-Part-1-Baseline-Review-and-Owner-Decision-Package.md); where this file and the package differ, the package's binding clarifications govern and the difference is a defect to report.
 
 **What this file is.** One optional framework that defines **how an ability is specified, gated, activated, resolved, sustained, interrupted, stacked, resisted, countered, balanced and recorded**. It does not define what any ability does. It contains **no ability, no catalogue, no numerical value, no die, no resource pool, no action allowance, no cooldown and no new statistic.** Every effect is applied through the rule that already owns it. The governing principle is that of the approved ability research decision (RD-005): **standardize how abilities are defined, not what abilities are capable of doing.**
 
@@ -41,7 +41,7 @@ An **ability** is a capability that creates an effect, an access gate or an exce
 
 **Category is a label.** The Category field names a kind of ability (for example innate, learned, granted, item-borne, occupational, magical, psychic, species, technological, equipment, supernatural, ritual, or a game's own kind). It is not a separate system and it grants nothing.
 
-**Words kept apart.** Part 1 uses only "ability" and the Category field. *Trait* keeps its F07A meaning (personality, no modifiers); *advantage* keeps its F07 stage 15 meaning (one primary advantage, no combat bonus); *edge* is the optional Resolve rule; *condition* means a state under F12B, an item's condition under F17, or nothing else; *profile* means a campaign, harm, species or economic profile; *resistance* means a CON exposure check, natural protection under the species rules (E01-D10) or Resilience in Psychology; *recovery* in the record means a requirement before an ability can be used again, not F13 recovery. Part 2 decides whether talent, trait, advantage and disadvantage each mean a different kind of ability. Part 1 gives none of those words a new meaning.
+**Words kept apart.** Part 1 uses only "ability" and the Category field. *Trait* keeps its F07A meaning (personality, no modifiers); *advantage* keeps its F07 stage 15 meaning (one primary advantage, no combat bonus); *edge* is the optional Resolve rule; *condition* means a state under F12B, an item's condition under F17, or nothing else; *profile* means a campaign, harm, species or economic profile; *resistance* means a CON exposure check, natural protection under the species rules (E01-D10) or Resilience in Psychology; *recovery* in the record means a requirement before an ability can be used again, not F13 recovery. Part 2 decides whether talent, trait, advantage and disadvantage each mean a different kind of ability. Part 1 gives none of those words a new meaning. *(Part 2, section 17, now fixes the meaning of talent, disadvantage, trait and advantage; those meanings do not change the sentences above.)*
 
 ## 4. The ability record (E03-D04, RD-005)
 
@@ -287,6 +287,22 @@ Protection from harm is the single procedure approved in E01-D10: a **rating of 
 
 **Link to the E01 rule file (BF06 closed).** The E01 rule file now exists: [Species and Physiology section 9](Species%20and%20Physiology.md#9-natural-armor-resistance-immunity-and-vulnerability-e01-d10-owner-clarification) states natural protection, vulnerability and immunity as one rule. Innate abilities of a species are written in this framework: [Species and Physiology section 7](Species%20and%20Physiology.md#7-innate-abilities-e01-d08-owner-clarification).
 
+### 10.5 The shared resistance procedure (approved extension, CF-172; binding clarification 6)
+
+This is the **reusable procedure** that section 10.3 asks owning modules to propose. It is approved by the owner for **magic, psychic abilities, curses and every other module** that needs a non-harm effect resisted. It adds **no die, number, pool, action or statistic**: it only fixes which existing procedure applies, so nobody chooses one afterwards.
+
+**Each effect record states three things in its Interactions field, and they are not interchangeable at the GM's discretion:**
+
+| The record states | Allowed values (all existing) |
+|---|---|
+| **The procedure** | **Opposed:** the source makes the ability's own check and the target makes a resistance check, resolved as an opposed check under Resolution. **Passive:** the target makes one check against a named difficulty on the Resolution R03 ladder, used where no actor opposes (a standing hazard, a persisting effect, an effect set earlier). **None:** the effect is harmless or cooperative |
+| **The governing attribute** | One of the existing attributes the owning rules already use for resistance: **CON** for bodily exposure, **WIL** for pressure or mental strain, **DEX** for evasion of an area. A module may name another existing attribute only where an existing rule already does |
+| **The outcome determination** | **Opposed:** outcome degree first, then signed margin, with the existing tie procedure. The effect applies only where the source's result strictly beats the target's. **Passive:** the effect applies on a failed resistance check and not on a success. In both, any scaling by degree is the one the record states under **Scaling**; if it states none, the effect applies in full or not at all |
+
+**Rules.** A record that needs resistance and does not state all three is unavailable for play (section 10.3). The GM may not switch an effect from opposed to passive, or change the attribute, during play. The cap of 3 stays with harm protection only and is never applied to these checks. Resistance never grants an extra action or reaction: the target's one reaction (Time and Actions) is used only where the record names a reaction defense. A persisting effect is resisted again only where the record's Maintenance or Termination says so.
+
+**Examples (non-normative).** An effect that dulls a target's senses: opposed, source check against the target's **CON**; applies on a strictly higher source result. A frightening presence: passive, **WIL** against a stated ladder difficulty. A beneficial aura on an ally: none.
+
 ## 11. Counteracting, suppression and dispelling (E03-D12, RD-014)
 
 1. **Counteracting** is an authorized attempt to prevent, interrupt, suppress, remove or neutralize an effect. Four outcomes are distinct: **interruption** prevents completion; **suppression** temporarily disables operation; **removal** ends an existing effect; **neutralization** addresses its active cause where the effect permits.
@@ -495,7 +511,81 @@ This is the existing illustrative ability A (interposing guard) written out in f
 
 # Part 2. Talents, traits, advantages and disadvantages (E03-M2)
 
-**Not developed.** Part 2 is a separate package (E03-M2) and is not authorized by the Part 1 approval. It will decide what the words talent, trait, advantage and disadvantage mean as kinds of ability, and its own mechanics. Until then, F10's "trait" (personality) and F07's "advantage" keep their present meaning (section 3).
+**Status.** Implemented and self-verified 2026-12-24; independent verification, owner acceptance, calibration and playtesting outstanding. Approval authority: owner decisions E03-M2-D01 to D08 (Option A each) of the [E03 Part 2 package](../Development/E03-Part-2-Consolidated-Owner-Decision-Package.md) and the nine binding clarifications, approved 2026-12-24 23:20Z and recorded as CF-172. Part 2 **adds no field, die, pool, currency, number, action category or action exception.** It is part of the existing elective module E03-ABIL.
+
+## 17. The four words (E03-M2-D01)
+
+| Word | Meaning | Mechanical? |
+|---|---|---|
+| **Ability** | Any capability written as an ability record (section 3) | Yes |
+| **Talent** | A chosen or granted **ability record** with Category **Talent**: something a character learns, is trained in or is given, beyond ordinary use of skills and competencies | Yes |
+| **Disadvantage** | An **ability record** with Category **Disadvantage**, whose effect is a limitation on its holder | Yes |
+| **Trait** | Keeps its F07A meaning: a personality prompt with **no modifiers** and no mechanical effect | No |
+| **Advantage** | Keeps its F07 stage 15 meaning: the one primary background advantage, grounded, with **no automatic modifier**. Where a game wants an advantage to have a mechanical effect, that effect is written as a **talent** and the advantage names it | No, unless written as a talent |
+
+No rule outside this file is rewritten. **A game that wants a "mechanical trait" calls it a talent or a disadvantage.** The Category field remains a label (section 3) and grants nothing. Talent and Disadvantage are two Category values among the games' own; a game may add others.
+
+## 18. Talents (E03-M2-D02, D05)
+
+**Acquisition uses only existing routes** (section 12.2). A talent is obtained by (1) a **grant** from a species profile, class, occupation or affiliation that explicitly authorizes it, or (2) **advancement** through the existing training rules the record names (training project, competency level or other prerequisite, [Advancement and Training](Advancement%20and%20Training.md) section 6). There is **no talent budget, no talent point, no experience currency and no separate advancement track.** CDR is not a currency.
+
+**How many a character may take at creation is a game-profile field with no Foundation default.** The profile states the count (including none). A creation grant does not give a second starting package. The collective balance review (section 13) is the check on a character's talents taken together. No hard cap exists in the Foundation.
+
+**What a talent may do.** A talent record may only:
+
+1. **Unlock** a use, access or permission through the five gates (section 12.1);
+2. **Apply an existing mechanic by reference** (for example the existing assistance bonus, the existing Push, a natural-attack rule, an existing protection rule inside its cap);
+3. Carry a **situational Modifier whose value is supplied in the game's profile and approved by the owner**, tested under sections 9 and 13.
+
+The Foundation supplies **no modifier value, no action exception and no talent catalogue.** A talent never grants an extra action or reaction (section 6) and never changes a rule it does not name.
+
+**Extensions remain possible (binding clarification 1).** The forms above are the forms **approved today**. They do not permanently prohibit a later owner-approved mechanical extension, which is added to this section as an approved extension and must remain compatible with the Universal Ability Framework (sections 4 to 15).
+
+## 19. Disadvantages (E03-M2-D03, D04, D08)
+
+**Nothing is given back.** A disadvantage gives **no creation points, no extra skills, no extra talents and no advancement benefit.** It is voluntary. Where the table has elected the optional Resolve module (F28A), a disadvantage may earn Resolve **only under F28A's own earning rule**; Part 2 adds no amount.
+
+**Mechanical form.** A disadvantage acts only through channels that already exist:
+
+| Channel | Rule that owns it |
+|---|---|
+| A **condition** | F12B conditions |
+| A **restriction** on activation, access, acquisition, target or effect (section 12.1) | Part 1 |
+| A **situational Modifier** through the penalty channel the owning rule already uses | Section 9.4; the cap of 3 and Resolution R03 unchanged |
+| A **complication** the GM offers when a stated trigger occurs | Part 1 Trigger and Termination fields |
+
+**No automatic failure. No new numeric penalty. No second penalty from the same cause.** A condition cannot be relabelled as an attribute Modifier to evade a cap (section 9.4). Each disadvantage is **one record** whose **Trigger** states when it applies and whose **Termination** states when it ends; an ability that does not state both is not available for play.
+
+**Safeguard (D08).** A disadvantage models an **in-fiction limitation only**. It never defines a real-world group, disability or health condition as a character flaw. A disadvantage touching mental or emotional experience follows the negotiated rules of [Psychology](Psychology.md) (player and GM agreement, review, no forced play). **A player may decline any disadvantage.**
+
+## 20. Changing, replacing and losing (E03-M2-D06)
+
+- **No free swap.** A talent is changed or replaced only by an in-play event or by advancement under the existing training rules, with GM agreement. There is no respec.
+- A disadvantage **ends by its stated end condition** or by table agreement through play. It is never bought off with points.
+- **Losing a prerequisite suspends use and does not erase what was learned; restoring it restores use** (section 12.3). Regaining access does not refund resources or reset duration.
+- A **duplicate source** gives the same record once (section 12.4). A second source changes only what the record states.
+
+## 21. Switches and independence (E03-M2-D07, binding clarification 2)
+
+Part 2 is **part of E03-ABIL**, not a new module and not a new index entry. A profile switches **talents** and **disadvantages** on **separately**, and **both are off unless the profile turns them on.** No preset changes name.
+
+**Module independence.** Switching talents or disadvantages off **never disables** innate species abilities (E01), class-granted abilities (E02), magic (E04), psychic powers or any other ability governed by Part 1. Those abilities remain valid records under the framework whatever the talent and disadvantage switches say. Module continuity (section 15) is unchanged: preserved records give no continuing benefit while their module is off and nothing is restored on re-enabling.
+
+## 22. Records and sheets (Part 2)
+
+A talent or disadvantage uses the **same 25-field record** and the same sheet entry (section 14). **No field is added.** Category is **Talent** or **Disadvantage**. A disadvantage's Trigger and Termination are required content (section 19). The [Ability template](../Templates/ABILITY.md) carries the two labels as prompts.
+
+## 23. Examples and tests (non-normative)
+
+*[game value] marks something a game would supply. These examples approve nothing.*
+
+1. **Talent as an unlock (three genres).** A "field medic" talent: Prerequisites a competency level; Effect: the holder may attempt a treatment the ordinary rules allow only with a kit, using improvised supplies, at the existing difficulty; no new modifier. The same record shape serves a fantasy herbalist and a starship surgeon.
+2. **Talent that applies an existing mechanic.** "Steady hands": the holder counts as a helper under the existing assistance rule for a named task. No new bonus is written; the existing +5 applies.
+3. **Disadvantage.** "Fear of deep water": Trigger: the holder must enter deep water; Effect: the existing pressure check (Psychology) applies at the difficulty the GM states; Termination: ends when the holder resolves the fear through the negotiated Psychology procedure or the table agrees. No points returned.
+4. **A game with talents off.** Everything else works: species, class, magic records remain valid (section 21).
+5. **Classless character.** Takes talents only by grant or training, never from a point pool.
+
+**Scenario tests that must remain true.** Duplicate acquisition gives one record. Lost prerequisite suspends and restoration resumes. A condition-based disadvantage cannot be relabelled. Disabling disadvantages leaves innate abilities valid. A talent grants no action or reaction. A disadvantage returns nothing.
 
 ---
 
@@ -507,12 +597,12 @@ Recorded on approval (package section 15); **not resolved by Part 1** and not to
 |---|---|---|
 | 1 | **Stamina expenditure.** No approved Stamina spending amount exists. A module may make an ability cost Stamina only in amounts it brings and the owner approves (section 7) | The first domain module that needs one (expected E04) |
 | 2 | **Sustained-effect capacity.** Each domain module states maintenance, capacity and compatibility before its abilities are available; playtesting must test them (section 8.4) | Each domain module; E04-M1 first |
-| 3 | **Non-harm resistance procedures.** A non-harm effect that requires resistance and has no adequate approved procedure is unavailable until the owning module proposes one and the owner approves it; a broadly reusable one is added to section 10 by approved extension | Each owning module (E07-M1 for mental effects); owner approval |
+| 3 | **Non-harm resistance procedures.** A non-harm effect that requires resistance and has no adequate approved procedure is unavailable until the owning module proposes one and the owner approves it; a broadly reusable one is added to section 10 by approved extension | Each owning module (E07-M1 for mental effects); owner approval | **Shared procedure approved (CF-172): section 10.5.** Each owning module still names its three required statements and any further procedure for a different need needs owner approval
 | 4 | **Stacking definitions and combination review.** Each ability defines its stacking; combinations are reviewed collectively; calibration and playtesting remain mandatory (sections 9 and 13) | Each domain module; E17-M2 final check |
 | 5 | **Module continuity wording.** The continuity rule in Optional Rules is cited, not changed (section 15) | Done in Part 1; stands |
 | 6 | **Fifteen-topic core compatibility check.** Performed before any rule was written: no genuine conflict ([record](../Validation/Release%20Acceptance/E03%20Evidence/Core%20Compatibility%20Check.md)) | Done; awaits Atlas's independent verification |
 | 7 | **E01 link.** Done: section 10.4 now links the E01 rule file (E01 implemented and self-verified 2026-12-24) | Done |
-| 8 | **Action exceptions, trait wording, calibration and playtesting** remain with the downstream packages and the closing calibration and playtest work (FEX-40) | E03-M2, domain modules |
+| 8 | **Action exceptions, calibration and playtesting** remain with the downstream packages and the closing calibration and playtest work (FEX-40). Trait wording is settled by Part 2 section 17 (CF-172) | Domain modules |
 
 ---
 

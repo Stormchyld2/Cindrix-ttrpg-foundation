@@ -1,0 +1,57 @@
+# Wave 2 and Wave 3 Implementation and Verification (E03-M2, E02-M1, E04-M1, E10-M1, E16-M1)
+
+Implementation self-verification, 2026-12-24, on main `543a626`. **This is not independent verification and not acceptance.** Atlas's consolidated independent verification and the owner's acceptance are outstanding; Wave 4 is released only after both (CF-172). Authority: owner authorization 2026-12-24 23:20Z, CF-172 to CF-194 (22 decisions, Option A each, nine binding clarifications). Decision packages: [E03 Part 2 and E02-M1](../../../Development/E03-Part-2-Consolidated-Owner-Decision-Package.md); [Wave 3](../../../Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md).
+
+## 1. Deliverables
+
+| Milestone | Where implemented | Template |
+|---|---|---|
+| E03-M2 | [Abilities and Talents](../../../Rules%20and%20Mechanics/Abilities%20and%20Talents.md) Part 2 (sections 17 to 23) and section 10.5, the shared resistance procedure | [ABILITY](../../../Templates/ABILITY.md) (Category and Resistance prompts) |
+| E02-M1 | [Classes and Specializations](../../../Rules%20and%20Mechanics/Classes%20and%20Specializations.md) | [CLASS](../../../Templates/CLASS.md) |
+| E04-M1 | [Magic](../../../Rules%20and%20Mechanics/Magic.md) | [PARADIGM](../../../Templates/PARADIGM.md) |
+| E10-M1 | [NPCs](../../../Game%20Master/NPCs.md), section E10-M1 | [NPC-OR-CREATURE](../../../Templates/NPC-OR-CREATURE.md) (additive) |
+| E16-M1 | [Equipment Design](../../../Rules%20and%20Mechanics/Equipment%20Design.md) | [EQUIPMENT-CATEGORY](../../../Templates/EQUIPMENT-CATEGORY.md) (additive) |
+
+Also updated: Optional Rules rows E02-CLASS, E04-MAGIC, E10-CREA, E16-EQUIP and the E03-ABIL and E01-E10 rows; Mechanical Index MI-038 to MI-041; Template Inventory (25 templates); Character Creation, Combat, Inventory Rules, Advancement and Training, Crafting and the READMEs; the registers (CF-172 to CF-194, CH-0055, DL-0067, CM-0043, CAN-059 to CAN-062, Development Register, Roadmap). Replaced passages (26) are archived verbatim with SHA-256 in [E02 to E16 Wave Corrections](../../../Archive/Superseded%20Material/E02-E16%20Wave%20Corrections.md).
+
+## 2. Binding clarifications
+
+| # | Clarification | Where |
+|---:|---|---|
+| 1 | Talent flexibility | Abilities and Talents section 18, last paragraph |
+| 2 | Module independence | Abilities and Talents section 21; echoed in Classes section 2, Magic section 2 |
+| 3 | Classless and hybrid parity | Classes section 4 |
+| 4 | Class architecture; learned vs membership-dependent | Classes sections 3 and 7.3 |
+| 5 | Magical resources | Magic section 7 |
+| 6 | Resistance | Abilities and Talents section 10.5; Magic section 8; ABILITY template |
+| 7 | Morale resolution | NPCs section E10.5 |
+| 8 | Collective creatures | NPCs section E10.4 |
+| 9 | Shield operation | Equipment Design section 5 |
+
+## 3. Decisions
+
+All 22 are implemented as approved: E03-M2-D01 to D08 (CF-173 to CF-180), E02-M1-D01 to D04 (CF-181 to CF-184), E04-M1-D01 to D04 (CF-185 to CF-188), E10-M1-D01 to D03 (CF-189 to CF-191), E16-M1-D01 to D03 (CF-192 to CF-194).
+
+## 4. Scripted verification
+
+132 checks (register and decision presence, nine clarifications in CF-172, structure of each new rule and record, field counts, Optional Rules and Mechanical Index rows with matching columns, template inventory counts, unchanged owning files, archive originals verbatim in `543a626` with matching hashes, and cross-reference links): **132 of 132 pass** in the working tree. Fresh-clone read-back result is recorded in section 7. A separate numeric-token review of the new rule text found only numbers that already exist in the rules cited (the 100-point allocation and its 80 + 20 and 60 + 20 + 20 splits, protection 0 to 3 and the cap of 3, the existing +5 assistance, the 25 fields, section references). **No new number, die, pool, currency, action category or action exception was introduced.**
+
+**Scope.** No change to Time and Actions, Resolution, Injuries and Recovery, Psychology, Attributes, Species and Physiology, Skills, Competencies, Occupations or Survival (diff against `543a626` is empty). Additive pointer text only in Combat, Inventory Rules, Character Creation, Advancement and Training.
+
+## 5. Judgments for Atlas
+
+- **J1.** Category labels Talent and Disadvantage; no new ability field.
+- **J2.** If a class ability record states neither learned nor membership-dependent, it is treated as learned (kept on leaving). Needed to make the silence case defined.
+- **J3.** The morale lead rule (commander, else the GM-named lead, else next named) and the mapping of existing result bands to the five responses (critical or exceptional success to Resolute; strong or standard to Hesitant; failure to Disengaging; critical failure to Breaking, or Yielding where no escape exists). Clarification 7 required both to be stated; neither adds a statistic, number or tracker.
+- **J4.** New identifiers E02-CLASS, E04-MAGIC, E10-CREA, E16-EQUIP and MI-038 to MI-041. E10-M1 is placed in the existing NPCs file, not a new file.
+- **J5.** The retired 1 to 5 durability scale: three active Crafting passages edited, originals archived. The Phase 1 approval row U16-15 is left unchanged as a historical record.
+- **J6.** Shield rule: passive or active defense, not both, for one attack.
+- **J7.** The imported NPC-OR-CREATURE and EQUIPMENT-CATEGORY templates received additive sections; their originals remain in Archive/Template History.
+
+## 6. Not done, by design
+
+Calibration, human playtesting, paper-play usability. No spell, class, creature, item, cost amount or catalogue. E04-M2, E05 to E09, E10-M2, E14, E17 and later packages are not started. Wave 4 decisions are prepared separately and not asked here.
+
+## 7. Commits and read-back
+
+Recorded after the commits (section appended below).

@@ -184,15 +184,15 @@ The eighteen-stage outline is the owner-approved sequence of package U04 (U04-06
 | 2 Concept | Character identity and intended role |
 | 3 Species | Optional approved physiological profile ([Species and Physiology](Species%20and%20Physiology.md); one profile; species change applied after the primary award, before any age trade) |
 | 4 Culture/origin | Optional background context |
-| 5 Pathway | Class, occupation, classless or hybrid |
+| 5 Pathway | Class, occupation, classless or hybrid ([Classes and Specializations](Classes%20and%20Specializations.md), E02-M1) |
 | 6 Attributes | Recorded generation method and primary award |
 | 7 Life stage | Optional age trades and original rolls |
 | 8 Derived statistics | Calculated from effective attributes |
 | 9 Background skills | Authorized grants |
 | 10 Personal skills | Allocated points |
 | 11 Competencies | Eligible starting training |
-| 12 Specialization | Optional subclass or specialization |
-| 13 Abilities | Optional traits, talents and abilities. Abilities follow [Abilities and Talents](Abilities%20and%20Talents.md) when that module is on; talents and traits belong to its Part 2, not yet developed |
+| 12 Specialization | Optional subclass or specialization ([Classes and Specializations](Classes%20and%20Specializations.md)) |
+| 13 Abilities | Optional traits, talents and abilities. Abilities follow [Abilities and Talents](Abilities%20and%20Talents.md) when that module is on; talents and disadvantages follow its Part 2 (E03-M2) when switched on; trait keeps its F07A personality meaning |
 | 14 Qualifications | Optional languages and credentials |
 | 15 Dossier | History, motivations, relationships and advantage |
 | 16 Resources | Funds, equipment and assets |
