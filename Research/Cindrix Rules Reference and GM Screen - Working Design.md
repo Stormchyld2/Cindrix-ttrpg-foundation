@@ -118,3 +118,7 @@ Owner explicitly prohibits SQL of any kind in the Rules Reference Foundation and
 ## YAML format clarification — 2026-12-24
 
 Owner confirms YAML (.yaml/.yml) is acceptable alongside Markdown and JSON. This supersedes the earlier exclusion of YAML; Markdown remains the authoritative document format, JSON remains the selected structured application storage format, and YAML is permitted for structured metadata/configuration where appropriate. Exact JSON/YAML ownership and schema conventions remain open; avoid duplicate authoritative data. The absolute prohibition on SQL, including embedded databases and derived indexes, remains unchanged. No software implementation authorized.
+
+## Approved file-format responsibilities — 2026-12-24
+
+Owner approved the division of responsibilities: Markdown for rules, mechanics, procedures, tables, reference material and documentation; YAML for document frontmatter, module definitions, game profiles and human-maintained metadata; JSON for application settings, saved layouts, bookmarks, search indexes and application-generated data. Maintain one authoritative representation of each datum; derived indexes and generated representations must be rebuildable and must not become competing sources. Persistent storage remains file-based with no SQL of any kind. Exact schemas, non-SQL indexing algorithms, docking and PDF implementation remain open. No software implementation authorized.
