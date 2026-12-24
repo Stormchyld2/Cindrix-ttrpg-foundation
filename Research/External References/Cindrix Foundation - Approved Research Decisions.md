@@ -1533,3 +1533,212 @@ What do you think of this approach?
 Read-only baseline inspected during R51 discussion: [Comparative SRD Research.md](Comparative%20SRD%20Research.md), [Individual Rule template](../../Templates/INDIVIDUAL-RULE.md), [Skill or Competency template](../../Templates/SKILL-OR-COMPETENCY.md), and [Template Inventory](../../Templates/TEMPLATE-INVENTORY.md). The inventory identifies spells and abilities as outstanding and mechanically dependent on E03–E09. Reconcile the approved documentation standard with those packages and existing templates when scheduled; preserve existing mechanics and their approval status. No new E-series implementation, mechanical values, template changes or authoritative rule changes are authorized by this research entry. Printable ability cards remain optional and deferred to Phase 4. Documentation approval is not implementation, independent verification or human playtesting.
 
 **Next discussion:** R71–R72 — environmental hazards.
+
+
+---
+
+## RD-006 — Environmental hazard design, warning, exposure and mitigation (R71–R72)
+
+**Owner decision date:** 2026-12-24. **Status:** Approved design/documentation direction under the owner's delegated authorization for routine, compatible research recommendations; awaiting scheduled reconciliation and implementation where a documentation gap remains. Existing approved mechanics stay in effect. This entry is the complete design specification prepared under that authorization, not a summary of an earlier approved discussion or a representation that Jay separately approved each sentence.
+
+**Owner direction (verbatim):**
+
+> I tell you what I have liked your recommendations on all these so far go ahead and do each of these with your recommendation and only bring to me the ones that are complex and need discussing if they are the small ones make sure there is no conflict and go with your recommendation we will compare all this at the end and do an audit on compatability later
+
+> and make sure you commit these in detail not summary
+
+### Scope and governing principle
+
+Hazards should arise from the game world, signal danger through discoverable information where such information exists, create meaningful decisions, and produce consequences according to existing mechanical rules. A hazard need not cause injury to matter: it may obstruct a route, constrain visibility, consume supplies, disrupt an objective, exhaust characters, expose them to illness, or make otherwise manageable conditions dangerous.
+
+A hazard is neither an adversary that requires a complete NPC record nor a separate resolution engine. Use one common design and documentation specification, expandable game-specific profiles and the existing exposure, harm, condition, investigation, travel, survival, time and recovery mechanics. The same approach supports mundane, technological, environmental and supernatural dangers, with particular effects permitted only where the relevant module and profile have approved them.
+
+The foundation of this recommendation is **identify the danger, permit meaningful responses, determine when exposure actually occurs, resolve its established consequences once, and establish when it ends.** Do not require every hazard to be avoidable in every circumstance or every warning to be immediately apparent; do not withhold observable clues or make a necessary clue depend on one successful check. The existing rules on character knowledge, feasible actions, concealed obstacles and player agency govern access to information and responses.
+
+### 1. Existing authority and actual gap
+
+The following are existing provisions, not new mechanics established by this entry:
+
+| Existing source | Applicable provision | Disposition |
+|---|---|---|
+| U15 — Survival, complete approved design provisions, Environmental hazard library | Expandable hazard categories; standardized hazard ID, classification, intensity, exposure trigger, susceptibility, exposure interval, resistance, difficulty, consequences, protection, mitigation, recovery and escalation | Retain all fields and authority. |
+| U15 — Shelter and protection | Contextual shelter effectiveness; shelter does not automatically restore health or remove conditions | Retain. |
+| F19C — Core Environmental Hazards, owner approval dated 2026-12-15 | Advance declaration, routine avoidance, uncertain D100 avoidance, F13 resistance for ongoing internal exposure, F12B for area effects, declared next exposure interval, applicable protection, existing injury and recovery | Retain all procedures, profiles, values and exceptions. |
+| F19C.1 — Hidden obstacles and persistent scene hazards (OD-32) | Observable cues, appropriate detection, ordinary checks, feasible alternatives, actual trigger, no duplicate checks or consequences, active/inactive/ended state | Retain without a second hidden-hazard system. |
+| GM catalogue H-01–H-22 | Twenty-two configurable reference profiles with harm/effect, signs, checks and mitigation | Retain exact source records and provisional calibration; derived games may replace or extend them. |
+| F11 — Time and Actions | Authoritative campaign clock and event/interval timing | Use elapsed or calendar-based timing according to its existing rules; never depend on real-world session boundaries. |
+| Universal Progress Tracking | Single standardized extended-task framework, with an independent danger tracker when justified | Use only when genuinely cumulative work or a developing consequence requires a tracker. |
+| RD-004 R48–R49 | Design direction for encounter complications, objectives, meaningful alternatives and contextual threat | Coordinate at scheduled implementation; RD-004 remains an approved design direction, not an already implemented mechanic. |
+| Phase 4 Template Inventory | Environmental hazard template remains outstanding | Complete the documentation template when scheduled using existing approved mechanics and correctly classified profile data; do not generate new statistics to fill it. |
+
+The research therefore does not reveal a need for new dice, a new hazard severity ladder, universal exposure cadence, new damage system or a separate environmental resistance attribute. The principal value is a coherent specification and compact application guidance tying existing procedures together. Reconcile within existing authority rather than duplicate it.
+
+### 2. R71 — Standardized hazard specification
+
+#### Classification
+
+Retain the existing expandable U15 hazard library:
+
+| Category | Illustrative application |
+|---|---|
+| Temperature | Heat, cold, freezing |
+| Atmospheric | Smoke, toxic air, insufficient oxygen |
+| Weather | Storms, blizzards, severe winds |
+| Geological | Earthquakes, unstable terrain, volcanic activity |
+| Aquatic | Flooding, submersion, currents |
+| Biological | Disease, parasites, contamination |
+| Chemical | Toxic substances, corrosive environments |
+| Radiation | Fictional harmful radiation exposure |
+| Supernatural | Cursed terrain, magical storms, spiritual contamination |
+| Extraterrestrial | Vacuum, unusual gravity, alien environments |
+
+A hazard can belong to more than one descriptive category. Categories do not grant automatic penalties, set intensity, determine susceptibility or establish an additional check. They help a game designer and GM identify the relevant profile and its mechanical dependencies. The list is expandable by derived games; new categories or fictional profiles do not authorize new effects without the ordinary approval procedure.
+
+#### Profile and scene records
+
+A profile defines the reusable characteristics of a hazard. A scene instance identifies the particular hazard, affected area, current circumstances and any state that changes during play. The scene record references the profile; it must not duplicate the profile's arithmetic, character conditions, inventory or campaign calendar.
+
+A single established hazard profile may be used in many locations and encounters. Individual occurrences may have different circumstances or authorized configurable values. Separate scene records are warranted only when they represent genuinely different locations, triggers, exposure intervals or states that matter in play. A GM may record a single combined group event when existing area/group rules allow, while preserving individual susceptibility, protection, consequences and exceptions.
+
+#### Full development specification
+
+All existing U15 fields are retained. Additional documentation prompts below make explicit the F19C and F19C.1 information already needed for adjudication and related record ownership. They are not additional statistics.
+
+| Field | Required information where applicable |
+|---|---|
+| Stable hazard ID and title | Unique existing or newly authorized reference; concise identification. |
+| Classification and description | Applicable category and what the hazard represents in the fictional world. |
+| Profile authority and status | Owning rule, game configuration, source, approval status, and provisional/playtested status of values. |
+| Intensity | Applicable existing harm profile or other authorized consequence severity; distinguish descriptive threat from an operative harm profile. |
+| Affected area or target | Who or what can be exposed and the relevant abstract location, boundaries or reach; no grid required. |
+| Susceptibility | Which entities can be affected and relevant approved exceptions, resistances or immunities. |
+| Warning and clues | Observable signs, relevant advance information, conditions under which they can be perceived and applicable knowledge/observation procedure. Distinguish clues from hidden causes. |
+| Exposure trigger | Fictional event or condition that actually makes the hazard apply; presence nearby does not automatically equal harmful exposure. |
+| Exposure interval and duration | Whether the hazard is one-shot, continuing or recurring, the applicable next consequential exposure interval and when to reassess; use F11. |
+| Avoidance | Feasible choices that prevent exposure, including alternate routes, preparation or withdrawal where circumstances permit. |
+| Resistance | Applicable existing skill/attribute or internal exposure procedure; identify which rule owns the check and when no roll is needed. |
+| Difficulty | Established authorized modifier or applicable existing ladder, declared under the governing resolution rules; no new numeric ladder. |
+| Consequences | Exact established effect and the owning subsystem, including distinctions between damage, fatigue, stress, conditions, resource loss, delay, obstruction or other outcomes. |
+| Protection | Applicable equipment, shelter, abilities or other established protective effects; coverage, limitations and rule references. |
+| Mitigation and intervention | Feasible actions and their established effects on exposure, difficulty, duration, conditions or consequences. |
+| Escalation | Established changes, event triggers, thresholds or ongoing danger; use an existing progress/danger tracker only where appropriate. |
+| End or deactivation | What causes the hazard to cease, become inactive for the scene or stop affecting a particular participant; distinguish stopping exposure from removing its consequences. |
+| Recovery | Treatment, rest or other authorized recovery/removal procedures for remaining effects, with owning rule references. |
+| Interactions and exceptions | Applicable area effects, concurrent hazards, repeated exposure, condition ownership, species exceptions, travel/supply interaction and any existing specific rule that takes precedence. |
+| Dependencies and examples | Authoritative mechanical links and illustrative tabletop examples where they clarify use; examples do not create new profile values. |
+
+Not every hazard needs every detail in active play. Unused development prompts may be marked inapplicable; no GM is required to keep a full record of an insignificant environmental feature that has no meaningful consequence. Necessary information must, however, be accessible before resolving a consequential exposure. Do not treat a completed template as approval of its contents or evidence of numerical balance.
+
+### 3. R72 — Hazard warning, exposure, mitigation and recovery
+
+Use the following organizational sequence to present the existing procedures. It is a reference to their governing rules, not a second mechanical procedure that adds rolls or consequences to them.
+
+#### A. Establish the circumstances and warning
+
+Before resolving an uncertain hazard interaction, establish the affected area or participants, relevant available warning, feasible avoidance, actual exposure trigger, applicable harm or other effect profile and the next consequential interval if applicable. The applicable values come from the chosen profile and existing rules. An interval may not be shortened retroactively because the GM sees an unfavorable or favorable result.
+
+Obvious signs require no observation roll. If discovering usable information is uncertain and the character can perceive it, apply the appropriate existing Search, immediate noticing or knowledge rules. Do not allow information unavailable through the character's senses or established methods to appear by arbitrary luck. A partial understanding can be meaningful without disclosing an entire hidden mechanism or exact mechanical figures. Use F15 for clue access and necessary information; do not introduce a mandatory detection check before every hazard.
+
+#### B. Determine whether exposure can be avoided
+
+Players may respond to the situation through feasible actions, such as choosing another route, delaying an approach, using appropriate protection, securing assistance, altering an objective or leaving the area. Routine feasible avoidance is automatic. If an attempt to prevent exposure is uncertain, use the single applicable ordinary check under existing rules; declare stakes, timing and applicable difficulty before adjudication.
+
+Failure to notice or avoid a hazard is not in itself an automatic additional injury. Failure produces the established consequence only if the actual trigger or exposure takes place. Follow any existing rule-specific consequence of the attempt. Do not require a successful detection check followed by mandatory avoidance simply to add tension.
+
+#### C. Resolve the correct consequence once
+
+| Situation | Existing authority and treatment |
+|---|---|
+| Ordinary uncertain avoidance | Relevant D100 resolution under R01/R03 and F19C/F19C.1; failure leaves the character exposed if the triggering event occurs. |
+| Continuing internal exposure | F13 resistance procedure; do not add a second avoidance check for the same consequential exposure. |
+| Area effects and Burning | F12B owns affected-area resolution and recurring conditions; do not roll separately for the same effect under a second hazard rule. |
+| Direct environmental harm | Established F12 D20 environmental harm procedure and declared profile; no degree bonus. Apply genuinely applicable protection once and F13 injury severity as specified. |
+| Distinct psychological pressure | F14 only when the circumstances represent a distinct pressure event; not an automatic extra consequence on every harm roll. |
+| Visibility or movement restriction | Apply the existing condition, sight-based or F19/F19B travel procedure, rather than converting a restriction into automatic injury. |
+| Exertion or changed supply requirements | F19B and F20 govern their respective outcomes; use one applicable accounting method, without charging the same loss twice. |
+| Disease or contamination | F20A and the existing exposure, resource and treatment procedures govern; not an automatic new damage roll. |
+| Other fictional effects | Reference the governing approved module and specific profile; if none exists, the effect remains a design question, not an improvised universal mechanic. |
+
+Distinct effects with independent established causes can coexist where the governing rules permit. For example, a scene could have a travel obstacle and a separate actual exposure; duplicate descriptions of the same exposure do not create duplicate checks, injury, depletion or psychological penalties. Apply protection and reductions in the order prescribed by the governing procedure; this record does not change that order or the numerical values.
+
+#### D. Distinguish one-shot, continuing and developing hazards
+
+| Pattern | Treatment |
+|---|---|
+| One-shot | An established event occurs once. Resolve the applicable consequence, then mark that instance ended or otherwise record its effect if relevant. No recurring check unless another distinct exposure occurs. |
+| Continuing or recurring | Establish the next consequential interval using F11 and the governing profile. Reassess only when that interval or established event occurs and the participant is still susceptible and exposed. Retain the same interval and conditions until circumstances justify a change under the governing rule. No automatic reroll each round or session. |
+| Developing | A danger changes as a result of established elapsed time, actions, events or consequences. Where accumulation matters and the existing governing mechanic does not already track it, use the approved independent danger tracker in Universal Progress Tracking, with its existing sizes, advancement, completion and simultaneous-resolution rules. Do not create a parallel countdown or treat every failed check as danger advancement. |
+| Extended mitigation | If the activity qualifies as extended work under the existing governing subsystem, use Universal Progress Tracking as applicable. Preserve prerequisites, time, costs, cooperation and consequences. Separate a work-progress record from a danger record only when they track different facts. |
+
+These are administrative descriptions of how an established hazard behaves, not additional hazard statistics. A recurring hazard can also develop, but its exposure cadence and an independent escalating danger represent different things and must not mechanically count the same event twice. A simple hazard needs no tracker at all.
+
+#### E. Protection, intervention and cessation
+
+Suitable protection may prevent exposure, reduce difficulty, reduce harm or otherwise affect the outcome only as specified by the applicable rule and profile. Do not assume that all protection provides numerical armor or that protection against one hazard protects against another. Shelter effectiveness remains contextual under U15. A character or group may alter a hazard, cease to be exposed, or leave the area while the hazard continues to exist elsewhere.
+
+Use the smallest useful amount of state: active, inactive or ended where appropriate under F19C.1, together with the next consequential event only if one is required. If the condition of the hazard changes, record the reason. No arbitrary escalation to counter player success. A hazard that has ceased affecting a participant does not continue generating exposure rolls for that participant.
+
+End further exposure when the character is clear. Existing injuries, disease, stress, depleted resources or persistent conditions do not automatically disappear when exposure ends. Recovery, treatment, replenishment and repair remain with their owning mechanics. Apply their existing limitations and exceptions; no universal recovery interval, automatic conversion of stamina into HP loss or new mortality threshold.
+
+### 4. Paper tabletop presentation and examples
+
+For the GM's table reference, use the authoritative profile with a concise optional scene note. Suggested fields:
+
+- Hazard ID/name and affected area or participants.
+- Warning and actual trigger.
+- Feasible avoidance or mitigation; relevant check if uncertain.
+- Established effect/profile and applicable protection.
+- Next consequential exposure or event on the campaign clock, if required.
+- Current state, changed circumstances or end condition, only where relevant.
+
+For a straightforward known event, this can be a line in encounter notes. Complex ongoing hazards may deserve a separate note linked to the existing progress record and campaign clock. Character injuries, conditions and resources remain in their authoritative records. Do not use both a full profile worksheet and a mandatory duplicate GM tracker. A future printable reference belongs to the Phase 4 Gamemaster Reference Toolkit.
+
+**Illustrative examples (fictional play situations; no new statistics or canon):**
+
+1. **Unstable walkway.** Following F19C.1's existing example, deformation is visible in adequate light. The GM identifies a longer feasible route that can be taken routinely. If characters instead undertake an uncertain crossing, use the applicable existing Athletics check with the established fall consequence. A failure that actually causes a fall invokes the existing fall/harm procedure once. A character who reaches a safe area has no further exposure from that crossing; any injury follows F13 recovery.
+2. **Darkened location.** The existing H-22 profile supplies its applicable sight-based restriction. Record the darkness and use the existing sight-based resolution when it affects an action; do not roll a separate injury check simply because a round passes in darkness. If the characters establish suitable illumination, apply the corresponding change under the profile. Darkness may complicate an objective without reducing HP.
+3. **Continuing hostile environment.** A fictional environment uses an established profile with an exposure interval. The GM declares the next consequential interval before applying the effect. Participants who leave exposure no longer incur subsequent exposure checks; those remaining are assessed under the applicable existing exposure procedure at the due time. Any persistent effect is treated under its owning rules. No fixed new interval, damage value or universal physiological claim is established by this example.
+4. **Damaged facility with an escalating danger.** As in RD-004 R48's illustrative encounter, an evacuation objective and a developing structural danger may warrant separate work and danger trackers if approved Universal Progress Tracking criteria are met. Advance each on its own established basis and apply its own established completion outcome, including the existing rules for simultaneous completion. If evacuation or intervention logically prevents a consequence, follow the applicable approved procedure rather than automatically adding injury. A scene with no developing danger needs no extra tracker.
+5. **Genre-specific hazard.** A derived fantasy game may specify a supernatural region, or a science-fiction game an unusual planetary environment. The standardized record identifies exposure, susceptibility, warnings, counterplay, resolution, effects, intervals and recovery, referencing the applicable approved game module. The framework does not imply that Blackbox contains magic, grant special abilities, decide alien physiology, or supply unapproved effects and numerical values.
+
+### 5. Recommended decisions under delegated authority
+
+| Design question | Recommendation |
+|---|---|
+| Create a separate hazard resolution system? | No; retain F19C, F19C.1, U15 and owning subsystems. |
+| Retain expandable genre-neutral categories? | Yes, without automatic mechanics attached to descriptive labels. |
+| Standardize complete hazard records? | Yes, extending the existing required information with explicit applicable prompts and references, not new statistics. |
+| Require a separate full scene sheet for every hazard? | No; proportional notes and reference the profile. |
+| Allow warnings, information and counterplay? | Yes, consistent with F15 and F19C.1, including hidden hazards and feasible alternatives. |
+| Roll on obvious warnings or routine avoidance? | No. |
+| Resolve the same exposure using both avoidance and resistance? | No; follow its governing procedure. |
+| Mandatory hazard checks each combat round or session? | No; use the declared consequential interval and actual trigger. |
+| Treat every environmental restriction as harm? | No. |
+| Require a separate danger tracker for every hazard? | No; existing UPT only when genuinely appropriate. |
+| Universal automatic penalties from descriptive hazard labels? | No. |
+| New harm bands, interval defaults or balancing values? | No. |
+| Preserve existing equipment, conditions, recovery and supply interactions? | Yes. |
+| Permit game-specific configurations and new profile proposals? | Yes, subject to existing authority and approval for their mechanics. |
+| Printable hazard cards and GM screen material? | Optional production aids in Phase 4; not part of this design task. |
+
+### 6. Separate implementation and compatibility notes
+
+Read-only source evidence inspected in the Foundation on main during preparation:
+
+- [Comparative SRD Research.md](Comparative%20SRD%20Research.md), blob `f18dfd6b9fb30ecfdfbc2c742c87608b327a7768`: research on warning, trigger, mitigation, one-shot and ongoing hazards.
+- [Survival.md](../../Rules%20and%20Mechanics/Survival.md), U15-11 through U15-14, complete approved design provisions Environmental hazard library and Shelter and protection, plus GM-09 quick reference. The GM-09 heading still labels F19C source status proposed; F19C itself records the later owner approval. Reconcile the status presentation against the governing approval and retain the playtest qualification during scheduled implementation; do not alter canonical status from this record.
+- [Travel and Environment.md](../../Rules%20and%20Mechanics/Travel%20and%20Environment.md), blob `84a62bce66333f7dfa8f972942e032b41180ad37`: F19C procedure, example and judgment-call register; F19C.1 (OD-32). These supply the unified procedure and existing exception handling.
+- [Hazards and Animals.md](../../Game%20Master/Hazards%20and%20Animals.md), blob `d5dc22268540b61c05da28d583808e063065a188`: all H-01–H-22 identifiers present; catalogue is a configurable reference with original source preservation and provisional playtest status, not mandatory universal values.
+- [Template Inventory](../../Templates/TEMPLATE-INVENTORY.md): hazard template remains mechanically dependent; verify the current inventory and issue dispositions when scheduled rather than assuming the older missing-catalogue note still applies.
+- Related existing U09, F11, F12/F12B, F13, F14, F15, F19B, F20/F20A and Universal Progress Tracking authority is referenced in the inspected baseline. Perform full cross-rule and profile compatibility review at the later owner-directed audit. This targeted design check is not a comprehensive compatibility audit.
+
+No unresolved new mechanical decision is required to adopt this design/documentation direction. Profile-specific interval calibration, new damaging or supernatural effects, changes to protection or stacking, new species susceptibility, and any conflict that would require changing approved mechanics remain for explicit owner decision when needed. Do not invent these under the routine recommendation authorization.
+
+When scheduled, reconcile the hazard template and GM reference with authoritative rules, include only applicable fields, preserve the complete U15 hazard fields and F19C/F19C.1 procedures, preserve H-01–H-22 IDs and configured profiles, and ensure any example uses existing authority. Verify warning access, routine vs uncertain avoidance, actual activation, internal vs external exposure, area effects, distinct non-harm consequences, protection, duplicate-effect prevention, one-shot/continuing/developing hazards, time continuity, termination and recovery in paper-play examples using approved values; keep self-verification, independent review and human playtesting separate. No authoritative files, issue dispositions or mechanical packages are changed here.
+
+### 7. Priority queue disposition and continuation
+
+The explicitly recorded prioritized research sequence (R11–R17, R39, R43–R49, R51, R71–R72; earlier R18–R20) now has documented dispositions. R18–R20 and R11–R17 were already implemented at the recorded checkpoint; do not implement them again. R39 documentation architecture was addressed separately; verify its current implementation status at the later review. RD-004, RD-005 and this decision are approved designs awaiting scheduled reconciliation/implementation, not alternate authoritative rules.
+
+The owner has delegated routine nonconflicting design recommendations and requests substantive documentation of each, with complex decisions brought forward for discussion. This is not blanket approval of every possible comparative research observation. Existing equivalent mechanics should be retained, and lower-priority concepts should be considered only where they yield a genuine benefit; do not manufacture additions to fill a list. The complete original numbered synopsis beyond the recorded priority queue was not recoverable during this pass. The full comparative research record remains available. Phase 4 production aids remain in the parking lot. The later compatibility audit will evaluate the approved material together against the then-current Foundation, including concurrently implemented development work; do not preempt that audit or alter Claude's assigned work.
+
