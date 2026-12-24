@@ -671,7 +671,7 @@ Source definitions, not new mechanics. (P) denotes Proposed source rules; approv
 | Language ceiling | Lowest required modality limits uncertain feasible checks. Numerical values provisional (P); playtest required | F07B |
 | Help / Take cover / Use item / Operate | Standard actions; approved working, playtest required | F11A |
 | Aim / Hide action / Hunker down (P) | Standard action options, Proposed | F11A |
-| Joining combat | Initiative handling for new participants; approved working, playtest required | F11 |
+| Joining and returning to combat | Initiative handling for new and returning participants; approved working, playtest required | F11 |
 | Delay / Ready (P) | Initiative handling for later actions and triggers, Proposed | F11 |
 | Range band (P) | Engaged, near, far or out of reach; class-dependent modifiers | F12A |
 | Harm profile | Low, Moderate, High or Extreme adjustment to D20 base | F12 |

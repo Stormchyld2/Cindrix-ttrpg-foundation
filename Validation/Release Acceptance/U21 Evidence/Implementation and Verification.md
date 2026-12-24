@@ -1,5 +1,7 @@
 # U21 Implementation and Verification
 
+> **Later the same day:** the joining conflict described in sections 2, 3, 5 and 13 was resolved by the owner (CF-097, CF-098), and the thirteen judgments and the shortage conversion were accepted (CF-099, CF-100). See [Combat Timing Correction](Combat%20Timing%20Correction.md). The text below records the position before that.
+
 ## 1. Status
 
 U21 is **implemented and self-verified, awaiting Atlas's independent verification and formal owner acceptance. It is not closed.** All checks here were made by the implementing agent. None is independent verification, calibration or human playtesting.

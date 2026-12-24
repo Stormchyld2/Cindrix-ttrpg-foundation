@@ -211,7 +211,7 @@ My recommendation is to approve all sixteen decisions.
 
 Source reviewed: Time and Actions.md.
 
-Help, basic Take cover, Use item, Operate or interact, and joining combat are approved working procedures that require playtesting (U21-D10, 2026-12-24). The special surprise procedure, Delay, Ready, Aim, the dedicated Hide action and the hunker-down benefit remain Proposed. The initiative modifier calibration also requires playtesting. Approval of the U07 package did not itself change those statuses.
+Help, basic Take cover, Use item, Operate or interact, and joining and returning to combat are approved working procedures that require playtesting (U21-D10 and CF-097, 2026-12-24). The special surprise procedure, Delay, Ready, Aim, the dedicated Hide action and the hunker-down benefit remain Proposed. The initiative modifier calibration also requires playtesting. Approval of the U07 package did not itself change those statuses.
 
 ### Related authority and source qualifications
 
@@ -242,7 +242,7 @@ Source: [Rules/Combat-and-Health/F11-Time-and-Action-Economy.md](https://github.
 
 # F11 — Time and Action Economy
 
-This file is the tabletop authority. Historical sources, not compared line by line: DESIGN-NOTES F02, F11, Section 3 derived movement, Section 4 encounter/recovery, CCDD-12 and F10. This is a delegated working rules reference. Section 4 initiative, surprise, delay/ready and joiner rules were added 2026-11-29 under Jason's direction. **Jason ruled on 2026-12-01 that initiative is a rolled D20 plus the Initiative modifier, and that the roll sets the turn order for play: rolled initiative is canon.** Joining combat (4.4) is an approved working procedure (U21-D10, 2026-12-24). The special surprise procedure (4.2) and Delay and Ready (4.3) remain Proposed. All numerical values remain provisional until playtested (F36).
+This file is the tabletop authority. Historical sources, not compared line by line: DESIGN-NOTES F02, F11, Section 3 derived movement, Section 4 encounter/recovery, CCDD-12 and F10. This is a delegated working rules reference. Section 4 initiative, surprise, delay/ready and joiner rules were added 2026-11-29 under Jason's direction. **Jason ruled on 2026-12-01 that initiative is a rolled D20 plus the Initiative modifier, and that the roll sets the turn order for play: rolled initiative is canon.** Joining and returning to combat (4.4) is an approved working procedure (U21-D10 and CF-097, 2026-12-24). The special surprise procedure (4.2) and Delay and Ready (4.3) remain Proposed. All numerical values remain provisional until playtested (F36).
 
 ## 1. Shared clock
 One authoritative elapsed in-game clock per campaign, shown through one or more calendars. Record epoch/date, current instant, elapsed duration, event history and scheduled events. Use calendar and elapsed blocks. Calendar months follow campaign calendar, not fixed 30-day substitutes; F10 separately requires at least30 days for attribute development. Real-world discussion, session gaps do not advance fiction automatically. GM authorizes advancement, players declare actions. Historical corrections are audited, not ordinary backward time travel.
@@ -335,11 +335,39 @@ When an encounter begins, every participant (PCs and NPCs alike) rolls **one D20
 **Ready:** a participant may spend their **main action** to ready a response to a stated, perceivable trigger. The response is either **one main-action task** or **one movement** (using an unspent movement allowance). When the trigger occurs, before their next turn, the response happens immediately, interrupting the triggering event, and uses the participant's **reaction**. A reaction can be used only once per round, so a participant cannot both spend a reaction on a readied response and use it to defend. If the trigger does not occur before the participant's next turn begins, the readied action expires unused. A readied attack is an ordinary attack check and its target may still react.
 
 ### 4.4 Joining and leaving mid-encounter
-*Approved working procedure, playtest required (U21-D10).* A participant who joins an encounter already in progress (arrives, becomes aware, is drawn in) **rolls initiative when they join**: D20 + IM. If their score places them later in the current round than the participant whose turn it is, they act in that place this round with a full action budget; otherwise they first act in the next round. Joiners are not surprised (surprise is round 1 only), but an unaware participant has no reaction until aware, as before. A participant who leaves or is removed is dropped from the order; a participant unable to act skips their turn. If a participant returns, they keep their original score if they never left the encounter, otherwise they roll again as a joiner.
+*Approved working procedure, playtest required (U21-D10, CF-088; completed by CF-097 and CF-098).*
 
-**Limits that already apply.** Section 4 gives each participant one main action, one movement allowance and one reaction per round, and joining does not add to that. A joiner acts only in a place still to come, never one already passed. Joining is not a free action, an extra turn or a way to undo what has happened.
+**The round owns the budget.** A participant's action budget belongs to the combat round, not to their continuous membership in the encounter. Leaving, returning, becoming aware or changing initiative position does not replenish an action budget within the same round.
 
-**Under owner review: returning in the same round.** Read alone, the last sentence above would let someone who has already acted, left and come back in the same round roll again and, with a low enough score, take a second full turn. That conflicts with section 4, and section 4 controls: nobody gets a second main action, movement allowance or reaction in one round. The original wording is kept, and no replacement timing is given here until the owner decides.
+**Joining for the first time.** A participant who is not yet in the initiative order and arrives, becomes aware or is drawn in **rolls initiative when they join**: D20 + IM (4.1).
+
+- If their position has not passed, they act in that position this round.
+- If it has passed, their first turn comes in the next round.
+- Ties are settled by 4.1.
+
+**Leaving.** A participant who leaves or is removed is dropped from the order. A participant who is unable to act skips their turn but has not left.
+
+**Returning.** A participant who left rolls initiative again, as a joiner. A participant who never left keeps their original score.
+
+- They keep only the **unused** part of this round's budget. Whatever they spent before leaving stays spent.
+- If they have already taken their turn this round, they get no other turn this round. A turn during which they left counts as taken.
+- If they have not taken their turn, they may act in the new position if it has not passed, using what remains of their budget.
+- If no eligible position remains, they wait for the next round.
+
+Returning in the same round never gives a second turn, or an extra main action, movement allowance or reaction, however often someone leaves and comes back. The budget renews only at the normal round boundary (section 4). Nobody acts retrospectively.
+
+**Reacting before the first turn.** A participant who has just joined or returned may use an existing reaction before their turn if all of these are true:
+
+- they are aware of what triggers it;
+- they meet that reaction's own requirements;
+- the governing rules otherwise allow it;
+- they have not already used their reaction this round.
+
+It is the round's one reaction. Taking their turn does not restore it. Joining or returning never grants a reaction by itself.
+
+**Becoming aware when already in the order.** The participant keeps their initiative score. Becoming aware gives no new roll, no extra turn, no restored action or reaction and no retrospective action, and it does not bring the Proposed surprise procedure (4.2) into play. From then on they may use whatever eligible actions and reaction they have left, at the usual times. Until they are aware, they cannot react.
+
+*Example.* Mara acts on 15, runs out of the room and comes back in the same round, rolling 6. She has had her turn, so she does not act on 6. If her reaction is unspent, she can still dodge. Next round she acts on 6 with a full budget.
 
 **Standard actions list:** see [F11A](#f11a--standard-actions) for help, take cover, use item, and operate or interact (approved working), and for aim, the hide action and hunker down (Proposed).
 
