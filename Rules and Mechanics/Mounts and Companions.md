@@ -70,7 +70,12 @@ A familiar that is an **entity called or bound by a method** also has the **enti
 3. **Companion training records the trainer's actual time and resource expenditure.** The trainer's hours and consumed resources (feed, equipment, materials) are recorded for the project; **the trainer's own training record is not used** and **a trainer gains no training credit** from it. **Progress belongs to the companion's existing record**, not to the trainer's.
 4. **No double-counting.** A trained command is recorded once, at the companion. Another trainer who continues the work picks up the recorded progress; **no restart and no transfer of the first trainer's competence** (as for a replacement practitioner in Rituals and Enchantment section 5).
 5. **An animal that becomes a companion keeps its record** and is **counted once**, as a **herd animal or as a companion**, never both: a herd's collective entry is reduced where one member becomes an individual companion (NPCs E10.4: splitting never restores Health or multiplies actions).
-6. **A companion is not a follower for payment.** Wages, upkeep and loyalty of employees are the follower rules (Factions and Followers); an animal that is a companion needs its own care (section 3, item 6) and is not paid.
+6. **Companion classification alone creates no entitlement to wages or payment.**
+   - **An ordinary animal companion** needs its **stated food, water, shelter and care** (section 3, item 6) and is **not paid wages**; there is no automatic payment.
+   - **An intelligent, sapient or independently motivated companion** may have a **legitimate employment, service or compensation agreement**. Such an agreement uses the **existing follower, employment, economic and obligation procedures** where they apply (Factions and Followers, F23A; Economics and Trade F18 wage and obligation records). **Companion classification does not cancel existing contractual obligations.**
+   - The companion remains **one authoritative entity record**, even where that entity also has an employment relationship; no second record is created for the agreement's party.
+   - **Compensation, upkeep and other resource expenditures are recorded once**, at the paying asset or obligation.
+   - **No loyalty score, payment schedule, companion currency, action allowance or command-limit exception is created.** The shared command limit, independent motives, companion training and resource continuity are unchanged.
 7. **Morale** of a companion follows the group's rules in NPCs E10.5 where it is part of a group, and the individual's own motives otherwise; no statistic is added.
 
 ## 6. Training a mount

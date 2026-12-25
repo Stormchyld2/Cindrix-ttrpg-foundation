@@ -27,6 +27,7 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 - [E04 to E18 Wave 5 Corrections](E04-E18%20Wave%205%20Corrections.md): the status wording changed by Wave 4 acceptance and the module rows, status lines and open items replaced by the Wave 5 implementation (E05-M2 to E18-M1), originals verbatim with SHA-256
 - [Supplementary Track SUP-1 to SUP-4a Corrections](Supplementary%20Track%20SUP-1%20to%20SUP-4a%20Corrections.md): the status wording, pointers and template counts replaced by the Supplementary Track implementation (SUP-1, SUP-2a, SUP-3, SUP-4a, including emergency exertion) and the E11-COMPANION to E11-MOUNT identifier correction, originals verbatim with SHA-256
 - [Supplementary and Wave 5 Remediation Corrections](Supplementary%20and%20Wave%205%20Remediation%20Corrections.md): passages replaced by the targeted remediation of Atlas's findings at 081e832 (reserve character time, optional module independence, repaired links and anchor, roadmap and template inventory reconciliation), originals verbatim with SHA-256
+- [Wave 5 and Supplementary Consolidated Corrections](Wave%205%20and%20Supplementary%20Consolidated%20Corrections.md): passages replaced by the corrections W5-V01 to W5-V03, SUP-V03 and SUP-V04 (device-assisted checks, reward references, companion compensation, the regatta example, research and prototype authorization), originals verbatim with SHA-256
 
 ## Subject ownership
 

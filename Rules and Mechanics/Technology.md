@@ -170,7 +170,12 @@ A device may help a check in **only two ways**, the same ways E03-M2-D05 allows 
 1. **It unlocks an access, permission or use**: a tool makes a task possible or a device lets a character try something otherwise out of reach (a scanner lets a character examine a thing the eye cannot).
 2. **It carries a situational Modifier whose value is a game profile value approved by the owner**, within the existing stacking limits (Abilities and Talents section 9) and the penalty-channel rule (counted once).
 
-**A device never replaces the skill, training or competency prerequisite**: a character without the required skill cannot use a device to perform a skilled task unless the device's record makes the use available to untrained characters as a **stated permission**; the device **adds no second check**, no automatic success and no extra action. The Foundation supplies **no device bonus table**. **A device that fails or is depleted** simply does not assist; the character may still try the task by the ordinary rules where it is feasible.
+**A device never waives an established skill, training or competency prerequisite.** A device's **permission** (way 1) opens an access, permission or use that would otherwise be physically or practically unavailable; it **does not** remove a prerequisite the rules already attach to the task. Therefore:
+
+- **A device designed for ordinary untrained operation** (a door control, a lamp, a simple lock, a consumer appliance, a scanner whose operation is a plain button) **may be used by an untrained character where that particular operation has no established training prerequisite.** That is not an exception: the operation never required one. **An untrained operation is not equivalent to performing a skilled or restricted task**: the same device used to do something that **does** carry a prerequisite (reading a scan as a diagnosis, bypassing a security system, piloting) still requires that skill, training or competency.
+- **A device cannot bypass an established competency prerequisite**, whatever its record states. A device record that purports to make a **prerequisite-bearing** task available to an untrained character is **a genuine exception**, and it **requires explicit owner approval under the existing ability and profile architecture** (the access, acquisition and prerequisite gates of Abilities and Talents section 12 and the game profile); until approved it is not available.
+- **A device may carry an owner-approved situational Modifier** (way 2) under the existing stacking limits; **no modifier value is introduced here**.
+- The device **adds no second check**, no automatic success, no extra action and no new modifier value. The Foundation supplies **no device bonus table**. **A device that fails or is depleted** simply does not assist; the character may still try the task by the ordinary rules where it is feasible.
 
 ## 15. Records and sheets (Part 2)
 
@@ -188,7 +193,7 @@ A **robot or AI** uses the [NPC or creature template](../Templates/NPC-OR-CREATU
 6. **A harmful scene.** The contract says harm reaches the body: applied once under the existing harm rules.
 7. **A deflector field.** Harm protection [game value, within 0 to 3], raised with the one reaction; stacked with armor it never exceeds 3; depleted, it stops.
 8. **A sealed suit's field.** Prevention of exposure: not counted against the cap of 3.
-9. **A targeting aid.** Unlocks a use and carries a situational Modifier [game value] within stacking limits; it does not replace the skill.
+9. **A targeting aid.** Unlocks a use and carries a situational Modifier [game value] within stacking limits; it does not waive the skill prerequisite.
 
 ## 17. Scenario tests that must remain true
 
@@ -198,7 +203,7 @@ A **robot or AI** uses the [NPC or creature template](../Templates/NPC-OR-CREATU
 4. Entering, exiting or reconnecting never duplicates resources, resets consequences or grants actions; exit never heals.
 5. A protective field is harm protection inside the cap of 3; an active field uses the one reaction; depleted is not broken.
 6. Prevention of exposure by a field is not counted against the cap of 3.
-7. A device never replaces the skill, training or competency prerequisite and adds no second check; no bonus table exists.
+7. A device never waives an established skill, training or competency prerequisite and adds no second check; no bonus table exists. An untrained character may operate a device for an operation that has no established prerequisite (not a skilled or restricted task); a device cannot bypass an established competency prerequisite; any genuine exception needs explicit owner approval.
 8. Software is never required.
 
 ## 18. Interfaces

@@ -585,7 +585,7 @@ A **location record** is a short record. It is the Foundation's single form for 
 | **Hazards** | The hazards present, each as an **F19C.1 hazard** (location or affected area, observable cues, the event that activates it, consequence, interval, avoidance, how it can stop), or the existing harm, exposure or condition rule it uses; environments as [Environment Profiles](../Rules%20and%20Mechanics/Environment%20Profiles.md) where used |
 | **Inhabitants** | Who or what is there: creature and NPC records ([NPCs E10](NPCs.md#e101-record-tiers-rd-004-topic-43)), groups, factions; their motives, what they know and how they react; morale and exits as E10.5 |
 | **Clues** | What can be learned here, **with independent routes** for essential conclusions, and what each route costs |
-| **Rewards** | What may be gained here (E18.5), recorded as actual assets |
+| **Rewards** | What may be gained here (E18.4), recorded as actual assets |
 | **Links** | **Links to the F24 world list** (the persistent world events and consequences this place affects or is affected by) **and to F19C.1** (its persistent scene hazards), and to **connected locations** by name |
 | **Consequences** | What changes if the players act, leave, fail or succeed: recorded on the F24 list once |
 
@@ -600,7 +600,7 @@ A **location record** is a short record. It is the Foundation's single form for 
 3. **Place the inhabitants** from existing creature and NPC records, with their motives and what they do if they notice the players (Game Master Rules GM-02; E17-M1 threat words for context only).
 4. **Place hazards** as F19C.1 records and write observable warnings; no hazard is hidden without a cue (F19C.1).
 5. **Place clues** so each essential conclusion has independent routes (F15), and note what failing to find one costs.
-6. **Record rewards** as actual assets (E18.5).
+6. **Record rewards** as actual assets (E18.4).
 7. **Link** the location to the F24 world list and to connected locations; **record consequences once**.
 8. **Check for forced sequence:** nothing requires a particular order; remove any step that does.
 

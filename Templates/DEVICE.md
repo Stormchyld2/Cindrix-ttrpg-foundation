@@ -19,6 +19,7 @@ Use the equipment record ([Inventory Rules section 3](../Rules%20and%20Mechanics
 ## Function
 
 - **Ability record reference:** <!-- The device's function is an E03 ability record ([ABILITY](ABILITY.md)). A device gives no extra action; operator and device actions stay distinct. -->
+- **Operator prerequisite:** <!-- Name the skill, training or competency the operation requires, or state "None established: ordinary untrained operation". A device's permission never waives an established prerequisite; any exception needs explicit owner approval (Technology section 14). -->
 
 ## Power
 
