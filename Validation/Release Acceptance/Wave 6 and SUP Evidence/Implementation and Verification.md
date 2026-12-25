@@ -70,3 +70,5 @@ Atlas passed SUP-4b and found four issues at `0d87ae0`; all four corrected in on
 | SUP5-V02 | Animal Husbandry section 2, scenario test 1, SUP5-HUSBANDRY row, HUSBANDRY-RECORD template | Agriculture, Mounts and Companions section 6, UPT |
 
 Superseded passages: [Wave 6 and SUP-5 Corrections](../../../Archive/Superseded%20Material/Wave%206%20and%20SUP-5%20Corrections.md) (12 entries, SHA-256). Targeted scenario checks (script `verify_w6c.py`) and the regression are recorded below in the read-back. Wave 7, SUP-2b and Wave 8 were not implemented.
+
+Read-back of corrections: fresh clone at `2778784`: 16 of 16 targeted checks, 74 of 74 Wave 6 checks, 51 of 51 acceptance regression (working tree); 0 broken links in the changed rule, template, register and evidence files (one pre-existing relative link inside a verbatim archive file, `Blackbox Superseded Passages.md`, is unchanged and out of scope). Self-verification only.
