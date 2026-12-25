@@ -961,3 +961,7 @@ Atlas verified the three Wave 4 corrections at `72f1857` and the owner formally 
 ### Wave 6 approved; implementation gated — 2026-12-25 (00:22Z)
 
 The owner approved Option A for all 11 Wave 6 decisions with binding clarifications 23 to 28 (CF-244 to CF-255) and resolved Development Plan Decision 15 (the F19A mounted combat values become working starting values on E12-Ma acceptance). E12-Ma and E16-M2 are not started: they proceed once E11-M1, E12-Mb and E05-M2 are independently verified and formally accepted. Wave 7 preparation continues in the read-only preparation thread.
+
+### Waves 7 to 10 and supplementary track approved — 2026-12-25 (00:27Z)
+
+The owner approved Option A for all 13 decisions of Waves 7 to 10 with binding clarifications 29 to 33 (CF-256 to CF-269; Development Plan Decision 16 resolves through E13-M1) and for 18 of 19 supplementary decisions with binding clarifications 34 to 39 (CF-270 to CF-288). SUP4a-D02, emergency exertion (RD-008), remains outstanding. SUP-1, SUP-2a, SUP-3 and SUP-4a (excluding emergency exertion) are released; SUP-2b, SUP-4b, SUP-5, Wave 6 and Waves 7 to 10 stay gated on their prerequisites. Wave 5 independent verification and acceptance remain outstanding.

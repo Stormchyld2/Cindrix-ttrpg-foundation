@@ -16,7 +16,7 @@ E11-M1 owns: the **mount record**; the **familiar record and its link**; **compa
 
 ## 2. Module status and switching
 
-**Elective, off by default, available in every preset** (Optional Rules row **E11-COMPANION**). The existing F19A horse procedure and the follower rules continue to work with the module off. A game with no mounts beyond what F19A already supports, no familiars and no companions has no record from this module. Disabling talents or disadvantages never disables it.
+**Elective, off by default, available in every preset** (Optional Rules row **E11-MOUNT**). The existing F19A horse procedure and the follower rules continue to work with the module off. A game with no mounts beyond what F19A already supports, no familiars and no companions has no record from this module. Disabling talents or disadvantages never disables it.
 
 ## 3. Mounts (E11-M1-D01)
 
