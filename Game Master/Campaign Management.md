@@ -560,7 +560,7 @@ No random event roll is required. For an idea during preparation, use a GM-11 pr
 
 # E18-M1 — Adventure and location design (first version)
 
-**Status.** E18-M1 is **implemented and self-verified on 2026-12-25, independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-290, accepted baseline `e0c5ca6`). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Authority: owner decisions E18-M1-D01 to D03 (Option A each, CF-241 to CF-243) and binding clarification 22, within the Wave 5 approval CF-221; the approved research decision RD-017 (rewards and economy). Dependency met: E17-M1 (accepted). **Campaign arcs and the final version of adventure design belong to E18-M2 and are not written here.**
+**Status.** E18-M1 is **implemented and self-verified on 2026-12-25, independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-290, accepted baseline `e0c5ca6`). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Authority: owner decisions E18-M1-D01 to D03 (Option A each, CF-241 to CF-243) and binding clarification 22, within the Wave 5 approval CF-221; the approved research decision RD-017 (rewards and economy). Dependency met: E17-M1 (accepted). **Campaign arcs and the final version of adventure design are written in E18-M2 (sections E18.8 to E18.18 below).**
 
 **What this is.** GM guidance. It extends the approved F26 adventure contract and GM-18 campaign creation, which stay controlling and unchanged, with **one location record**, **a procedure and a worked example in three genres**, **rules for puzzles and traps** and **rules for rewards**. It adds **no number, roll, rating, difficulty scale, trap-damage value, value table, experience points, map requirement or software.**
 
@@ -648,7 +648,133 @@ The location record uses the [Location record template](../Templates/LOCATION.md
 
 | # | Item | Owner |
 |---|---|---|
-| 1 | Campaign arcs and the final version of adventure design | E18-M2 |
+| 1 | Campaign arcs and the final version of adventure design | Done in E18.8 to E18.18 (E18-M2); independent verification and owner acceptance outstanding |
 | 2 | Generation tables and any treasure scale belong to a game profile and are approved there | Games; owner |
 | 3 | Calibration and playtesting | Closing calibration and playtest work (FEX-40) |
+
+---
+
+# E18-M2 — Campaign arcs and adventure patterns (final version)
+
+## E18.8 Status, scope and principles (E18-M2-D01, E18-M2-D02, binding clarification 33)
+
+**Status.** E18-M2 is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted and not closed.** Authority: owner decisions E18-M2-D01 and D02 (Option A each, CF-268 and CF-269) and binding clarification 33 (CF-256), released by the owner's acceptance of E17-M2 and E18-M1 (CF-290, CF-294); the approved research decisions RD-017 and the world-activity and Session Zero guidance (U19, U20). Dependencies met: E18-M1, E17-M1, E17-M2 (accepted).
+
+**What this is.** GM guidance. It adds **one campaign arc record** and **four optional adventure patterns** (site, event, journey, investigation), each with a complete worked example, and the **one location shown in three genres**. It extends E18-M1, F26 and GM-18, which stay controlling and unchanged. **It adds no arc points, no arc currency, no campaign score, no mandatory arc length, no required sequence, no new subsystem and no number.** The only numbers in this section are existing rules it cites (UPT tracker sizes, the F11 clock).
+
+**Fixed principles.** D100 and D20 remain the primary dice. Skills remain the core and advancement stays skill-based. Theater of the mind. Minimal bookkeeping. Paper only. **Players choose; no sequence is forced; the genre is the game's, never this file's.**
+
+## E18.9 The campaign arc record (E18-M2-D01, binding clarification 33)
+
+1. **An arc is a GM record.** It states, in words, the **circumstances** (what is true in the world now), the **objectives** that different parties are pursuing, the **factions** and **pressures** acting on the situation, the **clocks** that are running, and the **consequences** that follow if things go one way or another. **It is a preparation aid for the GM, never a plot the players must follow.**
+2. **Clarification 33.** **An arc represents circumstances and consequences, not predetermined player actions or outcomes.** **Player agency is unrestricted by planned narrative sequences.** Players may **abandon objectives, change allegiance, negotiate, or pursue an unexpected solution or opportunity**, and **an arc never requires a particular choice, a particular result or a particular order**. Where the players do something the GM did not expect, **the GM adjusts the consequences, not the players' choice.**
+3. **No required sequence.** **No essential objective depends on one route or one successful check** (E18.1; the route test applies to every essential objective of an arc). **Beats are not scheduled**: the arc lists what is possible and what happens if nobody acts, not what the players will do.
+4. **World events and established clocks continue independently of player participation.** The arc **ties to the F24 world list** ([World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md): lines that come due on a date or a condition, blocked, done or cancelled): **each pressure or faction goal that may change what players face is a line on the world list**, recorded **once**, and **it comes due, is blocked, completes or is cancelled under the F24 rules whether or not the characters are present** (F24: "places not on the list are not simulated"; the GM decides what happened elsewhere). **Faction and NPC independent action uses the existing procedures** ([Factions and Followers](../Rules%20and%20Mechanics/Factions%20and%20Followers.md#independent-actions); World Simulation "People acting on their own"). **Who learns what, and when, follows World Simulation** ("Who learns, and when").
+5. **Session Zero and campaign management.** Which arcs the table wants, **what is off limits**, how much the world moves between sessions and **whether any arc exists at all** are table agreements made at Session Zero (GM-16) and kept in the campaign record (GM-18, U20). **A campaign with no arc record is complete.** An arc may be started, changed, merged, shelved or dropped **at any time**; **dropping it costs nothing and leaves the F24 lines it created as ordinary lines** (cancelled or continuing on their own).
+6. **Time.** Arc time is **the single F11 clock**. **No arc clock exists except on a real escalating process** (E18.10). **No arc has a required length**: it ends when its circumstances are resolved, abandoned or overtaken.
+7. **Resources and consequences recorded once.** A faction's resources, a character's standing, a settlement's state and a reward are recorded **at their owning record** (Factions and Followers, Settlements, Inventory, the F24 list) and **only referenced from the arc**; **an arc never keeps a second ledger.**
+8. **Rewards are actual assets, resources, knowledge, access and standing** (E18.4, binding clarification 22). **No advancement currency** and no campaign score exist; **advancement stays skill-based**. **Finishing an arc awards nothing by itself.**
+
+## E18.10 Clocks and Universal Progress Tracking in an arc
+
+1. **An arc uses the F11 clock and the F24 list first.** A dated or conditional event is a line on the list; **no tracker is needed for it.**
+2. **A Universal Progress Tracking tracker is used only for qualifying work or for an actual escalating process** (UPT section 1): **qualifying work** is deliberate effort that cannot be settled in one check and has a real completion (a faction's construction, a research effort, a rescue operation); **an actual escalating process** is a real threat that grows over time if unopposed (a spreading fire, a rising flood, a siege closing in). **Use the existing sizes (4, 6, 8, 12) and the existing optional danger tracker (UPT section 7)** and **no other size, track or currency.**
+3. **A tracker is never created to schedule a story.** A date that merely says "on this day the council votes" is a world list line, not a tracker. **A tracker is never a count-down to a scripted event.**
+4. **Passive deprivation and exposure** stay under F20, exposure and World Simulation (E13-M1 clarification 31): **UPT never duplicates them.**
+5. **Each tracker belongs to one owning record** (the faction project, the settlement, the process) and **is recorded once**.
+
+## E18.11 Adventure patterns (E18-M2-D02)
+
+**Patterns are optional preparation aids, never mandatory structures.** A GM may use one, mix several, change one midway or use none. **No pattern supplies a number, a sequence, a difficulty, a setting or an outcome**; **each uses the E18-M1 records**: the location record (E18.2), the essential-objective and route rules (E18.1), puzzles and traps (E18.3), hazards (F19C.1), clues (F15, independent routes), rewards (E18.4) and consequences on the F24 list. **The Foundation supplies no adventure catalogue**; the worked examples below are illustrations only and approve nothing.
+
+**For every pattern:** state the **essential objective(s)** and check the **route test**; list the **locations** (records); list the **parties and their motives**; place **hazards with observable cues**; place **clues with independent routes**; record **rewards as assets**; write the **consequences** on the F24 list once; and **check for forced sequence** (E18.2.1 step 8).
+
+### E18.11.1 Site-based pattern
+
+**Shape.** The adventure is a **place** (a ruin, a building, a wilderness region, a vessel, a facility) that the players explore. **Preparation:** a set of connected location records (E18.2); inhabitants with motives; hazards; clues; **two or more ways in**; a reason to come and a reason to leave. **What can happen:** the players choose where to go and in what order; inhabitants react to what they do.
+
+**Worked example (fantasy): the Salt Mine of Harren.** *Essential objective:* bring out the three trapped surveyors (it could also be abandoned for a negotiated rescue). *Locations (records):* the upper galleries, the flooded lower works, the foreman's office. *Access:* the main shaft (guarded by the mine's overseer, who may let rescuers in for a fee or a favor), an old ventilation adit (a climb; uncertain Athletics with a fall consequence), or from the river through the flooded works (cold exposure at a declared interval, F19C). *Inhabitants:* the overseer, who wants the mine's trouble hidden; a work crew who want the surveyors rescued; salt-sprites that avoid light. *Hazards:* a gallery with unsound props (F19C.1 hazard: visible cracks, the collapse if overloaded, a safe slower route); bad air in the lowest gallery (an exposure under Survival with a declared interval). *Clues:* where the surveyors are is learned from the crew's talk, the marks on the walls and the surveyors' own lamp-signals (three independent routes). *Rewards:* the surveyors' gratitude (standing), the surveyors' map (knowledge), a share of the saved cargo (a resource) if the overseer is dealt with. *Consequences (F24 list):* "the mine closes if the overseer is exposed", "the surveyors report to the guild in [game value] days" (a dated line; it comes due whether or not the characters return). *Possible turns the plan does not forbid:* the players bribe the overseer and skip the descent; they persuade the crew to strike; they abandon the rescue after learning the surveyors are already out. **No route is required.**
+
+### E18.11.2 Event-based pattern
+
+**Shape.** The adventure is **something that happens** (a festival, a storm, a coup, a launch, an inspection, a funeral, a trial) at a time and place, to which the players may respond. **Preparation:** the event's **date or condition** (a world list line), **who wants what** from it, **what happens if nobody intervenes**, the **locations** involved and **how the event can be changed**. **The event does not wait for the players.**
+
+**Worked example (modern): the Harbor Festival.** *The situation:* a multi-day harbor festival begins on [game date]; a smuggling ring plans to move a shipment during the fireworks on the second night; a customs inspector plans to search the ferry on the final morning; a journalist wants a story. *Essential objective (for a party hired by the festival committee):* the festival's closing parade must not be disrupted (it could also be accepted that the parade is cancelled safely). *World list lines:* "second night: shipment moves", "final morning: inspection", "if the fireworks are cancelled: the ring changes the night" (a condition). *Parties and motives:* ring (move the shipment unseen), inspector (a clean record), committee (a successful parade), journalist (a story). *Locations:* the quay, the ferry, the fireworks barge, the committee office. *Hazards:* crowd pressure at the quay (a hazard with visible warnings); a barge fuel fire if the fireworks are mishandled (existing hazard rules). *Clues:* the shipment's plan is learned from the dock foreman's remarks, a customs ledger and the ring's courier's route (three routes). *Rewards:* the committee's fee (money), the inspector's goodwill (standing), the journalist's contact (access). *Consequences:* if the shipment is stopped, the ring's boss moves on the inspector (a condition line). *What the players may do that the plan does not forbid:* warn the inspector, sell the story to the journalist, join the ring, cancel the fireworks, or ignore the festival entirely, after which the lines come due on their own and the festival's outcome is whatever the existing rules produce.
+
+### E18.11.3 Journey-based pattern
+
+**Shape.** The adventure is **getting somewhere** (a caravan, a voyage, a flight, a pilgrimage, a pursuit) through a set of **stages**, each a place or an event, with **choices of route**. **Preparation:** the **route options** (not a single line), the **destination and why it matters**, **what can be encountered** at each stage as location records or events, **supply and crew** under the existing travel rules (F19, F19A, F19E, E12-Mc), and **what changes at the destination if the players are late, early or never arrive**. Travel resources are recorded once; **no travel check is required for routine travel**.
+
+**Worked example (science fiction): the Cold Relay.** *The situation:* a survey crew must carry a replacement transceiver across [game value] days of transit to a silent relay station before its failure strands a colony's only link (a world list line: "colony link fails on [date] if no relay is restored"). *Essential objective:* restore the colony link (by the replacement, by a repair on the old relay, or by a courier to the colony). *Route options:* the direct arc (short, dangerous debris field), the long arc (safe, longer, uses more supply), a hitch on a freight hauler (slow, depends on the hauler's schedule). *Stages (location or event records):* the debris field (a hazard record with observable cues; a vessel record in the zero-gravity profile; exposure under E12-Mb), a refuel stop at a dock (a location), the silent relay (a location with its own hazards). *Supply and crew:* recorded once under F19E and E14-M1 (the ship's power source). *Clues:* why the relay went silent is learned by the dock's log, a dead drone's recording and the relay's own diagnostics. *Rewards:* the colony's gratitude (standing), salvage rights (access and assets). *Consequences:* if the party arrives after the date, the colony has already acted (the line records what the colony did). *What the players may do:* choose any route, stop to help a stranded crew, turn back, hand the transceiver to the hauler, or ignore the relay and pursue something else; **the date line comes due regardless.**
+
+### E18.11.4 Investigation-based pattern
+
+**Shape.** The adventure is **finding something out** (who did it, where something is, what is going on, how something works). **Preparation:** **the truth first** (what actually happened or is true, in words, for the GM), **the essential conclusions the players need**, **each conclusion's independent clue routes** (F15: at least two, preferably three; obvious accessible clues need no roll; a failed check changes time, detail or reliability, never erases a clue), **the parties who know things and what they will say**, **evidence labels** (observation, inference, rumor, verified; Investigation), and **what happens if the players never solve it** (the world list lines keep running). **A false conclusion may be reached and acted on**; the GM does not stop it, but the evidence is fair.
+
+**Worked example (fantasy or any genre): the Vanished Charter.** *The truth (GM only):* the guild's founding charter was taken by the guild's own archivist to hide an old forgery; he gave it to a courier who is now in a river town. *Essential conclusions:* (1) the charter was taken by someone inside the guild; (2) it left town with a courier; (3) the courier is in the river town. *Clue routes:* for (1) the archivist's unusual absence (observation), the lock that was not forced (inference) and a clerk's remark (rumor); for (2) the carter's ledger, a stable-hand's memory and a toll-gate entry; for (3) a letter, a bargeman's talk and a purchase receipt. *Parties:* the archivist (will lie, will confess if confronted with two independent clues), the guildmaster (wants discretion), a rival guild (would pay for the truth). *Locations:* the archive, the stables, the toll-gate, the river town's inn (each a location record). *Hazards:* an angry guild mob if the rumor spreads (an existing social consequence); a fall from the archive's rotten stair. *Rewards:* the guildmaster's favor (standing), the rival's payment (money), the archivist's confession (knowledge). *Consequences:* if the charter is not found by [game date], the guild splits (a dated world list line). *What the players may do:* accuse the wrong person, ignore the guildmaster's request for discretion and sell the story, or simply let the guild split; **each is a legitimate course** and the lines come due.
+
+## E18.12 The approved location example, in three genres
+
+The **one-location-in-three-genres** requirement of E18-M2-D02 is met by the **Drowned Chapel, the Night Archive and the Dry Dock** of [E18.2.2](#e1822-one-worked-example-in-three-genres), which show that **one location record form applies in any genre**. E18-M2 adds one more location carried through all four patterns and three genres:
+
+**One location: the signal station.** *Fantasy:* a hill-top beacon tower whose keeper has not lit the fire. *Modern:* a decommissioned radio mast on a ridge with a caretaker. *Science fiction:* an unmanned relay buoy with a maintenance crew. **The same record fields apply to all three**: *Purpose* (a place that sends a warning), *Access* (a stair, a service road, a hatch; at least two ways in), *Hazards* (a rotten stair, a live power line, a decompressing hatch, each an F19C.1 hazard with observable cues), *Inhabitants* (the keeper, the caretaker, the crew), *Clues* (why the signal stopped; independent routes), *Rewards* (the keeper's favor, a key, an access code), *Links* (the F24 line "the warning is late", a connected location). **As a site-based adventure** the party explores it; **as an event-based adventure** it is the place where something happens at dawn; **as a journey** it is the destination; **as an investigation** it is where the truth is found. **The Foundation supplies no setting for any of them.**
+
+## E18.13 Integration with E18-M1, World Simulation, time, Session Zero and UPT
+
+| Existing owner | How an arc or pattern uses it |
+|---|---|
+| E18-M1 location, objective, clue, hazard and reward procedures (E18.1 to E18.4) | Every pattern is built from them; the route test and the independent clue routes apply |
+| World Simulation (F24) and Factions and Followers | World list lines, faction and NPC independent action, who learns when; events continue without the players |
+| Time and Actions (F11) | One clock; no arc clock except on a real escalating process |
+| Session Zero (GM-16) and Campaign Management (GM-18, U20) | What arcs the table wants, boundaries, how much the world moves |
+| Universal Progress Tracking | Only qualifying work or a real escalating process, sizes 4, 6, 8, 12 |
+| Game Master Rules (GM-02, GM-02A, E17-M1, E17-M2) | Threat words and warnings as context; the check prompts of E17.9 |
+| NPCs E10; Mass Conflict and Sieges; vessel and vehicle rules | Inhabitants, forces, vessels and vehicles in a pattern, by their own records |
+| Economics and Trade; Inventory; Standing (F16) | Rewards as actual assets, once |
+
+## E18.14 Records and sheets
+
+Use the [Campaign Arc template](../Templates/ARC-RECORD.md) for an arc, the [Location template](../Templates/LOCATION.md) for each place and the existing [Adventure or Scenario template](../Templates/ADVENTURE-OR-SCENARIO.md) for a whole adventure. A pattern needs no template of its own. A game with no arcs has no arc record.
+
+## E18.15 Exceptions
+
+1. **A campaign with no arc** (sandbox play) uses only the world list and the clock.
+2. **An arc that the players solve at once, ignore or reverse** is not "failed"; the GM updates the lines.
+3. **A game that wants an arc length, a score, an arc currency, fixed beats or a required sequence** needs an **owner exception**; none is supplied.
+4. **Adventure catalogues and setting content** are a game's, approved there; the Foundation supplies none.
+5. **A pattern used alone** needs no arc; **an arc without a pattern** is complete.
+
+## E18.16 Scenario tests that must remain true
+
+1. An arc is a GM record of circumstances, objectives, factions, pressures, clocks and consequences, with no required sequence, no arc points, no currency, no score and no fixed length.
+2. No arc requires a particular player choice or outcome; players may abandon objectives, change allegiance, negotiate or take unexpected solutions, and the GM adjusts consequences, not choices.
+3. World events and established clocks continue independently of player participation, as lines on the F24 list recorded once.
+4. A UPT tracker exists only for qualifying work or a real escalating process, in the existing sizes; a dated event is a world list line, not a tracker.
+5. Passive deprivation and exposure stay under F20, exposure and World Simulation; UPT never duplicates them.
+6. Each pattern (site, event, journey, investigation) is optional, uses the E18-M1 records, has a complete worked example and supplies no number, sequence or catalogue.
+7. No essential objective depends on one route or one check; essential clues keep independent routes.
+8. One location record form applies across three genres; no setting is supplied.
+9. Rewards are actual assets, resources, knowledge, access and standing, recorded once; no experience points or advancement currency.
+10. Table agreements (Session Zero) decide whether arcs exist; a campaign with no arc is complete; dropping an arc costs nothing.
+11. Resources, standing and consequences are recorded once at their owning records, never in the arc.
+12. With the module off, F26, GM-18 and E18-M1 work as before.
+
+## E18.17 Judgment-call register
+
+| # | Judgment | Where |
+|---|---|---|
+| J1 | The approved three-genre location requirement is met by the E18.2.2 example and by one further location (the signal station) carried through all patterns | E18.12 |
+| J2 | A dated or conditional line is never a tracker; a tracker needs real work or a real escalating process | E18.10 |
+| J3 | Worked examples include "[game value]" placeholders where a game would supply a duration or date | E18.11 |
+| J4 | A new Campaign Arc template is added; the imported Adventure or Scenario template is not changed | E18.14 |
+
+## E18.18 Acceptance and open items (desk check; not verification or playtest)
+
+(a) E18-M2-D01 and D02 and clarification 33 are covered with complete rules, template, examples and tests; (b) off means nothing changes; (c) one profile and several, any genre; (d) one authoritative state per resource, standing and event; (e) references resolve; (f) desk checks recorded in the Wave 10 evidence; (g) paper only.
+
+| # | Open item | Owner |
+|---|---|---|
+| 1 | Adventure catalogues, setting content, generation tables | Games; owner |
+| 2 | Independent verification and owner acceptance of E18-M2; calibration and playtesting | Atlas; owner; closing calibration (FEX-40) |
+| 3 | The final integration pass and the closing work (FEX-35 to FEX-40) | Owner; separate package |
 

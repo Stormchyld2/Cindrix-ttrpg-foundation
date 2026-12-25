@@ -13,3 +13,4 @@ Controlling standard: [Rules Development Standards](../Governance/RULES-DEVELOPM
 - **Consequences:** <!-- Recorded once on the F24 list. -->
 - **Route test:** <!-- Does any essential objective depend on one route or one successful check? -->
 - **Forced sequence check:** <!-- Nothing requires a particular order. -->
+- **Pattern use (optional, [Campaign Management E18.11](../Game%20Master/Campaign%20Management.md#e1811-adventure-patterns-e18-m2-d02)):** <!-- Whether this location serves a site, event, journey or investigation pattern. Patterns are preparation aids, never required. -->

@@ -1006,3 +1006,7 @@ E17-M2 (final threat check) was implemented and self-verified (CH-0077). **Indep
 ### E17-M2 accepted; Wave 10 released — 2026-12-25 (02:57Z)
 
 After Atlas's independent verification the owner formally accepted E17-M2 at `0c101af` (CF-294, judgments J1 to J3). Wave 10 (E18-M2, campaign and adventure arcs) is released. After it: the final integration pass and the closing work (FEX-35 to FEX-40) remain.
+
+### E18-M2 implemented — 2026-12-25
+
+E18-M2 (campaign arcs and adventure patterns) was implemented and self-verified (CH-0079). **Independent verification and owner acceptance are outstanding; nothing is accepted.** This completes the implementation of every approved E-series milestone and supplementary package; the final integration pass and the closing work (FEX-35 to FEX-40) remain. Evidence: [Wave 10 Evidence](../Validation/Release%20Acceptance/Wave%2010%20Evidence/Implementation%20and%20Verification.md).
