@@ -46,3 +46,7 @@ Both are in the [Phase 4 readiness and playtesting plan](../04-Human-Playtesting
 ## 7. Remaining obligations
 
 Atlas's independent verification and the owner's acceptance of Closing Package 1; the owner items above; Closing Package 2 (Phase 4 tabletop materials) after acceptance; Closing Package 3 (human playtesting and calibration, FEX-35, FEX-36, FEX-40); Closing Package 4 (v1.0 release; certification reserved for the owner, Decision H; GitHub template activation gated, Decision I; ttrpg-foundations archival evidence only, Decision J; visibility unchanged, Decision K).
+
+## Fresh-clone read-back (self-verification)
+
+Clone of `main` at `404506c`: links 0 missing on the evidence files, Template Inventory, Canon Register and README; 50 template files = 50 inventory entries; the stale E12 sentence is gone; CAN-099 present; 47 archive entries re-hashed and matching; acceptance regression 50 of 51 (the one failure is the superseded checkpoint-row assertion, by design).
