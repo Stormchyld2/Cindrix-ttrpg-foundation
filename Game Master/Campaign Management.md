@@ -648,7 +648,7 @@ The location record uses the [Location record template](../Templates/LOCATION.md
 
 | # | Item | Owner |
 |---|---|---|
-| 1 | Campaign arcs and the final version of adventure design | Done in E18.8 to E18.18 (E18-M2); independent verification and owner acceptance outstanding |
+| 1 | Campaign arcs and the final version of adventure design | Done in E18.8 to E18.18 (E18-M2); accepted (CF-295) |
 | 2 | Generation tables and any treasure scale belong to a game profile and are approved there | Games; owner |
 | 3 | Calibration and playtesting | Closing calibration and playtest work (FEX-40) |
 
@@ -658,7 +658,7 @@ The location record uses the [Location record template](../Templates/LOCATION.md
 
 ## E18.8 Status, scope and principles (E18-M2-D01, E18-M2-D02, binding clarification 33)
 
-**Status.** E18-M2 is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted and not closed.** Authority: owner decisions E18-M2-D01 and D02 (Option A each, CF-268 and CF-269) and binding clarification 33 (CF-256), released by the owner's acceptance of E17-M2 and E18-M1 (CF-290, CF-294); the approved research decisions RD-017 and the world-activity and Session Zero guidance (U19, U20). Dependencies met: E18-M1, E17-M1, E17-M2 (accepted).
+**Status.** E18-M2 is **implemented and self-verified on 2026-12-25, independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-295, accepted baseline `dae6ccf`, including judgments J1 to J4). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Authority: owner decisions E18-M2-D01 and D02 (Option A each, CF-268 and CF-269) and binding clarification 33 (CF-256), released by the owner's acceptance of E17-M2 and E18-M1 (CF-290, CF-294); the approved research decisions RD-017 and the world-activity and Session Zero guidance (U19, U20). Dependencies met: E18-M1, E17-M1, E17-M2 (accepted).
 
 **What this is.** GM guidance. It adds **one campaign arc record** and **four optional adventure patterns** (site, event, journey, investigation), each with a complete worked example, and the **one location shown in three genres**. It extends E18-M1, F26 and GM-18, which stay controlling and unchanged. **It adds no arc points, no arc currency, no campaign score, no mandatory arc length, no required sequence, no new subsystem and no number.** The only numbers in this section are existing rules it cites (UPT tracker sizes, the F11 clock).
 
@@ -775,6 +775,6 @@ Use the [Campaign Arc template](../Templates/ARC-RECORD.md) for an arc, the [Loc
 | # | Open item | Owner |
 |---|---|---|
 | 1 | Adventure catalogues, setting content, generation tables | Games; owner |
-| 2 | Independent verification and owner acceptance of E18-M2; calibration and playtesting | Atlas; owner; closing calibration (FEX-40) |
+| 2 | Calibration and playtesting of E18-M2 (verification and acceptance complete, CF-295) | Closing calibration (FEX-40) |
 | 3 | The final integration pass and the closing work (FEX-35 to FEX-40) | Owner; separate package |
 

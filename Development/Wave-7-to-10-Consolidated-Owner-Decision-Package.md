@@ -159,3 +159,5 @@ The plan lists the integration pass across all packages as the step after E18-M2
 ## 10. Outcome to date
 
 E12-Mc (CF-292), E13-M1 (CF-293) and E17-M2 (CF-294) were implemented, independently verified and formally accepted on 2026-12-25. E18-M2 was released by CF-294.
+
+E18-M2 was implemented, independently verified and formally accepted on 2026-12-25 at `dae6ccf` (CF-295). All thirteen decisions of this package are implemented and accepted.

@@ -39,6 +39,7 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 - [E17-M2 Implementation](E17-M2%20Implementation.md): status wording, the GM-02A "Grave" sentence and the open item replaced by the implementation of E17-M2 (CH-0077), originals verbatim with SHA-256
 - [E17-M2 Acceptance Record](E17-M2%20Acceptance%20Record.md): status wording replaced when the owner accepted E17-M2 (CF-294), originals verbatim with SHA-256
 - [E18-M2 Implementation](E18-M2%20Implementation.md): the E18-M1 status pointer and open item replaced by the implementation of E18-M2 (CH-0079), originals verbatim with SHA-256
+- [E18-M2 Acceptance Record](E18-M2%20Acceptance%20Record.md): status wording and the Development Register checkpoint rows replaced when the owner accepted E18-M2 and issued the closing directive (CF-295), originals verbatim with SHA-256
 
 ## Subject ownership
 

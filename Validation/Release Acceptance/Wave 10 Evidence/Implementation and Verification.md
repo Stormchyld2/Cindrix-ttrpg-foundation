@@ -31,3 +31,7 @@ Results: see the read-back note. Unresolved findings: none known. This is the la
 ## 6. Read-back (self-verification)
 
 Fresh clone of `main` at `f909469`: 57 of 57 E18-M2 scripted checks passed (decision and clarification coverage, the four patterns with worked examples, the three-genre location, no point, currency, score or length, 12-cell E18-LOC row, 50 templates and inventory counts, MI-068 in both tables, CAN-093, CH-0079, DL-0091, CM-0067, CF-294, archive SHA-256 recomputation, E17-M2 acceptance present); the 51-check acceptance regression passed in the working tree; 0 broken links in 192 files except one pre-existing relative link inside the verbatim archive file `Blackbox Superseded Passages.md`. Self-verification only.
+
+## 7. Owner acceptance (2026-12-25, CF-295)
+
+Atlas's independent substantive verification passed and the owner formally accepted E18-M2 at accepted baseline `dae6ccf`, including judgments J1 to J4. Sections 1 to 6 are the historical record. Calibration, human playtesting, paper-play usability and final release acceptance are outstanding. This completes the planned mechanical expansion; it is not v1.0 certification.

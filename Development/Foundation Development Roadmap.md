@@ -1010,3 +1010,7 @@ After Atlas's independent verification the owner formally accepted E17-M2 at `0c
 ### E18-M2 implemented — 2026-12-25
 
 E18-M2 (campaign arcs and adventure patterns) was implemented and self-verified (CH-0079). **Independent verification and owner acceptance are outstanding; nothing is accepted.** This completes the implementation of every approved E-series milestone and supplementary package; the final integration pass and the closing work (FEX-35 to FEX-40) remain. Evidence: [Wave 10 Evidence](../Validation/Release%20Acceptance/Wave%2010%20Evidence/Implementation%20and%20Verification.md).
+
+### E18-M2 accepted; planned expansion complete; mechanical scope freeze — 2026-12-25 (03:05Z)
+
+After Atlas's independent verification the owner formally accepted E18-M2 at `dae6ccf` (CF-295, judgments J1 to J4). **All 31 primary mechanical expansion milestones and the entire supplementary expansion track are implemented, independently verified and owner-accepted. This is completion of the planned mechanical expansion, not Foundation v1.0 certification.** A mechanical scope freeze is in effect. The closing work is four packages: (1) final integration (authorized and in progress), (2) Phase 4 tabletop materials (conditionally authorized after Package 1 acceptance), (3) human playtesting and calibration (preparation authorized), (4) Foundation v1.0 release (gated on owner certification). Calibration, human playtesting, paper-play usability and release acceptance are outstanding.

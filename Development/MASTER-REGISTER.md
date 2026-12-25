@@ -84,3 +84,4 @@ Verification status of the integration is recorded in the [verification report](
 | CM-0065 | 2026-12-25 | Phase 2 | E17-M2 implemented and self-verified | Awaiting Atlas's independent verification and owner acceptance | see Development Register | CH-0077; DL-0089 |
 | CM-0066 | 2026-12-25 | Phase 2 | E17-M2 formally accepted; Wave 10 released | Acceptance recorded; implementation of E18-M2 follows | see Development Register | CF-294; CH-0078; DL-0090 |
 | CM-0067 | 2026-12-25 | Phase 2 | E18-M2 implemented and self-verified | Awaiting Atlas's independent verification and owner acceptance | see Development Register | CH-0079; DL-0091 |
+| CM-0068 | 2026-12-25 | Phase 2 to closure | Planned mechanical expansion complete (31 milestones and supplementary track accepted); scope freeze; Closing Package 1 authorized | Not v1.0 certification; closing packages follow | see Development Register | CF-295; CH-0080; DL-0092 |
