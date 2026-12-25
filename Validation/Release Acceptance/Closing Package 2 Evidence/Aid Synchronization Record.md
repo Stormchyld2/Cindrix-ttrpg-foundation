@@ -29,3 +29,7 @@
 ## 3. Not verified
 
 Toolkit sheets and the Rules Reference B2 files were not re-read line by line for every cited row whose status changed; the rows that changed are listed in the Owner Decisions Implementation record and the aids above were searched for them. Anything beyond that is for Atlas.
+
+## CF-308 balance correction synchronization
+
+F09 defaults were updated in the primary sheet development master, page 1 standalone and combined HTML forms and printable PDFs, A-04, F10 source table, F19A/B1 travel, competency roster, creation stage 06, and sheet guide and field-map references. A-05 and page 2's development master/guide explain capability, reliability and owning-rule performance; existing printed page 2 numeric guidance already matches and was not changed. The creation worksheet records generic skill bases rather than a duplicated default table; its five PDFs did not need change. See [Targeted Completion Report, section 10](Closing%20Package%202%20Targeted%20Completion%20Report.md#10-targeted-balance-correction--cf-308-bal-01-to-bal-08).

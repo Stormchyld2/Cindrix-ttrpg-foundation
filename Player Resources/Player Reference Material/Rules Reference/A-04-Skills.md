@@ -21,7 +21,7 @@ Full rules: [Skills](../../../Rules%20and%20Mechanics/Skills.md). Competencies: 
 | Starting skill ceiling | 85 (creation cap) |
 | Advancement ceiling | 99 |
 | Temporary attribute Modifier | Does not rewrite learned skill points |
-| Alternative governing attribute | Apply floor(effective alternative ÷ 2) − floor(default Base ÷ 2) once. Check penalties stay separate. |
+| Alternative governing attribute | GM determines the task-justified attribute before rolling, not the highest rating. Apply floor(effective alternative ÷ 2) − floor(default Base ÷ 2) once. Check penalties stay separate; no sheet change or prerequisite bypass. Owning subsystem rules take precedence. |
 | Accessibility | General skills are open to learning: no class or occupation locks. A class or occupation alone does not establish proficiency. Access to specialized applications may require qualifications, instruction, resources or other prerequisites. |
 | Resolution | Universal D100 engine ([A-02](A-02-Resolution.md)). |
 | Advancement | Existing training and development rules ([A-08](A-08-Advancement-and-Training.md)). |
@@ -40,7 +40,7 @@ Thirty shared general skills. Competencies are named, bounded disciplines (level
 | Vehicle Operation (DEX) | Driving, riding or piloting under stress |
 | Search (PER) | Looking for hidden things, checking a space, spotting a concealed person or trap |
 | Surveillance (PER) | Watching, tailing, recording, noticing patterns over time |
-| Forensics (INT) | Examining physical evidence, reconstructing events, handling a scene |
+| Forensics (PER) | Examining physical evidence, reconstructing events, handling a scene |
 | Research (INT) | Finding and weighing information in records and sources, structured comparison of accounts |
 | Streetwise (PER) | Local knowledge, contacts, black markets, reading a neighborhood |
 | Electronics (INT) | Circuits, radios, sensors, repair and diagnosis of hardware |
@@ -52,16 +52,18 @@ Thirty shared general skills. Competencies are named, bounded disciplines (level
 | Crafting (DEX) | Skilled making: metalwork, textile, woodwork, food, art |
 | Construction (INT) | Building, shelter, structural repair, planning a build |
 | Agriculture (INT) | Crops, soil, harvest, preservation of plants |
-| Animal Husbandry (INT) | Care, handling and training of animals, riding and driving (F19A) |
+| Animal Husbandry (PER) | Care, handling and training of animals, riding and driving (F19A) |
 | Survival (CON) | Shelter, fire, water, foraging, weathering exposure |
 | Navigation (PER) | Reading maps, terrain, stars, routes, finding the way |
 | Scavenging (PER) | Finding usable materials, parts and supplies in ruins or leftovers |
 | Resource Management (INT) | Budgets, stock, logistics, administration, planning supplies |
 | Persuasion (PRE) | Convincing, negotiating, mediating, giving a talk |
 | Intimidation (PRE) | Threatening, bluffing strength, coercing |
-| Leadership (PRE) | Directing others, rallying, giving orders under pressure |
+| Leadership (WIL) | Directing others, rallying, giving orders under pressure |
 | Deception (PRE) | Lying, disguise, misdirection, false identity |
 Organizational groupings (not restrictions): physical (Athletics, Endurance); combat (Close Combat, Firearms, Archery); movement (Stealth, Vehicle Operation); investigation (Search, Surveillance, Forensics, Research, Streetwise); technical (Electronics, Mechanics, Computing, Science, Communications); medical (Medicine); production (Crafting, Construction, Agriculture, Animal Husbandry); exploration and survival (Survival, Navigation, Scavenging); administration (Resource Management); social (Persuasion, Intimidation, Leadership, Deception). Examples (illustrative only): Medicine may become Healing; Computing may be excluded from a setting; a magic skill may be added after approval. A skill record holds: stable ID, name, governing attribute, scope, exclusions, applicability, source and status.
+
+**Task alternatives (CF-308):** Close Combat STR for grappling/overpowering, Intimidation STR for physical intimidation, Survival PER for recognizing hazards, Leadership PRE for inspirational leadership, Animal Husbandry INT for technical husbandry, Forensics INT for analytical reconstruction, Stealth WIL for sustained concealment under pressure. These are justified applications, not automatic switches. Leadership 55, WIL Base 60, PRE Base 49 and PRE Modifier +4 gives inspirational Leadership 51 before other modifiers (floor(53/2) − floor(60/2) = −4). See the [full F09 procedure](../../../Rules%20and%20Mechanics/Skills.md#framework).
 
 ## 3. Resolve by task, not job title
 **Source:** [CAN-024#resolve-by-task-not-job-title](../../../Rules%20and%20Mechanics/Skills.md#resolve-by-task-not-job-title) (delegated working default; no new general skills).

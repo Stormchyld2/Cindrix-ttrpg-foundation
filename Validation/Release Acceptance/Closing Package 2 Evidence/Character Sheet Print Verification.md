@@ -106,3 +106,7 @@ No field was removed: the field comparison in section 3 is unchanged (156 master
 | Character Creation Worksheet | Printable form built (3 working pages plus an instructions page): [Character Creation Worksheet Verification](Character%20Creation%20Worksheet%20Verification.md) |
 
 Digital checks above remain digital only. Physical readability and usability testing of the 9 pt minimum is still outstanding.
+
+## CF-308 — targeted primary-sheet revision
+
+Forensics and Animal Husbandry now print PER; Leadership prints WIL. Both affected HTML masters were updated. The original PDF vector text streams were revised using their embedded glyphs, preserving all other layout and content; a 2× raster difference confirmed changes only within those three cells, with combined pages 2–5 pixel-identical. Both PDFs remained US Letter, one and five pages respectively; text extraction and page-1 visual review confirmed the three labels. SHA-256: standalone `08a3a6b04ed7d5fd8eb7b9258a0c0a9ca38b385c8a278dc35ef20aa2fbe61a54`; combined `f658d6e49edadb968dfba7db93281697e79e784f28d499a6aeae69ac9252051d`. Physical validation remains outstanding.

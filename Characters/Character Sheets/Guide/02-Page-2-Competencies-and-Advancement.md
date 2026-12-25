@@ -47,7 +47,7 @@ The table has ten rows. One row per unique canonical competency ID.
 - *In play.* Tick *advancement* when a later project completion raises L. Credentials are not a source (section F).
 
 **Level bonus.**
-- *What it is.* The bonus a competency adds to a D100 check it supports: **I +0, II +5, III +10, IV +15, V +20**. Apply the **highest relevant competency once**; bonuses never stack.
+- *What it is.* The bonus a competency adds to a D100 check it supports: **I +0, II +5, III +10, IV +15, V +20**. Apply the **highest relevant competency once**; bonuses never stack. CF-308: capability prerequisites and access remain separate from reliability bonuses; performance changes only where an owning rule specifies it (e.g. F21 Exceptional workmanship eligibility and thresholds). No universal result upgrade. [Competencies, CCDD-20](../../../Rules%20and%20Mechanics/Competencies.md#universal-competency-modifier-ccdd-20).
 - *Calculation.* Read the bonus from L (III gives +10). It is added to the check, **not** to the underlying skill on page 1, and it is not part of an advancement roll.
 - *In play.* Changes only when L changes.
 - *Mistakes.* Adding the bonuses of two supporting competencies; adding the bonus into the skill value on page 1.

@@ -1121,6 +1121,8 @@ Examples: Computing references are 15 (SL) and 25 (DZ). Two applicable Signal Lo
 
 ### Source table 1: Transitional Skill Deficit System — delegated extension to 1.7
 
+Default governing attributes follow [F09 Skills](Skills.md#framework) as amended by CF-308; profile slots and adaptation deficits are unchanged.
+
 | Skill | Default governing attribute | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-02)) |
 |---|---|---|
 | Athletics | STR | PS-015 |
@@ -1132,7 +1134,7 @@ Examples: Computing references are 15 (SL) and 25 (DZ). Two applicable Signal Lo
 | Vehicle Operation | DEX | PS-021 |
 | Search | PER | PS-022 |
 | Surveillance | PER | PS-023 |
-| Forensics | INT | PS-024 |
+| Forensics | PER | PS-024 |
 | Research | INT | PS-025 |
 | Streetwise | PER | PS-026 |
 | Electronics | INT | PS-027 |
@@ -1144,14 +1146,14 @@ Examples: Computing references are 15 (SL) and 25 (DZ). Two applicable Signal Lo
 | Crafting | DEX | PS-033 |
 | Construction | INT | PS-034 |
 | Agriculture | INT | PS-035 |
-| Animal Husbandry | INT | PS-036 |
+| Animal Husbandry | PER | PS-036 |
 | Survival | CON | PS-037 |
 | Navigation | PER | PS-038 |
 | Scavenging | PER | PS-039 |
 | Resource Management | INT | PS-040 |
 | Persuasion | PRE | PS-041 |
 | Intimidation | PRE | PS-042 |
-| Leadership | PRE | PS-043 |
+| Leadership | WIL | PS-043 |
 | Deception | PRE | PS-044 |
 
 ### Source table 2: Occupational career examples — manuscript reference

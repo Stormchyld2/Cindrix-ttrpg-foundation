@@ -92,7 +92,7 @@ These templates will allow us to expand individual games without redesigning the
 | --- | --- |
 | U05-01 | Retain the existing thirty skills in the reusable Foundation library. |
 | U05-02 | Allow individual games to select and expand their active skill catalogues. |
-| U05-03 | Retain existing governing attributes and skill formulas. |
+| U05-03 | Retain existing governing attributes and skill formulas. (Historical decision; CF-308 supersedes only the three default assignments in BAL-01 to BAL-03.) |
 | U05-04 | Retain the five competency levels and seven complexity ratings. |
 | U05-05 | Retain existing competency bonuses, costs and prerequisites. |
 | U05-06 | Preserve all 550 existing competency records. |
@@ -379,31 +379,49 @@ The supporting explanations and example ability names above illustrate the appro
 ## U05 — Rebuilt universal provisions
 
 ### Catalogue selection and adaptation
-The common engine does not mandate identical skill names or count across games. Retain all 30 source skills, their governing attributes and scope; a game may retain, rename, adapt, exclude or introduce entries. Renaming alone does not change mechanics; changed scope or prerequisites must be explicit. Organizational groupings (not new mechanical restrictions): physical Athletics/Endurance; combat Close Combat/Firearms/Archery; movement Stealth/Vehicle Operation; investigation Search/Surveillance/Forensics/Research/Streetwise; technical Electronics/Mechanics/Computing/Science/Communications; medical Medicine; production Crafting/Construction/Agriculture/Animal Husbandry; exploration Survival/Navigation/Scavenging; administration Resource Management; social Persuasion/Intimidation/Leadership/Deception. These are reusable classifications, not a mandatory active list. Examples only: Medicine may become Healing; Computing may be excluded from fantasy; Arcane Magic may be added after approval. Preserve alternative attribute adjustment, underlying skill cap99, creation85 and open learning. Skill record: stable ID, name, governing attribute, scope, exclusions, applicability, source and status.
+The common engine does not mandate identical skill names or count across games. Retain all 30 source skills and their scope, with the current governing attributes in the F09 table (CF-308 supersedes three inherited defaults); a game may retain, rename, adapt, exclude or introduce entries. Renaming alone does not change mechanics; changed scope or prerequisites must be explicit. Organizational groupings (not new mechanical restrictions): physical Athletics/Endurance; combat Close Combat/Firearms/Archery; movement Stealth/Vehicle Operation; investigation Search/Surveillance/Forensics/Research/Streetwise; technical Electronics/Mechanics/Computing/Science/Communications; medical Medicine; production Crafting/Construction/Agriculture/Animal Husbandry; exploration Survival/Navigation/Scavenging; administration Resource Management; social Persuasion/Intimidation/Leadership/Deception. These are reusable classifications, not a mandatory active list. Examples only: Medicine may become Healing; Computing may be excluded from fantasy; Arcane Magic may be added after approval. Preserve alternative attribute adjustment, underlying skill cap99, creation85 and open learning. Skill record: stable ID, name, governing attribute, scope, exclusions, applicability, source and status.
 
 Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
 
 
 ## Owner-approved universal application — U05
 
-Retain 30 skills as selectable library; games select, rename, adapt, exclude or extend. Preserve IDs, attributes and scope. Base floor(Base/2), creation85 advancement99; temporary modifiers do not rewrite learned points. General skills open to learning; classes structure abilities, not general skill locks; classless needs no substitute class.
+Retain 30 skills as selectable library; games select, rename, adapt, exclude or extend. Preserve IDs, scope and the current governing attributes (CF-308 supersedes three inherited defaults). Base floor(Base/2), creation85 advancement99; temporary modifiers do not rewrite learned points. General skills open to learning; classes structure abilities, not general skill locks; classless needs no substitute class.
 
 Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
 
 
 Across all profiles, use the permanent score for underlying skill bases. The permanent score includes its share of the primary’s five points at native creation. Apply the row before halving. For example, 59 + 1 gives Base 60 and skill base 30. Secondary backgrounds never increase Base. A temporary attribute Modifier never rewrites learned points. For a declared alternative attribute apply floor(effective alternative/2) − floor(default Base/2) once. Keep check penalties separate. See [Attributes](Attributes.md) and [Resolution](Resolution.md).
 
-Existing general skill names and governing attributes are preserved. Example task difficulties are given below as Proposed; no approved difficulty changes are introduced.
+Existing general skill names and scope are preserved. The defaults are those in the current F09 table; Animal Husbandry, Leadership and Forensics were amended by CF-308. Example task difficulties remain Proposed; the changed attribute labels do not approve any example difficulty.
 
 Source: [Mechanics/Characters/F09-Skills-and-Specializations.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Characters/F09-Skills-and-Specializations.md) · blob `14579612b6abd69984b903d4643eae455fcf7825`.
 
 ## F09 — Skills and specializations: framework and catalogue arithmetic audit
 
-Tabletop authorities: this file, [Competencies](Competencies.md) (catalogue) and [Advancement and Training](Advancement%20and%20Training.md) (learning mechanics, MC-08). Historical sources: DESIGN-NOTES, SKILL-NOTES and MANUAL-CHARTS (not fully compared). F07/F08 creation and occupation rules apply. Earlier fixed specialization counts and flat grants are superseded by competency model. No source mechanics changed.
+Tabletop authorities: this file, [Competencies](Competencies.md) (catalogue) and [Advancement and Training](Advancement%20and%20Training.md) (learning mechanics, MC-08). Historical sources: DESIGN-NOTES, SKILL-NOTES and MANUAL-CHARTS (not fully compared). F07/F08 creation and occupation rules apply. Earlier fixed specialization counts and flat grants are superseded by competency model. The recovered source is preserved; CF-308 amends the three default attributes below.
 
 ## Framework
 
 Thirty shared general skills, underlying skill base floor(governing attribute’s Base/2), creation cap85 and advancement cap99. General skills are accessible without class locks; competencies are named, bounded disciplines, with levels I–V and complexity1–7. Professional access requires credible qualification or equivalent route, not exclusive occupation labels. Competency level I has no task bonus; II–V give +5/+10/+15/+20. Apply highest relevant competency once, never stack or permanently raise underlying skill. Possible D100 target clamp1–99; routine/impossible tasks resolved without roll. CDR is training record, not task modifier or spendable currency.
+
+**Approved balance amendments (CF-308; BAL-01 to BAL-08, 2026-12-25).** Default governing attributes: Animal Husbandry **PER** (reading behavior and responding to animals); Leadership **WIL** (determination, decisiveness and maintaining cohesion under pressure); Forensics **PER** (recognizing evidence and attending to detail). These three replace the inherited INT, PRE and INT defaults respectively; the other 27 defaults, skill scopes, IDs, open learning, ability prerequisites, creation and advancement caps and all derived-statistic formulas remain unchanged. Recalculate the underlying skill using the new default's permanent Base and the existing occupational, personal and earned advancement points. Reapply the existing creation or advancement cap as applicable; preserve the allocation and advancement record, with no new points or refunds. Game-approved explicit adaptations continue to govern their own catalogues; archived source records are historical, not current Foundation defaults.
+
+**Task-dependent alternative governing attributes (BAL-04).** Use the named skill and its normal default unless the task's nature materially justifies a different attribute. Before the roll the GM determines the governing attribute from the declared intent, circumstances and owning subsystem, not the highest character rating. Apply the established adjustment once: floor(effective alternative attribute / 2) − floor(default attribute Base / 2), to the underlying skill. Effective = Base + authorized net Modifier. The adjustment replaces the contribution of the default Base for that check; do not add the default attribute contribution or its temporary modifier a second time. It does not rewrite the sheet, change earned points, create a separate skill, bypass a prerequisite or replace a specific governing procedure. Apply difficulty, applicable highest competency and other distinct authorized modifiers once under [R03](Resolution.md#r03-difficulty-and-modifier-handling); clamp the final possible target to 1–99 (BAL-05). Routine and impossible tasks remain no-roll decisions.
+
+| Skill (default) | Illustrative justified alternative | When the alternative materially governs the task |
+|---|---|---|
+| Close Combat (DEX) | STR | Grappling or overpowering where the existing combat procedure lets strength govern; not every melee attack |
+| Intimidation (PRE) | STR | Physical intimidation based on demonstrable strength, not social coercion generally |
+| Survival (CON) | PER | Recognizing environmental hazards when Survival, rather than a direct PER check, is the appropriate learned skill |
+| Leadership (WIL) | PRE | Inspiring or persuading a group where presence rather than resolve governs the leadership task |
+| Animal Husbandry (PER) | INT | Technical husbandry knowledge rather than reading an animal's behavior |
+| Forensics (PER) | INT | Analytical reconstruction rather than recognition of evidence |
+| Stealth (DEX) | WIL | Sustaining concealment under pressure rather than moving silently |
+
+These are applications of the existing alternative-attribute rule, not automatic switches, new modifiers or authorization to override a subsystem's prescribed check. Examples (illustrative): a character has Leadership 55, WIL Base 60, PRE Base 49 and PRE Modifier +4. An ordinary Leadership check retains 55 before other modifiers; an inspirational task governed by PRE applies floor(53/2) − floor(60/2) = −4. With one relevant level III competency (+10) and challenging difficulty (−10), the target is 51. A character with Forensics 45, PER Base 51, INT Base 65 and INT Modifier +3 uses the analytical alternative for +9 (34 − 25); before other modifiers, target 54. If an uncertain possible check totals 104 after all authorized modifiers, the final target remains 99; if it totals −3, it is 1. Neither calculation makes an impossible task possible.
+
+**Competencies and derived statistics (BAL-06 to BAL-08).** Retain levels I–V, highest relevant competency bonus once (0/5/10/15/20), all costs, hours, prerequisites, access and assessment gates. See [Competencies](Competencies.md#universal-competency-modifier-ccdd-20) for the capability, reliability and owning-rule performance distinction. All existing derived formulas and caps remain as written in [Attributes](Attributes.md) and their owning rules; no class restriction, new universal performance bonus, die, pool, or action is introduced.
 
 Creation personal competency budgets BP10/SL15/DZ20; cost c[M(L)-M(O)] where M(0)=0 and M(L)=2^(L-1). CDR total100c(2^L-1); incremental100c2^(L-1). Sequential prerequisites, access, resources, evidence, GM approval apply; global CDR thresholds do not; documented historical grants remain subject to evidence, not retroactive gate checks. Duplicate grants merge max. Transitions preserve history and do not grant fresh creation budgets. Advancement and career development governed by F10.
 
@@ -422,7 +440,7 @@ Source: [Rules/Characters/F09B-General-Skill-Examples.md](https://github.com/Sto
 | **Vehicle Operation** (DEX) | Driving, riding or piloting under stress |
 | **Search** (PER) | Looking for hidden things, checking a space, spotting a concealed person or trap |
 | **Surveillance** (PER) | Watching, tailing, recording, noticing patterns over time |
-| **Forensics** (INT) | Examining physical evidence, reconstructing events, handling a scene |
+| **Forensics** (PER) | Examining physical evidence, reconstructing events, handling a scene |
 | **Research** (INT) | Finding and weighing information in records and sources, structured comparison of accounts |
 | **Streetwise** (PER) | Local knowledge, contacts, black markets, reading a neighborhood |
 | **Electronics** (INT) | Circuits, radios, sensors, repair and diagnosis of hardware |
@@ -434,14 +452,14 @@ Source: [Rules/Characters/F09B-General-Skill-Examples.md](https://github.com/Sto
 | **Crafting** (DEX) | Skilled making: metalwork, textile, woodwork, food, art |
 | **Construction** (INT) | Building, shelter, structural repair, planning a build |
 | **Agriculture** (INT) | Crops, soil, harvest, preservation of plants |
-| **Animal Husbandry** (INT) | Care, handling and training of animals, riding and driving (F19A) |
+| **Animal Husbandry** (PER) | Care, handling and training of animals, riding and driving (F19A) |
 | **Survival** (CON) | Shelter, fire, water, foraging, weathering exposure |
 | **Navigation** (PER) | Reading maps, terrain, stars, routes, finding the way |
 | **Scavenging** (PER) | Finding usable materials, parts and supplies in ruins or leftovers |
 | **Resource Management** (INT) | Budgets, stock, logistics, administration, planning supplies |
 | **Persuasion** (PRE) | Convincing, negotiating, mediating, giving a talk |
 | **Intimidation** (PRE) | Threatening, bluffing strength, coercing |
-| **Leadership** (PRE) | Directing others, rallying, giving orders under pressure |
+| **Leadership** (WIL) | Directing others, rallying, giving orders under pressure |
 | **Deception** (PRE) | Lying, disguise, misdirection, false identity |
 
 ## Example difficulties by skill
@@ -459,7 +477,7 @@ Recovered 2026-12-13 from `Rules/Characters/F09B-General-Skill-Examples.md`, sou
 | **Vehicle Operation** (DEX) | Drive in light traffic at normal speed | Drive fast on wet roads or tow a trailer | Drive a crowded, damaged road at speed at night | Repairing a vehicle (Mechanics); travel planning (Navigation) |
 | **Search** (PER) | Find a hidden item in a cluttered room in an hour | Find a hidden compartment in a quick look | Find a well-hidden object in a quick look in poor light | Understanding what was found (Forensics, Research) |
 | **Surveillance** (PER) | Follow a person through a quiet street | Tail someone who is watching for a tail | Watch a target through a crowd without being noticed | Hiding oneself (Stealth) |
-| **Forensics** (INT) | Lift prints from a clean surface | Reconstruct a sequence from a disturbed scene | Pull useful evidence from a burned or washed scene | Finding the evidence (Search); lab science generally (Science) |
+| **Forensics** (PER) | Lift prints from a clean surface | Reconstruct a sequence from a disturbed scene | Pull useful evidence from a burned or washed scene | Finding the evidence (Search); lab science generally (Science) |
 | **Research** (INT) | Locate a fact in a decent archive in an afternoon | Find an obscure record in a poor archive | Assemble a picture from sparse, contradictory sources | Asking people (Persuasion, Streetwise) |
 | **Streetwise** (PER) | Find a fence or a ride in a place you know | Find a particular person in a place you do not | Gain a hostile crowd's trust quickly | Formal records (Research) |
 | **Electronics** (INT) | Repair a simple radio with parts at hand | Repair it with improvised parts | Build a working receiver from scrap | Software and networks (Computing); sending messages (Communications) |
@@ -471,14 +489,14 @@ Recovered 2026-12-13 from `Rules/Characters/F09B-General-Skill-Examples.md`, sou
 | **Crafting** (DEX) | Make a usable tool with the right materials | Make fine work with substitutes | Make precision work from scrap | Large structures (Construction); machines (Mechanics) |
 | **Construction** (INT) | Frame a shed with a plan | Repair a damaged roof in bad weather | Shore up a failing structure under time pressure | Hand craft (Crafting) |
 | **Agriculture** (INT) | Plant and tend a garden in good season | Salvage a failing crop | Raise a harvest in poor soil and short season | Livestock (Animal Husbandry) |
-| **Animal Husbandry** (INT) | Care for a calm working animal | Calm a frightened animal | Handle a wounded or hostile animal | Hunting (Survival) |
+| **Animal Husbandry** (PER) | Care for a calm working animal | Calm a frightened animal | Handle a wounded or hostile animal | Hunting (Survival) |
 | **Survival** (CON) | Make camp and find water in familiar country | Do the same in poor weather | Survive a night in a blizzard with little gear | Finding the way (Navigation) |
 | **Navigation** (PER) | Follow a road map | Cross unfamiliar country with a rough map | Navigate without landmarks or a map | Driving (Vehicle Operation) |
 | **Scavenging** (PER) | Find parts in a salvage yard | Strip a ruin that has been picked over | Find a rare part in a ruined district | Fixing what is found (Mechanics, Electronics) |
 | **Resource Management** (INT) | Run a month's household accounts | Make a short supply last through a crisis | Allocate scarce goods to a hostile, divided group | Pricing a sale (Persuasion) |
 | **Persuasion** (PRE) | Win a neutral clerk's help | Win over a wary official | Talk a hostile faction to the table | Lying (Deception); threatening (Intimidation) |
 | **Intimidation** (PRE) | Make a nervous person back down | Face down a confident one | Intimidate an armed, alert group | Persuading a willing listener (Persuasion) |
-| **Leadership** (PRE) | Organize a willing group | Keep a frightened group steady | Rally a defeated, leaderless group | Planning (Resource Management) |
+| **Leadership** (WIL) | Organize a willing group | Keep a frightened group steady | Rally a defeated, leaderless group | Planning (Resource Management) |
 | **Deception** (PRE) | Pass a casual inspection with a cover story | Keep a story under questioning | Fool a trained interrogator | Hiding physically (Stealth) |
 
 ### Six worked checks

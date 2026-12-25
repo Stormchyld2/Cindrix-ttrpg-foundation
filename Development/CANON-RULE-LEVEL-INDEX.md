@@ -155,7 +155,7 @@ Controlling authority keys for this file: **A1** = Package U06: Phase 1 Owner Ap
 | CAN-001#mc-11-universal-competency-modifier-core |  | MC-11 Universal competency modifier (Core) | Shared | D | Approved | K | A1 |  |
 | CAN-001#b1--training-days-calculator-undiscounted-complexity-4 |  | B.1 — Training days calculator (undiscounted complexity 4) | Shared | D | Approved | K | A1 |  |
 | CAN-001#mc-08--cross-era-manuscript-reference |  | MC-08 — Cross-era manuscript reference | Shared | D | Mixed | KM | A1 | marked provisions at lines 1112 |
-| CAN-001#source-table-1-transitional-skill-deficit-system--delegated-extension-to-17 |  | Source table 1: Transitional Skill Deficit System — delegated extension to 1.7 | Shared | D | Approved | K | A1 |  |
+| CAN-001#source-table-1-transitional-skill-deficit-system--delegated-extension-to-17 |  | Source table 1: Transitional Skill Deficit System — delegated extension to 1.7 | Shared | D | Approved | K | A1 |  CF-308: current defaults only; profile values unchanged |
 | CAN-001#source-table-2-occupational-career-examples--manuscript-reference |  | Source table 2: Occupational career examples — manuscript reference | Shared | D | Approved | K | A1 |  |
 
 ## Rules and Mechanics/Agriculture.md (owner CAN-002)
@@ -382,7 +382,7 @@ Controlling authority keys for this file: **A1** = Package U04: Phase 1 Owner Ap
 | CAN-004#714-character-concept |  | 7.1.4 Character Concept | Shared | D | Approved | K | A1 |  |
 | CAN-004#715-attribute-allocation |  | 7.1.5 Attribute Allocation | Shared | D | Approved | K | A1 |  |
 | CAN-004#716-occupational-selection |  | 7.1.6 Occupational Selection | Shared | D | Approved | K | A1 |  |
-| CAN-004#717-occupational-grant-application |  | 7.1.7 Occupational Grant Application | Shared | D | Approved | K | A1 |  |
+| CAN-004#717-occupational-grant-application |  | 7.1.7 Occupational Grant Application | Shared | D | Approved | K | A1 |  CF-308: current F09 defaults |
 | CAN-004#718-personal-skill-allocation |  | 7.1.8 Personal Skill Allocation | Shared | D | Approved | K | A1 |  |
 | CAN-004#719-competency-development |  | 7.1.9 Competency Development | Shared | D | Approved | K | A1 |  |
 | CAN-004#7110-specialization-selection |  | 7.1.10 Specialization Selection | Shared | D | Approved | K | A1 |  |
@@ -391,7 +391,7 @@ Controlling authority keys for this file: **A1** = Package U04: Phase 1 Owner Ap
 | CAN-004#7113-starting-resources |  | 7.1.13 Starting Resources | Shared | D | Approved | K | A1 |  |
 | CAN-004#7114-character-validation |  | 7.1.14 Character Validation | Shared | D | Approved | K | A1 |  |
 | CAN-004#7115-dependency-management |  | 7.1.15 Dependency Management | Shared | D | Approved | K | A1 |  |
-| CAN-004#7116-character-finalization |  | 7.1.16 Character Finalization | Shared | D | Approved | K | A1 |  |
+| CAN-004#7116-character-finalization |  | 7.1.16 Character Finalization | Shared | D | Approved | K | A1 |  CF-308: latest mechanical revision on existing date |
 | CAN-004#7117-acceptance-criteria |  | 7.1.17 Acceptance Criteria | Shared | D | Approved | K | A1 |  |
 | CAN-004#f07--character-creation-remaining-requirements | F07 (section id, repeated) | F07 — Character Creation: Remaining Requirements | Shared | D | Approved | K | A1 |  |
 | CAN-004#f072--attribute-allocation | F07.2 (section id, repeated) | F07.2 — Attribute Allocation | Shared | D | Approved | K | A1 |  |
@@ -539,7 +539,7 @@ Controlling authority keys for this file: **A1** = Package U05: Phase 1 Owner Ap
 | CAN-006#owner-approved-universal-application--u05 |  | Owner-approved universal application — U05 | Shared | D | Approved | K | A1 |  |
 | CAN-006#blackbox-protocol--skill-notes |  | Blackbox Protocol — Skill Notes | Shared | D | Approved | K | A1 |  |
 | CAN-006#approved-training-progression-and-active-days-2026-11-26 |  | Approved training progression and active days (2026-11-26) | Shared | D | Approved | E | E |  |
-| CAN-006#universal-competency-modifier-ccdd-20 |  | Universal competency modifier (CCDD-20) | Shared | D | Approved | K | A1 |  |
+| CAN-006#universal-competency-modifier-ccdd-20 |  | Universal competency modifier (CCDD-20) | Shared | D | Approved | K | A1 |  CF-308: capability/reliability/performance; same bonuses/caps |
 | CAN-006#record-conventions |  | Record conventions | Shared | D | Approved | K | A1 |  |
 | CAN-006#professional-language-competencies |  | Professional language competencies | Shared | D | Approved | K | A1 |  |
 | CAN-006#minimum-language-ratings |  | Minimum language ratings | Shared | D | Approved | K | A1 |  |
@@ -547,7 +547,7 @@ Controlling authority keys for this file: **A1** = Package U05: Phase 1 Owner Ap
 | CAN-006#g-099-professional-applications |  | G-099 professional applications | Shared | D | Mixed | KM | A1 | marked provisions at lines 159 |
 | CAN-006#g-100-supporting-record |  | G-100 supporting record | Shared | D | Mixed | KM | A1 | marked provisions at lines 188, 190, 198 |
 | CAN-006#profile-neutral-professional-qualification-routes-ccdd-22 |  | Profile-neutral professional qualification routes (CCDD-22) | Shared | D | Approved | K | A1 |  |
-| CAN-006#competency-roster |  | Competency roster | Shared | D | Approved | K | A1 |  |
+| CAN-006#competency-roster |  | Competency roster | Shared | D | Approved | K | A1 |  CF-308: three skill defaults; no record classifications changed |
 | CAN-006#approved-training-progression-and-active-days-2026-11-26-1 |  | Approved training progression and active days (2026-11-26) | Shared | D | Approved | E | E |  |
 | CAN-006#complexity-1 |  | Complexity 1 | Shared | D | Approved | K | A1 |  |
 | CAN-006#complexity-2 |  | Complexity 2 | Shared | D | Approved | K | A1 |  |
@@ -1644,7 +1644,7 @@ Controlling authority keys for this file: **A1** = Package U03: Phase 1 Owner Ap
 | CAN-023#core-resolution-specification--audit-items-2126 |  | Core resolution specification — audit items 2.1–2.6 | Shared | D | Approved | K | A1 |  |
 | CAN-023#r01-direct-attribute-checks | R01 (record reference, repeated) | R01 Direct attribute checks | Shared | D | Approved | K | A1 |  |
 | CAN-023#r02-assistance-retries-and-extended-checks | R02 (record reference, repeated) | R02 Assistance, retries and extended checks | Shared | D | Approved | K | A1 |  |
-| CAN-023#r03-difficulty-and-modifier-handling | R03 (record reference, repeated) | R03 Difficulty and modifier handling | Shared | D | Approved | K | A1 |  |
+| CAN-023#r03-difficulty-and-modifier-handling | R03 (record reference, repeated) | R03 Difficulty and modifier handling | Shared | D | Approved | K | A1 |  CF-308: F09 alternative procedure pointer; no R03 rule change |
 | CAN-023#r04-circumstance-d20 | R04 (record reference, repeated) | R04 Circumstance D20 | Shared | D | Approved | K | A1 |  |
 | CAN-023#gm-chance-roll |  | GM chance roll | Shared | D | Approved | K | A1 |  |
 | CAN-023#r05-psychological-pressure | R05 (record reference) | R05 Psychological pressure | Shared | D | Approved | K | A1 |  |
@@ -1748,11 +1748,11 @@ Controlling authority keys for this file: **A1** = Package U05: Phase 1 Owner Ap
 | CAN-024#8-decisions-requiring-approval |  | 8. Decisions requiring approval | Shared | D | Mixed | KM | A1 | marked provisions at lines 91 |
 | CAN-024#class-based-and-classless-integration--approved-clarification |  | Class-based and classless integration — approved clarification | Shared | D | Mixed | KM | A1 | marked provisions at lines 367 |
 | CAN-024#related-authority-and-source-qualifications |  | Related authority and source qualifications | Shared | D | Approved | K | A1 |  |
-| CAN-024#u05--rebuilt-universal-provisions |  | U05 — Rebuilt universal provisions | Shared | D | Approved | K | A1 |  |
+| CAN-024#u05--rebuilt-universal-provisions |  | U05 — Rebuilt universal provisions | Shared | D | Approved | K | A1 |  CF-308 supersedes only three inherited defaults |
 | CAN-024#catalogue-selection-and-adaptation |  | Catalogue selection and adaptation | Shared | D | Approved | K | A1 |  |
-| CAN-024#owner-approved-universal-application--u05 |  | Owner-approved universal application — U05 | Shared | D | Mixed | KM | A1 | marked provisions at lines 396 |
+| CAN-024#owner-approved-universal-application--u05 |  | Owner-approved universal application — U05 | Shared | D | Mixed | KM | A1 | marked provisions at lines 396 CF-308 supersedes three defaults; example difficulties Proposed |
 | CAN-024#f09--skills-and-specializations-framework-and-catalogue-arithmetic-audit | F09 (section id) | F09 — Skills and specializations: framework and catalogue arithmetic audit | Shared | D | Mixed | KM | A1 | marked provisions at lines 402 |
-| CAN-024#framework |  | Framework | Shared | D | Approved | K | A1 |  |
+| CAN-024#framework |  | Framework | Shared | D | Approved | K | A1 |  CF-308: BAL-01 to BAL-08, current defaults and task alternative rules |
 | CAN-024#six-worked-checks |  | Six worked checks | Shared | D | Approved | K | A1 |  |
 | CAN-024#resolve-by-task-not-job-title |  | Resolve by task, not job title | Shared | D | Approved | K | A1 |  |
 | CAN-024#approved-supporting-prerequisite-equivalency--2026-11-26 |  | Approved supporting-prerequisite equivalency — 2026-11-26 | Shared | D | Approved | E | E |  |
@@ -2060,7 +2060,7 @@ Controlling authority keys for this file: **A1** = Package U14: Phase 1 Owner Ap
 | CAN-028#1-how-speed-works |  | 1. How speed works | Shared | D | Mixed | KM | A1 | marked provisions at lines 389 |
 | CAN-028#2-animal-stamina-and-rest-p |  | 2. Animal stamina and rest *(P)* | Shared | D | Mixed | KM | A1 | marked provisions at lines 397 |
 | CAN-028#3-load |  | 3. Load | Shared | D | Mixed | KM | A1 | marked provisions at lines 405 |
-| CAN-028#4-riding-and-handling |  | 4. Riding and handling | Shared | D | Approved | K | A1 |  |
+| CAN-028#4-riding-and-handling |  | 4. Riding and handling | Shared | D | Approved | K | A1 |  CF-308: Animal Husbandry PER, existing specialization modifiers |
 | CAN-028#5-the-animal-table |  | 5. The animal table | Shared | D | Approved | K | A1 |  |
 | CAN-028#6-feed-water-and-care-p |  | 6. Feed, water and care *(P)* | Shared | D | Mixed | KM | A1 | marked provisions at lines 429 |
 | CAN-028#6a-animal-water-reference-table-author-approved-2026-12-10-rf-104 |  | 6a. Animal water reference table (author-approved 2026-12-10, RF-104) | Shared | D | Approved | K | A1 |  |

@@ -406,7 +406,7 @@ An animal's **carrying reference** is the same STR formula as characters (about 
 
 ## 4. Riding and handling
 
-- **Skill.** Riding and driving use **Animal Husbandry** (INT) unless the competency catalogue adds a riding specialization; a tagged specialization counts as a distinct R03 modifier. Vehicle Operation covers wheeled carts (F12 chase rules name "the appropriate riding skill for mounts").
+- **Skill.** Riding and driving use **Animal Husbandry** (PER default, CF-308) unless the competency catalogue adds a riding specialization; a tagged specialization counts as a distinct R03 modifier under the highest-relevant-competency rule. Technical husbandry tasks may use INT where justified under [F09](Skills.md#framework); no automatic alternative or new riding modifier. Vehicle Operation covers wheeled carts (F12 chase rules name "the appropriate riding skill for mounts").
 - **Routine.** Walking an animal you know, on good ground, is routine.
 - **Trot** is standard when the footing is good and the rider is comfortable; challenging (−10) on rough ground or at night.
 - **Gallop** is challenging (−10) on firm ground, difficult (−20) on rough ground or in a crowd. A failure slows the animal to a walk and ends the burst; a critical failure throws the rider: environmental harm at the **Low** profile (F13), and the mount runs off unless it is bonded or tied.

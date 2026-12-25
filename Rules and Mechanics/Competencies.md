@@ -101,6 +101,10 @@ Credit per actual qualifying hour: independent or structured study 1.00×; super
 
 User-approved competency modifier: B(L)=5×max(0,L−1), for integer L=0–5. Level I grants no D100 bonus but retains CDR, training and prerequisite value. Each level II–V adds +5 percentage points to the same competency's total (0/5/10/15/20 for I–V). Apply only the highest relevant competency total once per check; never sum separate competencies or previous level totals, never permanently increase underlying general skill. Final possible D100 target remains capped at 99. All other learning mechanics unchanged.
 
+**Approved competency distinction (CF-308, BAL-06 and BAL-07).** A competency can have three separate functions. **Capability:** the named level may satisfy a prerequisite or access requirement in the governing rule; neither possession nor a successful roll grants unrelated qualifications, resources or authority. **Reliability:** on an applicable check, use the highest relevant level bonus once (I +0, II +5, III +10, IV +15, V +20 percentage points), keeping all learning costs, training, prerequisites and assessments unchanged; clamp possible final D100 targets to 1–99. **Performance:** a level changes what a result accomplishes only where an existing approved owning rule explicitly specifies it. For example, [F21 crafting workmanship](Crafting.md#approved-roll-under-workmanship-thresholds--2026-11-30) permits Exceptional workmanship at III–V using its existing same-roll thresholds 6, 11 and 16 respectively; I–II cannot qualify for Exceptional under that rule. These are not universal success-degree upgrades, additional damage, free actions, extra progress or accumulated bonuses. Example: a character with relevant III and IV competencies uses +15 once, not +25; if the task requires a specific competency at III, possession of an unrelated IV does not meet that gate. Where no specific owning-rule performance effect is defined, use the existing result normally.
+
+The roster's parenthesized attributes are current Foundation skill defaults (CF-308); a justified task alternative uses [F09](Skills.md#framework), not a separate competency or bonus.
+
 ## Record conventions
 
 Catalogue specification; playtest outcomes are recorded separately. Governing skills and complexity use revised working assignments; remaining semantic and balance validation is pending. Complexity assignments are catalogue defaults; hours follow the approved 2026-11-26 revision. Level I–V respectively fundamentals, basic practical, independent, advanced, mastery. Each level requires prior level, listed supporting prerequisites at I/I/II/III/IV respectively (unless stated otherwise), appropriate access, documented effective training hours, resources, practice and GM-approved assessment. No listed supporting prerequisite means none proposed, not exemption from access or safety. Professional access requires relevant institution, authorized training or documented equivalent; credentials and authority remain separate. CCDD-22 applies to every professional record, including inherited prerequisites: modern institutional names describe a discipline, not a mandatory historical institution. Native and transitional characters may meet the same gate through qualified local mentorship, supervised practice and documented assessment; no automatic levels, CDR or authority. General access is open or resource/prerequisite restricted. Level bonuses +0/+5/+10/+15/+20, highest applicable only. Numeric sequences below are in I–V order: incremental effective hours, cumulative creation point cost from unlearned, incremental CDR award, cumulative CDR. Each table shows cumulative best-case active training days at 2.00× and eight actual training hours per active day. Upgrade creation cost is difference, not sum. CCDD-12 governs discounts, slots and progress. No clinical or other real-world authorization is conferred. Training hours are game defaults, not professional qualification durations. The common assessment rubric is author-approved as of 2026-12-12 under [R-01.1–R-01.3](Competency%20Assessment%20Approval.md), with the existing competency-specific requirements and evidence gates preserved: I explain scope and limitations; II demonstrate a routine task with guidance; III independently complete representative task; IV resolve a complex scenario and justify decisions; V demonstrate repeatable expert performance and evaluate alternatives. For each record apply rubric to named discipline and listed resources; hazardous/regulated tasks use simulation or qualified supervision. Where a record has no discipline-specific case, the GM adjudicates the evidence under the [common assessment rubric](Competency%20Assessment%20Approval.md).
@@ -245,9 +249,9 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 | G-015 | Plant pest management | Agriculture (INT) | 3 | G-011 Vegetable gardening (I/I/II/III/IV by target level) |
 | G-016 | Orchard management | Agriculture (INT) | 3 | G-013 Soil management (I/I/II/III/IV by target level) |
 | G-017 | Greenhouse cultivation | Agriculture (INT) | 3 | G-011 Vegetable gardening (I/I/II/III/IV by target level) |
-| G-018 | Poultry keeping | Animal Husbandry (INT) | 2 | none proposed |
-| G-019 | Livestock care | Animal Husbandry (INT) | 2 | none proposed |
-| G-020 | Beekeeping | Animal Husbandry (INT) | 3 | none proposed |
+| G-018 | Poultry keeping | Animal Husbandry (PER) | 2 | none proposed |
+| G-019 | Livestock care | Animal Husbandry (PER) | 2 | none proposed |
+| G-020 | Beekeeping | Animal Husbandry (PER) | 3 | none proposed |
 | G-021 | Sheltercraft | Survival (CON) | 2 | none proposed |
 | G-022 | Firecraft | Survival (CON) | 2 | none proposed |
 | G-023 | Wilderness camping | Survival (CON) | 2 | none proposed |
@@ -368,7 +372,7 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 | G-138 | Entrepreneurship | Resource Management (INT) | 3 | none proposed |
 | G-139 | Market research | Research (INT) | 3 | none proposed |
 | G-140 | Contract literacy | Resource Management (INT) | 3 | none proposed |
-| G-141 | Team leadership | Leadership (PRE) | 3 | none proposed |
+| G-141 | Team leadership | Leadership (WIL) | 3 | none proposed |
 | G-142 | Project management | Resource Management (INT) | 3 | none proposed |
 | G-143 | Personnel scheduling | Resource Management (INT) | 3 | none proposed |
 | G-144 | Meeting administration | Resource Management (INT) | 2 | none proposed |
@@ -376,8 +380,8 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 | G-146 | Civic literacy | Research (INT) | 3 | none proposed |
 | G-147 | Public policy literacy | Research (INT) | 3 | none proposed |
 | G-148 | Legal research fundamentals | Research (INT) | 3 | none proposed |
-| G-149 | Community organizing | Leadership (PRE) | 3 | none proposed |
-| G-150 | Volunteer coordination | Leadership (PRE) | 2 | none proposed |
+| G-149 | Community organizing | Leadership (WIL) | 3 | none proposed |
+| G-150 | Volunteer coordination | Leadership (WIL) | 2 | none proposed |
 | G-151 | Photography | Crafting (DEX) | 3 | none proposed |
 | G-152 | Video production | Crafting (DEX) | 3 | none proposed |
 | G-153 | Audio recording | Crafting (DEX) | 3 | none proposed |
@@ -389,8 +393,8 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 | G-159 | Media literacy | Research (INT) | 2 | none proposed |
 | G-160 | Event production | Resource Management (INT) | 3 | none proposed |
 | G-161 | Observation and note taking | Search (PER) | 2 | none proposed |
-| G-162 | Evidence preservation fundamentals | Forensics (INT) | 3 | none proposed |
-| G-163 | Document examination fundamentals | Forensics (INT) | 3 | G-161 Observation and note taking (I/I/II/III/IV by target level) |
+| G-162 | Evidence preservation fundamentals | Forensics (PER) | 3 | none proposed |
+| G-163 | Document examination fundamentals | Forensics (PER) | 3 | G-161 Observation and note taking (I/I/II/III/IV by target level) |
 | G-164 | Missing-person search coordination fundamentals | Search (PER) | 3 | G-161 Observation and note taking (I/I/II/III/IV by target level) |
 | G-165 | Personal safety planning | Search (PER) | 2 | none proposed |
 | G-166 | Fire safety | Search (PER) | 2 | none proposed |
@@ -405,7 +409,7 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 | G-175 | Martial arts fundamentals | Close Combat (DEX) | 2 | none proposed |
 | G-176 | Recreational archery | Archery (DEX) | 2 | none proposed |
 | G-177 | Sport shooting safety | Firearms (DEX) | 2 | none proposed |
-| G-178 | Equestrian fundamentals | Animal Husbandry (INT) | 3 | none proposed |
+| G-178 | Equestrian fundamentals | Animal Husbandry (PER) | 3 | none proposed |
 | G-179 | Team sports coaching | Persuasion (PRE) | 3 | none proposed |
 | G-180 | Physical rehabilitation awareness | Medicine (INT) | 2 | G-103 Human anatomy fundamentals (I/I/II/III/IV by target level) |
 | G-181 | Supply planning | Resource Management (INT) | 3 | none proposed |
@@ -423,60 +427,60 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 | G-193 | Waste sorting and disposal | Crafting (DEX) | 1 | none proposed |
 | G-194 | Childcare | Medicine (INT) | 2 | none proposed |
 | G-195 | Elder support | Medicine (INT) | 2 | none proposed |
-| G-196 | Animal first aid awareness | Animal Husbandry (INT) | 2 | none proposed |
+| G-196 | Animal first aid awareness | Animal Husbandry (PER) | 2 | none proposed |
 | G-197 | Consumer product repair | Crafting (DEX) | 3 | none proposed |
 | G-198 | Household emergency planning | Resource Management (INT) | 2 | none proposed |
 | G-199 | Community gardening | Agriculture (INT) | 3 | none proposed |
 | G-200 | Library and archive organization | Research (INT) | 3 | none proposed |
-| P-001 | Patrol procedures | Leadership (PRE) | 3 | G-161 Observation and note taking; G-124 Conflict resolution (I/I/II/III/IV by target level) |
+| P-001 | Patrol procedures | Leadership (WIL) | 3 | G-161 Observation and note taking; G-124 Conflict resolution (I/I/II/III/IV by target level) |
 | P-002 | Police report standards | Research (INT) | 2 | none proposed |
 | P-003 | Departmental communications | Communications (INT) | 2 | none proposed |
-| P-004 | Police evidence handling | Forensics (INT) | 3 | G-162 Evidence preservation fundamentals (I/I/II/III/IV by target level) |
-| P-005 | Custody procedures | Leadership (PRE) | 4 | none proposed |
-| P-006 | Traffic enforcement | Leadership (PRE) | 4 | none proposed |
+| P-004 | Police evidence handling | Forensics (PER) | 3 | G-162 Evidence preservation fundamentals (I/I/II/III/IV by target level) |
+| P-005 | Custody procedures | Leadership (WIL) | 4 | none proposed |
+| P-006 | Traffic enforcement | Leadership (WIL) | 4 | none proposed |
 | P-007 | Police crisis intervention | Persuasion (PRE) | 4 | none proposed |
-| P-008 | Police field supervision | Leadership (PRE) | 5 | none proposed |
-| P-009 | Police administration | Leadership (PRE) | 5 | none proposed |
+| P-008 | Police field supervision | Leadership (WIL) | 5 | none proposed |
+| P-009 | Police administration | Leadership (WIL) | 5 | none proposed |
 | P-010 | Police professional standards | Research (INT) | 4 | none proposed |
-| P-011 | Criminal investigation | Forensics (INT) | 4 | P-004 Police evidence handling; P-012 Investigative interviewing (I/I/II/III/IV by target level) |
+| P-011 | Criminal investigation | Forensics (PER) | 4 | P-004 Police evidence handling; P-012 Investigative interviewing (I/I/II/III/IV by target level) |
 | P-012 | Investigative interviewing | Persuasion (PRE) | 4 | G-122 General interviewing (I/I/II/III/IV by target level) |
-| P-013 | Crime scene examination | Forensics (INT) | 4 | P-004 Police evidence handling (I/I/II/III/IV by target level) |
-| P-014 | Homicide case management | Forensics (INT) | 5 | P-011 Criminal investigation; P-013 Crime scene examination (I/I/II/III/IV by target level) |
-| P-015 | Cold case review | Forensics (INT) | 5 | P-011 Criminal investigation (I/I/II/III/IV by target level) |
-| P-016 | Financial crime investigation | Forensics (INT) | 5 | P-011 Criminal investigation; G-131 Bookkeeping (I/I/II/III/IV by target level) |
-| P-017 | Missing-person investigation | Forensics (INT) | 4 | P-011 Criminal investigation; G-164 Missing-person search coordination fundamentals (I/I/II/III/IV by target level) |
+| P-013 | Crime scene examination | Forensics (PER) | 4 | P-004 Police evidence handling (I/I/II/III/IV by target level) |
+| P-014 | Homicide case management | Forensics (PER) | 5 | P-011 Criminal investigation; P-013 Crime scene examination (I/I/II/III/IV by target level) |
+| P-015 | Cold case review | Forensics (PER) | 5 | P-011 Criminal investigation (I/I/II/III/IV by target level) |
+| P-016 | Financial crime investigation | Forensics (PER) | 5 | P-011 Criminal investigation; G-131 Bookkeeping (I/I/II/III/IV by target level) |
+| P-017 | Missing-person investigation | Forensics (PER) | 4 | P-011 Criminal investigation; G-164 Missing-person search coordination fundamentals (I/I/II/III/IV by target level) |
 | P-018 | Digital evidence examination | Computing (INT) | 5 | G-081 Computer literacy; G-162 Evidence preservation fundamentals (I/I/II/III/IV by target level) |
 | P-019 | Forensic laboratory practice | Science (INT) | 5 | G-118 Laboratory safety fundamentals; G-112 Chemistry fundamentals (I/I/II/III/IV by target level) |
 | P-020 | Case prosecution liaison | Research (INT) | 4 | P-011 Criminal investigation (I/I/II/III/IV by target level) |
-| P-021 | Military service procedures | Leadership (PRE) | 3 | none proposed |
+| P-021 | Military service procedures | Leadership (WIL) | 3 | none proposed |
 | P-022 | Military personnel administration | Resource Management (INT) | 4 | none proposed |
 | P-023 | Military communications procedures | Communications (INT) | 4 | none proposed |
 | P-024 | Military field logistics | Resource Management (INT) | 4 | none proposed |
-| P-025 | Military training management | Leadership (PRE) | 5 | none proposed |
-| P-026 | Military operational planning | Leadership (PRE) | 5 | none proposed |
-| P-027 | Military command and staff work | Leadership (PRE) | 6 | P-026 Military operational planning; G-141 Team leadership (I/I/II/III/IV by target level) |
+| P-025 | Military training management | Leadership (WIL) | 5 | none proposed |
+| P-026 | Military operational planning | Leadership (WIL) | 5 | none proposed |
+| P-027 | Military command and staff work | Leadership (WIL) | 6 | P-026 Military operational planning; G-141 Team leadership (I/I/II/III/IV by target level) |
 | P-028 | Military intelligence assessment | Research (INT) | 5 | none proposed |
 | P-029 | Military medical support coordination | Resource Management (INT) | 5 | none proposed |
-| P-030 | Military civil affairs | Leadership (PRE) | 5 | none proposed |
-| P-031 | Joint staff coordination | Leadership (PRE) | 6 | P-027 Military command and staff work (I/I/II/III/IV by target level) |
-| P-032 | Defense policy planning | Leadership (PRE) | 6 | P-027 Military command and staff work (I/I/II/III/IV by target level) |
+| P-030 | Military civil affairs | Leadership (WIL) | 5 | none proposed |
+| P-031 | Joint staff coordination | Leadership (WIL) | 6 | P-027 Military command and staff work (I/I/II/III/IV by target level) |
+| P-032 | Defense policy planning | Leadership (WIL) | 6 | P-027 Military command and staff work (I/I/II/III/IV by target level) |
 | P-033 | Strategic resource allocation | Resource Management (INT) | 6 | none proposed |
-| P-034 | Military readiness assessment | Leadership (PRE) | 6 | P-027 Military command and staff work (I/I/II/III/IV by target level) |
+| P-034 | Military readiness assessment | Leadership (WIL) | 6 | P-027 Military command and staff work (I/I/II/III/IV by target level) |
 | P-035 | Installation management | Resource Management (INT) | 5 | none proposed |
 | P-036 | Military transportation coordination | Resource Management (INT) | 5 | none proposed |
 | P-037 | Defense acquisition | Resource Management (INT) | 5 | none proposed |
-| P-038 | Coalition coordination | Leadership (PRE) | 5 | none proposed |
+| P-038 | Coalition coordination | Leadership (WIL) | 5 | none proposed |
 | P-039 | Military legal compliance | Research (INT) | 6 | none proposed |
-| P-040 | Strategic crisis management | Leadership (PRE) | 6 | none proposed |
+| P-040 | Strategic crisis management | Leadership (WIL) | 6 | none proposed |
 | P-041 | Intelligence analysis | Research (INT) | 5 | G-119 Research methodology (I/I/II/III/IV by target level) |
 | P-042 | Intelligence collection management | Research (INT) | 5 | none proposed |
 | P-043 | Intelligence reporting standards | Research (INT) | 4 | none proposed |
 | P-044 | Counterintelligence assessment | Research (INT) | 6 | P-041 Intelligence analysis (I/I/II/III/IV by target level) |
 | P-045 | Information security governance | Computing (INT) | 5 | none proposed |
 | P-046 | Security clearance administration | Research (INT) | 4 | none proposed |
-| P-047 | Protective service management | Leadership (PRE) | 5 | none proposed |
+| P-047 | Protective service management | Leadership (WIL) | 5 | none proposed |
 | P-048 | Security risk assessment | Research (INT) | 5 | none proposed |
-| P-049 | Security incident management | Leadership (PRE) | 5 | none proposed |
+| P-049 | Security incident management | Leadership (WIL) | 5 | none proposed |
 | P-050 | Contract security administration | Resource Management (INT) | 5 | none proposed |
 | P-051 | Clinical patient assessment | Medicine (INT) | 6 | G-103 Human anatomy fundamentals; G-104 Human physiology fundamentals (I/I/II/III/IV by target level) |
 | P-052 | Clinical diagnostics | Medicine (INT) | 6 | P-051 Clinical patient assessment (I/I/II/III/IV by target level) |
@@ -498,16 +502,16 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 | P-068 | Clinical mental health practice | Medicine (INT) | 6 | G-109 Mental health literacy; G-122 General interviewing (I/I/II/III/IV by target level) |
 | P-069 | Public health practice | Medicine (INT) | 7 | none proposed |
 | P-070 | Pharmacy practice | Medicine (INT) | 7 | P-053 Clinical pharmacology (I/I/II/III/IV by target level) |
-| P-071 | Fire service operations | Leadership (PRE) | 4 | none proposed |
-| P-072 | Fire incident command | Leadership (PRE) | 5 | P-071 Fire service operations (I/I/II/III/IV by target level) |
-| P-073 | Technical rescue coordination | Leadership (PRE) | 5 | none proposed |
+| P-071 | Fire service operations | Leadership (WIL) | 4 | none proposed |
+| P-072 | Fire incident command | Leadership (WIL) | 5 | P-071 Fire service operations (I/I/II/III/IV by target level) |
+| P-073 | Technical rescue coordination | Leadership (WIL) | 5 | none proposed |
 | P-074 | Hazardous materials response management | Science (INT) | 5 | none proposed |
 | P-075 | Emergency dispatch | Communications (INT) | 4 | G-093 Message handling (I/I/II/III/IV by target level) |
-| P-076 | Disaster incident management | Leadership (PRE) | 5 | none proposed |
-| P-077 | Emergency operations center management | Leadership (PRE) | 5 | P-076 Disaster incident management (I/I/II/III/IV by target level) |
-| P-078 | Mass casualty coordination | Leadership (PRE) | 5 | P-076 Disaster incident management; G-101 First aid (I/I/II/III/IV by target level) |
-| P-079 | Emergency shelter administration | Leadership (PRE) | 5 | none proposed |
-| P-080 | Search and rescue management | Leadership (PRE) | 5 | none proposed |
+| P-076 | Disaster incident management | Leadership (WIL) | 5 | none proposed |
+| P-077 | Emergency operations center management | Leadership (WIL) | 5 | P-076 Disaster incident management (I/I/II/III/IV by target level) |
+| P-078 | Mass casualty coordination | Leadership (WIL) | 5 | P-076 Disaster incident management; G-101 First aid (I/I/II/III/IV by target level) |
+| P-079 | Emergency shelter administration | Leadership (WIL) | 5 | none proposed |
+| P-080 | Search and rescue management | Leadership (WIL) | 5 | none proposed |
 | P-081 | Civil engineering practice | Construction (INT) | 6 | G-113 Physics fundamentals; G-116 Mathematics (I/I/II/III/IV by target level) |
 | P-082 | Structural engineering practice | Construction (INT) | 6 | P-081 Civil engineering practice (I/I/II/III/IV by target level) |
 | P-083 | Mechanical engineering practice | Construction (INT) | 7 | G-113 Physics fundamentals; G-116 Mathematics (I/I/II/III/IV by target level) |
@@ -548,16 +552,16 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 | P-118 | Fleet management | Resource Management (INT) | 5 | none proposed |
 | P-119 | Aviation safety management | Vehicle Operation (DEX) | 6 | none proposed |
 | P-120 | Transport infrastructure operations | Vehicle Operation (DEX) | 5 | none proposed |
-| P-121 | Public administration | Leadership (PRE) | 5 | none proposed |
+| P-121 | Public administration | Leadership (WIL) | 5 | none proposed |
 | P-122 | Legislative procedure | Research (INT) | 5 | none proposed |
 | P-123 | Regulatory administration | Research (INT) | 5 | none proposed |
 | P-124 | Diplomatic practice | Persuasion (PRE) | 6 | none proposed |
 | P-125 | Public finance administration | Resource Management (INT) | 6 | none proposed |
 | P-126 | Legal practice | Research (INT) | 6 | none proposed |
 | P-127 | Judicial procedure | Research (INT) | 6 | none proposed |
-| P-128 | Corrections administration | Leadership (PRE) | 6 | none proposed |
+| P-128 | Corrections administration | Leadership (WIL) | 6 | none proposed |
 | P-129 | Public procurement | Resource Management (INT) | 5 | none proposed |
-| P-130 | Government continuity management | Leadership (PRE) | 6 | none proposed |
+| P-130 | Government continuity management | Leadership (WIL) | 6 | none proposed |
 | P-131 | Professional laboratory research | Science (INT) | 6 | none proposed |
 | P-132 | Clinical research administration | Science (INT) | 6 | none proposed |
 | P-133 | Environmental field research | Science (INT) | 6 | none proposed |
@@ -566,8 +570,8 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 | P-136 | Scientific instrumentation | Science (INT) | 6 | none proposed |
 | P-137 | Research ethics administration | Research (INT) | 4 | none proposed |
 | P-138 | Professional classroom instruction | Persuasion (PRE) | 5 | none proposed |
-| P-139 | Educational administration | Leadership (PRE) | 5 | none proposed |
-| P-140 | Academic program management | Leadership (PRE) | 5 | none proposed |
+| P-139 | Educational administration | Leadership (WIL) | 5 | none proposed |
+| P-140 | Academic program management | Leadership (WIL) | 5 | none proposed |
 | P-141 | Professional accounting | Resource Management (INT) | 6 | G-131 Bookkeeping (I/I/II/III/IV by target level) |
 | P-142 | Financial auditing | Resource Management (INT) | 6 | P-141 Professional accounting (I/I/II/III/IV by target level) |
 | P-143 | Banking operations | Resource Management (INT) | 5 | none proposed |

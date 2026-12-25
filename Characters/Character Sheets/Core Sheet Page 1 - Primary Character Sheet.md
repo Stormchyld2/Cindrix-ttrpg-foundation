@@ -99,7 +99,7 @@ Illness: one row above for the active effect, plus the one-line [illness and exp
 
 ## E. Skills (30 canonical skills)
 
-Underlying skill = floor(Base of the governing attribute ÷ 2) + occupational points + personal points + advancement. Creation cap 85; advancement cap 99. Occupational points total 100 across primary and secondary shares (30 per skill combined); personal pool 100 (20 per skill; one skill to 25 at age 50 or over). Competency bonus is on page 2. Write the attribute that governs in the column; the default governing attribute is listed. Source: [Skills](../../Rules%20and%20Mechanics/Skills.md#framework), [Character Creation](../../Rules%20and%20Mechanics/Character%20Creation.md#canonical-reconciliation--controlling-rules-references), [Advancement and Training](../../Rules%20and%20Mechanics/Advancement%20and%20Training.md#1-general-skill-advancement).
+Underlying skill = floor(Base of the governing attribute ÷ 2) + occupational points + personal points + advancement. Creation cap 85; advancement cap 99. Occupational points total 100 across primary and secondary shares (30 per skill combined); personal pool 100 (20 per skill; one skill to 25 at age 50 or over). Competency bonus is on page 2. Record the current default governing attribute (CF-308); a task-specific alternative under F09 changes the check only, not the recorded attribute or underlying skill. Source: [Skills](../../Rules%20and%20Mechanics/Skills.md#framework), [Character Creation](../../Rules%20and%20Mechanics/Character%20Creation.md#canonical-reconciliation--controlling-rules-references), [Advancement and Training](../../Rules%20and%20Mechanics/Advancement%20and%20Training.md#1-general-skill-advancement).
 
 Advancement marks: one mark per skill per meaningful scenario or per 40 qualifying active hours; draw one ☐ per earned mark, fill it when the check is made (a failed check still uses the mark). Unfinished practice hours carry forward: write them in the Hours column.
 
@@ -114,7 +114,7 @@ Advancement marks: one mark per skill per meaningful scenario or per 40 qualifyi
 | Vehicle Operation | DEX | | | | | | ☐☐☐☐ | |
 | Search | PER | | | | | | ☐☐☐☐ | |
 | Surveillance | PER | | | | | | ☐☐☐☐ | |
-| Forensics | INT | | | | | | ☐☐☐☐ | |
+| Forensics | PER | | | | | | ☐☐☐☐ | |
 | Research | INT | | | | | | ☐☐☐☐ | |
 | Streetwise | PER | | | | | | ☐☐☐☐ | |
 | Electronics | INT | | | | | | ☐☐☐☐ | |
@@ -126,14 +126,14 @@ Advancement marks: one mark per skill per meaningful scenario or per 40 qualifyi
 | Crafting | DEX | | | | | | ☐☐☐☐ | |
 | Construction | INT | | | | | | ☐☐☐☐ | |
 | Agriculture | INT | | | | | | ☐☐☐☐ | |
-| Animal Husbandry | INT | | | | | | ☐☐☐☐ | |
+| Animal Husbandry | PER | | | | | | ☐☐☐☐ | |
 | Survival | CON | | | | | | ☐☐☐☐ | |
 | Navigation | PER | | | | | | ☐☐☐☐ | |
 | Scavenging | PER | | | | | | ☐☐☐☐ | |
 | Resource Management | INT | | | | | | ☐☐☐☐ | |
 | Persuasion | PRE | | | | | | ☐☐☐☐ | |
 | Intimidation | PRE | | | | | | ☐☐☐☐ | |
-| Leadership | PRE | | | | | | ☐☐☐☐ | |
+| Leadership | WIL | | | | | | ☐☐☐☐ | |
 | Deception | PRE | | | | | | ☐☐☐☐ | |
 
 A game selects the applicable skills from the library and may add its own ([Skills](../../Rules%20and%20Mechanics/Skills.md#2-general-skill-library)); use the blank rows below for those. Strike out any skill the game does not use.

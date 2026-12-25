@@ -34,6 +34,8 @@ Level bonus on a competency-supported D100 check: I +0, II +5, III +10, IV +15, 
 
 Duplicate canonical competency IDs merge at the highest justified level; they are never added. Personal Level IV and V need documented history and GM approval ([Character Creation](../../Rules%20and%20Mechanics/Character%20Creation.md#canonical-reconciliation--controlling-rules-references)).
 
+A competency may meet a stated capability prerequisite, improve reliability through the existing bonus, or affect performance only where the owning rule explicitly authorizes it (CF-308). No universal additional performance or degree modifier. [Competencies, CCDD-20](../../Rules%20and%20Mechanics/Competencies.md#universal-competency-modifier-ccdd-20).
+
 ## B. CDR, personal competency budget and learning slots
 
 | Field | Entry | Formula or rule | Source |
