@@ -29,3 +29,7 @@ J1 (collision compares the struck section's Hull), J2 (response round per occurr
 ## 5. Results and remaining gates
 
 Results: see the read-back note. Unresolved findings: none known. Remaining gates: Atlas's independent verification and owner acceptance of E12-Mc, then E13-M1 releases. SUP-2b is implemented separately. Waves 8 to 10 not started.
+
+## 6. Read-back (self-verification)
+
+Fresh clone of `main` at `003182d`: 39 of 39 E12-Mc scripted checks passed (decision and clarification coverage, 12-cell module row, 46 templates and inventory counts, MI-064 in both tables, CAN-089, CH-0072, DL-0084, CM-0060, archive SHA-256 recomputation, "not accepted" banner, E12-Ma sections 9 and 14 untouched); the 16 targeted correction checks and the 51-check acceptance regression passed; 0 broken links in 179 Development, Rules, Templates, Game Master, archive and evidence files except one pre-existing relative link inside the verbatim archive file `Blackbox Superseded Passages.md`. Self-verification only.
