@@ -364,6 +364,8 @@ For events larger than a scene (a settlement defense, a convoy ambush, a standof
 
 Force clashes are a story tool for the GM to decide *who wins and what it costs* when the answer should depend partly on what the characters did. They never replace the characters' own scenes.
 
+A force is assessed for threat **descriptively** with the six prompts of [Game Master Rules E17.1 and E17.9](Game%20Master%20Rules.md#e179-the-final-threat-check-e17-m2-d01-e17-m2-d02-binding-clarification-32); it stays outside the GM-02A budget and its rating is never read as a threat rating.
+
 ## 5. Quick reference
 
 | Situation | Tool |

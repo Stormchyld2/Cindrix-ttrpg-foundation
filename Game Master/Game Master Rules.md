@@ -912,7 +912,7 @@ For a scene that could become combat, count **P**, the number of present party-s
 | Serious | B ≤ A and opposition effective main actions ≤ P+1, not Manageable |
 | Grave | B > A or opposition effective main actions > P+1 |
 
-For noncombat obstacles use GM-02 directly: manageable reversible cost, serious meaningful loss, grave credible irreversible loss or no viable exit. The score is a prep classification, not a roll modifier. Never award extra actions because of a rating. Check actual maximum plausible penetrating harm, armor, range, current HP, conditions, recovery, sustained hazard, objective, terrain and exit. Upgrade one band for a material disadvantage not captured in the benchmark (e.g. depleted party, sustained damaging hazard or major defensive asymmetry); set Grave immediately if credible single-hit incapacitation, no practical exit/treatment or other irreversible loss. Do not downgrade a Grave fiction by budget. Opponents with incompatible attack range or no plausible access cannot count as active attacks until conditions change. Reassess if state changes. Optional F12C grouping is excluded from this calculation until separately calibrated; count individual potential attacks conservatively.
+For noncombat obstacles use GM-02 directly: manageable reversible cost, serious meaningful loss, grave credible irreversible loss or no viable exit. The score is a prep classification, not a roll modifier. Never award extra actions because of a rating. Check actual maximum plausible penetrating harm, armor, range, current HP, conditions, recovery, sustained hazard, objective, terrain and exit. Upgrade one band for a material disadvantage not captured in the benchmark (e.g. depleted party, sustained damaging hazard or major defensive asymmetry); set Grave immediately if credible single-hit incapacitation, no practical exit/treatment or other irreversible loss (presented as **Severe** under E17-M1 and E17.9; the provision's mechanical meaning is unchanged). Do not downgrade a Grave fiction by budget. Opponents with incompatible attack range or no plausible access cannot count as active attacks until conditions change. Reassess if state changes. Optional F12C grouping is excluded from this calculation until separately calibrated; count individual potential attacks conservatively.
 
 Example: four viable party actors at 50/55/60/35 have A=7, P=4. Two opposition actors at 45/50 yield B=4, Serious; one at 50 gives B=2 Manageable if no escalation flag; four at 70 give B=12, Grave. If a single actor can plausibly drop a party member from current HP with one hit, classify Grave even at B=2. An encounter can be unfair intentionally if its danger is telegraphed and alternatives are meaningful.
 
@@ -927,7 +927,7 @@ Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protoc
 
 # E17-M1 — Threat assessment and the encounter record (main version)
 
-**Status.** E17-M1 is **implemented on 2026-12-24, independently verified by Atlas (including three targeted corrections at `72f1857`) and formally accepted by the owner on 2026-12-25 (CF-220). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Authority: owner decisions E17-M1-D01 to D03 (Option A each, CF-215 to CF-217), binding clarifications 14 and 15, within the Wave 4 approval CF-195, released 2026-12-24 (CF-218); plan Decisions 17 and 18; the approved research decision RD-004 (topics 48 and 49). Dependency met: E10-M1 (accepted). **The final threat check across every capability milestone is E17-M2** and is not developed here.
+**Status.** E17-M1 is **implemented on 2026-12-24, independently verified by Atlas (including three targeted corrections at `72f1857`) and formally accepted by the owner on 2026-12-25 (CF-220). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Authority: owner decisions E17-M1-D01 to D03 (Option A each, CF-215 to CF-217), binding clarifications 14 and 15, within the Wave 4 approval CF-195, released 2026-12-24 (CF-218); plan Decisions 17 and 18; the approved research decision RD-004 (topics 48 and 49). Dependency met: E10-M1 (accepted). **The final threat check across every capability milestone is E17-M2**, written in section E17.9 below (implemented and self-verified 2026-12-25).
 
 **What this is.** GM guidance. It adds **no number, roll, rating, modifier, challenge rating or balance formula.** It extends GM-02 and GM-02A, which stay controlling and unchanged: their six questions, informed-choice warnings and the optional budget keep their results.
 
@@ -1015,5 +1015,106 @@ These are the existing recovered values (preserved in the archive); they are **a
 
 | # | Item | Owner |
 |---|---|---|
-| 1 | The final threat check across every capability milestone | E17-M2 |
+| 1 | The final threat check across every capability milestone | Done in E17.9 (E17-M2); independent verification and owner acceptance outstanding |
 | 2 | Calibration and playtesting of the guidance | Closing calibration and playtest work (FEX-40) |
+
+---
+
+# E17-M2 — Final threat check across the capability milestones
+
+## E17.9 The final threat check (E17-M2-D01, E17-M2-D02, binding clarification 32)
+
+**Status.** E17-M2 is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted and not closed.** Authority: owner decisions E17-M2-D01 and D02 (Option A each, CF-266 and CF-267) and binding clarification 32 (CF-256), released by the owner's acceptance of E13-M1 and every earlier capability milestone (CF-293). Dependency met: E17-M1, E10-M1 and every capability milestone through E13-M1 (accepted).
+
+**What this is.** One **consolidated check** of every accepted capability milestone against the **five threat words** (Minimal, Manageable, Significant, Severe, Overwhelming), written as **descriptive prompts** for **observable cues, warning and context**. **It adds no number, roll, rating, modifier, challenge rating, score, Condition Rating or mandatory calculation, and it changes no accepted mechanic.** GM-02, GM-02A and E17-M1 stay controlling; their formula, examples and results are unchanged.
+
+### 1. How the check works
+
+1. **Each capability family is read for what a character can observe, what the circumstances change, and what exits or treatment exist** (section 3). The result is a **prompt for the GM**, not a rule for the capability, and **the capability files are not edited by it**.
+2. **The five words are unchanged and contextual** (E17.2, E17.3, clarification 14). **No capability, creature or record carries a fixed word.** A capability is never "Severe"; a **scene** is.
+3. **No new threat vocabulary, scale or rating is created.** **The standalone Condition Rating stays retired** (Resolution N-011). Nothing in this section may be used as a modifier, an eligibility test or a sum.
+4. **A defect is a targeted amendment.** If a check finds that a capability's own text conflicts with an accepted rule or hides a danger a GM cannot reasonably foresee, **it is recorded as a defect and amended narrowly**; **any change to an accepted mechanic goes back to the owner** (E17-M2-D01). **This implementation found no genuine conflict** (section 6).
+
+### 2. The existing flags, with further examples (E17-M2-D02)
+
+GM-02A keeps its formula, thresholds and examples **unchanged**. Two existing provisions are **flags that act on the band after the preliminary benchmark**; they are not new rules and **new capabilities are named here only as further examples of them**:
+
+| Existing provision (GM-02A) | Reading | Further examples for newer capabilities (non-normative) |
+|---|---|---|
+| **Upgrade one band for a material disadvantage** not captured in the benchmark (depleted party, sustained damaging hazard, major defensive asymmetry) | The preliminary band rises by one | A party without protection against an exposure the scene imposes (an E12-Mb vacuum or deep-water profile); a drained power source or exhausted charges at a moment the characters rely on them (E14-M1, E05-M2); a command limit already used up by companions or summoned entities (E08-M1, E11-M1); an adversary whose special capability the party has no access to answer (an ability record's counterplay is absent) |
+| **Set the top of the old three-band scale at once** (**presented as Severe**; the old word was "Grave") for **credible single-hit incapacitation, no practical exit or treatment, or irreversible loss** | The band is **Severe immediately**; budget never lowers it | A single effect able to remove a character from play with no effective resistance or exit (a curse that cannot be lifted in the scene, E09-M2; an effect with no resistance procedure); a hazard with no escape and no treatment on hand (a breach with no profile protection, E12-Mb; a disabled section the characters cannot leave, E12-Mc and E12-Ma section 9, where the response round still applies); a loss that cannot be reversed (a permanently destroyed item or companion record) |
+
+**Overwhelming is set by judgment, never by calculation** (E17.2): direct confrontation is unlikely to succeed **without a substantial change in circumstances**. It is **not** the old Grave and **not** a product of the flags above. **The historical immediate "Grave" provision is presented as Severe.** Its mechanical meaning is preserved exactly; clarification 32 keeps it.
+
+**Forces and grouped creatures stay outside the budget.** GM-02A excludes optional F12C grouping, and **this check does not calibrate it**: a **force** (Mass Conflict and Sieges), a **group** (NPCs E10.4) or a **collective entity** is assessed **descriptively with the six prompts** (E17.1), **never converted into a GM-02A weight**, and **no force rating is read as a threat rating**. The GM-02A formula remains **optional guidance inside its calibrated scope** and is **not extended to uncalibrated capabilities**; **no universal challenge rating** exists.
+
+### 3. Descriptive prompts by capability family
+
+For each family: **observable cues** (what a character can perceive or reasonably know), **context that moves the word** (what changes the scene, not the capability), and **exits and treatment** (what a practical response or recovery looks like). **Reveal no GM-only fact to give a warning** (GM-02).
+
+| Capability family (owning file) | Observable cues | Context that moves the word | Exits and treatment |
+|---|---|---|---|
+| **Abilities and Talents; Classes and Specializations** | Visible training, equipment, a demonstrated effect, a reputation | Resources spent, conditions, access gates, whether the opposition has the counter named in the ability record | The ability record's counterplay; withdrawal; ordinary recovery |
+| **Magic; Rituals and Enchantment; Divine and Supernatural Abilities** | Preparation, components, a gathering power, a visible host item, a ritual site | Time to prepare, charges and costs already spent, whether the host or source can be disrupted, hostile or protective surroundings | Disrupting the source; resisting under the shared resistance procedure; removal or transfer under the record; no automatic cure is implied |
+| **Psychic Abilities** | Unease, a strained link, a visible focus | Range, consent and safeguards at the table, whether minds are already affected | Breaking contact or the stated link (an effect needing contact that cannot be made is not feasible); the psychic safeguards; recovery under the affliction record |
+| **Summoning and Transformation** | A circle, a bound entity, a shifting form | Command limit in use, whether the entity's contract is intact, the form's limits | Termination of the contract under the record; reverting under the record |
+| **Alchemy, Curses and Corruption** | A smell, a stain, a known substance, a curse's sign | Dosage and exposure already received, whether an antidote or removal exists in the scene | The substance or affliction record's own treatment and removal; "no practical treatment" is the flag of section 2 |
+| **NPCs and creatures (E10); Mounts and Companions** | Behavior, size, group signs, a known record | Numbers (a group is described, not summed), morale, the characters' state | Withdrawal, surrender, nonlethal defeat (NPCs E10.5 and E10.6) |
+| **Technology (devices, power, robots and AI, virtual scenes, protective fields)** | Lights, sounds, a powered mount, a visible field | Power state, whether a scene contract reaches the real body, an autonomous entity's record | Cutting power, leaving a scene, the contract's exit; depleted is not broken |
+| **Augmentation** | Visible modification, a demonstrated capability | Whether it works only while powered, supplied or maintained, and its condition and failure state on the augmentation record | Removal or replacement under the record (no automatic healing or replenishment); restoring power or maintenance |
+| **Equipment Design (advanced items, coatings)** | A distinctive weapon, a sheen, a known coating | A coating's single application, an advanced item's charges or power | The substance record's treatment; depletion; removal under the record |
+| **Mounted and Vehicle Combat; Large Vessels and Spacecraft** | Speed class, a vehicle's size and condition, crew at stations | Environment profile, section condition, whether a developing hazard is underway | The response round of a disabled vehicle or section; escape and rescue under the exposure rules |
+| **Environment Profiles; hazards (F19C)** | Terrain, weather, visible exposure | Protection carried, breathing support, time of exposure | Retreat to protection; recovery under Injuries and Recovery |
+| **Mass Conflict and Sieges (forces, fortifications)** | Banners, numbers seen, works, supply signs | Objectives and the price of failure set beforehand, ground, supply and morale | Withdrawal, surrender, relief; uncontested withdrawal needs no roll |
+| **Social and institutional pressure (Social Interaction, Institutions, Religion, Information and World Activity)** | Reputation, rumor, visible enforcement | Standing, evidence, who is watching | Negotiation, withdrawal, appeal; the existing consequence tables (a "Grave" row there is an offense severity, not a threat word) |
+| **Dreams and Altered States; Animal Husbandry; Personal Life; Lifepath** | The scene contract's stated limits; animals' behavior | Consent, safe exit, the contract's persistence | Safe exit; the table's boundaries; ordinary recovery |
+
+These prompts are **GM preparation aids**. They **do not oblige a GM to tell players the threat word**, and **uncertainty remains legitimate** (E17.5).
+
+### 4. Observable warning, circumstances, resources and exits
+
+When assessing a scene, **always ask**: **what the players can observe** before committing; **which circumstances** (terrain, time pressure, weather, who else is present) change the word; **what resources** (stock, charges, power, help) are actually available; and **what practical escape, treatment or recovery exists**. **Overwhelming threats should generally have discoverable warning signs where circumstances permit** (E17.5). **A Severe course requires the informed-choice warning and confirmation of GM-02.** No prompt here may be read as removing a player's agency or a character's exit.
+
+### 5. Records
+
+The check adds **no record form**. The existing [Encounter template](../Templates/ENCOUNTER.md) gains **descriptive prompt lines** (observable cues, the circumstances that moved the word, exits and treatment); use them only where they help. A GM who keeps no encounter record needs nothing from this section.
+
+### 6. What the check found (self-verification)
+
+Every capability milestone through E13-M1 was read against the five words, the warning duty and the flags of section 2. **No genuine mechanical conflict was found, and no accepted mechanic is changed.** Scope notes (not defects): (a) the word **"Grave" in Social Interaction** names an **offense severity** and a sanction scale, not a threat word, and stays; (b) **forces and groups** are outside the budget by existing rule; (c) the old three descriptions of GM-02 are unchanged and extended by the five words (E17-M1). The milestone-by-milestone record is in the [Wave 9 evidence](../Validation/Release%20Acceptance/Wave%209%20Evidence/Implementation%20and%20Verification.md).
+
+### 7. Examples (non-normative; they approve nothing)
+
+1. **A drained device user.** A party faces a guard with a powered field (Technology). The field's state is visible (a hum, a glow). The preliminary band is Manageable; the party's equipment is depleted (a material disadvantage), so the GM upgrades one band to Significant. The field's power source is recorded once; cutting it is an exit.
+2. **A curse with no treatment.** An encounter with a bound curse (Curse record) where no removal is available in the scene and a single failed resistance removes a character from play: Severe at once (the existing "Grave immediately" provision, presented as Severe). The GM gives the informed-choice warning.
+3. **A force.** A rating-3 force approaches a village. The GM describes the threat with the six prompts (numbers seen, state of supply, objectives) and does not compute a weight for it.
+4. **Overwhelming by judgment.** A creature whose record makes direct confrontation hopeless without a change in circumstances: the GM chooses Overwhelming by judgment and ensures the warning signs are discoverable.
+5. **Context, not statistics.** The same patrol is Manageable to an armed, rested party on open ground and Severe to the same party at the end of a siege with no supplies; the record is unchanged.
+
+### 8. Scenario tests that must remain true
+
+1. The five words are Minimal, Manageable, Significant, Severe and Overwhelming; a word is contextual and never a permanent rating of a capability or creature.
+2. The historical immediate "Grave" provision is presented as Severe, never Overwhelming; its mechanical meaning is unchanged.
+3. The GM-02A formula, thresholds and approved examples are unchanged.
+4. A material disadvantage still upgrades one band; the immediate-top-band provision still applies to credible single-hit incapacitation, no practical exit or treatment, or irreversible loss; budget never lowers a Severe fiction.
+5. Forces and grouped creatures stay outside the budget and are described, never converted into a weight or rating.
+6. No Condition Rating, challenge rating, threat score, new modifier, mandatory calculation or numerical scale exists.
+7. The check edits no capability file and changes no accepted mechanic; a genuine conflict goes to the owner.
+8. Observable warning, circumstances, resources and practical exits are considered; Overwhelming threats have discoverable warning signs where circumstances permit.
+9. Current HP alone never decides threat (E17.4).
+10. No player agency is removed; a Severe course requires the informed-choice warning.
+
+### 9. Judgment-call register
+
+| # | Judgment | Where |
+|---|---|---|
+| J1 | The historical immediate provision is presented as Severe by a short parenthetical on the GM-02A sentence, with the original archived | Section 2 |
+| J2 | Capability prompts are a table in this file rather than edits to each capability file | Section 3 |
+| J3 | Social Interaction's "Grave" offense severity is left unchanged as a different scale | Section 6 |
+
+### 10. Acceptance (desk check; not verification or playtest)
+
+(a) E17-M2-D01 and D02 and clarification 32 are covered; (b) the check covers every accepted capability family; (c) one profile and several, any genre; (d) no new record, number or scale; (e) references resolve; (f) desk checks recorded in the Wave 9 evidence; (g) paper only.
+
+**Outstanding:** independent verification, owner acceptance, calibration and human playtesting. Nothing here is accepted.
+
