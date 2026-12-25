@@ -83,3 +83,5 @@ Atlas confirmed main at `081e832`, the E11-MOUNT correction and RD-008 (approved
 | J8 roadmap reconciliation | Roadmap Phase 4 status line (41 templates) and a supplementary-track status line; Template Inventory rows for Religions, Factions and Significant characters and a supplementary-templates paragraph (24-type counts unchanged) |
 
 Checks: `verify_fix.py` 59 of 59 and `verify_sup.py` 194 of 194 passed; link check over the corrected and related files, 0 broken. Independent verification and playtesting remain outstanding; Wave 5 and supplementary acceptance unchanged.
+
+Read-back: content commit `5f25b3f88355d59386f9e5baa26bd15219e7e0e8`; a fresh clone matched it and passed `verify_fix.py` 59 of 59 and `verify_sup.py` 194 of 194 (self-verification). One unrelated pre-existing anchor defect was noticed and left untouched: Game Master/Game Master Rules.md links to `Injuries and Recovery.md#recovery-1`.
