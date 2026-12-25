@@ -14,7 +14,7 @@ Validation evidence and standards for the framework, the Foundation and derived 
 
 ## Foundation validation and release (Roadmap Phase 5)
 
-Before the Foundation is declared ready for use, the Roadmap requires verification that there are: no active dependencies on Blackbox-specific content; no missing foundational mechanics; no contradictory or duplicated mechanical authorities; no broken internal references; compatibility between mandatory and optional modules; preservation of existing approved decisions; clear separation of approved and proposed mechanics; mechanical validation and appropriate playtesting; and version control and inheritance procedures. None of these has been satisfied or verified yet. The acceptance requirements are in [Template Maintenance](../Governance/TEMPLATE-MAINTENANCE.md).
+Before the Foundation is declared ready for use, the Roadmap requires verification that there are: no active dependencies on Blackbox-specific content; no missing foundational mechanics; no contradictory or duplicated mechanical authorities; no broken internal references; compatibility between mandatory and optional modules; preservation of existing approved decisions; clear separation of approved and proposed mechanics; mechanical desk validation and applicable universal balance checks; and version control and inheritance procedures. Human playtesting and setting-dependent calibration are transferred to derived games (CF-309). Credit existing evidence and consult the current Development Register and Consolidated Closing Checklist for outstanding items. The acceptance requirements are in [Template Maintenance](../Governance/TEMPLATE-MAINTENANCE.md).
 
 ## Directory guide
 

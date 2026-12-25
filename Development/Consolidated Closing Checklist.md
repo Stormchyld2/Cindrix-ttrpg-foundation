@@ -9,7 +9,7 @@ Owner authorization: 2026-12-25. Jay directs recording this checklist first, con
 | CL-03 | Finish GM Reference Toolkit verification. | Outstanding |
 | CL-04 | Complete outstanding example-of-play calculation checks. | In progress |
 | CL-05 | Resolve remaining issue-register findings using existing evidence. | Outstanding |
-| CL-06 | Update governance to remove Foundation-level human playtesting and transfer setting-specific calibration to derived games. | Outstanding |
+| CL-06 | Update governance to remove Foundation-level human playtesting and transfer setting-specific calibration to derived games. | Implemented (CF-309, CH-0090); read-back pending |
 | CL-07 | Reconcile development registers, credit previous verification and address genuine evidence gaps. | Outstanding |
 | CL-08 | Perform targeted final regression checks. | Outstanding |
 | CL-09 | Close and merge Closing Package 2, incorporating any remaining applicable Package 3 requirements. | Authorized, dependent on evidence |

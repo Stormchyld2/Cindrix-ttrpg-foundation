@@ -30,15 +30,15 @@ Scope: the combined template and the universal mechanical Foundation. Record rev
 - Derived-game walkthrough: initialize a hypothetical derived game from the template using the repository instructions alone ([Project Initialization](../Governance/PROJECT-INITIALIZATION.md)): record the inherited Foundation release and revision, preserve inherited records, start fresh registers, assess the Mechanical Index, record a decision, and confirm that a Foundation update is not applied automatically.
 - Versioning: four identifiers are distinct and organizational integration completion is not represented as Foundation acceptance.
 
-## Foundation v1.0 acceptance (all outstanding)
+## Foundation v1.0 acceptance
 
-None of the following has been satisfied. Passing the organizational checks above does not satisfy them.
+Credit documented prior acceptance and verification; check only outstanding applicable requirements. Passing the organizational checks alone does not satisfy them.
 
 - Roadmap Phase 5 criteria (see [Validation](README.md)).
 - Five-question audit of the Foundation (existence, completeness, consistency, executability, integration), with independent verification.
 - Cross-system integration verification and mechanical desk verification.
-- **Actual human playtesting**, with documented resolution or owner-approved disposition of material findings. Desk verification is not a substitute. No human playtest has been performed or recorded.
-- Mechanical calibration and balancing.
+- Human playtesting is not a Foundation acceptance gate (CF-309). Preserve the playtest materials for derived games; no human playtest is claimed.
+- Universal mechanical desk checks and applicable targeted balance/calibration evidence; setting-dependent economic, construction and other game-specific calibration belong to derived games (CF-309). Physical print/readability and onboarding checks remain separately identified; do not assert they were performed.
 - Template cleanliness: Blackbox-specific setting material is not active default content in derived games (CF-011, IS-006).
-- Completion of outstanding mechanical development (E01 to E18; U-series packages completed 2026-12-24, CF-104) and the standardized templates ([Template Inventory](../Templates/TEMPLATE-INVENTORY.md)), and resolution or owner-approved disposition of the open findings in the [Issue Register](../Development/ISSUE-REGISTER.md).
+- Documented completion of mechanical development (U01–U21 accepted, CF-104; 31 primary expansion milestones and supplementary track accepted, CF-295) and the standardized templates ([Template Inventory](../Templates/TEMPLATE-INVENTORY.md)), and resolution or owner-approved disposition of the open findings in the [Issue Register](../Development/ISSUE-REGISTER.md).
 - Owner's explicit acceptance. GitHub template status is enabled only after acceptance.

@@ -7,4 +7,4 @@ Apply the five-question verification framework to every package: (1) Does the re
 
 Distinguish implementation self-verification from independent verification. A second pass by the agent that implemented the work is self-verification. Provide enough evidence (revision, files, commands, comparison results) for a separate reviewer to verify the work independently. Distinguish desk verification, cross-system integration verification and human playtesting; never record one as another.
 
-Verification evidence is recorded in Validation/ (Mechanical Verification, Playtesting, Release Acceptance). The existing playtest package for the Foundation is Game Master/Human Playtest.md; no human playtest has been recorded.
+Verification evidence is recorded in Validation/ (Mechanical Verification, Playtesting, Release Acceptance). The existing playtest package is Game Master/Human Playtest.md; retain it for derived-game use. As directed by the owner (CF-309), human playtesting and setting-dependent calibration are not Foundation acceptance gates. No human playtest has been recorded. Applicable universal desk validation and targeted mechanical balance checks still apply.
