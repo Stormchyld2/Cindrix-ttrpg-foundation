@@ -2,7 +2,7 @@
 
 > **Approval record (CF-244).** Owner approved Option A for all 11 decisions of this package on 2026-12-25 00:22Z, subject to binding clarifications 23 to 28 (recorded in full in CF-244; a clarification governs where it adds to an option). The package text below is preserved as presented. **Implementation is not started and not yet released:** it is authorized once the mandatory acceptance gates are met (E12-Ma needs accepted E11-M1 and E12-Mb; E16-M2 needs accepted E05-M2), with no further authorization required.
 
-Prepared 2026-12-25 for Jason, to be read with the [Wave 5 package](../Wave-5/Wave-5-Consolidated-Owner-Decision-Package.md), which you approved with binding clarifications 16 to 22, and the [Wave 4 package](../Wave-4/Wave-4-Consolidated-Owner-Decision-Package.md), now accepted. Read-only: nothing here is approved, no rule text exists, nothing is committed. Baseline: Cindrix main `72f1857` and the approved Development Plan. Prepared concurrently with Wave 5 implementation under AGENTS.md section 11 (CF-166, CF-171): only genuinely unresolved mechanical decisions, no baseline audit, no approved decision reopened.
+Prepared 2026-12-25 for Jason, to be read with the [Wave 5 package](Wave-5-Consolidated-Owner-Decision-Package.md), which you approved with binding clarifications 16 to 22, and the [Wave 4 package](Wave-4-Consolidated-Owner-Decision-Package.md), now accepted. Read-only: nothing here is approved, no rule text exists, nothing is committed. Baseline: Cindrix main `72f1857` and the approved Development Plan. Prepared concurrently with Wave 5 implementation under AGENTS.md section 11 (CF-166, CF-171): only genuinely unresolved mechanical decisions, no baseline audit, no approved decision reopened.
 
 ## 1. How to answer
 

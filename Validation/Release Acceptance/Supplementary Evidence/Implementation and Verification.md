@@ -70,3 +70,16 @@ Independent verification (Atlas), owner acceptance, calibration, human playtesti
 ## 8. Fresh-clone read-back
 
 Content commit `d8589796f225f4d4fa273e2cb01db80c01413a77` pushed to main. A fresh clone of `Stormchyld2/Cindrix-ttrpg-foundation` had HEAD equal to that commit; `verify_sup.py` passed 194 of 194 and the link check over the new and edited files reported 0 broken links. This is self-verification by the implementing agent, not independent verification.
+
+## 9. Targeted remediation of Atlas's findings (owner message 2026-12-25 00:40Z; CH-0065, DL-0077, CM-0053)
+
+Atlas confirmed main at `081e832`, the E11-MOUNT correction and RD-008 (approved effect, restrictions and clarification 40 unchanged), and accepted judgments J1 to J7. Corrections applied (no mechanic, number or approval changed; originals archived in [Supplementary and Wave 5 Remediation Corrections](../../../Archive/Superseded%20Material/Supplementary%20and%20Wave%205%20Remediation%20Corrections.md)):
+
+| Finding | Correction and location |
+|---|---|
+| SUP-V01 reserve character time | [Personal Life](../../../Rules%20and%20Mechanics/Personal%20Life.md) section 4 rule 4 and rule 6 and the worked example: separate characters may act simultaneously in the same interval where the campaign permits; duplicate-time prohibition applies to the same character or resource only; no automatic advancement, income, resources or training; one record per character and one world clock preserved |
+| SUP-V02 module independence | [Religion and Belief](../../../Rules%20and%20Mechanics/Religion%20and%20Belief.md) new section 1A and sections 4, 7 and 8; [Commercial Enterprises](../../../Rules%20and%20Mechanics/Commercial%20Enterprises.md) new section 2A and sections 1, 3, 5 and 7; [Institutions and Membership](../../../Rules%20and%20Mechanics/Institutions%20and%20Membership.md) sections 2 and 3 (and a wrong section pointer, 5 to 4, to Religion); ENTERPRISE-RECORD template; module rows SUP1-RELIG and SUP3-ENTERPRISE; MI-055. Fallbacks use F23, F16A, F22E, F10 and plain description; no extra record required, no other elective module activated |
+| Broken links | The Wave 5, 6 and 7 to 10 decision packages pointed at nonexistent `../Wave-N/` directories; the intended destinations are the sibling files in `Development/` (verified to exist). Optional Rules row F26-COLL pointed at the unrelated anchor `#invariants-and-approval-boundaries-1`; the intended destination is [Campaign Management, Collapse Scenario Overlay Framework](../../../Game%20Master/Campaign%20Management.md#collapse-scenario-overlay-framework), the only section on collapse overlays (verified) |
+| J8 roadmap reconciliation | Roadmap Phase 4 status line (41 templates) and a supplementary-track status line; Template Inventory rows for Religions, Factions and Significant characters and a supplementary-templates paragraph (24-type counts unchanged) |
+
+Checks: `verify_fix.py` 59 of 59 and `verify_sup.py` 194 of 194 passed; link check over the corrected and related files, 0 broken. Independent verification and playtesting remain outstanding; Wave 5 and supplementary acceptance unchanged.

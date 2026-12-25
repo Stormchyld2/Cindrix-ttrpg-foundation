@@ -5,7 +5,7 @@ Controlling standard: [Rules Development Standards](../Governance/RULES-DEVELOPM
 A record of pointers, not a ledger. No profit table or economic number. Revenue is actual recorded earnings.
 
 - **Enterprise, purpose and kind:** <!-- Describe. -->
-- **Ownership and rights:** <!-- Pointers to F22E title records and F18 obligations; partners as membership records. -->
+- **Ownership and rights:** <!-- Pointers to F22E title records and F18 obligations; partners in words (a membership record only if the optional SUP1-INST module is in use). -->
 - **Premises:** <!-- F22 property record(s). -->
 - **Assets:** <!-- Inventory and F22 records. -->
 - **Staff:** <!-- F23 helper records and F18 wage obligations; hours committed once. -->

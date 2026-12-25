@@ -31,7 +31,7 @@ Where this file and an owner differ, **the owner governs**, and the difference i
 
 **Elective, off by default, available in every preset** (Optional Rules row **SUP1-INST**). A game that does not select it has **no membership record, no dispute record, no status record, no family record, no education, treaty or sanction record and no connection record**. F16, F16A, F16B, F23, F23A, F10A and F22E work exactly as before. Disabling the module never removes a skill, a competency, an obligation already recorded in an owner or a standing already held; those stay in their owners.
 
-Each of sections 3 to 9 may be used alone. **Section 3 (membership) is the one the others reuse**: offices, schools, treaties' signatories and religious bodies are written with it. A game that uses a later section without section 3 simply writes the affected person's role in words.
+Each of sections 3 to 9 may be used alone. **Section 3 (membership) is the one the other sections of this module reuse**: offices, schools and treaties' signatories are written with it. **Religion and Belief and Commercial Enterprises are separate modules that may point to it but never require it**; they have their own fallbacks. A game that uses a later section without section 3 simply writes the affected person's role in words.
 
 ## 3. The membership record (SUP1-D01)
 
@@ -54,7 +54,7 @@ One **membership record** exists **per person and per organization**. The person
 4. **Several memberships are allowed.** Conflicting duties are a story and an F16 matter: nothing here forces a choice. A person's several records are independent.
 5. **One record per pair.** A person who rejoins reopens the same record and writes the new admission terms under it. A person who joins a sub-body of an organization has a record with that sub-body; the sub-body's record may name the parent.
 6. **The record is not a ledger.** An organization's money, property, staff and projects stay in F23, F22 and F18. The record points to them and never copies them.
-7. **Schools, offices and religious bodies use the same record.** A school's record states admission terms, the credential it offers (F10A section 4) and the state of study; an office uses section 4; a religious body uses [Religion and Belief](Religion%20and%20Belief.md) section 5.
+7. **Schools, offices and religious bodies use the same record.** A school's record states admission terms, the credential it offers (F10A section 4) and the state of study; an office uses section 4; a religious body may use [Religion and Belief](Religion%20and%20Belief.md) section 4 (which is also usable without this module).
 
 **Worked example (a nonmagical craft guild).** Ilse applies to a weavers' guild. The guild's stated terms: a sponsor, a recorded apprenticeship period and an agreed fee. Her record shows those as an F16 obligation (sponsor), a F10A training project, and an F18 obligation (fee, paid once). Rank label "apprentice"; rights: use of the guild loom; duties: sell nothing under the guild mark until the term ends. Midway, an incident gives the guild reason to think worse of her: one F23 standing event of −1, **applied once**. Her rank label does not change because standing is not rank. The guild's masters decide to promote her at term's end: the GM changes the label and the loom rights; she learned weaving, which she **keeps** if she later leaves. When she leaves, the loom rights end, the fee is already paid, and the one unpaid dispute (section 5) continues under its own record.
 

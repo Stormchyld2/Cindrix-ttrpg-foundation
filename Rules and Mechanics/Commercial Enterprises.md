@@ -20,18 +20,22 @@ An enterprise is a workshop, a merchant, a farm, a clinic, a transport operator,
 | [Inventory Rules](Inventory%20Rules.md) | Stock and assets |
 | [Factions and Followers](Factions%20and%20Followers.md) (F23, F23A) | Staff and helpers, standing, faction income by comparable recorded earnings |
 | [World Simulation](World%20Simulation.md) (F24) | Time, events, intervals |
-| [Institutions and Membership](Institutions%20and%20Membership.md) | Ownership disputes, offices, membership of partners |
+| [Institutions and Membership](Institutions%20and%20Membership.md) (**optional**, only if SUP1-INST is selected) | Ownership disputes, offices, membership of partners. **Not required**: see section 2A |
 
 ## 2. Module status and switching
 
 **Elective, off by default, available in every preset** (Optional Rules row **SUP3-ENTERPRISE**). A game that does not select it has no enterprise record; a business is then just its property (F22) and its transactions (F18), as before. Disabling the module removes **no asset, debt, stock, wage or obligation**; those remain in their owners.
+
+## 2A. Independence from Institutions and Membership (SUP1-INST)
+
+SUP3-ENTERPRISE is usable with SUP1-INST **disabled**. Partners, offices and disputes are then handled by the **existing owning rules and plain descriptions**: a partner's right is a stated term in the ownership field; managers and staff are F23 helper records with F18 wages; a partnership dispute uses F16A and the F22E disputed-ownership rules; a sanction affecting the business is a stated restriction with its enforcement. **No additional institutional record is required, and no other elective module is switched on.** Existing obligations, standing, property, personnel and financial records stay where they are. If SUP1-INST is later selected, its records may point to the enterprise record; nothing is rewritten.
 
 ## 3. The enterprise record (SUP3-D01)
 
 | Field | Content | Points to |
 |---|---|---|
 | **Enterprise, purpose and kind** | What it does and for whom | — |
-| **Ownership and rights** | Who owns it, who has what share or right, who may manage it, any partnership terms | F22E title records; F18 obligations; membership records for partners |
+| **Ownership and rights** | Who owns it, who has what share or right, who may manage it, any partnership terms | F22E title records; F18 obligations; partners written in words (membership records only if SUP1-INST is on) |
 | **Premises** | Where it works | F22 property record(s): condition and utilities |
 | **Assets** | Equipment, vehicles, tools | Inventory and F22 records |
 | **Staff** | Who works there, hours committed, wages | F23 helper records; F18 wage obligations; each staff hour **committed once** (see section 4) |
@@ -61,7 +65,7 @@ Distinguish **stock** (goods held), **asset value** (what an owned thing is), **
 
 ## 5. Special cases
 
-- **Shared ownership and partners.** Each partner's right is a stated term in the ownership field (a share, a role, a duty). **Disputes among partners** are dispute records (Institutions and Membership section 5). A partner leaving follows membership departure; **what the partner is owed** is an F18 obligation.
+- **Shared ownership and partners.** Each partner's right is a stated term in the ownership field (a share, a role, a duty). **Disputes among partners** use the existing F16A stages and F22E disputed-ownership rules (dispute records of Institutions and Membership section 5 if SUP1-INST is on). A partner leaving follows the partnership terms stated in the ownership field (membership departure if SUP1-INST is on); **what the partner is owed** is an F18 obligation.
 - **Market and no-market profiles.** In a market profile the enterprise sells through F18. In a **no-market** profile, goods and services move by **claims, trade and obligation** (the existing F22 no-market claim ladder and F18 procedures). The record is the same; only the sale procedure differs.
 - **Outage and shortage.** An enterprise with a required utility Unavailable **cannot perform that function** (F22F). Nothing is "lost profit": there is simply no revenue for the interval, and fixed obligations continue.
 - **Stock constraints.** An enterprise cannot sell stock it does not hold; unsold stock remains stock.
@@ -81,7 +85,7 @@ No profit figure, margin, demand formula, valuation formula, tax rate or price i
 
 **A workshop (nonmagical, one profile).** Marta and Joss own a repair workshop (ownership: two partners with equal stated rights; premises: an F22 record, condition normal, utilities: water Available, power Limited because the grid is rationed; assets: tools, a lathe). Staff: Joss, one apprentice (F23 helper, wage obligation). An interval opens. Power is Limited: the powered work runs at half capacity (F22 Limited rule); hand-work runs normally. Supply: metal stock used (Inventory, once). Customers: four repair jobs (F18 market). The jobs completed bring cash actually received; the lathe job is delayed and its price **is not received yet**: it is not counted. Costs paid: apprentice wage (F18), supply. A shortfall in rent stays a **recorded obligation**. The record line for the interval is one entry of produced, sold, paid and remaining. Nothing is counted twice: the apprentice's hours are committed to the workshop **only**.
 
-**A transport operator in a technological setting.** A hauler operates one ship (asset record, condition) under a contract with a colony (F18 obligation, terms stated). The crew are staff (membership records and wages). A fuel stock is **supply** (Inventory; consumption charged once, not again as a "business fuel cost"). A depot outage (a network record) stops loading; the interval's revenue is **whatever the delivered cargo actually paid**; no revenue is "lost" on paper, and the ship's fixed obligations remain.
+**A transport operator in a technological setting.** A hauler operates one ship (asset record, condition) under a contract with a colony (F18 obligation, terms stated). The crew are staff (F23 helper records and F18 wage obligations). A fuel stock is **supply** (Inventory; consumption charged once, not again as a "business fuel cost"). A depot outage (a network record) stops loading; the interval's revenue is **whatever the delivered cargo actually paid**; no revenue is "lost" on paper, and the ship's fixed obligations remain.
 
 **Closure (market vs no-market).** The same workshop closes. In a market profile its tools are sold (F18, cash received once) and its lease ends. In a no-market profile the tools pass to a guild's claim ladder (F22 no-market claim). Debt remains with Marta and Joss. The apprentice leaves with what was learned (membership rule), and nothing about the enterprise record erases a debt or restores a stock.
 
@@ -95,6 +99,6 @@ No profit figure, margin, demand formula, valuation formula, tax rate or price i
 
 ## 9. Acceptance (RD-031 conditions, desk check)
 
-(a) Complete route: sections 3 to 7; template ENTERPRISE-RECORD. (b) Disabled: no burden (section 2). (c) One profile and several; market and no-market; workshop (nonmagical), transport (technological), and the nonprofit case; a fantasy guild enterprise works the same. (d) One authoritative state: pointers not copies; each hour, stock item and sale counted once. (e) References resolve. (f) Desk checks apart from independent verification and playtesting. (g) Paper only.
+(a) Complete route: sections 3 to 7; template ENTERPRISE-RECORD. (b) Disabled: no burden (section 2). (c) One profile and several; module independence (section 2A); market and no-market; workshop (nonmagical), transport (technological), and the nonprofit case; a fantasy guild enterprise works the same. (d) One authoritative state: pointers not copies; each hour, stock item and sale counted once. (e) References resolve. (f) Desk checks apart from independent verification and playtesting. (g) Paper only.
 
 **Outstanding:** independent verification, human playtesting, calibration. Nothing is accepted.

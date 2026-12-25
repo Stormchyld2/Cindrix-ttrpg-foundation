@@ -67,11 +67,11 @@ Approval and verification status: the imported templates were accepted with fram
 | Species mechanical profiles | **Rules and blank profile written** in [Species and Physiology](../Rules%20and%20Mechanics/Species%20and%20Physiology.md) section 18 (E01, self-verified 2026-12-24); a printable template waits for Phase 4 | — | E01 Species, ancestry and physiology |
 | Cultures | Newly completed | CULTURE | — |
 | Classes and subclasses | Newly completed (rule and record written, E02-M1; individual classes belong to games) | CLASS | — |
-| Religions | Newly completed | RELIGION-OR-DIVINE-TRADITION | — |
+| Religions | Newly completed (lore template); the belief, institution and oath records are written in [Religion and Belief](../Rules%20and%20Mechanics/Religion%20and%20Belief.md) (SUP-1, usable with or without SUP1-INST) as field tables | RELIGION-OR-DIVINE-TRADITION | — |
 | Skills and competencies | Covered | SKILL-OR-COMPETENCY | — |
 | Kingdoms and nations | Newly completed | KINGDOMS-AND-NATIONS | — |
 | Spells and abilities | **Partially covered**: the ability record and the magic paradigm record are covered; individual spells, powers and rituals remain outstanding | ABILITY; PARADIGM; ENTITY-CONTRACT | E04 to E09 (magic, rituals, supernatural and psychic abilities, summoning, alchemy) supply the abilities themselves |
-| Factions | Covered | ORGANIZATION-OR-FACTION | — |
+| Factions | Covered; the optional membership record is supplementary template MEMBERSHIP-RECORD (SUP-1) | ORGANIZATION-OR-FACTION | — |
 | Weapons and armor | **Partially covered**: non-statistical records only; statistics outstanding | EQUIPMENT-CATEGORY | Equipment mechanics and E16 Equipment creation and balancing; missing catalogues (IS-002) |
 | Settlements | Covered (as a region or location record) | SETTING-OR-REGION | — |
 | Equipment and items | Covered | EQUIPMENT-CATEGORY | — |
@@ -83,9 +83,11 @@ Approval and verification status: the imported templates were accepted with fram
 | Environmental hazards | **Outstanding** (mechanically dependent) | — | Hazard definitions missing (IS-001); Survival (U15) |
 | Locations | Covered | SETTING-OR-REGION | — |
 | Encounters | Newly completed (rule and record written, E17-M1; the final threat check is E17-M2) | ENCOUNTER | — |
-| Significant characters | Covered | NPC-OR-CREATURE | — |
+| Significant characters | Covered; the optional connection record is supplementary template CONNECTION-RECORD (SUP-1) | NPC-OR-CREATURE | — |
 | NPC statistics | **Partially covered** | NPC-OR-CREATURE | NPC mechanics in Game Master/NPCs.md; verification pending |
 
 Counts (24 Roadmap Phase 4 types): covered by an imported template 11 (Worldbuilding, Mechanical development, Skills and competencies, Factions, Settlements, Equipment and items, Historical events, Geography, Locations, Significant characters, and Creatures and adversaries for lore); newly completed 7 (Cultures, Religions, Cosmology, Species, Kingdoms and nations, Classes and subclasses, Encounters); partially covered 3 (Weapons and armor, NPC statistics, Spells and abilities); outstanding and mechanically dependent 3 (Species mechanical profiles, Crafting recipes, Environmental hazards). 11 + 7 + 3 + 3 = 24. Outstanding or partial in all: 6.
+
+**Supplementary-track templates (not Roadmap Phase 4 types; reconciled 2026-12-25).** Seven templates were added by the Supplementary Track implementation (CH-0064): MEMBERSHIP-RECORD, DISPUTE-RECORD, CONNECTION-RECORD (SUP-1), CHANNEL-RECORD, NETWORK-RECORD (SUP-2a), ENTERPRISE-RECORD (SUP-3) and CONTEST-RECORD (SUP-4a). They sit in the "newly completed" list above (16 imported + 25 newly completed = 41 templates). They add **no 25th Roadmap type** and **change none of the 24 type counts above**; the status, family, treaty, sanction, education, religious, disaster-chain, research and reserve-character records are field tables inside their rule files, not templates. Roadmap reference: [Roadmap Phase 4](../Development/Foundation%20Development%20Roadmap.md) and the supplementary status line there.
 
 Templates dependent on unfinished mechanical packages remain outstanding until their governing mechanics are approved; no mechanic is invented to complete a template.
