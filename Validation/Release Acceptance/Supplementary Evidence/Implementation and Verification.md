@@ -66,3 +66,7 @@ J8. Templates inventory counts changed (41; 25 newly completed). Roadmap coverag
 ## 7. Outstanding
 
 Independent verification (Atlas), owner acceptance, calibration, human playtesting (specifically repeated emergency use, proportional consequences, player consent and potential exploitation). SUP-4b begins after SUP-4a is verified and accepted. SUP-2b waits for SUP-2a and E16-M2 acceptance; SUP-5 for SUP-1 and Wave 5 acceptance.
+
+## 8. Fresh-clone read-back
+
+Content commit `d8589796f225f4d4fa273e2cb01db80c01413a77` pushed to main. A fresh clone of `Stormchyld2/Cindrix-ttrpg-foundation` had HEAD equal to that commit; `verify_sup.py` passed 194 of 194 and the link check over the new and edited files reported 0 broken links. This is self-verification by the implementing agent, not independent verification.
