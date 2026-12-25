@@ -560,7 +560,7 @@ No random event roll is required. For an idea during preparation, use a GM-11 pr
 
 # E18-M1 — Adventure and location design (first version)
 
-**Status.** E18-M1 is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted.** Authority: owner decisions E18-M1-D01 to D03 (Option A each, CF-241 to CF-243) and binding clarification 22, within the Wave 5 approval CF-221; the approved research decision RD-017 (rewards and economy). Dependency met: E17-M1 (accepted). **Campaign arcs and the final version of adventure design belong to E18-M2 and are not written here.**
+**Status.** E18-M1 is **implemented and self-verified on 2026-12-25, independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-290, accepted baseline `e0c5ca6`). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Authority: owner decisions E18-M1-D01 to D03 (Option A each, CF-241 to CF-243) and binding clarification 22, within the Wave 5 approval CF-221; the approved research decision RD-017 (rewards and economy). Dependency met: E17-M1 (accepted). **Campaign arcs and the final version of adventure design belong to E18-M2 and are not written here.**
 
 **What this is.** GM guidance. It extends the approved F26 adventure contract and GM-18 campaign creation, which stay controlling and unchanged, with **one location record**, **a procedure and a worked example in three genres**, **rules for puzzles and traps** and **rules for rewards**. It adds **no number, roll, rating, difficulty scale, trap-damage value, value table, experience points, map requirement or software.**
 

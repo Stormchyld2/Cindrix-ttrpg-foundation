@@ -48,3 +48,7 @@ See section 7 for the commit. Scripted checks (Wave 5 script) cover: file and se
 ## 7. Read-back
 
 Content commit `7ff7c6a23a3c7f5717081aaf9e682282c1bc5e8b` on main (pushed). Fresh clone of main at that revision: Wave 5 script 188 of 188 pass; relative-link check zero broken. The Wave 2 and 3 and Wave 4 scripts still pass except assertions that state the earlier waves' pre-acceptance or pre-Wave 5 condition (template count, Wave 5 not started, status wording, section-number numerals), which the Wave 5 script supersedes. This read-back is self-verification, not independent verification.
+
+## Owner acceptance (CF-290, 2026-12-25 01:25Z)
+
+After Atlas's independent substantive and targeted integration verification (all eleven targeted findings of the two remediation cycles verified as resolved), the owner formally accepted Wave 5 (all seven milestones) at baseline `e0c5ca6`. The sections above remain **implementation-agent self-verification**; Atlas's independent verification and the owner's acceptance are separate events recorded here and in the registers. **Human playtesting, calibration, paper-play usability and final publication or release acceptance are not complete.**

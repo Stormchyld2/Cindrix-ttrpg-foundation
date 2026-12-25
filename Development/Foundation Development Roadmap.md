@@ -966,3 +966,7 @@ The owner approved Option A for all 11 Wave 6 decisions with binding clarificati
 ### Waves 7 to 10 and supplementary track approved — 2026-12-25 (00:27Z)
 
 The owner approved Option A for all 13 decisions of Waves 7 to 10 with binding clarifications 29 to 33 (CF-256 to CF-269; Development Plan Decision 16 resolves through E13-M1) and for 18 of 19 supplementary decisions with binding clarifications 34 to 39 (CF-270 to CF-288). SUP4a-D02, emergency exertion (RD-008), was outstanding and is **resolved by the owner's approval of RD-008-D01 Option A with binding clarification 40 (CF-289, 2026-12-25 00:31Z)**. SUP-1, SUP-2a, SUP-3 and SUP-4a are released and implemented and self-verified (CH-0064); SUP-2b, SUP-4b, SUP-5, Wave 6 and Waves 7 to 10 stay gated on their prerequisites. Wave 5 independent verification and acceptance remain outstanding.
+
+### Wave 5 and SUP-1 to SUP-4a accepted; Wave 6, SUP-4b and SUP-5 released — 2026-12-25 (01:25Z)
+
+After Atlas's independent verification at `e0c5ca6` the owner formally accepted all seven Wave 5 milestones (E05-M2, E08-M2, E11-M1, E12-Mb, E14-M2, E15-M1, E18-M1) and SUP-1, SUP-2a, SUP-3 and SUP-4a (CF-290). Wave 6 (E12-Ma, E16-M2), SUP-4b and SUP-5 are released. SUP-2b waits for E16-M2 acceptance; Waves 7 to 10 keep their dependency sequence. Human playtesting, calibration, paper-play usability and release acceptance remain outstanding.

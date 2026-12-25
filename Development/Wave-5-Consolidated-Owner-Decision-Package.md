@@ -1,6 +1,8 @@
 # Wave 5 Consolidated Owner Decision Package
 
 > **Approval record (CF-221).** Owner approved Option A for all 22 decisions of this package on 2026-12-25 00:12Z, subject to binding clarifications 16 to 22 (recorded in full in CF-221; a clarification governs where it adds to an option). The package text below is preserved as presented. Implementation of the seven Wave 5 milestones was authorized in the same message.
+> 
+> **Acceptance record (CF-290, 2026-12-25 01:25Z).** The implementation of this package was independently verified by Atlas and formally accepted by the owner at baseline `e0c5ca6` (all seven Wave 5 milestones). Human playtesting, calibration and release acceptance remain outstanding.
 
 Prepared 2026-12-24 for Jason, to be read with the [Wave 4 package](Wave-4-Consolidated-Owner-Decision-Package.md), which you approved as CF-195 to CF-217 with binding clarifications 10 to 15. Read-only: nothing here is approved, no rule text exists, nothing is committed. Baseline: Cindrix main `c246b0e` and the approved Development Plan. Prepared concurrently with Wave 4 implementation under AGENTS.md section 11 (CF-166, CF-171): only genuinely unresolved mechanical decisions, no baseline audit, no approved decision reopened.
 

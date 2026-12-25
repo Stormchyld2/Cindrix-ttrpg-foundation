@@ -1,6 +1,6 @@
 # Commercial Enterprises
 
-**Status of this file.** SUP-3 (the enterprise record, RD-031 area 18) is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted and not closed.** Approval authority: owner decision SUP3-D01 (Option A, CF-283) and binding clarification 36 (CF-270). Research basis: RD-031 area 18, integrating U17/F22A to F22G, F18, F21, F20A, F23A and F24.
+**Status of this file.** SUP-3 (the enterprise record, RD-031 area 18) is **implemented and self-verified on 2026-12-25, independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-290, accepted baseline `e0c5ca6`). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Approval authority: owner decision SUP3-D01 (Option A, CF-283) and binding clarification 36 (CF-270). Research basis: RD-031 area 18, integrating U17/F22A to F22G, F18, F21, F20A, F23A and F24.
 
 **What this file is.** One optional **paper record** that joins existing property, staff, supply, customer and money records into **one business run end to end**. It is **not a business simulation**. It defines **no profit table, demand number, price, margin, tax rate, valuation, currency or die**, and **no new economic number.** The only numbers in this file are existing rules it cites.
 
