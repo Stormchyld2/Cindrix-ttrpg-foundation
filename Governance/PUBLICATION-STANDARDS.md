@@ -35,7 +35,7 @@ Owner requirement, 2026-12-24 (U20-D02 / CF-069). The Foundation keeps each rule
 
 - **The Foundation repository** holds one authoritative source for each mechanic. Its files may point to one another.
 - **A published Gamemaster Manual** holds the complete, usable GM-facing rules, procedures and reference material that apply to its game.
-- **The Gamemaster Reference Toolkit** is a set of condensed printable references. It is deferred to Phase 4 and does not replace the manual.
+- **The Gamemaster Reference Toolkit** is a set of condensed printable references. It is a Phase 4 deliverable (built in Closing Package 2, pending independent verification and owner acceptance; see the [Toolkit](../Game%20Master/GM%20Tools%20and%20Tables/Toolkit/README.md)) and does not replace the manual.
 
 A published manual must contain everything needed to run its game without internet access, repository access or companion software. A repository link is not a substitute for a required published rule. Where a Foundation file points to a rule, the manual prints the rule. Text printed in a manual is taken from the authoritative source at a recorded revision; if the two differ, the source is corrected first and the manual follows.
 

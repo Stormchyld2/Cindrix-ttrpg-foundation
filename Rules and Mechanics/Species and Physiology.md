@@ -305,7 +305,7 @@ Per the [Universal Character Sheet Architecture](../Characters/Universal%20Chara
 | Innate abilities | Per E03 (records, or table references) | Creation | Per each record | Player; a record's GM-only elements stay GM-only |
 | Balance review reference | GM or game record | Creation | No | GM |
 
-**Routine activity requires no record** merely because the module is on. **Existing records hold the state** (Health, stamina, stress, condition): the module adds no tracker. The sheet **records the result; it never calculates or grants.** The five-page sheet gets **no new page**: changed lines go in the existing spaces and notes. The [Character Creation Worksheet](../Characters/Character%20Creation%20Worksheet.md) carries **one optional species block** (section 2A). A printable species template waits for Phase 4.
+**Routine activity requires no record** merely because the module is on. **Existing records hold the state** (Health, stamina, stress, condition): the module adds no tracker. The sheet **records the result; it never calculates or grants.** The five-page sheet gets **no new page**: changed lines go in the existing spaces and notes. The [Character Creation Worksheet](../Characters/Character%20Creation%20Worksheet.md) carries **one optional species block** (section 2A). The printable [Species Mechanical Profile](../Templates/SPECIES-MECHANICAL-PROFILE.md) template now exists (Phase 4, Closing Package 2).
 
 **Minimal-field test.** A character record is complete when each changed line states the rule it changes and nothing else.
 
@@ -392,6 +392,6 @@ These show how lines are filled and **are not species, are not approved, and con
 | 1 | **Attribute scaling above 100** and creature durability beyond Health 20 | E10 (FEX-04) |
 | 2 | **Harm-type names** remain Proposed; barriers, shields and any wider list | E04, E14, E16 |
 | 3 | **Calibration and playtesting** of all profile values, the no-advantage test (IJ-01), the existing relationship between eight quiet hours (40 stress) and adequate sleep (20 stress) under F14, and the zero-sum change in practice | Closing calibration and playtest work (FEX-40) |
-| 4 | **Printable species template and sheet fields** | Phase 4, after E01 to E18 |
+| 4 | **Printable species template and sheet fields** | Phase 4 (done in Closing Package 2: [Species Mechanical Profile](../Templates/SPECIES-MECHANICAL-PROFILE.md) and the [species module sheet](../Characters/Character%20Sheets/Module%20Sheet%20-%20Species%20Profile.md); self-verified, not independently verified) |
 | 5 | **Aging review** (F07A 2.3) | Separate decision under RD-031 section 7 |
 | 6 | **Culture records** have no E package | RD-031 area 2 (supplementary track) |

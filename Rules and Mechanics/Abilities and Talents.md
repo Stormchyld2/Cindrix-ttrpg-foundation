@@ -137,7 +137,7 @@ There is one authoritative ability and two presentations of it. They are never m
 - **Development record.** The complete, authoritative specification: all applicable fields, plus the balance-review result and approval references held in the rule header.
 - **Table reference.** The compact play-time form: ability name, activation, cost, target and range, resolution, effect, duration, applicable restrictions, **plus any qualification needed to resolve the ability correctly**. It is a view of the same ability, not a second version. If the table reference and the development record ever differ, the development record governs and the difference is a defect.
 
-A character sheet, an optional ability card (Phase 4, deferred) or a GM reference presents the table reference. Players are never required to carry the development record.
+A character sheet, an optional [ability card](../Templates/SPELL-AND-ABILITY-CARD.md) (Phase 4, Closing Package 2) or a GM reference presents the table reference. Players are never required to carry the development record.
 
 ## 5. Using an ability: one sequence (E03-D05)
 
@@ -354,7 +354,7 @@ The review result is development metadata (section 4.2), not a record field and 
 
 **Character record, per ability held:** its name or identifier, its source, and the state that actually matters in play (active, suspended, start, expiry, next upkeep) **when it matters**, plus the table reference (section 4.4). **No new sheet page, no per-ability tracker, no required field when the module is off.** Resource state is recorded **once**, where the resource lives (the item, the character or the campaign clock). The GM holds the development records by reference. Acquisition and ongoing restrictions are recorded once on the character or relevant asset record.
 
-Per [Universal Character Sheet Architecture](../Characters/Universal%20Character%20Sheet%20Architecture.md), each module owns its record fields and the sheet records and presents; it never calculates. The printable layout waits, as that architecture requires, until after E01 to E18. Ability cards are optional Phase 4 material (RD-005) and are not designed here.
+Per [Universal Character Sheet Architecture](../Characters/Universal%20Character%20Sheet%20Architecture.md), each module owns its record fields and the sheet records and presents; it never calculates. The printable layout waits, as that architecture requires, until after E01 to E18. Ability cards are optional Phase 4 material (RD-005); the printable [Spell and Ability Card](../Templates/SPELL-AND-ABILITY-CARD.md) template now exists (Closing Package 2) and the printable sheets are in [Character Sheets](../Characters/Character%20Sheets/README.md). This rule designs neither.
 
 ## 15. Profiles, presets and module changes (E03-D16, RD-018)
 

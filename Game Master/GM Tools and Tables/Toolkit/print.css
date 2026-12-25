@@ -34,4 +34,6 @@ td.n, th.n { text-align: right; white-space: nowrap; }
 .write td { height: 0.3in; }
 .write td.tall { height: 0.55in; }
 .legend { font-style: normal; }
+table.tight th, table.tight td { padding-top: 0; padding-bottom: 0; line-height: 1.1; }
+a { color: #000; text-decoration: underline; }
 @media print { body { -webkit-print-color-adjust: economy; print-color-adjust: economy; } }

@@ -363,6 +363,8 @@ Fictional tabletop reference. Companion to F12 (combat procedure and harm formul
 
 Approved values recovered 2026-12-13 from [F12A](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md) under an author-authorized read. **(P)** marks an approved judgment call. All numbers require playtest.
 
+**Classification of the numbers in this pack (CF-299; Catalogue Interfaces).** The per-class harm profiles, range-band modifiers, per-entry firearm statistics (FW-001 to FW-024), ammunition and reload costs and armor ratings and coverage that sit in equipment-linked rows are **inherited game-specific reference values**: configurable by a derived game, retaining their original source classification, and authoritative for no derived game; restoring a row approved none of them as a universal value. The approved universal procedures stay authoritative within their approved scope wherever a row cites them: the D100 attack and defense procedure, the harm-profile procedure (Low, Moderate, High and Extreme add +0, +1, +2 and +3 to the D20 harm), the armor cap of 3, and the condition states. A derived game supplies its own weapon and armor statistics on the [Equipment Statistics Record](../Templates/EQUIPMENT-STATISTICS-RECORD.md).
+
 ### Harm profile by class
 
 | Class | Profile |

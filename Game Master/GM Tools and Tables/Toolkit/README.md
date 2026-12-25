@@ -9,9 +9,9 @@ A paper-first set of independently printable one-page GM reference inserts and w
 | [Configuration records](configurations/) | [Master's Tome](configurations/master-s-tome.md) (3 panels, 11.5 x 10 in), [blank](configurations/blank.md) for any other screen, [A4 note](configurations/a4-note.md) |
 | [Print Instructions](PRINT-INSTRUCTIONS.md) | Scale, margins, duplex, ink saving, and the physical validation still outstanding |
 | [print.css](print.css) | Shared print stylesheet (`@page` 11 in x 8.5 in, 0.5 in margin) |
-| `inserts/`, `worksheets/`, `pdf/` | HTML print masters (33 reference inserts and 6 worksheets) and one PDF each |
+| `inserts/`, `worksheets/`, `pdf/` | HTML print masters (55 reference inserts and 7 worksheets) and one PDF each |
 
-Counts: 33 reference inserts (16 core, 17 optional-module) and 6 writable worksheets; 39 PDFs.
+Counts: 55 reference inserts (16 core, 39 optional-module) and 7 writable worksheets; 62 sheets and 62 PDFs. Subjects added in revision CP2-1: character management, equipment, settlements and followers, random generation (RT-01 to RT-10, GM ONLY), disease, investigation and evidence, psychic, divine, summoning, transformation, alchemy, technology, advanced enchantment, and an independent progress and danger worksheet (GM ONLY). Where a subject has no approved GM-screen procedure, the coverage record says so.
 
 ## Using the toolkit without a screen
 

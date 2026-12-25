@@ -34,6 +34,6 @@ This aid is derived. It is not rules authority.
 
 ## Open items (not done)
 
-Pregenerated characters; an introductory scenario; **human onboarding tests** with players new to the rules. These are recorded in the Closing Package 2 report.
+Pregenerated characters; an introductory scenario; **human onboarding tests** with players new to the rules. These are recorded in the Closing Package 2 report; the exact derived-game dependencies and the owner-direction questions are in [Pregenerated Characters and Introductory Scenario Dependencies](Pregenerated%20Characters%20and%20Introductory%20Scenario%20Dependencies.md).
 
 Sources: [Character Creation 7.1.14](../../Rules%20and%20Mechanics/Character%20Creation.md#7114-character-validation); [7.1.16](../../Rules%20and%20Mechanics/Character%20Creation.md#7116-character-finalization); [Investigation, Case construction](../../Rules%20and%20Mechanics/Investigation.md#case-construction).

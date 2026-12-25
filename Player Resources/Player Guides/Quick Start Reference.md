@@ -27,8 +27,8 @@ Page 1: attributes (Base and Modifier), skills, derived statistics and initiativ
 
 ## Next steps
 
-Use the staged outline ([Progressive Onboarding Outline](../../Player%20Resources/Player%20Guides/Progressive%20Onboarding%20Outline.md)) to add one idea at a time, and the worked examples ([Worked Examples](../../Player%20Resources/Player%20Guides/Worked%20Examples.md)).
+Use the staged outline ([Progressive Onboarding Outline](../../Player%20Resources/Player%20Guides/Progressive%20Onboarding%20Outline.md)) to add one idea at a time, the connected [Example of Play](Example%20of%20Play.md) and the worked examples ([Worked Examples](../../Player%20Resources/Player%20Guides/Worked%20Examples.md)).
 
-**Quick-start characters.** Ready-to-play characters are **game content** that a derived game supplies and validates against the current rules. The Foundation does not supply any (see [the guidance](../../Player%20Resources/Player%20Guides/Introductory%20Scenario%20and%20Ready%20Character%20Guidance.md)).
+**Quick-start characters.** Ready-to-play characters are **game content** that a derived game supplies and validates against the current rules. The Foundation does not supply any (see [the guidance](../../Player%20Resources/Player%20Guides/Introductory%20Scenario%20and%20Ready%20Character%20Guidance.md) and the [exact dependencies](Pregenerated%20Characters%20and%20Introductory%20Scenario%20Dependencies.md)).
 
 Sources: [Resolution R01](../../Rules%20and%20Mechanics/Resolution.md#r01-direct-attribute-checks), [R03](../../Rules%20and%20Mechanics/Resolution.md#r03-difficulty-and-modifier-handling), [R06](../../Rules%20and%20Mechanics/Resolution.md#d100-outcome-bands-r06), [R02](../../Rules%20and%20Mechanics/Resolution.md#r02-assistance-retries-and-extended-checks), [Time and Actions 4](../../Rules%20and%20Mechanics/Time%20and%20Actions.md#4-encounter-action-economy), [Combat, Harm and protection](../../Rules%20and%20Mechanics/Combat.md#harm-and-protection).

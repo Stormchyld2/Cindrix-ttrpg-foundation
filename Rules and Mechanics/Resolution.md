@@ -268,6 +268,8 @@ For an ungoverned circumstance independent of ability, see [GM chance roll](#gm-
 3. Select one inherent difficulty, then distinct situational modifiers and eligible assistance. Apply each source once; clamp final D100 target to **1–99** after summing.
 4. Roll D100. Natural **01** is critical success; **100** is critical failure. A successful opposed action must strictly win the opposition (category, then signed margin); a tie preserves status quo.
 
+   **Signed margin (clarification; no mechanical effect).** Within the same category, an opposed side's signed margin is its final target minus its natural D100 roll (T − r); the larger signed margin wins, and equal margins are a tie. A side that fails does not win. This is the definition that reproduces every figure of the opposed-probability table in R06 (checked by complete enumeration of the 10,000 roll pairs for all six rows), and it is the same definition used by Crafting (success margin M = T − r) and the NPC group-conflict text (where it is labeled a provisional clarification). It adds no rule, die or modifier; the ordering of categories, strict-win requirement and tie handling above are unchanged.
+
 ## Table communication and reading results
 *Guidance and clarification added 2026-12-15 by owner decision D-10-1. It has no mechanical effect and changes no dice, probability, threshold, penalty, reward, advancement or existing outcome definition.*
 

@@ -40,4 +40,6 @@ Every number below is taken from an example already printed in the controlling r
 ## 9. A multi-interval task
 **Declare:** "I will rebuild the engine." **Rule:** the GM sets a tracker before work (the example uses a moderate task, size 6). Each interval: failure 0, standard or strong +1, exceptional or critical +2. Example source results: standard, strong, failure, exceptional, standard, strong = +1, +1, 0, +2, +1, +1 = **6** in six intervals. **Result:** the task is complete at 6/6 with **no further completion check**. **Record:** the single tracker (as 6/6 or as six boxes, not both), then remove it.
 
+**A complete connected play sequence** (framing, checks, retry, extended task, pressure, an encounter, injury, recovery and the session record) is in the [Example of Play](Example%20of%20Play.md); these numbered examples are single-procedure fixtures taken from the rules.
+
 Sources: [Resolution, Source-checked worked examples](../../Rules%20and%20Mechanics/Resolution.md#source-checked-worked-examples); [Combat 3](../../Rules%20and%20Mechanics/Combat.md#3-harm-and-protection-calculator); [Resolution, Stacked penalties](../../Rules%20and%20Mechanics/Resolution.md#stacked-penalties-order-and-cap-quick-start-casual-and-standard); [Universal Progress Tracking 3](../../Rules%20and%20Mechanics/Universal%20Progress%20Tracking.md#3-advancing-progress).

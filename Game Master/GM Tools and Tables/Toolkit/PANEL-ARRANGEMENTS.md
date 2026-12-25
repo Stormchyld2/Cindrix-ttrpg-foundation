@@ -26,5 +26,13 @@ The GM chooses which sheets occupy each panel. Nothing here is mandatory. The hi
 | Exploration and survival (modules in use) | opt-05 Travel and Exertion | opt-03 Survival and Deprivation | opt-04 Environmental Hazards |
 | Social and campaign | core-15 Social Resolution | opt-06 Factions | opt-07 World Events |
 | Prep or downtime | ws-01 Encounter Preparation | ws-05 Campaign Events and Clocks | ws-06 Session Record |
+| Random generation at the table (GM ONLY) | opt-24 RT-01 to RT-03 | opt-25 RT-04 to RT-06 | opt-26 RT-07 to RT-09 |
+| Supernatural modules in use | opt-09 Using an Ability | opt-31 Psychic or opt-32 Divine and Supernatural | opt-33 Summoning or opt-34 Transformation |
+| Settlements and followers | opt-21 Followers and Hirelings | opt-22 Facility Capacity and Services | opt-23 Utilities and Function Units |
+| Technology | opt-36 Devices and Power | opt-37 Robots, Scenes and Fields | opt-20 Equipment Records |
+| Investigation | opt-29 Investigation and Evidence | opt-30 Security and Alert Operations | ws-07 Progress and Danger (GM ONLY) |
+| Character and gear management | opt-18 Character Management | opt-19 Carrying Capacity | opt-20 Equipment Records |
 
-Other sheets (injury, recovery, extended tasks, NPC records, ability, ritual, vehicle and mass-conflict sheets, resource sheets) go to the binder, loose-leaf or a second side. These arrangements are suggestions; they are not playtested.
+The toolkit has 62 sheets and only three panels, so most sheets are never on display at once: choose per session. Other sheets (injury, recovery, extended tasks, NPC records, ability, ritual, vehicle and mass-conflict sheets, resource sheets, disease, alchemy, enchantment, progress worksheets, any sheet not on display) go to the binder, loose-leaf or a second side. These arrangements are suggestions; they are not playtested.
+
+Panel counts and sizes of other screens are configurable through the [blank configuration record](configurations/blank.md); these arrangements are untested and do not depend on the Master's Tome. Printing is per sheet: no sheet requires another to be printed.
