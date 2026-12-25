@@ -2,7 +2,7 @@
 
 Rows, sentences and passages replaced by the Wave 4 implementation (E04-M2, E05-M1, E06-M1, E07-M1, E08-M1, E09-M1, E09-M2, E10-M2, E14-M1, E17-M1; owner release 2026-12-24 23:45Z, CF-195 to CF-218), archived first, byte for byte, with SHA-256. It has **no active authority**. No mechanic, number or approved rule text changed other than what the active replacement and its controlling decision state.
 
-Provenance: repository `Stormchyld2/Cindrix-ttrpg-foundation`, revision `272d0e1` (the originals are verbatim and complete as of that revision). The SHA-256 is of each original (UTF-8, lines joined by a newline, no trailing newline). For the active replacement, see the file and section named; where a replaced passage is a line, the replacement shown is verbatim as committed with the Wave 4 implementation.
+Provenance: entries 13 and later (CF-219) are verbatim from revision `f079f1f`, stated in each entry. Entries 1 to 12: repository `Stormchyld2/Cindrix-ttrpg-foundation`, revision `272d0e1` (the originals are verbatim and complete as of that revision). The SHA-256 is of each original (UTF-8, lines joined by a newline, no trailing newline). For the active replacement, see the file and section named; where a replaced passage is a line, the replacement shown is verbatim as committed with the Wave 4 implementation.
 
 ## Entry 1: Game Master/NPCs.md
 
@@ -238,4 +238,99 @@ Active replacement (verbatim):
 
 ~~~~~~
 Counts (24 Roadmap Phase 4 types): covered by an imported template 11 (Worldbuilding, Mechanical development, Skills and competencies, Factions, Settlements, Equipment and items, Historical events, Geography, Locations, Significant characters, and Creatures and adversaries for lore); newly completed 7 (Cultures, Religions, Cosmology, Species, Kingdoms and nations, Classes and subclasses, Encounters); partially covered 3 (Weapons and armor, NPC statistics, Spells and abilities); outstanding and mechanically dependent 3 (Species mechanical profiles, Crafting recipes, Environmental hazards). 11 + 7 + 3 + 3 = 24. Outstanding or partial in all: 6.
+~~~~~~
+
+## Entry 13: Rules and Mechanics/Divine and Supernatural Abilities.md
+
+- Controlling decision: CF-219 (owner authorization of Atlas's three Wave 4 corrections, 2026-12-25 00:01Z); provenance revision `f079f1f`
+- Reason: Atlas's independent Wave 4 review (E06 single-source exemption removed; E07 willing contact distinguished from the effect's own resolution; E17 environmental harm example corrected to the existing F12/F13 harm conversion and injury thresholds)
+- Replacement authority: the same file
+- SHA-256 of the original: `8f1e9ddf572b0ae38592e98d37c47d267f087dc831d018d69e18ee60fa166d31`
+
+Original text (verbatim):
+
+~~~~~~
+**There is no universal "is magic" status and no ranking of one source above another.** A counteracting, suppressing, detecting or dispelling effect (Abilities and Talents section 11) **names the sources it affects**; an effect that names a source does not affect another. A game with several sources therefore needs no new subsystem, and a game with one needs no label at all.
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+**There is no universal "is magic" status and no ranking of one source above another.** A counteracting, suppressing, detecting or dispelling effect (Abilities and Talents section 11) **names the sources it affects**; an effect that names a source does not affect another. A game with several sources therefore needs no new subsystem. **There is no single-source exemption: every supernatural ability carries a source label, including in a game with only one source**, so that a counteracting effect can always name what it affects and a source added later changes no record.
+~~~~~~
+
+## Entry 14: Rules and Mechanics/Psychic Abilities.md
+
+- Controlling decision: CF-219 (owner authorization of Atlas's three Wave 4 corrections, 2026-12-25 00:01Z); provenance revision `f079f1f`
+- Reason: Atlas's independent Wave 4 review (E06 single-source exemption removed; E07 willing contact distinguished from the effect's own resolution; E17 environmental harm example corrected to the existing F12/F13 harm conversion and injury thresholds)
+- Replacement authority: the same file
+- SHA-256 of the original: `24a2f7866bd19ba6cc72f294435b8c88b7c7f674993f11e22085b755271e935e`
+
+Original text (verbatim):
+
+~~~~~~
+- **Willing contact needs no roll.** A willing target is simply affected as the record states.
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+- **Willing contact removes the resistance step, not the effect's own resolution.** A willing target does not resist and no contact roll is made. The effect itself still resolves as the record states: where its outcome is uncertain, under the record's **one governing resolution procedure** for the activation (Abilities and Talents section 5), for example the source's own check; where the record states a routine effect, no roll is made. Willingness never turns an uncertain effect into an automatic one.
+~~~~~~
+
+## Entry 15: Rules and Mechanics/Psychic Abilities.md
+
+- Controlling decision: CF-219 (owner authorization of Atlas's three Wave 4 corrections, 2026-12-25 00:01Z); provenance revision `f079f1f`
+- Reason: Atlas's independent Wave 4 review (E06 single-source exemption removed; E07 willing contact distinguished from the effect's own resolution; E17 environmental harm example corrected to the existing F12/F13 harm conversion and injury thresholds)
+- Replacement authority: the same file
+- SHA-256 of the original: `7045f59ffcf65dff0d2429a164527a19c1e9cbca9b40c98845847743ae107973`
+
+Original text (verbatim):
+
+~~~~~~
+1. **Reading surface thoughts of a willing ally.** Contact: known presence; no roll.
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+1. **Reading surface thoughts of a willing ally.** Contact: known presence; no resistance and no contact roll. The reading itself resolves under the record's governing procedure if its outcome is uncertain (for example the source's own check for how much is perceived), and is automatic only if the record says it is routine.
+~~~~~~
+
+## Entry 16: Rules and Mechanics/Psychic Abilities.md
+
+- Controlling decision: CF-219 (owner authorization of Atlas's three Wave 4 corrections, 2026-12-25 00:01Z); provenance revision `f079f1f`
+- Reason: Atlas's independent Wave 4 review (E06 single-source exemption removed; E07 willing contact distinguished from the effect's own resolution; E17 environmental harm example corrected to the existing F12/F13 harm conversion and injury thresholds)
+- Replacement authority: the same file
+- SHA-256 of the original: `8c2b1930583426ff2428bbff4101703092a2608c72146116da5f4bb3c999c75c`
+
+Original text (verbatim):
+
+~~~~~~
+1. Willing contact needs no roll; an unwilling target resists under the record's named procedure.
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+1. Willing contact removes resistance and the contact roll but not the effect's own resolution; an unwilling target resists under the record's named procedure.
+~~~~~~
+
+## Entry 17: Game Master/Game Master Rules.md
+
+- Controlling decision: CF-219 (owner authorization of Atlas's three Wave 4 corrections, 2026-12-25 00:01Z); provenance revision `f079f1f`
+- Reason: Atlas's independent Wave 4 review (E06 single-source exemption removed; E07 willing contact distinguished from the effect's own resolution; E17 environmental harm example corrected to the existing F12/F13 harm conversion and injury thresholds)
+- Replacement authority: the same file
+- SHA-256 of the original: `de72b7ea85a118cd6a8e358be5539dfb8ce7b38702c927cb993d53c86f6bbcc5`
+
+Original text (verbatim):
+
+~~~~~~
+These are the existing recovered values (preserved in the archive); they are **advice, not rules, not eligibility, not roll modifiers and not a calculation**. **Current Health alone never determines overall threat.** Always also consider **protection, abilities, vulnerabilities, recovery and environmental circumstances**; an unprotected 3-HP participant facing an environmental harm roll of 12 reaches zero, while an 8-HP participant does not, but both may suffer severe injury by penetrating harm. **No new mandatory calculation and no numerical threat rating** exist.
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+These are the existing recovered values (preserved in the archive); they are **advice, not rules, not eligibility, not roll modifiers and not a calculation**. **Current Health alone never determines overall threat.** Always also consider **protection, abilities, vulnerabilities, recovery and environmental circumstances**; an unprotected 3-HP participant facing a **High** environmental hazard reaches zero HP on any result (one D20 harm roll gives a base of 1 to 4, plus 2 for High, so harm 3 to 6, [Injuries and Recovery, falls and environmental harm](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#falls-and-environmental-harm-d20-conversion)), while an 8-HP participant facing the same hazard keeps 2 to 5 HP yet may still suffer a moderate injury (harm 2 to 3) or a severe one (harm 4 to 6), because injury severity is set by the harm before the HP clamp, not by remaining HP. **No new mandatory calculation and no numerical threat rating** exist.
 ~~~~~~

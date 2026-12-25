@@ -57,7 +57,7 @@ A power given by a source is an **E03 ability record**. Its **source states term
 
 Each supernatural ability carries **one source label**: magic, divine, psychic or **another named source**. The label is written **as part of an existing field** of the ability record (Category or Description), **not a new field**, and it is **descriptive**.
 
-**There is no universal "is magic" status and no ranking of one source above another.** A counteracting, suppressing, detecting or dispelling effect (Abilities and Talents section 11) **names the sources it affects**; an effect that names a source does not affect another. A game with several sources therefore needs no new subsystem, and a game with one needs no label at all.
+**There is no universal "is magic" status and no ranking of one source above another.** A counteracting, suppressing, detecting or dispelling effect (Abilities and Talents section 11) **names the sources it affects**; an effect that names a source does not affect another. A game with several sources therefore needs no new subsystem. **There is no single-source exemption: every supernatural ability carries a source label, including in a game with only one source**, so that a counteracting effect can always name what it affects and a source added later changes no record.
 
 ## 7. Supernatural abilities that are neither magic nor divine
 

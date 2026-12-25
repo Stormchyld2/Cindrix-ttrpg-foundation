@@ -22,7 +22,7 @@ E07-M1 owns: **contact and range** for psychic effects; **what psychic effects m
 
 The ability record states **how contact is made**: **sight, touch, known presence, a stated link, or none**, using the **existing range bands and narrative positions** where range matters ([Combat](Combat.md); theater of the mind). **No psychic range table and no distance number exist.**
 
-- **Willing contact needs no roll.** A willing target is simply affected as the record states.
+- **Willing contact removes the resistance step, not the effect's own resolution.** A willing target does not resist and no contact roll is made. The effect itself still resolves as the record states: where its outcome is uncertain, under the record's **one governing resolution procedure** for the activation (Abilities and Talents section 5), for example the source's own check; where the record states a routine effect, no roll is made. Willingness never turns an uncertain effect into an automatic one.
 - **An unwilling target resists** using **the record's own named procedure** from the shared resistance extension: the **procedure** (opposed, passive on a named difficulty), the **governing attribute** (WIL for pressure or mental strain, unless an existing rule names another) and the **outcome determination**. These are not interchangeable at the GM's discretion, and a record that does not state them is unavailable (Abilities and Talents section 10.3).
 - Where an effect needs contact that cannot be made (no sight, no link), it is **not feasible** (the fifth access gate, section 12.1 of Abilities and Talents).
 
@@ -66,7 +66,7 @@ A character's sheet carries the psychic abilities, each with its contact method,
 
 *[game value] marks something a game would supply.*
 
-1. **Reading surface thoughts of a willing ally.** Contact: known presence; no roll.
+1. **Reading surface thoughts of a willing ally.** Contact: known presence; no resistance and no contact roll. The reading itself resolves under the record's governing procedure if its outcome is uncertain (for example the source's own check for how much is perceived), and is automatic only if the record says it is routine.
 2. **Probing an unwilling guard.** Contact: sight. Opposed: the source's check against the guard's WIL; applies only on a strictly higher source result; the information carries the stated reliability.
 3. **Planting a feeling of dread.** An impression; the player decides what the character does; the existing dazed condition may apply for the stated duration.
 4. **A lasting effect.** Agreed with the player: a trigger (one place), one effect (hesitates to return), a review date. No second pool; no stress charged for the same event.
@@ -74,7 +74,7 @@ A character's sheet carries the psychic abilities, each with its contact method,
 
 ## 9. Scenario tests that must remain true
 
-1. Willing contact needs no roll; an unwilling target resists under the record's named procedure.
+1. Willing contact removes resistance and the contact roll but not the effect's own resolution; an unwilling target resists under the record's named procedure.
 2. No psychic range table exists.
 3. A psychic effect never decides a player's actions or beliefs.
 4. A lasting effect is an agreed affliction record; one event charges stress or the affliction, not both.

@@ -43,3 +43,13 @@ Working tree at the commit named in section 6. Scripted checks (Wave 4 script, 1
 ## 6. Read-back
 
 Content commit `4746e2e4b3ac9cfddef4568037fece229bceef7d` on main (pushed). Fresh clone of main at that revision: Wave 4 script 141 of 141 pass; relative-link check zero broken; earlier script 190 of 194 with the four stale pre-Wave 4 assertions listed in section 5 as the only failures. This read-back is self-verification, not independent verification.
+
+## 7. Atlas's three corrections (CF-219, 2026-12-25)
+
+Atlas reviewed Wave 4 independently at `f079f1f`; the owner authorized three targeted corrections. Accepted mechanics were not reopened and the Wave 4 audit was not repeated.
+
+1. **E06 (Divine and Supernatural Abilities section 6).** The sentence that a game with one source needs no label at all is replaced: there is no single-source exemption, and every supernatural ability carries a source label.
+2. **E07 (Psychic Abilities section 3, example 1, test 1).** "Willing contact needs no roll" is replaced: willing contact removes the resistance step and the contact roll, but the effect still resolves under the record's one governing resolution procedure where its outcome is uncertain (Abilities and Talents section 5); a record that states a routine effect needs no roll.
+3. **E17 (Game Master Rules E17.4).** The example "environmental harm roll of 12" was impossible under the existing conversion (one D20 roll gives base 1 to 4, plus 0 to 3 by profile, so harm 1 to 7). It now reads: an unprotected 3-HP participant facing a High hazard reaches zero HP on any result (harm 3 to 6); an 8-HP participant keeps 2 to 5 HP but may take a moderate (2 to 3) or severe (4 to 6) injury, since severity is set by harm before the HP clamp ([Injuries and Recovery](../../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#falls-and-environmental-harm-d20-conversion)). No number was introduced; all values are existing.
+
+The three replaced passages are entries 13 to 17 of the [Wave 4 archive](../../../Archive/Superseded%20Material/E04-E17%20Wave%204%20Corrections.md) (provenance `f079f1f`, SHA-256 each). Records: CF-219, CH-0059, DL-0071, CM-0047.
