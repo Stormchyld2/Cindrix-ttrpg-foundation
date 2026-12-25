@@ -41,7 +41,7 @@ Round 2 (Garrick attacks Rin): attack target 30; roll 11 is strong (exceptional 
 
 ## 3. Telling the players the danger (Scene 4)
 
-Before the characters commit to a course that could be Serious or Grave, describe the danger they could perceive and the exits available (Game Master Rules, "Telling the players", GM-02). The example does: Garrick blocks the door with a heavy tool, and the side lane, calling for help, talking and standing ground are all open. Do not reveal what the characters could not perceive, and do not prescribe the player's choice. The pressure event is a distinct consequential event at moderate intensity (10); routine tension or an unchanged repeated stimulus gets no roll.
+Before the characters commit to a course that could be Significant, Severe or Overwhelming, describe the danger they could perceive and the exits available (Game Master Rules, "Telling the players", GM-02). The example does: Garrick blocks the door with a heavy tool, and the side lane, calling for help, talking and standing ground are all open. Do not reveal what the characters could not perceive, and do not prescribe the player's choice. The pressure event is a distinct consequential event at moderate intensity (10); routine tension or an unchanged repeated stimulus gets no roll.
 
 ## 4. Rulings the GM made (all scene choices inside existing rules)
 
@@ -55,7 +55,8 @@ Before the characters commit to a course that could be Serious or Grave, describ
 | Extended task: size 6, interval 30 minutes, challenging, one helper | UPT section 4 |
 | Intensity 10 | F14 intensity tiers |
 | Garrick lowers the weapon | Voluntary surrender takes no roll |
-| Care assessment by Oskar with adequate supplies | F13 Recovery |
+| Ladder check: one minute within the ten-minute securing interval, normal success on illustrative 11 against 15 | R03, F11; no extra clock advance |
+| Care assessment by qualified Oskar with adequate supplies | F13 Recovery |
 
 ## 5. What the example avoids
 
@@ -67,7 +68,7 @@ No aim bonus, no special surprise handling, no Delay or Ready (all Proposed and 
 |---|---|
 | Actual elapsed date and time | Day 1 09:00 to 13:25:12; then one 24-hour recovery interval to Day 2 13:25:12 |
 | Changed facts | Garrick's wound and surrender; the certifier's identity known to the characters |
-| Resources | No consumables recorded; care used Oskar's supplies |
+| Resources | Care supplies were available; use the game's actual care requirements and record any consumed stock once (this example supplies no universal quantity) |
 | Injuries and eligible recovery | Rin severe injury, HP 5 / 9 after day 1; penalty ends only at full HP and 7 eligible days; Garrick moderate (3 eligible days for reassessment) |
 | Learning evidence and projects | Reconstructed list complete (tracker 6 / 6, removed); no advancement credit assumed |
 | Scoped standing events | None unless the GM rules one warranted |

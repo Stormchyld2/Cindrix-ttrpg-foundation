@@ -27,7 +27,7 @@ Recorded values, taken from each player's own sheet (the skill values are illust
 | Health (HP) | max 9 = floor((45 + 50) / 10) | not needed |
 | Resilience P | 50 = floor((50 + 50) / 2) | not needed |
 | Initiative; modifier IM | 55 = floor((55 + 55) / 2); IM 0 | 50 = floor((50 + 50) / 2); IM 0 |
-| Skills | Research 55 (competency III, +10); Close Combat 40 (competency II, +5) | Medicine 50 |
+| Skills | Research 55 (competency III, +10); Close Combat 40 (competency II, +5) | Medicine 50 (qualified care provider for this illustration) |
 | Current stress | 0 | 0 |
 | Armor | none (0) | not needed |
 
@@ -136,15 +136,15 @@ Oskar uses his main action to keep the way out clear (no check; nothing uncertai
 
 ## Scene 6: A check while hurt
 
-Later the same afternoon Rin wants to carry the ledger case up a ladder. The GM rules this is a physically demanding task directly affected by her injury and sets it **challenging (−10)**. Rin's Athletics is **45**.
+Later the same afternoon Rin wants to carry the ledger case up a ladder. The GM rules this is a physically demanding task directly affected by her injury and sets it **challenging (−10)**. Rin's Athletics is **45**. The GM declares one minute for the attempt, within the ten minutes the group spends securing the scene; on failure the case stays below and Rin must choose another way to move it.
 
 **Order of operations** ([stacked penalties](../../Rules%20and%20Mechanics/Resolution.md#stacked-penalties-order-and-cap-quick-start-casual-and-standard)). (1) **Feasible?** The raw injury, stress and condition penalties total −20 (severe injury −20, composed stress 0, no condition): not worse than −40, so a roll is allowed. (2) **Cap:** the combined injury, stress and condition penalty is capped at −30 in the Standard preset; −20 is within the cap. (3) The difficulty is applied separately, outside the cap. (4) Add, clamp and roll.
 
-**Target.** 45 − 20 − 10 = **15**.
+**Target.** 45 − 20 − 10 = **15**. Illustrative D100 = **11**: standard success (strong at or under floor(15 / 2) = 7; exceptional at or under floor(15 / 5) = 3). Rin gets the case up the ladder. She spends the declared minute, already accounted for in the next scene's ten-minute interval; no extra clock advance or automatic injury is added.
 
 ## Scene 7: Time passes and recovery
 
-The group spends 10 minutes securing the scene: clock **13:25:12**. Oskar tends Rin. The GM then advances the clock **one 24-hour recovery interval**. The GM may skip the narration of the day; mechanical durations are unchanged by how quickly the story moves ([GM authority over time advancement](../../Rules%20and%20Mechanics/Time%20and%20Actions.md#gm-authority-over-time-advancement-owner-approved-2026-12-24)).
+The group spends 10 minutes securing the scene: clock **13:25:12**. Oskar, a qualified provider with adequate supplies for the illustration, tends Rin. The GM then advances the clock **one 24-hour recovery interval**. The GM may skip the narration of the day; mechanical durations are unchanged by how quickly the story moves ([GM authority over time advancement](../../Rules%20and%20Mechanics/Time%20and%20Actions.md#gm-authority-over-time-advancement-owner-approved-2026-12-24)).
 
 **HP.** Stable, eligible rest restores HP according to the recovery index R = floor((2 × CON + WIL) / 3) = floor((100 + 50) / 3) = **50**. Below 60 the rest restores **1 HP** per 24 hours. One qualified care assessment per 24 hours can add 1 HP on a **strong or better** result with adequate resources. Oskar's Medicine target is 50, standard difficulty; illustrative D100 = **20**: strong (at or under 25). That adds **+1**. Total this interval: 1 + 1 = 2 (the maximum is 3). Rin's HP: 3 + 2 = **5** ([F13 Recovery](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#recovery)).
 
@@ -158,4 +158,4 @@ At session close the GM writes **one** session record: the actual elapsed date a
 
 ## What this example is not
 
-It does not set a default tone, setting, weapon, armor or difficulty. The GM's choices (difficulties, durations, intensity, the caretaker's willingness to stop) are scene choices inside existing rules. It uses no Proposed procedure: no aim bonus, no special surprise handling and no Delay or Ready. It has **not been playtested** and no human has used it to learn the rules; that test is outstanding. The arithmetic was recomputed step by step by script; see [Example of Play Verification](../../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/Example%20of%20Play%20Verification.md).
+It does not set a default tone, setting, weapon, armor or difficulty. The GM's choices (difficulties, durations, intensity, the caretaker's willingness to stop) are scene choices inside existing rules. It uses no Proposed procedure: no aim bonus, no special surprise handling and no Delay or Ready. It has **not been playtested** and no human has used it to learn the rules; that test belongs to a derived game under CF-309. The arithmetic was recomputed step by step by script; see [Example of Play Verification](../../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/Example%20of%20Play%20Verification.md).
