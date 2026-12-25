@@ -439,6 +439,7 @@ Classify by **penetrating harm before the current-HP clamp**, not raw damage or 
 
 Deterioration (Standard example): □ □ □ — Use two, three or four boxes per F28B. Mark at the end of each subsequent unresolved round. No real-world medical timetable is implied.
 
+<a id="gm-03-recovery"></a>
 ## Recovery
 | Recovery circumstance | Canonical rate / limit |
 |---|---|

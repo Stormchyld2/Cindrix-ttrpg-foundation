@@ -85,3 +85,9 @@ Atlas confirmed main at `081e832`, the E11-MOUNT correction and RD-008 (approved
 Checks: `verify_fix.py` 59 of 59 and `verify_sup.py` 194 of 194 passed; link check over the corrected and related files, 0 broken. Independent verification and playtesting remain outstanding; Wave 5 and supplementary acceptance unchanged.
 
 Read-back: content commit `5f25b3f88355d59386f9e5baa26bd15219e7e0e8`; a fresh clone matched it and passed `verify_fix.py` 59 of 59 and `verify_sup.py` 194 of 194 (self-verification). One unrelated pre-existing anchor defect was noticed and left untouched: Game Master/Game Master Rules.md links to `Injuries and Recovery.md#recovery-1`.
+
+## 10. Independent verification of the targeted findings (owner directive 2026-12-25 00:48Z; CH-0066, DL-0078, CM-0054)
+
+Atlas independently confirmed, at `f25dedd`, and the owner closed as verified and resolved: the E11-MOUNT identifier; SUP-V01 (reserve character time); SUP-V02 for Religion and Belief; SUP-V02 for Commercial Enterprises; the institutional module integration; and the substantive RD-008 emergency exertion implementation. **This closes those specific findings only. It is not formal acceptance of Wave 5 or of SUP-1, SUP-2a, SUP-3 or SUP-4a.** Atlas's independent verification of those milestones, of the corrected link destinations and of the roadmap and template inventory reconciliation is outstanding, and the sections above remain implementation-agent self-verification.
+
+Documentation correction in the same commit: Game Master Rules (GM-03 parts line) linked to `Injuries and Recovery.md#recovery-1`, a duplicate-heading anchor. The intended destination is the GM-03 Recovery table (`## Recovery` under "GM-03 — Injury, Dying and Recovery Reference"). An explicit anchor `gm-03-recovery` was added before that heading and the link now targets it; the original line is archived. No mechanical content changed.

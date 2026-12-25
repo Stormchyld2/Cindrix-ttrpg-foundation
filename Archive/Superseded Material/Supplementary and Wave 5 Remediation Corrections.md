@@ -570,3 +570,22 @@ Active replacement (verbatim):
 ~~~~~~
 | Significant characters | Covered; the optional connection record is supplementary template CONNECTION-RECORD (SUP-1) | NPC-OR-CREATURE | — |
 ~~~~~~
+
+## Entry 30: Game Master/Game Master Rules.md
+
+- Controlling decision: owner directive 2026-12-25 00:48Z (CH-0066; delegated documentation correction)
+- Reason: the GM-03 "Recovery" link used the duplicate-heading anchor `#recovery-1`, which depends on how a renderer numbers two headings named Recovery; it now targets an explicit anchor on the intended heading (the GM-03 Recovery section of Injuries and Recovery). Intended destination verified: the line-415 section "GM-03 — Injury, Dying and Recovery Reference" and its "Recovery" table. No mechanical content changed
+- Replacement authority: the same file
+- SHA-256 of the original: `5a08ad246662130afaf2ef2fb3f50e9070f049b5ec5ca9d915d53fd080acf761`
+
+Original text (verbatim):
+
+~~~~~~
+Parts: <a id="injury-from-penetrating-harm"></a>[Injury from penetrating harm](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#injury-from-penetrating-harm) · <a id="at-zero-hp"></a>[At zero HP](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#at-zero-hp) · <a id="recovery"></a>[Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#recovery-1) · <a id="injury-reassessment"></a>[Injury reassessment](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#injury-reassessment) · <a id="worked-case"></a>[Worked case](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#worked-case) · <a id="illness-and-exposure-record-f20a-disease"></a>[Illness and exposure record (F20A Disease)](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#illness-and-exposure-record-f20a-disease).
+~~~~~~
+
+Active replacement (verbatim):
+
+~~~~~~
+Parts: <a id="injury-from-penetrating-harm"></a>[Injury from penetrating harm](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#injury-from-penetrating-harm) · <a id="at-zero-hp"></a>[At zero HP](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#at-zero-hp) · <a id="recovery"></a>[Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#gm-03-recovery) · <a id="injury-reassessment"></a>[Injury reassessment](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#injury-reassessment) · <a id="worked-case"></a>[Worked case](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#worked-case) · <a id="illness-and-exposure-record-f20a-disease"></a>[Illness and exposure record (F20A Disease)](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#illness-and-exposure-record-f20a-disease).
+~~~~~~
