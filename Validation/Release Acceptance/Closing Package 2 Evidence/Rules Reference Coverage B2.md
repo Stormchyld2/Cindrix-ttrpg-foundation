@@ -45,7 +45,7 @@ Part B2 of the Rules Reference covers 23 rule files (species through campaign pr
 
 Aids B2-00 (module configuration and selection, derived from the Optional Rules module configuration table) and B2-24 (Game-specific mechanical extensions, pointer only; the source folder holds only its README and no operative content) have no Index rows of their own. B2-00 carries 100 module-table rows' worth of data: all 28 B2-scope module rows verbatim and the remainder by ID in B2-23.
 
-## 3. Findings (exact issues only)
+## 3. Findings (exact issues only; status after the CP2 rejection-correction round in section 6)
 1. **Factions and Followers: nine F23 sections Unresolved in the Index while the file and Optional Rules state approval.** Index rows CAN-012#factions-and-followers, #f23-factions-and-organizations, #faction-record, #standing, #independent-actions, #territory-and-influence-u18-05, #faction-projects-u18-07, #change-and-continuity and #factions-and-other-rules are Unresolved (basis N). The file's own text states U18-05 to U18-08 owner-approved (CF-056, 2026-12-24); the Optional Rules module row F23-CLOCK is "Approved (U18-07)" and the F28.7 matrix treats U18-05 as approved. B2-20 Part A is therefore **pointer-only** and labelled [UNRESOLVED: see Findings]. The conflict needs an owner or Index ruling; this aid does not resolve it.
 2. **Sections cited in the source and used by the aids that have no Index row.** The Index omits interfaces, examples, scenario tests, acceptance, and also several "records and sheets" sections. The aids cite these as `CAN-nnn §N (no Index row)` in 36 places: CAN-057 §16; CAN-059 §11, §12, §13, §14; CAN-060 §13, §14; CAN-064 §8, §19; CAN-065 §8, §9; CAN-066 §7, §8; CAN-067 §8, §18; CAN-068 §5, §6, §7, §10, §11; CAN-070 §6, §7, §15; CAN-074 §7, §8; CAN-077 §7, §8; CAN-079 §6; CAN-080 §6, §7; CAN-081 §18; CAN-082 §7; CAN-086 §6, §7; CAN-087 §5, §6. Whether the "records and sheets" and "interfaces" sections are operative (and so should have rows) is an Index question.
 3. **Mixed flags with no marker at the listed line (candidate false positives, 8).** The Index note lists a source line that contains none of (P), Proposed, Provisional, Superseded or a working-default statement: CAN-058#83 (line 182), CAN-058#19 (364), CAN-064#13 (123), CAN-083#57 (135), CAN-081#11-scope-and-ownership-part-2 (165), CAN-020#invariants-dependencies-and-records (356), CAN-020#invariants-and-approved-calibration (441), CAN-020#f27-and-f28--homebrew-dependencies-at-the-table (905). The likely trigger is the words "unapproved", "not approved" or "approved". The aids treat these sections as Approved and mark only provisions that carry a marker in the source. No source text changed.
@@ -151,7 +151,7 @@ Columns: qualified reference | section | Index status | disposition | aid / note
 | CAN-058#8-physiological-needs-e01-d09-owner-clarification | 8. Physiological needs (E01-D09; owner clarification) | Approved | included | B2-01 |
 | CAN-058#81-three-classes-for-every-need | 8.1 Three classes for every need | Approved | included | B2-01 |
 | CAN-058#82-the-needs-and-what-each-class-does | 8.2 The needs, and what each class does | Approved | included | B2-01 |
-| CAN-058#83-no-unintended-recovery-advantage-finding-f05-ij-01-as-clarified-by-the-owner | 8.3 No unintended recovery advantage (finding F05; IJ-01 as clarified by the owner) | Mixed | included | B2-01 |
+| CAN-058#83-no-unintended-recovery-advantage-finding-f05-ij-01-as-clarified-by-the-owner | 8.3 No unintended recovery advantage (finding F05; IJ-01 as clarified by the owner) | Approved | included | B2-01 |
 | CAN-058#9-natural-armor-resistance-immunity-and-vulnerability-e01-d10-owner-clarification | 9. Natural armor, resistance, immunity and vulnerability (E01-D10; owner clarification) | Approved | included | B2-01 |
 | CAN-058#91-natural-protection-is-armor | 9.1 Natural protection is armor | Mixed | included | B2-01 |
 | CAN-058#92-vulnerability | 9.2 Vulnerability | Approved | included | B2-01 |
@@ -173,7 +173,7 @@ Columns: qualified reference | section | Index status | disposition | aid / note
 | CAN-058#16-dependencies-and-boundaries | 16. Dependencies and boundaries | Approved | included | B2-01 |
 | CAN-058#17-checks-of-the-existing-rules-arithmetic-only-not-species-values | 17. Checks of the existing rules (arithmetic only; not species values) | Approved | excluded | Arithmetic checks of existing rules (not species values); restate no rule |
 | CAN-058#18-blank-profile-copy-only-the-lines-that-change | 18. Blank profile (copy only the lines that change) | Approved | included | B2-01 |
-| CAN-058#19-three-illustrations-non-normative-no-values-approved | 19. Three illustrations (non-normative; no values approved) | Mixed | excluded | Example, illustration, test or acceptance section (non-normative; approves nothing) |
+| CAN-058#19-three-illustrations-non-normative-no-values-approved | 19. Three illustrations (non-normative; no values approved) | Approved | excluded | Example, illustration, test or acceptance section (non-normative; approves nothing) |
 
 ### CAN-059 Classes and Specializations (B2-02)
 
@@ -232,7 +232,7 @@ Columns: qualified reference | section | Index status | disposition | aid / note
 | CAN-064#7-a-ritual-stays-inside-its-paradigm-e05-m1-d02 | 7. A ritual stays inside its paradigm (E05-M1-D02) | Approved | included | B2-05 |
 | CAN-064#part-2-enchantment-e05-m2 | Part 2. Enchantment (E05-M2) | Approved | included | B2-05 |
 | CAN-064#12-scope-and-ownership | 12. Scope and ownership | Approved | included | B2-05 |
-| CAN-064#13-the-enchantment-record-e05-m2-d01 | 13. The enchantment record (E05-M2-D01) | Mixed | included | B2-05 |
+| CAN-064#13-the-enchantment-record-e05-m2-d01 | 13. The enchantment record (E05-M2-D01) | Approved | included | B2-05 |
 | CAN-064#14-charges-recharge-and-stored-abilities-e05-m2-d02 | 14. Charges, recharge and stored abilities (E05-M2-D02) | Approved | included | B2-05 |
 | CAN-064#15-host-damage-and-enchantment-damage-e05-m2-d03-binding-clarification-16 | 15. Host damage and enchantment damage (E05-M2-D03, binding clarification 16) | Approved | included | B2-05 |
 | CAN-064#16-breaking-removing-and-transferring-e05-m2-d03 | 16. Breaking, removing and transferring (E05-M2-D03) | Approved | included | B2-05 |
@@ -393,7 +393,7 @@ Columns: qualified reference | section | Index status | disposition | aid / note
 | CAN-083#54-repeated-attempts | 5.4 Repeated attempts | Approved | included | B2-16 |
 | CAN-083#55-interaction-with-existing-rules | 5.5 Interaction with existing rules | Approved | included | B2-16 |
 | CAN-083#56-worked-example-the-exhausted-character-the-injured-companion-and-the-burning-building | 5.6 Worked example: the exhausted character, the injured companion and the burning buildin | Approved | excluded | Example, illustration, test or acceptance section (non-normative; approves nothing) |
-| CAN-083#57-preserved-approved-restrictions-and-traceability | 5.7 Preserved approved restrictions and traceability | Mixed | included | B2-16 |
+| CAN-083#57-preserved-approved-restrictions-and-traceability | 5.7 Preserved approved restrictions and traceability | Approved | included | B2-16 |
 | CAN-083#58-exceptions | 5.8 Exceptions | Approved | included | B2-16 |
 
 ### CAN-079 Institutions and Membership (B2-17)
@@ -428,7 +428,7 @@ Columns: qualified reference | section | Index status | disposition | aid / note
 | CAN-081#6-research-and-innovation-sup2a-d04 | 6. Research and innovation (SUP2a-D04) | Approved | included | B2-18 |
 | CAN-081#7-interaction-with-other-rules | 7. Interaction with other rules | Approved | included | B2-18 |
 | CAN-081#part-2-advanced-infrastructure-utilities-communications-and-research-sup-2b | Part 2. Advanced infrastructure, utilities, communications and research (SUP-2b) | Approved | included | B2-18 |
-| CAN-081#11-scope-and-ownership-part-2 | 11. Scope and ownership (Part 2) | Mixed | included | B2-18 |
+| CAN-081#11-scope-and-ownership-part-2 | 11. Scope and ownership (Part 2) | Approved | included | B2-18 |
 | CAN-081#12-fixed-principles-part-2 | 12. Fixed principles (Part 2) | Approved | included | B2-18 |
 | CAN-081#13-the-technology-label-sup2b-d01 | 13. The technology label (SUP2b-D01) | Approved | included | B2-18 |
 | CAN-081#14-communications-technology-sup2b-d01-clarification-36 | 14. Communications technology (SUP2b-D01, clarification 36) | Approved | included | B2-18 |
@@ -453,15 +453,15 @@ Columns: qualified reference | section | Index status | disposition | aid / note
 
 | Qualified reference | Section | Status | Disposition | Reason / aid |
 |---|---|---|---|---|
-| CAN-012#factions-and-followers | Factions and Followers | Unresolved | pointer-only | Unresolved in the Index (no authority mapped); content not reproduced; labelled [UNRESOLVED: see Findings] — B2-20 Part A |
-| CAN-012#f23-factions-and-organizations | F23 Factions and Organizations | Unresolved | pointer-only | Unresolved in the Index (no authority mapped); content not reproduced; labelled [UNRESOLVED: see Findings] — B2-20 Part A |
-| CAN-012#faction-record | Faction record | Unresolved | pointer-only | Unresolved in the Index (no authority mapped); content not reproduced; labelled [UNRESOLVED: see Findings] — B2-20 Part A |
-| CAN-012#standing | Standing | Unresolved | pointer-only | Unresolved in the Index (no authority mapped); content not reproduced; labelled [UNRESOLVED: see Findings] — B2-20 Part A |
-| CAN-012#independent-actions | Independent actions | Unresolved | pointer-only | Unresolved in the Index (no authority mapped); content not reproduced; labelled [UNRESOLVED: see Findings] — B2-20 Part A |
-| CAN-012#territory-and-influence-u18-05 | Territory and influence (U18-05) | Unresolved | pointer-only | Unresolved in the Index (no authority mapped); content not reproduced; labelled [UNRESOLVED: see Findings] — B2-20 Part A |
-| CAN-012#faction-projects-u18-07 | Faction projects (U18-07) | Unresolved | pointer-only | Unresolved in the Index (no authority mapped); content not reproduced; labelled [UNRESOLVED: see Findings] — B2-20 Part A |
-| CAN-012#change-and-continuity | Change and continuity | Unresolved | pointer-only | Unresolved in the Index (no authority mapped); content not reproduced; labelled [UNRESOLVED: see Findings] — B2-20 Part A |
-| CAN-012#factions-and-other-rules | Factions and other rules | Unresolved | pointer-only | Unresolved in the Index (no authority mapped); content not reproduced; labelled [UNRESOLVED: see Findings] — B2-20 Part A |
+| CAN-012#factions-and-followers | Factions and Followers | Mixed | included (container | Reconciled in the Index (CF-305 record); condensed in B2-20 Part A; children below) |
+| CAN-012#f23-factions-and-organizations | F23 Factions and Organizations | Mixed | included | Reconciled in the Index (CF-305 record); condensed in B2-20 Part A |
+| CAN-012#faction-record | Faction record | Mixed | included | Reconciled in the Index (CF-305 record); condensed in B2-20 Part A; baseline field list stated without status claim (O-1) |
+| CAN-012#standing | Standing | Approved | included | Reconciled in the Index (CF-305 record); condensed in B2-20 Part A |
+| CAN-012#independent-actions | Independent actions | Approved | included | Reconciled in the Index (CF-305 record); condensed in B2-20 Part A |
+| CAN-012#territory-and-influence-u18-05 | Territory and influence (U18-05) | Approved | included | Reconciled in the Index (CF-305 record); condensed in B2-20 Part A |
+| CAN-012#faction-projects-u18-07 | Faction projects (U18-07) | Approved | included | Reconciled in the Index (CF-305 record); condensed in B2-20 Part A |
+| CAN-012#change-and-continuity | Change and continuity | Mixed | included | Reconciled in the Index (CF-305 record); condensed in B2-20 Part A; baseline preset phrases stated without status claim (O-1) |
+| CAN-012#factions-and-other-rules | Factions and other rules | Approved | included | Reconciled in the Index (CF-305 record); condensed in B2-20 Part A |
 | CAN-012#succession-splits-mergers-and-dissolution | Succession, splits, mergers and dissolution | Approved | included | B2-20 |
 | CAN-012#continuity-after-succession-splits-and-mergers | Continuity after succession, splits and mergers | Approved | included | B2-20 |
 | CAN-012#f23a--followers-allies-and-hirelings | F23A — Followers, Allies and Hirelings | Mixed | included | B2-20 |
@@ -576,7 +576,7 @@ Columns: qualified reference | section | Index status | disposition | aid / note
 | CAN-020#f285--travel-survival-and-environmental-systems-2026-12-06 | F28.5 — Travel, survival and environmental systems (2026-12-06) | Mixed | pointer-only | Detailed six-column family matrix; the family belongs to another aid; summarised via master matrix and invariants — B2-23 Part G |
 | CAN-020#invariants-dependencies-and-records-1 | Invariants, dependencies and records | Approved | pointer-only | Detailed six-column family matrix; the family belongs to another aid; summarised via master matrix and invariants — B2-23 Part G |
 | CAN-020#f286--crafting-manufacturing-construction-and-property-2026-12-06 | F28.6 — Crafting, manufacturing, construction and property (2026-12-06) | Approved | pointer-only | Detailed six-column family matrix; the family belongs to another aid; summarised via master matrix and invariants — B2-23 Part G |
-| CAN-020#invariants-and-approved-calibration | Invariants and approved calibration | Mixed | pointer-only | Detailed six-column family matrix; the family belongs to another aid; summarised via master matrix and invariants — B2-23 Part G |
+| CAN-020#invariants-and-approved-calibration | Invariants and approved calibration | Approved | pointer-only | Detailed six-column family matrix; the family belongs to another aid; summarised via master matrix and invariants — B2-23 Part G |
 | CAN-020#u17-33--superseded-f286-wording-relocated-historical-not-operative | U17-33 — Superseded F28.6 wording (relocated; historical, not operative) | Superseded | excluded | Superseded: non-operative historical text |
 | CAN-020#f287--factions-organizations-and-persistent-world-systems-2026-12-06 | F28.7 — Factions, organizations and persistent world systems (2026-12-06) | Approved | pointer-only | Detailed six-column family matrix; the family belongs to another aid; summarised via master matrix and invariants — B2-23 Part G |
 | CAN-020#invariants-and-approval-boundaries | Invariants and approval boundaries | Approved | pointer-only | Detailed six-column family matrix; the family belongs to another aid; summarised via master matrix and invariants — B2-23 Part G |
@@ -607,6 +607,37 @@ Columns: qualified reference | section | Index status | disposition | aid / note
 | CAN-020#2-tone-dial | 2. Tone dial | Approved | included | F28B dials — B2-23 Part J |
 | CAN-020#3-lethality-dial | 3. Lethality dial | Mixed | included | F28B dials — B2-23 Part J |
 | CAN-020#5-campaign-agreement-line | 5. Campaign agreement line | Approved | included | F28B dials — B2-23 Part J |
-| CAN-020#f27-and-f28--homebrew-dependencies-at-the-table | F27 and F28 — Homebrew dependencies at the table | Mixed | pointer-only | Homebrew package rules summarised only for layer precedence and Custom effect — B2-23 Parts G, L |
+| CAN-020#f27-and-f28--homebrew-dependencies-at-the-table | F27 and F28 — Homebrew dependencies at the table | Approved | pointer-only | Homebrew package rules summarised only for layer precedence and Custom effect — B2-23 Parts G, L |
 | CAN-020#od-30-package-2-preset-integration | OD-30 Package 2 preset integration | Mixed | included | Integration notes — B2-23 Part K |
 | CAN-020#od-31-package-3-configuration-2026-12-18 | OD-31 Package 3 configuration (2026-12-18) | Mixed | included | Integration notes — B2-23 Part K |
+
+## 6. Rejection-correction round (CF-305): in-context verification and corrections
+
+Jason rejected Closing Package 2; finding a number somewhere in a source file was held not to be numerical verification. This section records what was checked in context, what was found, and what could not be verified. Self-verification by the author; not independent verification.
+
+**Changes made to the B2 aids**
+| Change | Where | Evidence |
+|---|---|---|
+| Factions and Followers Part A (9 F23 sections formerly Unresolved and pointer-only) converted to a full condensed reference (A1 faction record, A2 standing, A3 independent actions, A4 territory and influence, A5 faction projects, A6 change and continuity, A7 factions and other rules); status from the rebuilt Index (Standing, Independent actions, Territory, Projects, Other rules Approved; Faction record and Change and continuity Mixed, with the baseline text stated without a status claim pending owner confirmation O-1); `[UNRESOLVED]` marker removed; Part C wording completed ("people are not property") | B2-20 | Source read in full ([Factions and Followers](../../../Rules%20and%20Mechanics/Factions%20and%20Followers.md) lines 1 to 238) against Parts A, B and C; Authority Reconciliation/Other Sections.md |
+| 7 status cells in the section 5 tables refreshed from the rebuilt Index; 9 Factions and Followers rows re-dispositioned from pointer-only to included | this file | script comparing every table row with the Index |
+| 21 of the 36 "(no Index row)" citations replaced by real qualified references (the Index rebuild added the operative omitted sections: records and sheets, interfaces, status-custom-identity and similar); the 15 that remain are examples, scenario tests, open items and acceptance sections, which the Index method deliberately does not index | B2-02 to B2-19 | script mapping each section number to its Index anchor; remaining list checked |
+| CAN-057#22 (records and sheets, Part 2) added to B2-03 (it was the one B2-scope operative omitted section not yet carried) | B2-03 | omitted-sections.csv cross-check: the 32 operative omitted sections were checked: those in B2 scope (CAN-057#22 and CAN-097#status-of-the-conversion, which B2-22 section H already covered without the anchor) are now carried with their qualified references; the others belong to Rules Reference parts A and B1 |
+| Two labels that read "[PROVISIONAL / not active: ... Proposed]" corrected to "[NOT ACTIVE, Proposed: ...]" (Proposed material is not Provisional; Production Standard section 3) | B2-01 (natural protection harm-type names), B2-03 (item-borne equipment extensions) | source lines Species and Physiology 208 and Abilities and Talents 343 |
+| Findings 1 and 3 above are resolved by the Index rebuild (Factions and Followers reclassified; the 8 Mixed rows with no marker corrected to Approved, one Mixed kept with its line number corrected); finding 2 is resolved for operative sections, remaining citations are non-operative sections | this file | Authority Reconciliation/Index Rebuild Record.md |
+
+**Checks performed in this round (counts are lines or cells, not individual claims)**
+| Check | Result |
+|---|---|
+| Aid line with numbers vs the **cited section's own text** (each line's CAN references resolved through the Register to the file and the Index anchor to the section text; every numeric token required to occur in that section) | 267 lines checked (after the corrections of this round); 57 flagged. All 57 reviewed: every flagged token is a section or step number in a heading or list enumerator (for example "4." and "§13") or a line citation; 0 value errors. B2-20 after the rewrite: 29 lines, 0 flagged |
+| Aid line with numbers vs a ±2-line window of the source files it links (all linked files) | 39 lines flagged of 412 lines with numbers; reviewed as above; two further spot reads of complete paragraphs against source text (B2-03 stacking; B2-08 shared command limit, form record and Health and Stamina change) matched the source clause by clause, including exceptions |
+| Table cells containing digits vs cited source text (normalized) | 207 cells; 43 not verbatim. All 43 are aid-written location labels (for example "Inventory Rules equipment table (original line 1208)") or paraphrases whose rule content was then read in the source: B2-02 hybrid splits (80 + 20, 60 + 20 + 20: matches Classes and Specializations lines 35 and 46), B2-04 Stamina cost (matches Magic line 80), B2-23 load row (matches Optional Rules line 161). 0 errors |
+| B2-00 module table vs Optional Rules module configuration table, cell by cell for the 27 B2-scope module rows | 138 cells compared; the 27 differences are the aid's own link-label cells; every rule-bearing cell matches |
+| Header status label vs rebuilt Index status for every heading carrying a CAN reference | 1 apparent mismatch (B2-23 "#presets" Approved, label "Mixed" belongs to the adjoining `#preset-semantics`, which is Mixed): correct |
+| Mixed Index rows cited by the B2 aids (9) vs the marked source line | each marked provision is either labelled in the aid (F24 indicator words [PROVISIONAL]; Proposed aging review, harm-type names, Ready/Delay/Aim and item extensions excluded or labelled not active) or the row has no active mechanic: 0 unlabelled |
+| Links and anchors in B2 files; CAN references vs Index | 159 links, 0 broken; every cited `CAN-nnn#anchor` exists in the rebuilt Index |
+
+**Not verifiable or not done:** a claim-by-claim reading of all 25 aids against all source text was not performed. The in-context checks above are a mix of full automated checks (every cited line and cell) and full-paragraph reads of selected high-consequence passages (B2-03 stacking, B2-08 command limit and form rules, B2-07 psychic effects, B2-17 selected records, B2-19 interval order, B2-20 all parts, B2-23 F25 and load rows). The automated numeric tests cannot detect an omitted qualification or a wrong condition that keeps the same numbers; those need independent reading. No rule file and no Index row was edited by this fork.
+
+**Rule-text observations for the owner or verifier (no aid change possible):**
+1. The Index rebuild lists OD-30 and OD-31 as authority although neither has a Decision Register entry (Index Rebuild Record); B2-23 section K cites them as Mixed integration notes only.
+2. Factions and Followers: owner confirmation O-1 (baseline field list and preset phrases) is still open; B2-20 states that text without a status claim.

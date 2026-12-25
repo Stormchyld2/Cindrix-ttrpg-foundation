@@ -379,3 +379,20 @@ All handled in `G-09-GM-Only-Passages-in-Rules-and-Mechanics.md`; Proposed marke
 | CAN-028#gm-08--travel-and-exertion-reference | GM-08 — Travel and Exertion Reference | GM | Approved |
 | CAN-028#fractional-travel-lookup-f19b-owner-approved | Fractional travel lookup (F19B, owner-approved) | Shared* | Approved |
 | CAN-028#vehicle-record-format | Vehicle record format | GM | Mixed |
+
+
+## Post-reconciliation update (rejection correction round)
+
+The Rule-Level Index was rebuilt under CF-305 (Index Rebuild Record); it now has **no Unresolved row**. The Unresolved counts and per-row "Unresolved" cells in the tables below describe the index **as it stood when this aid set was first built** and are retained as history. Current effect on the aids:
+
+| Aid | Change | Basis |
+|---|---|---|
+| G-01 | Time-advancement status line and section 5/2 notes now cite CF-062/063/064, CF-067, CF-069/077, CF-070 (Approved GM guidance, status basis R) | Index rows CAN-030 time advancement; GM Reference Files.md |
+| G-02 | GM-02A: Approved optional aid (OD-30); E17-M2 Approved (CF-294); [UNRESOLVED] removed | Index rows CAN-033/CAN-030 as rebuilt |
+| G-04 | Pointer-heading [UNRESOLVED] label removed; headings are Approved GM guidance pointers; aid still restates no rule | Omitted Index Sections.md |
+| G-05 | GM-05 Mixed, F12C Mixed (forces Provisional), GM-05A Approved optional aid; [UNRESOLVED] removed from sections 1, 3, 4; confirmation C-3 checked | Mixed Rows and Conflicts.md |
+| G-06 | GM-18 Approved GM guidance (owner approval 2026-12-01, CF-072, CF-095); E18-M1 (CF-290) and E18-M2 (CF-295) Approved; mission boards and overlay framework Approved GM guidance (confirmation C-1 open); labels removed | GM Reference Files.md |
+| G-07 | Disease catalogue Provisional (CAN-031); F14A Approved GM guidance (OD-31); labels removed | GM Reference Files.md |
+| G-08 | Playtest kit classified by section (CAN-033 Mixed); label removed; the pointer still teaches no mechanic and claims no playtest | Index CAN-033 |
+
+Context-level verification performed in this round (recomputed or compared cell by cell against the owning files, not merely located): NPC archetype table (12 rows x attributes, 8 derived statistics, disposition, harm and armor; derived values recompute from the formulas, totals 350, skill table); GM-05A quick-build derived examples (4 recomputed); F12C minor NPC, NPC Group, forces and loss table; H-01 to H-22, AN-01 to AN-12 and D-01 to D-12 tables (cell-identical to source); Animal Health, Initiative and travel stamina (recomputed); the stress formula (failure = full intensity, standard success = floor(I/2), critical failure = I + 5, bands for P = 50; Psychology lines 316-325); GM-02 six questions, GM-02A budget, durability bands; GM-12 reward size table (2/5/20/60/150%) and starting-rank D20 table; GM-14 345/350/none-above-85 checklist. **Errors found in these checks: none.** **Not verified in context in this round:** G-03 and G-09 tables beyond spot comparison, the toolkit-linked random tables beyond cell comparison already recorded above. No human, print or playtest result is claimed.

@@ -83,7 +83,7 @@ Each table keeps its original structure with era-specific columns replaced by a 
 | PT-26 | Inventory Rules equipment table (original line 1394) | availability (three-part code in the source game); other cells of the row unchanged |
 | PT-27 | Inventory Rules equipment table (original line 1430) | availability (three-part code in the source game); other cells of the row unchanged |
 
-## H. Status of the conversion (CAN-097; updated 2026-12-23, CF-044)
+## H. Status of the conversion (CAN-097#status-of-the-conversion-updated-2026-12-23-cf-044; updated 2026-12-23, CF-044)
 Rules prose of the listed active documents states parameters as campaign selections and names source-game values as Blackbox reference values (CF-036, CF-041 to CF-044). Remaining mentions of Core, Signal Lost or Dead Zone are provenance, cross-game discussion or quoted text. Per-profile values in the rules are the source game's reference configuration, **not Foundation defaults** (CF-027, CF-032).
 
 **Excluded from this aid:** no section excluded; the slot tables are indexed rather than reproduced (they hold no values in the source).

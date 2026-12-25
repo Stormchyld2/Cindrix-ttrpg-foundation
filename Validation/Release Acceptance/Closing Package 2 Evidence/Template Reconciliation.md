@@ -132,3 +132,8 @@ New: SPECIES-MECHANICAL-PROFILE, EQUIPMENT-STATISTICS-RECORD, CRAFTING-RECIPE, H
 | T-3 | Rule files still describe three of these templates as deferred: Abilities and Talents 4.4 ("optional ability card (Phase 4, deferred)"), Magic section 13 ("printable ability cards are Phase 4") and Species and Physiology 15.2 ("A printable species template waits for Phase 4") | Those lines | Wording is now stale. Not edited here (outside this stream's ownership; moving rule wording is for the lead or the owner). No mechanic is affected |
 | T-4 | The Templates README had omitted nine earlier templates (ADVANCED-ITEM, ARC-RECORD, BATTLE-RECORD, FORCE-RECORD, HUSBANDRY-RECORD, LIFEPATH-TABLE, RESEARCH-RECORD, VEHICLE-RECORD, VESSEL-SECTION) | README before this change | Corrected by adding them to the README list; documentation only |
 | T-5 | The catalogue Hazards and Animals sits wholly inside GM ONLY markers while the Survival hazard record structure is Shared | The two files | HAZARD-RECORD is labeled GM for populated copies; only observable signs are player-facing. No conflict in mechanics |
+
+
+## Post-reconciliation update: T-1 resolved by CF-305 index rebuild
+
+Finding T-1 (GM-05, GM-05A, F12C classified Unresolved) is resolved at the index level: GM-05 Mixed, F12C Mixed (numbers Provisional), GM-05A Approved optional GM aid (OD-30), per Mixed Rows and Conflicts.md and GM Reference Files.md. `NPC-STATISTICS-RECORD.md` and `CREATURE-ADVERSARY-RECORD.md` no longer carry [UNRESOLVED] markers and now show the reconciled classes. Owner confirmation C-3 (GM-05A quick-build derived examples recomputed correctly in this round) remains recorded as an owner-visible item; no template invents any value.

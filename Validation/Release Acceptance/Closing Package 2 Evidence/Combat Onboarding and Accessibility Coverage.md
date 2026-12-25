@@ -97,3 +97,27 @@ Items 1 to 13 are each addressed in the [Paper Aids Accessibility and Usability 
 ## 5. Not done (carried forward, not claimed)
 
 Physical print, grayscale, photocopy, pencil and handwriting tests; user readability and navigation tests; human onboarding tests; combat layout settlement through table use (RD-025); pregenerated characters; introductory scenario; independent verification.
+
+## 10. Rejection-round context-level verification (self-verification, 2026-12-25)
+
+Digital, in-context reading only. Not independent verification, not a print test, not playtesting or calibration. Each number below was checked against the controlling rule text in context (not merely found somewhere in a source).
+
+| Claim area | Checked against | Result |
+|---|---|---|
+| Opposed-check signed margin, tie, failing side | Resolution (Before the roll, step 4) | Matches; step 4 rewritten, worked example verified by script |
+| Initiative, ties, joining mid-encounter | Time and Actions 4.4 | Matches; ties, IM recompute and joining added |
+| Standard actions table (F11A), move allowance | Time and Actions; Combat F11A | Matches; section 1A added |
+| Harm table, degree bonuses, armor cap, penetrating harm (3+2+1-2=4) | Combat; Injuries and Recovery | Matches |
+| Injury bands and penalties; recovery R, 1/2 HP per 24 h, minimum rest | Injuries and Recovery | Matches |
+| Stabilization, deterioration boxes 3/4/2, trauma kit | Injuries and Recovery | Matches; Unstable/Stable added to Condition Reference |
+| Deprivation (water 2/3/5, food 4/7/21; 5 stamina per unmet category; fractional method) | Survival | Matches; D1 card and Condition Reference expanded |
+| Burning stacking (do not count the same event twice) | Travel and Environment F19C | Sourced; citation added |
+| Mounted and vehicle values (gallop -10, mount +10, command limit, collision Hull difference, functional objective -20) | Combat mounted and vehicle sections | Matches; collision and functional-objective notes added; engaged-range vehicle attack stated as Proposed/inactive |
+| Proposed actions (Aim, Ready, Delay, Hide, Hunker down, special surprise) | CF-295 Decision F | Stated inactive and deferred outside v1.0; approved working procedures listed |
+| Equipment/weapon values | CF-299 | Stated as inherited reference values, configurable |
+
+Errors found and fixed in this round: vague D1 card; Combat Sheet lacked actions table, ties, joining; Condition Reference lacked unstable, deprivation, lingering, poison and persistent states; Quick Start lacked opposed-contest and signed-margin item; Worked Example 8 margin illustration used strong-degree rolls and was corrected.
+
+Not verifiable digitally: physical print fit, handling at the table, comprehension by new players, balance of any number.
+
+Link and anchor check on 22 files in this scope: 270 links, 0 broken.

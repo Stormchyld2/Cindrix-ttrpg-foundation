@@ -47,6 +47,35 @@ Row numbers below count the Index rows of each file in order. A row is the secti
 
 Rules applied to every row: an Index audience of GM is excluded as "GM-only, covered by RR-B3"; an Index status of Proposed is excluded; Provisional rows are shown with the **[PROVISIONAL]** label. No Index row of status Superseded or Unresolved occurs in these files.
 
+## 1A. Context-level verification (rejection-correction round, fork VB1)
+
+Status: author-side check by a worker fork. Not independent verification; no closure is certified. Digital reading only.
+
+**Method.** (1) Windowed numeric/context check of every aid line in the 13 `B1-*.md` files: each line's numbers must all appear within a three-line window of a cited source with at least two shared words; lines that failed were triaged by hand. (2) Table-row matching of aid tables to source tables. (3) Re-derivation of the status of every cited anchor against the rebuilt Rule-Level Index (14 linked non-Approved rows, all Mixed; Provisional provisions handled as [PROVISIONAL], Proposed and Superseded excluded). (4) Manual in-context reading of about 25 flagged or high-risk passages: Survival sections 3-4 (B05/U21-D12 formulas), Combat resolution and conditions, Construction tables, Property F22F, Economics F18C, Injuries recovery and falls, the Travel same-route example, Mounted and mass conflict lines.
+
+**Limits (stated honestly).** A full cell-by-cell manual reading of every claim in all 13 files was NOT completed. Not manually verified in context (automated check passed or was triaged as range-format or prose artifacts only): Agriculture lines 29, 49, 58, 77, 82, 87; Construction 33, 55, 76, 105, 108, 124, 126, 128; Crafting; Resource Depletion 79, 107; Property 57, 65, 81, 109, 137-146; Travel 84; Equipment Design 78; Mounted 35, 44, 52, 55, 58, 75; Injuries line 27 and 100-125 beyond rows grepped. The 668 per-row dispositions below were not re-derived row by row after the index rebuild (1,985 rows). The numeric checks establish that the numbers appear in context, not that the reading is correct.
+
+**Errors found and fixed in the aids (before / after).**
+
+| # | File | Before | After |
+|---|---|---|---|
+| 1 | B1-Economics-Trade | Scarcity paragraph and a "[PROVISIONAL, not mandatory] Purchase and rationing limits" paragraph; an incomplete "see the owning file" example | Scarcity rewritten as Approved working price factors (U21-D11) with the 4,999-cent validation example; limits paragraph replaced by "not shown" (F18C sections 3 and 4 are Proposed, not used); limits references removed from the disrupted-market and resupply bullets; section 12 and status line updated |
+| 2 | B1-Combat | Signed margin not defined; standard actions list absent | Row "4 Roll" defines the margin (T - r; larger wins; equal ties; failing side does not win) with link to Resolution#before-the-roll; new "Standard actions" subsection (Help, Take cover, Use item, Operate or interact; Aim, dedicated Hide, Hunker down, Ready, Delay and the special surprise procedure listed as not active per Decision F, CF-295) |
+| 3 | B1-Survival | Superseded-wording bullet stale after R-4 | Only the shortcut without counted-day thresholds is superseded (matches clarified source) |
+| 4 | B1-Property-Facilities | Utility table cells classified inconsistently with U17-28 | Every cell restates the Approved U17-28 text; no cell found beyond it; reading flagged for independent verification or owner confirmation |
+| 5 | B1-Equipment-Design-Catalogues | Sections 10 and 20 records and sheets not shown | "Records and sheets (sections 10 and 20)" bullet added |
+| 6 | B1-Agriculture-Husbandry | Animal Husbandry section 5 not shown | "Records and sheets (Animal Husbandry 5)" paragraph added |
+
+Link and anchor re-check after edits: 185 relative links in the B1 files, 0 broken.
+
+**Findings for the maintainer (rule text and records; no rule file or index was edited).**
+
+- F-B1-01 (Survival superseded wording): resolved in the aid by R-4.
+- F-B1-02, F-B1-03, F-B1-04 (F20A 5a, F20D, F18B status): re-check against the rebuilt index: F20A 5a now Approved; F20D Provisional; F18B Mixed. Aid labels follow these.
+- F-B1-05 (revised): Property utility table. The Approved text restates no cell-level requirement beyond U17-28. This refines the Closing Package 1 acceptance record's statement that no cell is separately approved. Awaits independent verification or owner confirmation.
+- F-B1-06: DR-20 (2026-12-09) classified F18C limits "Provisional, not mandatory"; U21-D11 (2026-12-24) classifies them "Proposed, not used". The aid follows the later decision and excludes them. Rule-text inconsistency: Economics and Trade.md line 447 still says category limits apply at Limited or worse.
+- F-B1-07: Signed margin definition (R-7) is a clarification with no mechanical effect; the NPC text still labels the margin provisional.
+
 ## 2. Findings (exact issues only)
 
 - **F-B1-01 Survival.** Source "Abstract consumption" states the former flat five-stamina shortcut is superseded, while "Current deprivation reference" restates a flat 5 stamina per unmet category per day. The sheet follows the current deprivation reference. A source clarification is needed.
