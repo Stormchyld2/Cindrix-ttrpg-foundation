@@ -1,6 +1,6 @@
 # Psychic Abilities
 
-**Status of this file.** The E07 milestone E07-M1 (psychic abilities) is **implemented and self-verified on 2026-12-24; independent verification and the owner's formal acceptance are outstanding. It is not accepted and not closed.** Approval authority: owner decisions E07-M1-D01 to D03 (Option A each, CF-202 to CF-204) within the Wave 4 approval CF-195, released 2026-12-24 (CF-218). Dependencies met: E03-M1 and E04-M1 (accepted).
+**Status of this file.** The E07 milestone E07-M1 (psychic abilities) is **implemented on 2026-12-24, independently verified by Atlas (including three targeted corrections at `72f1857`) and formally accepted by the owner on 2026-12-25 (CF-220). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Approval authority: owner decisions E07-M1-D01 to D03 (Option A each, CF-202 to CF-204) within the Wave 4 approval CF-195, released 2026-12-24 (CF-218). Dependencies met: E03-M1 and E04-M1 (accepted).
 
 **What this file is.** One optional module that says **how a psychic ability reaches a target, what it may do to a character, and how a lasting effect is recorded**. It defines **no ability, no range, no number and no catalogue.** The only numbers in this file are existing rules it cites.
 

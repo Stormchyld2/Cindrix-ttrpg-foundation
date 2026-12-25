@@ -368,6 +368,8 @@ Source: [Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md](https://github.co
 
 # F19A — Mounts and Animal Travel
 
+*(E11-M1, 2026-12-25: the optional [Mounts and Companions](Mounts%20and%20Companions.md) module writes mounts other than the horse, familiars and companions as creature records plus a profile that reuses this section; the horse values below are unchanged.)*
+
 Fictional tabletop reference. Companion to F19 (travel and environment), F20 (supplies), F17 (load) and setting-specific animal records when available. **Status: F19A §§1–8 owner-approved working procedure by OD-29 (2026-12-18), playtest required; the horses-only restriction and RF-104 are removed from the universal Foundation by owner decision CF-024 and preserved intact as an archived Blackbox configuration.** Earlier (P) labels in F19A are historical within this approval. No additional animal or mount profiles approved. F19B now supplies approved fictional foot-speed calibration. The approved mounted and animal travel rules express speeds as **ratios to the foot speed for the segment**; they do not replace the F19B baseline. Animal numbers are fictional gameplay statistics, not zoological data.
 
 Source: [owner-approved tabletop OD-29](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/2098e1e8971a0068089db2eefc2a8a04bd32610d), adopted in Cindrix Foundations by owner direction 2026-12-18; playtest required.
@@ -602,6 +604,8 @@ Stamina remains integer. For continuous strategic travel accumulate actual movem
 Source: [Rules/World-Systems/F19C-Core-Environmental-Hazards.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F19C-Core-Environmental-Hazards.md) · blob `997e8fc62b1b9cac3294f637dd9051e0a73c5b25`.
 
 # F19C — Core Environmental Hazards
+
+*(E12-Mb, 2026-12-25: the optional [Environment Profiles](Environment%20Profiles.md) module writes water, air, vacuum and zero-gravity environments as profiles that reuse this procedure; the procedure below is unchanged.)*
 
 Fictional game mechanics only, not safety or medical advice. **Status: Approved by owner 2026-12-15 for the unified exposure procedure and Moderate/High suffocation and radiation profile guidance; playtest required.** It is a conditional core procedure in all six presets: used whenever a hazard arises, never elected as a module, and no campaign has to include hazards (U21-D03). Canon kept: D100 checks on R03, D20 environmental harm under F12, injury and recovery under F13, stress fully recoverable under F14. No new die, track, harm adjustment or automatic death.
 

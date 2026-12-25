@@ -927,7 +927,7 @@ Source: [Blackbox tabletop OD-30](https://github.com/Stormchyld2/Blackbox-Protoc
 
 # E17-M1 — Threat assessment and the encounter record (main version)
 
-**Status.** E17-M1 is **implemented and self-verified on 2026-12-24; independent verification and the owner's formal acceptance are outstanding. It is not accepted.** Authority: owner decisions E17-M1-D01 to D03 (Option A each, CF-215 to CF-217), binding clarifications 14 and 15, within the Wave 4 approval CF-195, released 2026-12-24 (CF-218); plan Decisions 17 and 18; the approved research decision RD-004 (topics 48 and 49). Dependency met: E10-M1 (accepted). **The final threat check across every capability milestone is E17-M2** and is not developed here.
+**Status.** E17-M1 is **implemented on 2026-12-24, independently verified by Atlas (including three targeted corrections at `72f1857`) and formally accepted by the owner on 2026-12-25 (CF-220). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Authority: owner decisions E17-M1-D01 to D03 (Option A each, CF-215 to CF-217), binding clarifications 14 and 15, within the Wave 4 approval CF-195, released 2026-12-24 (CF-218); plan Decisions 17 and 18; the approved research decision RD-004 (topics 48 and 49). Dependency met: E10-M1 (accepted). **The final threat check across every capability milestone is E17-M2** and is not developed here.
 
 **What this is.** GM guidance. It adds **no number, roll, rating, modifier, challenge rating or balance formula.** It extends GM-02 and GM-02A, which stay controlling and unchanged: their six questions, informed-choice warnings and the optional budget keep their results.
 

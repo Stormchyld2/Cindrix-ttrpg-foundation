@@ -953,3 +953,7 @@ Atlas independently verified the three corrections at `c246b0e`. The owner forma
 ### Wave 4 implemented — 2026-12-24
 
 All ten Wave 4 milestones (E04-M2, E05-M1, E06-M1, E07-M1, E08-M1, E09-M1, E09-M2, E10-M2, E14-M1 and E17-M1) were implemented under CF-195 to CF-217 and self-verified (CH-0058, DL-0070, CM-0046). They await Atlas's independent verification and the owner's formal acceptance. Calibration, human playtesting and paper-play usability remain outstanding. Nothing for Wave 5 has been developed.
+
+### Wave 4 accepted; Wave 5 approved and implemented — 2026-12-25
+
+Atlas verified the three Wave 4 corrections at `72f1857` and the owner formally accepted all ten Wave 4 milestones (CF-220). The owner approved Option A for all 22 Wave 5 decisions with binding clarifications 16 to 22 and released the seven Wave 5 milestones (CF-221 to CF-243). They were implemented and self-verified the same day (CH-0061, DL-0073, CM-0049) and await Atlas's independent verification and the owner's formal acceptance. Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding. Nothing for Wave 6 has been developed.

@@ -555,3 +555,100 @@ Money rules have one home, [Economics and Trade](../Rules%20and%20Mechanics/Econ
 No random event roll is required. For an idea during preparation, use a GM-11 prompt table or the campaign's own D20 list; the result becomes an event only if it fits the established facts (U19-09).
 
 *The source game's per-era event lists are kept intact in the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036).*
+
+---
+
+# E18-M1 — Adventure and location design (first version)
+
+**Status.** E18-M1 is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted.** Authority: owner decisions E18-M1-D01 to D03 (Option A each, CF-241 to CF-243) and binding clarification 22, within the Wave 5 approval CF-221; the approved research decision RD-017 (rewards and economy). Dependency met: E17-M1 (accepted). **Campaign arcs and the final version of adventure design belong to E18-M2 and are not written here.**
+
+**What this is.** GM guidance. It extends the approved F26 adventure contract and GM-18 campaign creation, which stay controlling and unchanged, with **one location record**, **a procedure and a worked example in three genres**, **rules for puzzles and traps** and **rules for rewards**. It adds **no number, roll, rating, difficulty scale, trap-damage value, value table, experience points, map requirement or software.**
+
+**Fixed principles.** D100 and D20 remain the primary dice. Skills remain the core and advancement stays skill-based. Play stays theater of the mind. Bookkeeping stays minimal. Everything works on paper. Players choose; no sequence is forced.
+
+## E18.1 Essential objectives and methods (binding clarification 22)
+
+1. **Distinguish an essential objective from a particular method of achieving it.** An essential objective is what the adventure needs to have happen (the sealed door must open, the witness must be found, the people must get out). A method is one way to do it (pick the lock, persuade the guard, find the key, go round).
+2. **Adventure preparation supports locations, inhabitants, hazards, clues and consequences, without requiring a predetermined sequence.** The GM prepares *what is there* and *what happens if*, not *what must happen next*. The players may do things in any order the situation allows.
+3. **Failure may close an individual route, but an essential objective must not depend exclusively on that route or on one successful check.** The **route test** applies to every essential objective: *could the players reach this by at least two independent routes, and does any single failed check, lost item or dead end leave it unreachable?* If yes, prepare another route or change what failure costs (time, position, resources, knowledge), as F26 already requires ("failed actions alter time/resources/knowledge rather than arbitrary dead ends").
+4. **Essential clues keep the existing redundancy rule** (F15: at least two independent routes, preferably three; obvious accessible clues need no roll; a failed check changes time, detail or reliability, never erases a clue).
+5. **Maps remain optional.** A location is fully usable with none; a sketch, a list of connections or words alone are enough. **No grid and no measured distance** exist (Combat; Travel and Environment).
+
+## E18.2 The location record (E18-M1-D01)
+
+A **location record** is a short record. It is the Foundation's single form for a place the players may visit: a room, a building, a site, a wilderness region, a vessel, a dungeon, a virtual scene. It states, in words:
+
+| Entry | Content |
+|---|---|
+| **Name and purpose** | Why the location matters; what it is for, to whom |
+| **Access** | How it can be reached, who can let people in, what bars the way, **at least two ways in where the objective is essential** |
+| **Hazards** | The hazards present, each as an **F19C.1 hazard** (location or affected area, observable cues, the event that activates it, consequence, interval, avoidance, how it can stop), or the existing harm, exposure or condition rule it uses; environments as [Environment Profiles](../Rules%20and%20Mechanics/Environment%20Profiles.md) where used |
+| **Inhabitants** | Who or what is there: creature and NPC records ([NPCs E10](NPCs.md#e101-record-tiers-rd-004-topic-43)), groups, factions; their motives, what they know and how they react; morale and exits as E10.5 |
+| **Clues** | What can be learned here, **with independent routes** for essential conclusions, and what each route costs |
+| **Rewards** | What may be gained here (E18.5), recorded as actual assets |
+| **Links** | **Links to the F24 world list** (the persistent world events and consequences this place affects or is affected by) **and to F19C.1** (its persistent scene hazards), and to **connected locations** by name |
+| **Consequences** | What changes if the players act, leave, fail or succeed: recorded on the F24 list once |
+
+**A dungeon, a building with many rooms or a multi-site operation is a set of connected location records**, not a map. Each area is a record (or a line in a larger record); links are names. A GM may draw a sketch; it is never required.
+
+**The Foundation supplies no generation tables.** Generation tables, if any, belong to a game profile; the existing optional [Random Tables and Generators (GM-11)](Game%20Master%20Rules.md#gm-11--random-tables-and-generators) remains available as a GM tool and is not changed. No setting content is supplied.
+
+### E18.2.1 Procedure
+
+1. **State the purpose** of the location in one line, and what the players are likely to want from it.
+2. **List the ways in** (access) and what each costs; check the route test (E18.1) for every essential objective.
+3. **Place the inhabitants** from existing creature and NPC records, with their motives and what they do if they notice the players (Game Master Rules GM-02; E17-M1 threat words for context only).
+4. **Place hazards** as F19C.1 records and write observable warnings; no hazard is hidden without a cue (F19C.1).
+5. **Place clues** so each essential conclusion has independent routes (F15), and note what failing to find one costs.
+6. **Record rewards** as actual assets (E18.5).
+7. **Link** the location to the F24 world list and to connected locations; **record consequences once**.
+8. **Check for forced sequence:** nothing requires a particular order; remove any step that does.
+
+### E18.2.2 One worked example, in three genres
+
+**Fantasy: the Drowned Chapel.** *Purpose:* a ruined chapel where the party hopes to find the missing priest's ledger. *Access:* a collapsed front door (climbing, which is an uncertain Athletics check with a fall consequence) or a flooded crypt stair at the back (swimming through a cold passage: an exposure under F19C with a declared interval), or a bell-rope shaft from the tower. *Hazards:* a weakened floor with visible warping (F19C.1: observable cue, a fall if crossed carelessly, slower safe route without a roll); cold water exposure (F19C). *Inhabitants:* a hermit who guards the chapel from looters (an NPC record; frightened, willing to talk), and swarming rats that scatter if the hermit calls. *Clues:* the ledger's location is in the hermit's confession (talk), in the carved lectern marks (investigate) and in the missing page the flood left on the crypt wall (search); essential conclusion with three independent routes. *Rewards:* the ledger (knowledge), the hermit's gratitude (standing), a sealed reliquary (an item). *Links:* F24 event "the priest's absence" updates; the village's trust changes. *Consequences:* if the hermit is threatened, the village hears of it once.
+
+**Modern: the Night Archive.** *Purpose:* a municipal archive where a reporter wants a records trail. *Access:* a loading dock with a coded door (an uncertain check, with the code also findable from a bored night guard), a service ladder, or an official request by day. *Hazards:* an alarm system (F15A security procedure; observable cues: a keypad, a sign); a flooded sub-basement (F19C exposure). *Inhabitants:* a night guard (NPC record; routine patrol, would call the police if surprised), a records clerk who knows the filing system. *Clues:* the trail is in three places (the clerk's memory, the index cards, the digitized system), each with its own cost. *Rewards:* the records (knowledge), the clerk's goodwill (standing). *Links:* F24 event "the reporter's story"; consequences if the guard is hurt recorded once.
+
+**Science fiction: the Dry Dock.** *Purpose:* an orbital dock where a damaged ship must be repaired. *Access:* the main lock (an official clearance), a maintenance hatch, or a suited approach across the hull (environment profile for vacuum: prevention of exposure by the suit; support reserve recorded once). *Hazards:* a decompressing section (F19C.1 cue: warning lights and a hiss; avoidance by sealing a hatch; interval declared); loose cargo in zero gravity. *Inhabitants:* a dock foreman (NPC record; overworked, willing to bargain), an automated loader (ordinary automated equipment under E14-M2, not an NPC). *Clues:* the repair parts are in a locked store (key, override code, or the foreman's help). *Rewards:* the parts (assets), the foreman's favor (standing). *Links:* the F24 list for the ship's schedule.
+
+## E18.3 Puzzles and traps (E18-M1-D02)
+
+1. **Traps use F19C.1 hazards.** A trap is a **hazard record** (cue, activation, consequence, interval, avoidance, how it stops) using the existing harm profiles (Low, Moderate, High, Extreme), exposure or conditions. **No fixed trap damage and no trap rating** exist; the GM declares the profile from the fiction before play (F19C.1: the parameters are not invented after a roll). **A hidden hazard is not an excuse to withhold an observable warning.** A trap is **disarmed, avoided or triggered once**, and a single event never generates an avoidance and a second resistance check for the same exposure.
+2. **A puzzle is solved by player reasoning *or* by an existing check, never both required.** If the players work it out, they succeed without a roll; if they cannot or prefer not to, a character may attempt it with the existing skill check (Investigation F15, Resolution R01 and R03), **declared with stakes and difficulty before rolling**. **A puzzle never requires both.** A puzzle is not a gate in front of an essential objective with no other way past.
+3. **No essential clue sits behind one roll** (E18.1). A puzzle that holds an essential clue also leaves another route to the same conclusion.
+4. **Failure changes cost, time or position and does not stop the adventure.** A failed attempt may cost an interval, a resource, a better position or a clearer cue; it **never ends the adventure or leaves the objective unreachable**.
+5. **No puzzle difficulty ratings and no fixed trap damage** are supplied. Difficulty uses the existing R03 ladder and the GM's declared stakes.
+6. **Disclose rules of a puzzle fairly:** the players know what they can try, what the visible cues are and what a failure costs.
+
+## E18.4 Rewards (E18-M1-D03, binding clarification 22)
+
+1. **Rewards are real recorded assets:** an **item**, **standing**, a **resource**, **knowledge** or **access**, set by the game's economy (Economics and Trade; Campaign Profiles) and the fiction. **There are no experience points and no value table.**
+2. **Rewards are actual assets, knowledge, access, resources or standing rather than a separate advancement currency.** Advancement stays **skill-based** (Advancement and Training): a reward may create a training opportunity as an ordinary in-fiction thing (a teacher, a manual), but it never awards advancement points.
+3. **One reward is recorded once**, at the place it lives (the item on the inventory, the standing in the faction record, the knowledge in the record of what is known, the access on the location link). A reward is **never doubled** by recording it in the adventure and again elsewhere.
+4. **Treasure** is an item or a resource like any other: it has the item's record, reference value and availability under the game's profile; **the Foundation supplies no treasure scale**.
+5. **Reward and consequence** are linked: what the players gain may change standing or the F24 world list, recorded once.
+6. **Optional objectives** may give different rewards; **essential objectives** carry the baseline outcome, never withheld because a method failed.
+
+## E18.5 Records and sheets
+
+The location record uses the [Location record template](../Templates/LOCATION.md); a whole adventure uses the existing [Adventure or Scenario template](../Templates/ADVENTURE-OR-SCENARIO.md) with its locations as location records. The GM's world list is the F24 list. A game with no adventure design has no location record.
+
+## E18.6 Scenario tests that must remain true
+
+1. A location record states purpose, access, hazards, inhabitants, clues, rewards and links to the F24 world list and F19C.1, and needs no map.
+2. No generation table, setting content, number, difficulty rating or fixed trap damage is supplied.
+3. No essential objective depends exclusively on one route or one successful check; failure closes a route, not the adventure.
+4. A puzzle is solved by reasoning or by an existing check, never both required; no essential clue sits behind one roll.
+5. Traps are F19C.1 hazards with observable cues and a declared profile.
+6. Rewards are real recorded assets recorded once; no experience points, no value table, no advancement currency.
+7. Preparation supports locations, inhabitants, hazards, clues and consequences without a predetermined sequence.
+
+## E18.7 Open items
+
+| # | Item | Owner |
+|---|---|---|
+| 1 | Campaign arcs and the final version of adventure design | E18-M2 |
+| 2 | Generation tables and any treasure scale belong to a game profile and are approved there | Games; owner |
+| 3 | Calibration and playtesting | Closing calibration and playtest work (FEX-40) |
+

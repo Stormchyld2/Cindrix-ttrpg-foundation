@@ -55,3 +55,7 @@ Atlas reviewed Wave 4 independently at `f079f1f`; the owner authorized three tar
 The three replaced passages are entries 13 to 17 of the [Wave 4 archive](../../../Archive/Superseded%20Material/E04-E17%20Wave%204%20Corrections.md) (provenance `f079f1f`, SHA-256 each). Records: CF-219, CH-0059, DL-0071, CM-0047.
 
 Read-back of the corrections: content commit `536cf752490d844cdb0be11b2c52f8c508696a42`; fresh clone of main at that revision: Wave 4 script 141 of 141 pass, zero broken links. Self-verification only, not independent verification.
+
+## 8. Independent verification and acceptance (CF-220, 2026-12-25)
+
+Atlas independently verified the three corrections at `72f1857`; all three passed and all six implementation judgments in section 4 were accepted. The owner formally accepted all ten Wave 4 milestones (CF-220). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding. Status wording in the Wave 4 files, Canon Register rows CAN-063 to CAN-071, Mechanical Index rows MI-042 to MI-049, the Template Inventory and the Development Register were updated to accepted.
