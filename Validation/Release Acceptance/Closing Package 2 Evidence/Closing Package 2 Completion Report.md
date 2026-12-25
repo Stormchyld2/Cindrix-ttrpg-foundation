@@ -72,3 +72,5 @@ Complete [Example of Play](../../../Player%20Resources/Player%20Guides/Example%2
 ## 8. Commits and read-back
 
 Branch commits since the rejected baseline: `b3fdd8e` (checkpoint 1), `cd29cb3` (Rules Reference A corrections, made by a builder), `cabe59f` (checkpoint 2) and the final commit listed in the Development Log (DL-0099). The fresh-clone read-back follows.
+
+**Fresh-clone read-back (2026-12-25):** fresh clone of the branch at `08172f8`: 872 tracked files; core sheet PDF 5 pages, 612 x 792 pt; Guide folder 12 files (11 guides plus README); Toolkit `pdf/` 62 files; Rule-Level Index 1,985 rows with 0 Unresolved; CF-306 present in the Decision Register; clone clean and identical to the pushed branch; `main` still at `7cab6b3` (not merged). A read-back is a presence and consistency check, not independent verification.
