@@ -957,3 +957,7 @@ All ten Wave 4 milestones (E04-M2, E05-M1, E06-M1, E07-M1, E08-M1, E09-M1, E09-M
 ### Wave 4 accepted; Wave 5 approved and implemented — 2026-12-25
 
 Atlas verified the three Wave 4 corrections at `72f1857` and the owner formally accepted all ten Wave 4 milestones (CF-220). The owner approved Option A for all 22 Wave 5 decisions with binding clarifications 16 to 22 and released the seven Wave 5 milestones (CF-221 to CF-243). They were implemented and self-verified the same day (CH-0061, DL-0073, CM-0049) and await Atlas's independent verification and the owner's formal acceptance. Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding. Nothing for Wave 6 has been developed.
+
+### Wave 6 approved; implementation gated — 2026-12-25 (00:22Z)
+
+The owner approved Option A for all 11 Wave 6 decisions with binding clarifications 23 to 28 (CF-244 to CF-255) and resolved Development Plan Decision 15 (the F19A mounted combat values become working starting values on E12-Ma acceptance). E12-Ma and E16-M2 are not started: they proceed once E11-M1, E12-Mb and E05-M2 are independently verified and formally accepted. Wave 7 preparation continues in the read-only preparation thread.
