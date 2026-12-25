@@ -13,7 +13,7 @@ The Foundation Development Roadmap (Development/Foundation Development Roadmap.m
 5. Validation and release (Foundation acceptance, defined in Template Maintenance).
 6. Game workflow: the derived-game lifecycle below.
 
-Outstanding mechanical development requirements are not removed by any phase mapping. The following milestones are distinct: organizational integration completion; mechanical implementation completion; mechanical desk verification; cross-system integration verification; human playtesting; mechanical calibration and balancing; and final owner release acceptance. Human playtesting must not be represented as completed without actual evidence, and desk verification is not a substitute for it.
+Outstanding mechanical development requirements are not removed by any phase mapping. The following milestones are distinct: organizational integration completion; mechanical implementation completion; mechanical desk verification; cross-system integration verification; human playtesting; mechanical calibration and balancing; and final owner release acceptance. Human playtesting must not be represented as completed without actual evidence, and desk verification is not a substitute for it. Under the owner's 2026-12-25 decision, Foundation acceptance does not require human playtesting or setting-specific calibration; those belong to derived games. Existing accepted mechanical verification is credited, with only genuine outstanding requirements checked.
 
 ## 2. Derived-game development lifecycle
 
