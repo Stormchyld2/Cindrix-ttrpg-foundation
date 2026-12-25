@@ -33,4 +33,4 @@ Results: see the read-back note below. Unresolved findings: none known. Remainin
 
 ## 6. Read-back (self-verification)
 
-(To be completed after the fresh-clone read-back.)
+Fresh clone of `main` at `7fc8dba`: 44 of 44 scripted checks passed (decision and clarification coverage, Part 2 sections 13 to 21, no gated wording left, no forbidden level or currency term, 12-cell module rows for SUP2A-WORLD and SUP2B-TECH, 47 templates and inventory counts, MI-065 in both tables, CAN-090, CH-0073, DL-0085, CM-0061 unique, archive SHA-256 recomputation for all entries, template extensions, 0 broken links in Rules, Templates, Development and Validation files, Part 2 anchors resolve). Removed lines in the four changed rule and template files are exactly the archived passages (status line, scope paragraph, interaction paragraph, outstanding line, SUP2A-WORLD row, two whole templates). Mounted and Vehicle Combat and Large Vessels and Spacecraft are untouched by this commit. Self-verification only.
