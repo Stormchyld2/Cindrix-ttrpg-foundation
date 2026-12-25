@@ -990,3 +990,7 @@ SUP-2b (advanced infrastructure, utilities, communications and research; SUP2b-D
 ### E12-Mc accepted; Wave 8 released — 2026-12-25 (02:00Z)
 
 After Atlas's independent verification the owner formally accepted E12-Mc at `2b464e4` (CF-292, judgments J1 to J3). Wave 8 (E13-M1, mass combat and siege warfare) is released. E17-M2 follows E13-M1 acceptance. Calibration, playtesting and release acceptance are outstanding.
+
+### E13-M1 implemented — 2026-12-25
+
+E13-M1 (mass combat and siege warfare) was implemented and self-verified (CH-0075). **Independent verification and owner acceptance are outstanding; nothing is accepted.** E17-M2 starts when E13-M1 is accepted. Evidence: [Wave 8 Evidence](../Validation/Release%20Acceptance/Wave%208%20Evidence/Implementation%20and%20Verification.md).

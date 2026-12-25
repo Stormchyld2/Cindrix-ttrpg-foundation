@@ -219,7 +219,7 @@ The existing combat engine should support the following specialized modules with
 | Creature combat | Natural attacks and unusual physiology |
 | Mounted combat | Riders, mounts and associated actions |
 | Vehicle combat | Ground, naval, aerial and spacecraft encounters |
-| Mass combat | Armies, formations and siege warfare |
+| Mass combat | Armies, formations and siege warfare: [Mass Conflict and Sieges](Mass%20Conflict%20and%20Sieges.md) (E13-M1, the F12C force clash extended) |
 | Companion combat | Familiars, summoned entities and followers |
 | Nonlethal conflict | Restraint, surrender and incapacitation |
 

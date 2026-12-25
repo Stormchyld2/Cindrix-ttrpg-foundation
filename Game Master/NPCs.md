@@ -291,7 +291,7 @@ A **minor NPC** is an NPC the GM designates as a human NPC whose role in the cur
 Named NPCs, rivals and anyone the story cares about are never minor NPCs. The GM may switch a Minor NPC to a full NPC record whenever their role warrants it.
 
 
-The minor NPC simplification is available in every preset at GM discretion; group and force procedures remain optional. No mass combat system is authorized.
+The minor NPC simplification is available in every preset at GM discretion; group and force procedures remain optional. Mass combat and siege warfare are the optional extension of the force clash in [Mass Conflict and Sieges](../Rules%20and%20Mechanics/Mass%20Conflict%20and%20Sieges.md) (E13-M1); no other mass combat system exists.
 
 ---
 
