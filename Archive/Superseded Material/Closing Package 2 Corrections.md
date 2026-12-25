@@ -415,3 +415,21 @@ Active replacement:
 ~~~~~~
 **Mixed; classified by section (CF-305 reconciliation: every rule-level row has an explicit disposition; none remains Unresolved).**
 ~~~~~~
+
+## Entry (CP2 completion): Development/DEVELOPMENT-REGISTER.md next authorized action
+
+- Reason: Closing Package 2 rejected and completion round implemented
+- Authority: CF-306
+- SHA-256 of removed text: `7b1ee7ce5d042a2772f0b2bf80f058a7fd6a1ad36cd3be32c223a55da847fc06`
+
+Original:
+
+~~~~~~
+| Next authorized action | **Closing Package 2 (Phase 4) is implemented as self-verification** (report: `Validation/Release Acceptance/Closing Package 2 Evidence/Closing Package 2 Report.md`; CF-305, CH-0086). The next step is **independent verification of Closing Package 2 and the owner's acceptance decision**, together with the carried-forward Closing Package 1 verification obligations. Human playtesting, calibration, physical print and insertion validation and Foundation v1.0 certification are not begun and require separate direction |
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+| Next authorized action | **Closing Package 2 was rejected by the owner (CF-306) and the completion round is implemented as self-verification** (report: `Validation/Release Acceptance/Closing Package 2 Evidence/Closing Package 2 Completion Report.md`). The next step is **Atlas's independent verification and Jay's explicit acceptance**. No merge to main, no Closing Package 3, human playtesting, calibration, physical print validation or v1.0 certification begins before that. Open owner decisions: sheet working minimum, optional confirmations in the Index Rebuild Record, pregenerated character and scenario direction |
+~~~~~~

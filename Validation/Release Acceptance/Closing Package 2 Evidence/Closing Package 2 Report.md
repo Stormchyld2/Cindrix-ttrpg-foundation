@@ -1,5 +1,7 @@
 # Closing Package 2 (Phase 4) Report
 
+> **Rejected by the owner 2026-12-25 13:56Z (reviewed baseline `e2a4452`). Superseded in part by the [Completion Report](Closing%20Package%202%20Completion%20Report.md).** Kept as written for provenance; its completeness claims are not current.
+
 **Self-verification only. Not independent verification and not owner acceptance.** Authority: CF-305 (owner message 2026-12-25 13:17Z). Accepted baseline `7cab6b3`. Scope freeze unchanged: no mechanic, value, formula, exception or catalogue entry was added or changed. Stops at the Closing Package 2 independent verification and owner acceptance gate. Human playtesting, mechanical calibration, physical print validation and Foundation v1.0 certification are **not performed** and not claimed.
 
 Commit references are in section 3. Evidence files are in this folder.

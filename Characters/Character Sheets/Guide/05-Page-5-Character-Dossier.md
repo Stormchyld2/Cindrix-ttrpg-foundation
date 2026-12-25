@@ -41,7 +41,7 @@ For each prompt below, *Creation* and *In play* are the same: write a short answ
 - *In play.* Revise as the character changes. **The GM may use traits to suggest situations and opportunities; you decide how your character responds, even when that means acting contrary to a recorded trait.**
 - *What traits never do.* Cost or award creation points; give modifiers, bonuses, penalties, competencies, qualifications or specializations; restrict occupation or advancement; automatically award Resolve or other resources; or create a psychological condition.
 - *Examples (rule's own).* Loyal: stands by friends during difficult circumstances. Skeptical: questions unsupported claims. Stubborn: reluctant to abandon a decision. Compassionate: concerned about the suffering of others.
-- *Rules.* [F07A, Personality Traits](../../../Rules%20and%20Mechanics/Character%20Creation.md#personality-traits) (`CAN-004#personality-traits`).
+- *Rules.* [F07A, Personality Traits](../../../Rules%20and%20Mechanics/Character%20Creation.md#personality-traits) (`CAN-004#f07a--personal-identity-age-and-succession (subsection Personality Traits; no separate index row)`).
 
 ## C. Motivation, goals and what matters
 
