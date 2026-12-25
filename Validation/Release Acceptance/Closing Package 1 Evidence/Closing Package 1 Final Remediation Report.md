@@ -129,3 +129,7 @@ Phase 4 is conditionally authorized and not started. Prerequisites: Atlas's veri
 3. The 127 individual (P) markers were not each classified; the legend and glossary give the rule and ambiguous cases go to the Decision Register as found.
 4. Older per-wave evidence files keep period wording (historical snapshots).
 5. U-series source parity against the original owner transcript and the Blackbox repositories cannot be certified: those sources are unavailable here (missing evidence, not missing implementation).
+
+## Fresh-clone read-back (self-verification)
+
+Clone of `main` at `c512b18`: acceptance regression 51 of 51; links 0 missing files in 320 active files with the 2 documented historical anchor warnings; stale-text scan 0 hits; 50 template files = 50 inventory entries; Canon Rule-Level Index and U11 archive present. The two remaining scripted FAIL lines are the documented historical anchors and the two Mechanical Index tables that now carry namespaced identifiers.
