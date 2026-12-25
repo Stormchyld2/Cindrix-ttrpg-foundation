@@ -13,3 +13,4 @@ Controlling standard: [Rules Development Standards](../Governance/RULES-DEVELOPM
 - **How it ends:** <!-- Exit, disconnection, ejection, interruption. -->
 - **Consent and safeguards:** <!-- Agreement, right to leave; psychic safeguards if the mind is affected. -->
 - **Participants:** <!-- Each keeps one Health and one set of resources. -->
+- **Altered-state prompts (optional; [Dreams and Altered States](../Rules%20and%20Mechanics/Dreams%20and%20Altered%20States.md)):** <!-- Entry and exit, including safe exit; what carries over; lasting effect only as an owner-approved affliction record. No second Health pool; no resource appears or vanishes. -->

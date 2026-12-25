@@ -1,6 +1,6 @@
 # Equipment Design
 
-**Status of this file.** The E16 milestone E16-M1 (equipment creation method, item limits, shields and records, part 1) is **implemented and self-verified on 2026-12-24, awaiting Atlas's independent verification and the owner's formal acceptance. It is not accepted and not closed.** Approval authority: owner decisions E16-M1-D01 to D03 (Option A each) of the [Wave 3 package](../Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md), binding clarification 9, and the approved research decision RD-022 (operator versus equipment resources), approved 2026-12-24 23:20Z and recorded as CF-172. Dependencies met: E01-M1 (accepted). Part 2 (E16-M2: advanced equipment and enchantment integration) follows E05-M2 and E14-M1 and is **not developed**.
+**Status of this file.** The E16 milestone E16-M1 (equipment creation method, item limits, shields and records, part 1) is **implemented and self-verified on 2026-12-24, independently verified by Atlas (corrections at `c246b0e`) and formally accepted by the owner (CF-218). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Approval authority: owner decisions E16-M1-D01 to D03 (Option A each) of the [Wave 3 package](../Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md), binding clarification 9, and the approved research decision RD-022 (operator versus equipment resources), approved 2026-12-24 23:20Z and recorded as CF-172. Dependencies met: E01-M1 (accepted). **Part 2 (E16-M2: advanced equipment and enchantment integration, sections 14 to 25 below) is implemented and self-verified on 2026-12-25** under owner decisions E16-M2-D01 to D04 (Option A each, CF-252 to CF-255) and binding clarifications 13, 16, 23 to 28 where they apply (CF-244), after the owner accepted E05-M2 (CF-290); **its independent verification and the owner's acceptance are outstanding. It is not accepted and not closed.** SUP-2b waits for E16-M2 acceptance.
 
 **What this file is.** One optional module that says **how a designer builds a balanced item, what limits every item respects, how shields work and how an item is recorded.** It defines **no item, no catalogue, no property list, no value table, no price and no number.** Every item a game uses is written by that game and approved and calibrated there. The only numbers in this file are existing rules it cites.
 
@@ -115,6 +115,115 @@ Use the existing equipment, weapon and recipe records and the [Equipment templat
 | # | Item | Owner |
 |---|---|---|
 | 1 | Item catalogues, property values, shield values and prices | Games; owner |
-| 2 | Enchantment integration and advanced equipment | E16-M2 |
+| 2 | Enchantment integration and advanced equipment | Part 2 below (E16-M2, implemented; verification and acceptance outstanding) |
 | 3 | Technology device records and protective fields | E14 |
 | 4 | Calibration and playtesting | Closing calibration and playtest work (FEX-40) |
+
+---
+
+# Part 2. Advanced equipment and enchantment integration (E16-M2)
+
+## 14. Scope and ownership (Part 2)
+
+E16-M2 owns: the **valuation of an item that carries several advanced properties** (section 16); **modification of an item** (section 17); **materials** (section 18); and **applied substances and coatings** (section 19). It adds **no item, no catalogue, no property list, no material list, no tier, rarity score, power budget, value table, price or number.** The only numbers here are existing rules it cites.
+
+It does **not** own: the enchantment record and its persistence ([Rituals and Enchantment](Rituals%20and%20Enchantment.md) Part 2), the device and power record ([Technology](Technology.md)), the substance record ([Alchemy, Curses and Corruption](Alchemy%20Curses%20and%20Corruption.md)), the recipe record ([Crafting](Crafting.md)), conditions and repair ([Inventory Rules](Inventory%20Rules.md)), or the cap of 3 and the one reaction ([Combat](Combat.md)). **Where this part and an owner differ, the owner governs.** The Part 1 method, limits and shield rules (sections 3 to 5) are unchanged.
+
+**Switching.** Part 2 belongs to the same elective module row **E16-EQUIP**. A game that never designs an item with more than one advanced property needs no record from it.
+
+## 15. Fixed principles (Part 2)
+
+No item may exceed the Part 1 limits (section 4): four harm profiles, protection 0 to 3 with a total cap of 3 against a kind of harm from every source, no extra action or reaction, no automatic quality bonus, no unapproved number, pool or currency. **An item that fails any limit or the balance review is not available for play until the owner approves an exception.**
+
+## 16. An item with several advanced properties (E16-M2-D01)
+
+An item may carry several **advanced properties**: an **enchantment** (E05-M2), a **device function** (E14-M1 and E14-M2) and a **power source** (E14-M1), alongside ordinary properties.
+
+1. **Value each property separately by the E16-M1 method** (section 3): concept, one of the four harm profiles or a protection rating, the property as an E03 ability record, comparison with the nearest existing entry, resources, record. **Record each property against its own source**: the enchantment on its enchantment record, the device on its device record, the power on its power source record.
+2. **Then the whole item passes one collective balance review** under the E03 balance review ([Abilities and Talents section 13](Abilities%20and%20Talents.md#13-balance-review-e03-d14-rd-012)), looking at all its properties together: the cap of 3, the one reaction, action cost, resource ownership, opportunity cost and the 12 questions as they apply.
+3. **Nothing stacks past the existing limits**, including the cap of 3 on harm protection and the stacking limits of Abilities and Talents section 9. **There is no item tier, rarity score or total-power number**, and no "power budget" is created.
+4. **An item that fails the collective review is not available for play** until the owner approves an exception. There is no partial approval.
+5. **Resources stay with their owners** (section 7): a charge belongs to the enchantment record, a power quantity to the power source, and **a depleted source is not a broken item**.
+
+## 17. Modifying an item (E16-M2-D02)
+
+1. **A modification is a crafting or UPT project** under the **existing F21 recipe record** ([Crafting](Crafting.md); [Universal Progress Tracking](Universal%20Progress%20Tracking.md)), producing a **changed record** that is **valued again by the same method** (sections 3 and 16).
+2. **A modification never resets condition, repairs damage, replenishes charges or power, or removes a curse.** Repair is a separate F21 step (one condition step); replenishment is separate inventory and crafting procedure; **a curse is removed only by its own record** (Alchemy, Curses and Corruption section 8).
+3. **Workmanship is kept** unless the record says otherwise; it gives no automatic bonus.
+4. **An enchantment transferred or added** follows binding clarification 16 (Rituals and Enchantment sections 15 and 16: the record states whether the effect is suspended, destroyed or recoverable when the host is damaged or destroyed; transfer preserves charges, duration, restrictions and expenditure and never replenishes). **A power source or device added or changed** follows binding clarification 13 (Technology: independent, replaceable or shared; expenditure recorded at the supplying source; transfer and reconnection never replenish).
+5. **No modification table** with fixed effects exists. Time and resources are the project's: the modifier's real hours and materials are recorded once.
+
+## 18. Materials (E16-M2-D03)
+
+1. **Materials are descriptive**: what the item is made of and how it is worked, in words.
+2. **A material gives no automatic bonus**, to harm, protection, condition or anything else (section 4 rule 3).
+3. **Any mechanical effect of a material is an E03 ability record** valued by the E16-M1 method (section 16 rule 1), approved like any other property.
+4. **The Foundation supplies no material list, rarity or value table.** A game's materials are its own and the owner's approval.
+5. Availability, price and scarcity are the owning economic rules' (Economics and Trade; Resource Depletion and Availability), not this file's.
+
+## 19. Applied substances and coatings (E16-M2-D04, binding clarification 28)
+
+1. **An applied substance or coating** (a poison on a blade, an oil on armor, a treated edge) gives the item a **temporary property from a consumed E09-M1 substance record**, **with the record's own duration and use**, **consumed once** and never recovered.
+2. **Delivery is distinct from effect** (clarification 28). A **poisoned weapon delivers its ordinary weapon harm** under its own profile and may introduce a **separate exposure** governed by the existing poison procedures of the substance record. **The weapon's harm profile does not determine the poison's potency**, and the poison's effect does not change the weapon's harm profile.
+3. **A new substance of the same kind replaces the earlier application** and **never stacks**; **the consumed substance is not recovered**. **Different effects** remain subject to the existing ability interaction, resistance and stacking rules.
+4. **Enchantments and coatings are not automatically incompatible**: both may be present, each valued and recorded separately, together inside the limits of section 15.
+5. **A cursed substance is an E09-M2 affliction record**; it is not a property of the item, and removal follows its own record.
+6. Harm from a coating uses **the item's existing profile and the cap of 3**; no new profile exists.
+
+## 20. Records and sheets (Part 2)
+
+Use the existing equipment, weapon, recipe, enchantment, device, power source and substance records, and the [Advanced Item template](../Templates/ADVANCED-ITEM.md), which carries the statements of sections 16 to 19. Only what is relevant is recorded; an ordinary item carries nothing from this part.
+
+## 21. Examples (non-normative; Part 2 approves nothing)
+
+*[game value] marks something a game would supply.*
+
+1. **An enchanted, powered blade.** A sword (an F12A entry), an enchantment (its record: charges, host-damage statement) and a device function (power from a replaceable source). Each is valued separately and recorded at its source; the whole is reviewed once; protection and harm stay inside the limits; no tier or number is created.
+2. **An over-strong combination rejected.** An enchanted shield and a device field each give protection; together with armor they would exceed 3. The collective review rejects it until the owner approves an exception.
+3. **Modifying an item.** A smith adds a device function to a helmet as a UPT project of a stated size, using the F21 recipe record. The helmet's condition, its charges and its curse (if any) are unchanged by the work; its new record is valued again.
+4. **Material.** A blade "folded from river iron" has no bonus. A game that wants the folding to matter writes an E03 record and has it approved.
+5. **A poisoned weapon.** The blade delivers its ordinary harm; the poison's exposure is separate and uses the substance record. A second application of the same poison replaces the first; the first is not recovered.
+6. **An enchanted and coated item.** A coated enchanted blade works with both, inside the limits, each recorded once.
+
+## 22. Scenario tests that must remain true
+
+1. Each advanced property is valued separately by the E16-M1 method and recorded at its own source; the item passes one collective balance review.
+2. Nothing stacks past the existing limits; the cap of 3 holds; there is no tier, rarity or power number.
+3. An item that fails review is unavailable for play until the owner approves an exception.
+4. A modification never resets condition, repairs damage, replenishes charges or power, or removes a curse.
+5. A material gives no automatic bonus; any effect is an approved E03 record.
+6. An applied substance is consumed once, replaces an earlier application of the same kind and does not stack; delivery and effect are separate.
+7. Enchantments and coatings are not automatically incompatible.
+8. Workmanship gives no automatic bonus; depleted is not broken; damaged is not empty.
+9. A game with no designer module uses its existing records unchanged.
+
+## 23. Interfaces (Part 2)
+
+| Rule | Interface |
+|---|---|
+| Rituals and Enchantment (E05-M2) | Enchantment record, charges, host damage, transfer (clarification 16) |
+| Technology (E14-M1, E14-M2) | Device and power source records (clarification 13); device-assisted checks |
+| Alchemy, Curses and Corruption (E09) | Substance and curse records |
+| Crafting; Universal Progress Tracking | Modification as a project; repair |
+| Combat | Cap of 3, one reaction, harm profiles |
+| Abilities and Talents | Ability records, stacking (section 9), balance review (section 13) |
+| Inventory Rules | Equipment record, condition states |
+| Economics and Trade; Resource Depletion and Availability | Price, availability |
+
+## 24. Judgment-call register (Part 2)
+
+| # | Judgment | Where |
+|---|---|---|
+| J1 | The collective balance review is the E03 balance review applied to the whole item | Section 16 |
+| J2 | A modification that adds an advanced property is re-valued from scratch | Section 17 |
+| J3 | Delivery and effect of a coating are recorded as separate statements | Section 19 |
+
+## 25. Acceptance and open items (Part 2)
+
+Desk check (not verification or playtest): (a) every decision E16-M2-D01 to D04 has complete rules, a template, examples and tests; (b) a game that does not use the module has no burden; (c) one profile and several, any genre; (d) one authoritative state per property, resource and substance; (e) references resolve; (f) desk checks recorded in the Wave 6 evidence; (g) paper only.
+
+| # | Open item | Owner |
+|---|---|---|
+| 1 | Item catalogues, property values, material lists, prices | Games; owner |
+| 2 | Independent verification and owner acceptance of Part 2; calibration and playtesting | Atlas; owner; closing calibration (FEX-40) |
+

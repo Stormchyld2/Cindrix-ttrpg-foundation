@@ -970,3 +970,7 @@ The owner approved Option A for all 13 decisions of Waves 7 to 10 with binding c
 ### Wave 5 and SUP-1 to SUP-4a accepted; Wave 6, SUP-4b and SUP-5 released — 2026-12-25 (01:25Z)
 
 After Atlas's independent verification at `e0c5ca6` the owner formally accepted all seven Wave 5 milestones (E05-M2, E08-M2, E11-M1, E12-Mb, E14-M2, E15-M1, E18-M1) and SUP-1, SUP-2a, SUP-3 and SUP-4a (CF-290). Wave 6 (E12-Ma, E16-M2), SUP-4b and SUP-5 are released. SUP-2b waits for E16-M2 acceptance; Waves 7 to 10 keep their dependency sequence. Human playtesting, calibration, paper-play usability and release acceptance remain outstanding.
+
+### Wave 6, SUP-4b and SUP-5 implemented — 2026-12-25
+
+Wave 6 (E12-Ma, E16-M2), SUP-4b and SUP-5 were implemented and self-verified (CH-0069). **Independent verification and owner acceptance are outstanding. Nothing is accepted.** SUP-2b waits for E16-M2 acceptance; Waves 7 to 10 stay dependency-gated. Evidence: [Wave 6, SUP-4b and SUP-5 Evidence](../Validation/Release%20Acceptance/Wave%206%20and%20SUP%20Evidence/Implementation%20and%20Verification.md).

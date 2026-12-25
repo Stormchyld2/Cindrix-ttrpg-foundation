@@ -42,7 +42,7 @@ A profile for **water, air (flight, high altitude), vacuum or zero gravity**, or
 1. **Depth, altitude and height** are narrative: "at the surface", "among the wreckage", "above the canopy", "outside the hull, tethered". A GM states what a character can reach or see from there.
 2. **Movement uses the existing budget:** one movement allowance per round, with the existing **main-to-movement conversion** (Time and Actions). A profile may state that a movement mode makes a band harder to cross, as a stated condition or an owner-approved Modifier; it never adds a second movement allowance.
 3. **Attacks and cover work as in Combat.** Ranged attacks use the existing range bands and cover rules; a profile may state that a band is unavailable to an attack (nothing carries through vacuum, say) in words.
-4. **Falling is not covered here** (E12-Ma). A fall in any environment uses the existing falling rules until E12-Ma is accepted.
+4. **Falling is not covered here** ([Mounted and Vehicle Combat](Mounted%20and%20Vehicle%20Combat.md) section 6, E12-Ma). A fall in any environment uses the existing falling rules (Injuries and Recovery, Travel and Environment F19C).
 5. **Large or three-dimensional positions** (above, below, inside) are narrative and may be recorded on the encounter sheet as words.
 
 ## 5. Exposure, isolation and protection (binding clarification 19)

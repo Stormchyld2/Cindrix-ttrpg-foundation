@@ -1,0 +1,55 @@
+# Wave 6, SUP-4b and SUP-5: Implementation and Verification
+
+**Status.** Implemented and **self-verified** on 2026-12-25 (CH-0069, DL-0081, CM-0057). **Self-verification is not independent verification and is not owner acceptance.** Independent verification (Atlas) and owner acceptance are outstanding. **Nothing here is accepted.** Human playtesting, calibration, paper-play usability and release acceptance are not complete. Baseline before this work: `960aa0d` (acceptance record CF-290; accepted baseline of Wave 5 and SUP-1, SUP-2a, SUP-3, SUP-4a is `e0c5ca6`).
+
+## 1. Decision-to-implementation mapping
+
+| Decision | Implemented in | Binding clarifications and notes |
+|---|---|---|
+| E12-Ma-D01 (starting values; Decision 15) | [Mounted and Vehicle Combat](../../../Rules%20and%20Mechanics/Mounted%20and%20Vehicle%20Combat.md) section 3 | F19A values restated as working values, effective on acceptance |
+| E12-Ma-D02 rider and mount | same, section 4 | 23 |
+| E12-Ma-D03 no charge bonus | section 5 | |
+| E12-Ma-D04 falls and thrown riders | section 6 | 24 |
+| E12-Ma-D05 crews and stations | section 7 | 25 |
+| E12-Ma-D06 boarding and pursuit | section 8 | 26 |
+| E12-Ma-D07 disabled vehicles | section 9 | 27 |
+| E16-M2-D01 several advanced properties | [Equipment Design](../../../Rules%20and%20Mechanics/Equipment%20Design.md) section 16 | 13, 16 |
+| E16-M2-D02 modification | section 17 | 13, 16 |
+| E16-M2-D03 materials | section 18 | |
+| E16-M2-D04 applied substances | section 19 | 28 |
+| SUP4b-D01 (CF-286) lifepath | [Lifepath](../../../Rules%20and%20Mechanics/Lifepath.md) | 38 |
+| SUP5-D01 (CF-287) dreams | [Dreams and Altered States](../../../Rules%20and%20Mechanics/Dreams%20and%20Altered%20States.md) | E14-M2 contract, clarification 20 |
+| SUP5-D02 (CF-288) husbandry | [Animal Husbandry](../../../Rules%20and%20Mechanics/Animal%20Husbandry.md) | 39 |
+
+## 2. Changed authoritative files and templates
+
+New: Mounted and Vehicle Combat, Lifepath, Dreams and Altered States, Animal Husbandry; templates VEHICLE-RECORD, ADVANCED-ITEM, LIFEPATH-TABLE, HUSBANDRY-RECORD (45 templates in total). Changed: Equipment Design (banner, open items, Part 2 sections 14 to 25), Optional Rules (rows E12-COMBAT, E16-EQUIP, E14-E18, new SUP4B-LIFEPATH, SUP5-DREAM, SUP5-HUSBANDRY), Personal Life (status banner and acceptance dependency), Environment Profiles item 4, SCENE-CONTRACT template (altered-state prompts), README files, Template Inventory, MI-059 to MI-063, CAN-084 to CAN-088, Change, Development, Master, Development Registers and Roadmap.
+
+## 3. Archived material
+
+[Wave 6, SUP-4b and SUP-5 Implementation](../../../Archive/Superseded%20Material/Wave%206%2C%20SUP-4b%20and%20SUP-5%20Implementation.md): every replaced passage, original verbatim with SHA-256 and the active replacement. Nothing was deleted.
+
+## 4. Scenario tests (desk, paper)
+
+1. A rider at a gallop attacks: working value as in F19A; at walk or trot: none; against the mount: +10; stated as working values only (D01).
+2. A mounted charge gains no bonus (D03). A thrown rider takes the existing Low profile and height bands; no mounted fall table (D04).
+3. A rider and a mount are two individuals; movement is counted once (D02).
+4. A crew member holds one station and gains no extra action (D05). Boarding and pursuit reuse existing procedures (D06). A disabled vehicle lasts at least one round, with no automatic death or countdown (D07).
+5. An item with enchantment, device and power source: each valued separately, then one collective review; cap of 3 holds; no tier or number; a failing item is unavailable until an owner exception (E16-M2-D01).
+6. A modification does not reset condition, repair, replenish or remove a curse (D02). A material gives no bonus (D03). A poisoned weapon delivers ordinary harm plus a separate exposure; a second application replaces the first (D04, clarification 28).
+7. A lifepath outcome is declined without cost; the 350 total, budgets and prerequisites are unchanged; no new die (SUP4b).
+8. A dream needs no check; a contract gives no second Health pool; a lasting effect without an approved affliction profile does nothing (SUP5-D01).
+9. A breeding project cannot accelerate gestation, maturation or recovery; offspring and yields are recorded once; a herd animal that becomes a companion is counted once (SUP5-D02, clarification 39).
+10. With each module off: no step, table or record is required.
+
+## 5. Scripted checks
+
+`verify_w6.py`: decision and clarification coverage, 12-cell module rows, 45 templates and inventory counts, MI-059 to MI-063 (both tables), CAN-084 to CAN-088, CH-0069, DL-0081, CM-0057, archive SHA-256 recomputation, "not accepted" banners, SUP-2b not implemented; plus a link check over the changed files. Results are recorded in section 7.
+
+## 6. Judgments flagged for Atlas
+
+E12-Ma J1 to J3 and E16-M2 J1 to J3 (Mounted and Vehicle Combat section 15; Equipment Design section 24); Lifepath J1 to J3 (placement in the concept and history stages; no number set; over-budget suggestion becomes description); Dreams J1 and J2; Husbandry J1 and J2 (failed project costs only the keeper; biological clock follows the F11 clock). Template count 45 (29 newly completed).
+
+## 7. Results and remaining gates
+
+Results: see the read-back note below. **Unresolved findings:** none known. **Remaining gates:** Atlas's independent verification and owner acceptance of E12-Ma, E16-M2, SUP-4b and SUP-5; SUP-2b waits for E16-M2 acceptance; Waves 7 to 10 (E12-Mc, E13-M1, E17-M2, E18-M2) are dependency-gated and not started. Human playtesting, calibration and paper-play usability remain outstanding.
