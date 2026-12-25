@@ -86,3 +86,4 @@ Verification status of the integration is recorded in the [verification report](
 | CM-0067 | 2026-12-25 | Phase 2 | E18-M2 implemented and self-verified | Awaiting Atlas's independent verification and owner acceptance | see Development Register | CH-0079; DL-0091 |
 | CM-0068 | 2026-12-25 | Phase 2 to closure | Planned mechanical expansion complete (31 milestones and supplementary track accepted); scope freeze; Closing Package 1 authorized | Not v1.0 certification; closing packages follow | see Development Register | CF-295; CH-0080; DL-0092 |
 | CM-0069 | 2026-12-25 | Closure | Closing Package 1 self-verification and integration | Awaiting Atlas verification and owner acceptance; not v1.0 certification | see Closing Package 1 Report | CF-295; CH-0081; DL-0093 |
+| CM-0070 | 2026-12-25 | Closure | P-1 GM screen specification recorded | Documentation only; physical validation outstanding | see Decision Register | CF-296; CH-0082; DL-0094 |

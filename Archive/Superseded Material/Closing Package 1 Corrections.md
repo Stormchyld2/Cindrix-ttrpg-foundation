@@ -848,3 +848,39 @@ Active replacement:
 | Next authorized action | **Closing Package 1 is complete as self-verification** (report: `Validation/Release Acceptance/Closing Package 1 Evidence/Closing Package 1 Report.md`). The next step is **Atlas's independent verification and the owner's acceptance of Closing Package 1**, including the six open owner items of the closing decision package. No Phase 4 deliverable, human playtest, certification, template activation, repository archival or visibility change begins before that gate |
 ~~~~~~
 
+## Entry 48: Development/Development Parking Lot.md
+
+- Reason: PL-001 geometry superseded by the owner's physical specification
+- Authority: CF-296 (owner P-1 clarification 2026-12-25 05:01Z)
+- SHA-256 of removed text: `27a79c33d2f9e7ad91e092314c168ff04cb54465e7cd6abbb10c695c9e984c1a`
+
+Original:
+
+~~~~~~
+Standard screen-compatible inserts use US Letter portrait (8.5 × 11 inches), fitting the owner's Master's Tome screen (four physical panels, each 10 × 11.5 inches). No cutting required. Provide landscape alternatives where useful for loose-leaf references or compatible screens. Proposed print margin 0.5 inches, subject to print testing.
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+Reference screen: the owner's Master's Tome, **three panels, each 11.5 × 10 inches**. Standard screen inserts are **US Letter, 8.5 × 11 inches, in landscape orientation (11 inches wide × 8.5 inches high)**. Proposed print margin 0.5 inches, subject to physical print validation. The toolkit supports the Master's Tome as its initial screen format and stays compatible with other screens through configurable layouts. Physical validation (usable pocket dimensions and insert clearance, printable margins and printer compatibility, font size, density and readability, physical print and insertion tests) has **not** been performed.
+~~~~~~
+
+## Entry 49: Development/Development Parking Lot.md
+
+- Reason: Four-panel starter set conflicted with the three-panel screen; sheet-to-panel assignment is the GM's choice
+- Authority: CF-296 (owner P-1 clarification 2026-12-25 05:01Z)
+- SHA-256 of removed text: `4985c4b4c458400dbe3f92c8f1a722759ceb5dd562aa2ac141d04d6c3a7df549`
+
+Original:
+
+~~~~~~
+The recommended starter screen is four interchangeable sheets: general play/core resolution; combat; conditions and recovery; writable GM tracking (party and adversary/encounter records). Optional sheets may replace any panel.
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+The toolkit's recommended sheet set is four interchangeable sheets: general play/core resolution; combat; conditions and recovery; writable GM tracking (party and adversary/encounter records). **The GM selects which sheets occupy the three panels; additional sheets beyond the three panels are supported and any sheet may be printed and used independently of a screen.** Which sheets form a default three-panel arrangement is Phase 4 design work within these specifications and is not decided here. Disabled or inapplicable modules are excluded from the selected sheets. All mechanical content derives from the authoritative Foundation rules.
+~~~~~~
+

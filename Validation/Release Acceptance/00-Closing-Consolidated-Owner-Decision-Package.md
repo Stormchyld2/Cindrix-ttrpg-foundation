@@ -38,6 +38,8 @@ Directive: three panels, each 11.5 × 10 in. PL-001: four panels, each 10 × 11.
 - B Keep PL-001's geometry until you measure the physical screen.
 - C Both stay recorded as a conflict until Phase 4 starts.
 
+**P-1 disposition update (owner clarification 2026-12-25 05:01Z, CF-296): resolved; no longer an owner item.** Specification established (three panels of 11.5 × 10 in, US Letter landscape inserts, proposed 0.5 in margins). Four physical validation items stay open and unclaimed. PL-001 updated.
+
 ## E-1. RD-001 and RD-002 (file 03, Decision E), optional and nonblocking
 Documents cannot settle it. Default is leave IS-011 open nonblocking.
 - **A (recommended)** Rule that RD-001/RD-002 are reserved, unassigned; "RD-001 to …" ranges read as chapters 1–3 plus RD-003 onward.
