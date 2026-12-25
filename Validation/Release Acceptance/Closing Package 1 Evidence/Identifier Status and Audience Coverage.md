@@ -1,5 +1,7 @@
 # Rule Identifier, Status and Audience Coverage (Closing Package 1, section 3.4)
 
+> **Superseded in part by CF-304 (2026-12-25).** This is the record of the earlier stage and is kept as written. The F22F classification, the rule-level classification counts and the rule identifiers it describes were corrected by the [Final Targeted Corrections Report](Closing%20Package%201%20Final%20Targeted%20Corrections%20Report.md).
+
 **Self-verification only; not independent verification and not owner acceptance.** This file introduces **no identifier, no label vocabulary, no register and no rule text.** It measures how far the *existing* metadata already supports the Development Plan section 10 milestone 1 requirement that "each rule has a stable identifier, an approval status label and an audience tag (Player, GM or Shared)" and records the gaps for the later Rules Reference and GM Toolkit (Phase 4). Baseline: `main` after the Closing Package 1 changes of this session.
 
 ## 1. Where each element already lives (one authoritative owner each)

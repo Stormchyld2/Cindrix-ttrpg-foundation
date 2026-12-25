@@ -1,5 +1,7 @@
 # Closing Package 1 Final Remediation Report
 
+> **Superseded in part by CF-304 (2026-12-25).** This is the record of the earlier stage and is kept as written. The F22F classification, the rule-level classification counts and the rule identifiers it describes were corrected by the [Final Targeted Corrections Report](Closing%20Package%201%20Final%20Targeted%20Corrections%20Report.md).
+
 **Self-verification only.** Nothing here is independently verified by Atlas, no issue or finding is closed, no approval label was promoted, and Foundation v1.0 is not certified. Baseline reviewed by the owner: `fa08e50`. Content commit: `13cf9ae` (CF-297 to CF-303, CH-0083, DL-0095, CM-0071). Stops at the Closing Package 1 independent verification and acceptance gate. Phase 4, human playtesting, calibration, paper-play usability, physical GM screen validation and certification have not begun.
 
 ## 1. The five owner decisions and implementation evidence
