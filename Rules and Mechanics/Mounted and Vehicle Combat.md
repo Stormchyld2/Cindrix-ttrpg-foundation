@@ -27,7 +27,7 @@ It does **not** own, and never replaces:
 | [Injuries and Recovery](Injuries%20and%20Recovery.md) | Falls and environmental harm (height bands), exposure, recovery |
 | NPCs ([E10](../Game%20Master/NPCs.md)) | Groups, morale, splitting and combining |
 
-Where this file and an owner differ, **the owner governs**, and the difference is a defect to report. **Vehicles beyond Hull 20, spacecraft and automated vessels wait for E12-Mc and E14-M2**; this file does not write them.
+Where this file and an owner differ, **the owner governs**, and the difference is a defect to report. **Vehicles beyond Hull 20 (collectives of sections), spacecraft and vessel weapons are written in [Large Vessels and Spacecraft](Large%20Vessels%20and%20Spacecraft.md) (E12-Mc); automated vessels follow Technology section 11**; this file does not write them.
 
 ## 2. Module status and switching
 
@@ -128,6 +128,7 @@ The F12B vehicle record (Hull, Hull armor, speed class, enclosed or open) is unc
 | Travel and Environment (F19A, F19C, F19E) | Riding, gaits, hazards, speed classes |
 | Mounts and Companions (E11-M1) | Mount record, training, command limit |
 | Environment Profiles (E12-Mb) | Water, air, vacuum, zero gravity |
+| Large Vessels and Spacecraft (E12-Mc) | Sections of large vessels, spacecraft, vessel weapons, voyages |
 | Summoning and Transformation (E08-M1) | Shared command limit |
 | Technology (E14-M2) | Autonomous entities |
 | Injuries and Recovery | Falls and height bands, exposure, recovery |
@@ -139,7 +140,7 @@ The F12B vehicle record (Hull, Hull armor, speed class, enclosed or open) is unc
 
 1. A **vehicle with no crew** (an autonomous or unmanned vehicle) has no station crew; its controller acts under section 7 rule 4.
 2. A **mount that is also a vehicle** (a ridden construct) uses both records only as the game states; nothing is counted twice.
-3. A **creature too large to board** or a vehicle beyond Hull 20 waits for E12-Mc.
+3. A **creature too large to board** is not a vehicle; a vehicle beyond Hull 20 is a collective of sections under [Large Vessels and Spacecraft](Large%20Vessels%20and%20Spacecraft.md) (E12-Mc), which applies section 9 to each disabled section.
 4. A vehicle **destroyed outright by an event** takes the immediate collision, impact and destruction harm of section 9 rule 2 normally. **That is immediate harm, not a developing hazard**, so it is resolved under the existing procedure; **it is never a reason to withhold the response round from a hazard that is still developing** (a boat that is sinking, a craft that is still falling), and **disablement alone causes no automatic death**.
 
 ## 15. Judgment-call register

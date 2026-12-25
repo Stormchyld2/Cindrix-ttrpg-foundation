@@ -70,6 +70,7 @@ Assess applicability during project definition. Required, optional and not appli
 | MI-061 | Optional lifepath (SUP-4b) | Unassessed | — | [Optional lifepath](../Rules%20and%20Mechanics/Lifepath.md) | Character Creation F07, F07A; Psychology; Optional Rules module SUP4B-LIFEPATH | Documented in the owning file; implemented and self-verified 2026-12-25; independently verified by Atlas and formally accepted by the owner 2026-12-25 (CF-291); calibration and playtesting outstanding. Defines no number |
 | MI-062 | Dreams and altered states (SUP-5) | Unassessed | — | [Dreams and altered states](../Rules%20and%20Mechanics/Dreams%20and%20Altered%20States.md) | Technology section 12; Psychology; Optional Rules module SUP5-DREAM | Documented in the owning file; implemented and self-verified 2026-12-25; independently verified by Atlas and formally accepted by the owner 2026-12-25 (CF-291); calibration and playtesting outstanding. Defines no number |
 | MI-063 | Animal husbandry and breeding (SUP-5) | Unassessed | — | [Animal husbandry and breeding](../Rules%20and%20Mechanics/Animal%20Husbandry.md) | Agriculture; Mounts and Companions; Universal Progress Tracking; Optional Rules module SUP5-HUSBANDRY | Documented in the owning file; implemented and self-verified 2026-12-25; independently verified by Atlas and formally accepted by the owner 2026-12-25 (CF-291); calibration and playtesting outstanding. Defines no number |
+| MI-064 | Large vessels and spacecraft (E12-Mc) | Unassessed | — | [Large Vessels and Spacecraft](../Rules%20and%20Mechanics/Large%20Vessels%20and%20Spacecraft.md) | Combat F12B; Travel and Environment F19E; Mounted and Vehicle Combat; Environment Profiles; Technology; Optional Rules module E12-VESSEL | Documented in the owning file; implemented and self-verified 2026-12-25; independent verification and owner acceptance outstanding; calibration and playtesting outstanding. Defines no number |
 
 ## Integration directory — initial expansion (RD-003)
 
@@ -139,6 +140,7 @@ Baseline: 2026-12-24, main `1700a67`. Existing MI identifiers retained; MI-028�
 | MI-061 | Optional lifepath | SUP4b-D01 | Suggest and decline a background event | Character Creation F07, F07A; Psychology; Optional Rules module SUP4B-LIFEPATH | See owning source; no number is defined | — | — | — |
 | MI-062 | Dreams and altered states | SUP5-D01 | Write a scene contract for an altered state | Technology section 12; Psychology; Optional Rules module SUP5-DREAM | See owning source; no number is defined | — | — | — |
 | MI-063 | Animal husbandry and breeding | SUP5-D02 | Run a training or breeding project | Agriculture; Mounts and Companions; Universal Progress Tracking; Optional Rules module SUP5-HUSBANDRY | See owning source; no number is defined | — | — | — |
+| MI-064 | Large Vessels and Spacecraft | E12-Mc-D01 to D04, clarification 29 | Record a section, a spacecraft, a vessel weapon or a voyage | F12B, F19E, E12-Ma, E12-Mb, E14-M1; module E12-VESSEL | See owning source; no number is defined | — | — | — |
 
 ### Maintenance and remaining coverage
 

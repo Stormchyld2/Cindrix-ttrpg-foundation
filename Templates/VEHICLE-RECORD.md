@@ -14,3 +14,4 @@ Controlling standard: [Rules Development Standards](../Governance/RULES-DEVELOPM
 - **Resources:** <!-- Fuel, power, ammunition: owner and where recorded once. -->
 - **Passengers and cargo:** <!-- Carried once; recorded at the owning record. -->
 - **Notes and approvals:** <!-- Owner approval reference for any game value used. -->
+- **Sections block (optional, [Large Vessels and Spacecraft](../Rules%20and%20Mechanics/Large%20Vessels%20and%20Spacecraft.md)):** <!-- List the section records ([Vessel Section template](VESSEL-SECTION.md)) and the dependencies set before the encounter. No vessel-wide Hull pool; no section adds durability or action. An undivided vessel leaves this blank. -->

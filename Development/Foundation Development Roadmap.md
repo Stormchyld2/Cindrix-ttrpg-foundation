@@ -978,3 +978,7 @@ Wave 6 (E12-Ma, E16-M2), SUP-4b and SUP-5 were implemented and self-verified (CH
 ### E12-Ma, E16-M2, SUP-4b and SUP-5 accepted; Wave 7 and SUP-2b released — 2026-12-25 (01:54Z)
 
 After Atlas's independent verification and closure of W6-V01, W6-V02, SUP5-V01 and SUP5-V02 the owner formally accepted E12-Ma, E16-M2, SUP-4b and SUP-5 at `4357b84` (CF-291). Decision 15 is in effect. Wave 7 (E12-Mc) and SUP-2b are released. Waves 8 to 10 stay dependency-gated. Calibration, playtesting, paper-play usability and release acceptance are outstanding.
+
+### E12-Mc implemented — 2026-12-25
+
+E12-Mc (large vessels and spacecraft) was implemented and self-verified (CH-0072). **Independent verification and owner acceptance are outstanding; nothing is accepted.** E13-M1 starts when E12-Mc is accepted. SUP-2b is implemented in a separate thread.
