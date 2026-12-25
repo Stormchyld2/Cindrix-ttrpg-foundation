@@ -12,7 +12,7 @@ This file owns **training and breeding projects** (sections 3 and 4) and **the h
 
 ## 2. Module status and switching
 
-**Elective, off by default** (Optional Rules row **SUP5-HUSBANDRY**). Without it, livestock follow Agriculture section 6 and companions follow Mounts and Companions; there is **no training or breeding project**. Disabling never removes an animal or a record.
+**Elective, off by default** (Optional Rules row **SUP5-HUSBANDRY**). **With it disabled, only the additional supplementary husbandry and breeding procedures of this file are unavailable.** **Agriculture remains available under its existing rules** (livestock follow Agriculture section 6). **E11-M1 mount and companion training remains available wherever that module is enabled** (Mounts and Companions section 6), and **existing UPT training procedures are unchanged.** There is **no breeding project** and no husbandry record. Disabling never removes an animal or a record.
 
 ## 3. Training (reuses E11-M1)
 
@@ -44,7 +44,7 @@ The [Husbandry Record template](../Templates/HUSBANDRY-RECORD.md) points to the 
 
 ## 7. Scenario tests that must remain true
 
-1. Off by default; without it, Agriculture and companion rules work unchanged.
+1. Off by default. With it disabled: Agriculture works under its existing rules; E11-M1 mount and companion training works wherever E11-M1 is enabled; existing UPT training procedures are unchanged; only the supplementary husbandry and breeding procedures are unavailable.
 2. Training is a UPT project on the animal's record and never uses the trainer's advancement credit.
 3. A trained behavior gives no automatic bonus.
 4. A herd animal that becomes a companion is counted once.

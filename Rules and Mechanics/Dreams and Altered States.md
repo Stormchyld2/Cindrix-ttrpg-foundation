@@ -27,7 +27,7 @@ Use the **Scene Contract template** ([template](../Templates/SCENE-CONTRACT.md))
 1. **Entry and exit.** How the state begins and how it ends (waking, interruption, the substance wearing off), and whether a participant may leave early. **A participant may always leave a state that was not agreed to**; consented states may state limits, but **the right to withdraw at the table (safe exit) is never removed**.
 2. **Time.** The contract states how state time relates to real time on the F11 clock. **The state gives no free rest, no extra action and no healing.**
 3. **What carries over.** Information and memories as the contract says. **No resource appears or vanishes**: a dream item exists only as the contract says and **never duplicates or replaces a real possession**.
-4. **Lasting effect.** A lasting effect on a mind or body (a persistent fear, a compulsion) is an **affliction record** (Psychology section 8; Alchemy, Curses and Corruption section 8) and **requires an owner-approved profile**. **Without one, nothing lasts.**
+4. **Persistence and lasting effect.** The contract states what persists: **information, memories, existing injuries, conditions and other consequences governed by approved rules persist as the contract and those rules state.** **Only a newly introduced persistent affliction** (a persistent fear, a compulsion not already defined by an approved rule) is an **affliction record** (Psychology section 8; Alchemy, Curses and Corruption section 8) and **requires an owner-approved profile; without one, no such affliction is created.** **Entering or leaving a state never automatically heals, replenishes or resets consequences.**
 5. **No second Health pool.** Harm the contract says reaches the real body is applied **once** under the existing harm rules; other harm is narrative.
 6. **Agency.** **No state overrides a player's agency** or dictates what a character feels, thinks or does beyond what an existing, consented effect states.
 7. **Safeguards.** Psychology safeguards apply: consent, content boundaries, the right to stop.
@@ -40,7 +40,7 @@ A scene contract (one record per kind of state, reused wherever it appears) and,
 
 1. **An ordinary dream.** The GM narrates a character's dream at dawn. No check, no record.
 2. **A ritual vision.** A ritual (E05) names a contract: knowledge carries out, nothing reaches the body, no virtual asset persists, time passes at the real rate, exit is by waking. The participant may stop at any time.
-3. **A fever state.** A disease (F25) causes a delirium state: the contract states that harm does not reach the body from the delirium, that the participant's normal rest rules still govern recovery, and that no lasting effect exists without an approved profile.
+3. **A fever state.** A disease (F25) causes a delirium state: the contract states that harm does not reach the body from the delirium, that the participant's normal rest rules still govern recovery, and that no new persistent affliction exists without an approved profile (what the participant learned and any existing condition persist as stated).
 4. **A shared dream through a device.** The scene follows Technology section 12 and this section's prompts; each participant keeps one Health and one set of resources.
 
 ## 7. Scenario tests that must remain true
@@ -49,7 +49,7 @@ A scene contract (one record per kind of state, reused wherever it appears) and,
 2. An ordinary dream needs no check or record.
 3. No second Health pool; no resource appears or vanishes; no real possession is duplicated.
 4. Entering or leaving never duplicates resources, resets consequences or grants extra actions; exit never heals.
-5. A lasting effect needs an owner-approved affliction profile; otherwise nothing lasts.
+5. Information, memories and consequences governed by approved rules persist as the contract states; only a newly introduced persistent affliction needs an owner-approved profile; entering or leaving never heals, replenishes or resets anything.
 6. No state overrides player agency; safe exit and consent remain.
 7. This file adds no method or activation; the causing module names the contract.
 

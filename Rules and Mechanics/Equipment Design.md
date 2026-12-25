@@ -168,7 +168,7 @@ An item may carry several **advanced properties**: an **enchantment** (E05-M2), 
 3. **A new substance of the same kind replaces the earlier application** and **never stacks**; **the consumed substance is not recovered**. **Different effects** remain subject to the existing ability interaction, resistance and stacking rules.
 4. **Enchantments and coatings are not automatically incompatible**: both may be present, each valued and recorded separately, together inside the limits of section 15.
 5. **A cursed substance is an E09-M2 affliction record**; it is not a property of the item, and removal follows its own record.
-6. Harm from a coating uses **the item's existing profile and the cap of 3**; no new profile exists.
+6. **Harm.** The **ordinary weapon harm uses the weapon's existing profile** and the existing protection rules (cap of 3). **A separately delivered substance effect uses its own approved substance record and its governing exposure, resistance and harm procedures** (Alchemy, Curses and Corruption). **The weapon's harm profile does not determine the substance's potency.** Existing protection and stacking limits, single consumption, replacement of a same-kind application and compatibility with enchantments (rules 1 to 4) are unchanged. **No harm profile and no numerical value is introduced.**
 
 ## 20. Records and sheets (Part 2)
 

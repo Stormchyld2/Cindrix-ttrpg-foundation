@@ -86,7 +86,7 @@ A **vehicle record** may list **stations** (driver, gunner, navigator, lookout, 
 
 1. **At zero Hull the vehicle is disabled under F12B.** **Disablement alone never causes the automatic death of an occupant** (clarification 27).
 2. **A crash, sinking or fall is a hazard of its own** under F19C, **stated by the GM in words**, and its harm is **separate from harm to Hull** (F12B: no double counting). **Immediate collision or impact harm resolves normally** under the existing procedure.
-3. **Surviving occupants always get at least one round to respond** before a **subsequent developing** sinking, crash or comparable hazard completes, **unless the fiction has already ended it** (a vehicle already destroyed by the event). **This opportunity does not grant immunity** from existing harm, exposure or injury consequences, and **no new countdown tracker** is introduced.
+3. **Response opportunity (clarification 27).** **Immediate collision, impact and destruction harm resolves normally** under the existing procedure. **Disablement alone never causes automatic occupant death.** **Surviving occupants receive at least one round to respond before a subsequent developing sinking, crash or comparable hazard completes**; the fiction may not be used to remove that round from a hazard that is still developing. **The opportunity grants no immunity** from immediate harm, existing injury or exposure consequences, and it adds **no new countdown, action or tracker**.
 4. **Escape, rescue and recovery** use the existing exposure, injury and recovery rules (E12-Mb for water, air and vacuum). **Repair of a disabled vehicle** uses F21 and the existing repair rules; **Hull recovers only through repair.**
 
 ## 10. The vehicle record (additional fields)
@@ -101,7 +101,7 @@ The F12B vehicle record (Hull, Hull armor, speed class, enclosed or open) is unc
 2. **A mounted charge.** A rider moves with the movement action and attacks with the main action: no bonus, no harm step, no action. A lance ability the game approved is an E03 record, not a rule here.
 3. **An aerial pursuit.** A flying mount pursues a flier under the F12 chase using the E12-Mb air profile for breathing, exposure and movement; speed classes from F19E; no map.
 4. **Boarding a ship from a boat.** The GM states feasibility: alongside in calm water, with a ladder, boarding is routine movement; in a heavy swell it is uncertain and uses the governing skill or hazard procedure; two vessels at far range cannot be boarded by walking. Engaged range alone does not make it possible.
-5. **A sinking boat without automatic deaths.** A boat reaches zero Hull and begins to sink. The GM states the sinking as a hazard in words. Occupants get at least one round to act (swim, grab a line, free a passenger) before it completes; exposure and injury follow the existing rules; nobody dies merely because the Hull reached zero.
+5. **A sinking boat without automatic deaths.** A boat reaches zero Hull and begins to sink. The GM states the sinking as a hazard in words. Surviving occupants receive at least one round to act (swim, grab a line, free a passenger) before the developing sinking completes; any immediate impact harm, existing injuries and exposure follow the existing rules and are not removed by that round; nobody dies merely because the Hull reached zero.
 6. **A crew that never multiplies actions.** A wagon with a driver, a lookout and a bow gunner: the driver maneuvers (main action), the gunner works the weapon (main action), the lookout watches (own action). The wagon takes no action of its own. Swapping the gunner for a second crew member in the same round does not let the weapon fire twice.
 7. **A thrown rider.** A critical failure at a gallop throws the rider: Low profile, once. The mount runs off unless bonded or tied (F19A).
 8. **A fall from a tower platform.** The GM applies the existing height band for the actual drop; no mounted table.
@@ -114,7 +114,7 @@ The F12B vehicle record (Hull, Hull armor, speed class, enclosed or open) is unc
 3. Movement while mounted is counted once; the mount's turn never gives the rider a second movement allowance.
 4. A mount under effective player tactical control counts toward the command limit whether or not it attacks.
 5. Boarding requires fictional feasibility; engaged range alone never makes it possible; no mandatory boarding check exists.
-6. A disabled or sinking vehicle never kills occupants automatically; surviving occupants get at least one round; harm to Hull and to occupants are separate and counted once.
+6. A disabled vehicle never kills occupants automatically; immediate collision, impact and destruction harm resolves normally; surviving occupants receive at least one round before a subsequent developing hazard completes, with no immunity from existing harm and no countdown, action or tracker; harm to Hull and to occupants are separate and counted once.
 7. A crew never multiplies vehicle actions, and changing operators never bypasses station restrictions, cadence, reload or cost.
 8. No map, grid or measured distance is required.
 9. Thrown-rider harm is the existing Low profile; other falls use the existing procedures and height bands; no mounted fall table exists.
@@ -140,7 +140,7 @@ The F12B vehicle record (Hull, Hull armor, speed class, enclosed or open) is unc
 1. A **vehicle with no crew** (an autonomous or unmanned vehicle) has no station crew; its controller acts under section 7 rule 4.
 2. A **mount that is also a vehicle** (a ridden construct) uses both records only as the game states; nothing is counted twice.
 3. A **creature too large to board** or a vehicle beyond Hull 20 waits for E12-Mc.
-4. Where the **fiction ends the hazard at once** (a vehicle blown apart), section 9 rule 3 does not give a round that the fiction has already removed, but harm still resolves normally and **no automatic death** follows from disablement alone.
+4. A vehicle **destroyed outright by an event** takes the immediate collision, impact and destruction harm of section 9 rule 2 normally. **That is immediate harm, not a developing hazard**, so it is resolved under the existing procedure; **it is never a reason to withhold the response round from a hazard that is still developing** (a boat that is sinking, a craft that is still falling), and **disablement alone causes no automatic death**.
 
 ## 15. Judgment-call register
 

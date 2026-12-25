@@ -57,3 +57,16 @@ Results: see the read-back note below. **Unresolved findings:** none known. **Re
 ## 8. Read-back (self-verification)
 
 Fresh clone of `main` at `a715bdc` (implementation commit): 74 of 74 scripted checks passed; 0 broken links across 151 Development, Rules, Templates, Game Master, archive-index and evidence files; the 51-check acceptance regression passed in the working tree. This is self-verification only. Two pre-existing anchor warnings in the IS-006 evidence file were already present and are outside this work.
+
+## 9. Targeted corrections (owner message 2026-12-25 01:45Z, CH-0070)
+
+Atlas passed SUP-4b and found four issues at `0d87ae0`; all four corrected in one cycle (self-verification only):
+
+| Finding | Corrected passage | Interfaces |
+|---|---|---|
+| W6-V01 | Mounted and Vehicle Combat section 9 rule 3, section 14 exception 4, example 5, scenario test 6 | F12B, F19C, E12-Mb |
+| W6-V02 | Equipment Design section 19 rule 6 | Alchemy, Curses and Corruption (substance record), Combat cap of 3 |
+| SUP5-V01 | Dreams and Altered States section 4 rule 4, example 3, scenario test 5 | Technology section 12, Psychology section 8 |
+| SUP5-V02 | Animal Husbandry section 2, scenario test 1, SUP5-HUSBANDRY row, HUSBANDRY-RECORD template | Agriculture, Mounts and Companions section 6, UPT |
+
+Superseded passages: [Wave 6 and SUP-5 Corrections](../../../Archive/Superseded%20Material/Wave%206%20and%20SUP-5%20Corrections.md) (12 entries, SHA-256). Targeted scenario checks (script `verify_w6c.py`) and the regression are recorded below in the read-back. Wave 7, SUP-2b and Wave 8 were not implemented.
