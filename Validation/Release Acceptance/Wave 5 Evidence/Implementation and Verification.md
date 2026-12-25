@@ -47,4 +47,4 @@ See section 7 for the commit. Scripted checks (Wave 5 script) cover: file and se
 
 ## 7. Read-back
 
-Recorded after the commit and fresh-clone read-back (appended below).
+Content commit `7ff7c6a23a3c7f5717081aaf9e682282c1bc5e8b` on main (pushed). Fresh clone of main at that revision: Wave 5 script 188 of 188 pass; relative-link check zero broken. The Wave 2 and 3 and Wave 4 scripts still pass except assertions that state the earlier waves' pre-acceptance or pre-Wave 5 condition (template count, Wave 5 not started, status wording, section-number numerals), which the Wave 5 script supersedes. This read-back is self-verification, not independent verification.
