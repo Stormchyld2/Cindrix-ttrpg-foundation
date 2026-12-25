@@ -1,6 +1,6 @@
 # Large Vessels and Spacecraft
 
-**Status of this file.** E12-Mc (large vessels and spacecraft) is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted and not closed.** Approval authority: owner decisions E12-Mc-D01 to D04 (Option A each, CF-257 to CF-260) and binding clarification 29 (CF-256), released by the owner's acceptance of E12-Ma, E12-Mb, E14-M1 and E14-M2 (CF-290, CF-291).
+**Status of this file.** E12-Mc (large vessels and spacecraft) is **implemented and self-verified on 2026-12-25, independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-292, accepted baseline `2b464e4`, including judgments J1 to J3). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Approval authority: owner decisions E12-Mc-D01 to D04 (Option A each, CF-257 to CF-260) and binding clarification 29 (CF-256), released by the owner's acceptance of E12-Ma, E12-Mb, E14-M1 and E14-M2 (CF-290, CF-291).
 
 **What this file is.** An **optional module, off by default**, that lets a game record a **large vessel as a collective of sections**, a **spacecraft as a vessel record in an existing environment profile**, **vessel weapons as ordinary item records**, and **voyages by the existing supply and crew rule**. **It adds no section list, no spacecraft class, speed, orbital mechanic or drive type, no ship-scale harm band, no vessel-wide Hull pool and no number.** The only numbers here are the existing rules it cites.
 
@@ -138,4 +138,4 @@ Use the [Vehicle Record template](../Templates/VEHICLE-RECORD.md) (its **section
 
 (a) Every decision E12-Mc-D01 to D04 and clarification 29 has complete rules, a template, examples and tests; (b) off means nothing changes; (c) one profile and several, any genre; (d) one authoritative state per Hull, resource and dependency; (e) references resolve; (f) desk checks recorded in the Wave 7 evidence; (g) paper only, no grid.
 
-**Outstanding:** independent verification, owner acceptance, calibration and human playtesting. Nothing here is accepted.
+E12-Mc is accepted (CF-292). **Outstanding:** calibration, human playtesting and paper-play usability.

@@ -78,3 +78,4 @@ Verification status of the integration is recorded in the [verification report](
 | CM-0059 | 2026-12-25 | Phase 2 | E12-Ma, E16-M2, SUP-4b, SUP-5 formally accepted; Wave 7 and SUP-2b released | Acceptance recorded; implementation of released packages follows | see Development Register | CF-291; CH-0071; DL-0083 |
 | CM-0060 | 2026-12-25 | Phase 2 | E12-Mc implemented and self-verified | Awaiting Atlas's independent verification and owner acceptance | see Development Register | CH-0072; DL-0084 |
 | CM-0061 | 2026-12-25 | Phase 2 | SUP-2b implemented and self-verified | Awaiting Atlas's independent verification and owner acceptance | see Development Register | CH-0073; DL-0085 |
+| CM-0062 | 2026-12-25 | Phase 2 | E12-Mc formally accepted; Wave 8 (E13-M1) released | Acceptance recorded; implementation follows | see Development Register | CF-292; CH-0074; DL-0086 |

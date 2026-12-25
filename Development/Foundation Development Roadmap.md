@@ -986,3 +986,7 @@ E12-Mc (large vessels and spacecraft) was implemented and self-verified (CH-0072
 ### SUP-2b implemented — 2026-12-25
 
 SUP-2b (advanced infrastructure, utilities, communications and research; SUP2b-D01, CF-282, with binding clarifications 36 and 37) was implemented and self-verified (CH-0073) as Part 2 of [Information and World Activity](../Rules%20and%20Mechanics/Information%20and%20World%20Activity.md), with the new RESEARCH-RECORD template and Optional Rules row SUP2B-TECH. **Independent verification and owner acceptance are outstanding; nothing is accepted.** Waves 8 to 10 are not started.
+
+### E12-Mc accepted; Wave 8 released — 2026-12-25 (02:00Z)
+
+After Atlas's independent verification the owner formally accepted E12-Mc at `2b464e4` (CF-292, judgments J1 to J3). Wave 8 (E13-M1, mass combat and siege warfare) is released. E17-M2 follows E13-M1 acceptance. Calibration, playtesting and release acceptance are outstanding.

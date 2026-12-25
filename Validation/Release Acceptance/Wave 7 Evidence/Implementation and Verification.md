@@ -33,3 +33,7 @@ Results: see the read-back note. Unresolved findings: none known. Remaining gate
 ## 6. Read-back (self-verification)
 
 Fresh clone of `main` at `003182d`: 39 of 39 E12-Mc scripted checks passed (decision and clarification coverage, 12-cell module row, 46 templates and inventory counts, MI-064 in both tables, CAN-089, CH-0072, DL-0084, CM-0060, archive SHA-256 recomputation, "not accepted" banner, E12-Ma sections 9 and 14 untouched); the 16 targeted correction checks and the 51-check acceptance regression passed; 0 broken links in 179 Development, Rules, Templates, Game Master, archive and evidence files except one pre-existing relative link inside the verbatim archive file `Blackbox Superseded Passages.md`. Self-verification only.
+
+## 7. Owner acceptance (2026-12-25, CF-292)
+
+Atlas's independent substantive verification passed and the owner formally accepted E12-Mc at accepted baseline `2b464e4`, including judgments J1 to J3. Sections 1 to 6 are preserved as the historical record. The parent VEHICLE-RECORD Hull field is inapplicable for sectioned vessels. Self-verification, independent verification and acceptance remain distinct; calibration, human playtesting, paper-play usability and final release acceptance are outstanding.

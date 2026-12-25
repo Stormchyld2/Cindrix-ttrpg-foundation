@@ -4,7 +4,7 @@ Controlling standard: [Rules Development Standards](../Governance/RULES-DEVELOPM
 
 - **Record ID:**
 - **Vehicle and kind:** <!-- A mount with rider, a cart, a boat, a flying craft, a vehicle. Words only. -->
-- **Hull and Hull armor:** <!-- The existing F12B Hull and Hull armor 0 to 3 as the game's entry states them. No new value here. -->
+- **Hull and Hull armor:** <!-- The existing F12B Hull and Hull armor 0 to 3 as the game's entry states them. No new value here. **Inapplicable for a sectioned vessel**: a vessel recorded as a collective of sections has no parent Hull; each section record carries its own Hull and Hull armor ([Vessel Section template](VESSEL-SECTION.md)), and there is no vessel-wide Hull pool. -->
 - **Speed class:** <!-- The existing F19E speed class. -->
 - **Stations and crew:** <!-- Each station, who holds it, what that station may do on its own turn. A character holds one station at a time. No extra action. -->
 - **Controller:** <!-- Who steers or directs; for a mount, the rider; counts toward the command limit where Mounts and Companions applies. -->
