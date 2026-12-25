@@ -7,7 +7,7 @@
 - **Phase 1 and Phase 2 are unchanged.** U01 to U17 remain owner-approved and documented (verification pending); U18 to U21 and E01 to E18 remain outstanding, none implemented or resumed by the integration. Mechanical remediation (open findings IS-001 to IS-010) is a separately authorized assignment, not begun.
 - **Phase 3 (establish the template repository) is fulfilled as to organization.** The Phase 3 layout below ("intended functional structure") is superseded by the permanent architecture in [Repository Standards](../Governance/REPOSITORY-STANDARDS.md), which retains the existing Rules and Mechanics, Characters and Game Master paths. The Phase 3 statement that the template should contain no mandatory fictional history, named species, kingdoms, gods, corporations, equipment catalogues or other setting-specific content remains a requirement; Blackbox-derived content currently in the Foundation does not yet satisfy it (IS-006).
 - **Phase 4 (standardized development templates) is in progress, not complete.** Sixteen framework templates were imported and twenty-five were newly completed (41 in all, including the seven supplementary-track record templates, CH-0064); the 24 Phase 4 types and their coverage are listed in the [Template Inventory](../Templates/TEMPLATE-INVENTORY.md).
-- **Phase 5 (validation and release) is outstanding.** The criteria below stand and are extended by [Template Maintenance](../Governance/TEMPLATE-MAINTENANCE.md): actual human playtesting with documented resolution or owner-approved disposition of material findings, cross-system integration verification, mechanical calibration and balancing, and the owner's explicit acceptance. GitHub template status remains disabled until that acceptance. Organizational integration completion is not Foundation acceptance.
+- **Phase 5 (validation and release) is outstanding.** The criteria below stand and are extended by [Template Maintenance](../Governance/TEMPLATE-MAINTENANCE.md): cross-system integration verification, applicable universal mechanical checks and the owner's explicit acceptance. Human playtesting and setting-specific calibration are transferred to derived games by owner decision of 2026-12-25. GitHub template status remains disabled until that acceptance. Organizational integration completion is not Foundation acceptance.
 - **Phase 6 (future game-development workflow)** is the derived-game lifecycle in the [Development Lifecycle](../Governance/DEVELOPMENT-LIFECYCLE.md) (eight steps, with overlap permitted) and the derived-game initialization procedure in [Project Initialization](../Governance/PROJECT-INITIALIZATION.md).
 - The earlier direction of copying completed Cindrix mechanics into ttrpg-foundations at v1.0 is superseded (CF-002).
 
@@ -328,7 +328,7 @@ Perform a substantive completeness audit.
 
 Validate cross-module compatibility.
 
-Conduct mechanical and human playtesting.
+Conduct applicable mechanical verification; human playtesting belongs to derived games.
 
 Produce a standalone System Reference Document.
 
@@ -820,7 +820,7 @@ Preservation of existing approved decisions.
 
 Clear separation of approved and proposed mechanics.
 
-Mechanical validation and appropriate playtesting.
+Mechanical validation, crediting accepted evidence; human playtesting in derived games.
 
 Version control and inheritance procedures.
 
@@ -872,7 +872,7 @@ The source's earlier progress snapshots are historical and do not constitute cur
 
 ## Supersession record — 2026-12-22
 
-Preserved for provenance. The statements of this roadmap superseded by the owner's decisions of 2026-12-22 are: (1) the Phase 3 "intended functional structure" (superseded by CF-003); (2) the sequence in which the template repository is established after Phase 2 (the organizational framework was integrated before further mechanical development, CF-002); (3) the Phase 6 ten-step workflow (restated as the eight-step derived-game lifecycle, CF-007); and (4) any reading that Foundation acceptance needs no human playtesting (CF-013 requires it). No Phase 1 or Phase 2 package was removed or reordered.
+Preserved for provenance. The statements of this roadmap superseded by the owner's decisions of 2026-12-22 are: (1) the Phase 3 "intended functional structure" (superseded by CF-003); (2) the sequence in which the template repository is established after Phase 2 (the organizational framework was integrated before further mechanical development, CF-002); (3) the Phase 6 ten-step workflow (restated as the eight-step derived-game lifecycle, CF-007); and (4) any reading that Foundation acceptance needs no human playtesting (CF-013 formerly required it; superseded by the owner on 2026-12-25). No Phase 1 or Phase 2 package was removed or reordered.
 
 ## Owner-approved expansion supplement — 2026-12-24
 
@@ -1018,3 +1018,7 @@ After Atlas's independent verification the owner formally accepted E18-M2 at `da
 ### Targeted balance corrections (CF-308) — 2026-12-25
 
 The owner authorized BAL-01 to BAL-08 before final mechanical freeze consideration. Implemented on the existing Closing Package 2 branch, not main: three default skill attributes, related dependencies and task-alternative and competency clarifications. The approved wider architecture and other values remain; no further expansion or phase advancement authorized. See the [Decision Register](DECISION-REGISTER.md) and [Closing Package 2 Targeted Completion Report](../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/Closing%20Package%202%20Targeted%20Completion%20Report.md). Independent verification, owner acceptance, human testing and calibration remain outstanding.
+
+
+## Current closing directive — 2026-12-25
+The owner authorizes CL-01–10 in the [Consolidated Closing Checklist](Consolidated%20Closing%20Checklist.md). This supersedes the separate Package 3 human playtesting phase and earlier Foundation human testing gates. Credit accepted verification, complete genuine outstanding checks, then proceed to closure and release subject to substantive evidence. Historical status entries above remain historical, not current requirements.
