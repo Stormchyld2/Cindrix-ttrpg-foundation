@@ -217,6 +217,7 @@ A **robot or AI** uses the [NPC or creature template](../Templates/NPC-OR-CREATU
 | Crafting | Repair (F21) |
 | Abilities and Talents | Ability records, stacking, resistance |
 | Psychic Abilities | Consent safeguards for any control of a player character |
+| Information and World Activity Part 2 (SUP-2b) | Channel, network and research records refer to device and power records; technology label is not a level |
 
 ## 19. Open items (Part 2)
 

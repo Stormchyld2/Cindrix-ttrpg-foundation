@@ -56,3 +56,4 @@ Superseded text is never active. Moving text here requires documented authority,
 ## Development scope
 
 Foundation development.
+- [SUP-2b Implementation](SUP-2b%20Implementation.md): status wording, a module row and two templates replaced by the implementation of SUP-2b (CH-0073), originals verbatim with SHA-256

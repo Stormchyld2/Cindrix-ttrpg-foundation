@@ -24,7 +24,7 @@ Areas 7, 13, 14 and 17 belong to E01, E09, E08 and E13 and are not here. Parts o
 | SUP-2a | Areas 8, 11, 12, 19, accepted-rule parts | Wave 0 | None open | 4 |
 | SUP-3 | Area 18 | Wave 0 | None open | 1 |
 | SUP-4a | Area 10, RD-008, FEX-33 | Wave 0 | None open | 3 |
-| SUP-2b | Technology and equipment parts of areas 8, 12 and 19 | SUP-2a, E14-M1 (accepted), E16-M2 | SUP-2a and E16-M2 (Wave 6, approved, not yet implemented) | 1 |
+| SUP-2b | Technology and equipment parts of areas 8, 12 and 19 | SUP-2a, E14-M1 (accepted), E16-M2 | SUP-2a and E16-M2 (both accepted; implemented and self-verified 2026-12-25, CH-0073; verification and acceptance outstanding) | 1 |
 | SUP-4b | FEX-32 optional lifepath | SUP-4a, E01-M1 and E02-M1 (both accepted) | SUP-4a | 1 |
 | SUP-5 | Areas 15 and 16; FEX-41 layer 3 | SUP-1, E06-M1 and E07-M1 (accepted), E11-M1 and E14-M2 (Wave 5) | SUP-1, and Wave 5 acceptance | 2 |
 

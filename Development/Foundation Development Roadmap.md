@@ -982,3 +982,7 @@ After Atlas's independent verification and closure of W6-V01, W6-V02, SUP5-V01 a
 ### E12-Mc implemented — 2026-12-25
 
 E12-Mc (large vessels and spacecraft) was implemented and self-verified (CH-0072). **Independent verification and owner acceptance are outstanding; nothing is accepted.** E13-M1 starts when E12-Mc is accepted. SUP-2b is implemented in a separate thread.
+
+### SUP-2b implemented — 2026-12-25
+
+SUP-2b (advanced infrastructure, utilities, communications and research; SUP2b-D01, CF-282, with binding clarifications 36 and 37) was implemented and self-verified (CH-0073) as Part 2 of [Information and World Activity](../Rules%20and%20Mechanics/Information%20and%20World%20Activity.md), with the new RESEARCH-RECORD template and Optional Rules row SUP2B-TECH. **Independent verification and owner acceptance are outstanding; nothing is accepted.** Waves 8 to 10 are not started.

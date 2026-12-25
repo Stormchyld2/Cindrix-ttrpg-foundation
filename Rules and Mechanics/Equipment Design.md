@@ -203,6 +203,7 @@ Use the existing equipment, weapon, recipe, enchantment, device, power source an
 |---|---|
 | Rituals and Enchantment (E05-M2) | Enchantment record, charges, host damage, transfer (clarification 16) |
 | Technology (E14-M1, E14-M2) | Device and power source records (clarification 13); device-assisted checks |
+| Information and World Activity Part 2 (SUP-2b) | Prototype of an advanced item: valuation and collective balance review before acceptance |
 | Alchemy, Curses and Corruption (E09) | Substance and curse records |
 | Crafting; Universal Progress Tracking | Modification as a project; repair |
 | Combat | Cap of 3, one reaction, harm profiles |
