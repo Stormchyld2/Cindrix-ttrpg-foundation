@@ -6,9 +6,14 @@ Own the paper character sheets and worksheets used to record characters.
 
 ## Intended contents
 
-Printable Markdown masters of the paper character record. Each aid carries the standard header block from the [Phase 4 Production Standard](../../Templates/PHASE-4-PRODUCTION-STANDARD.md). A sheet records mechanics; it never defines them. [Field Map](Field%20Map.md) ties every field group to its controlling rule section.
+**Players start here.**
 
-**Core sheet (five logical pages; print for every character)**
+1. **Printable character sheets** (US Letter, monochrome, ready to print): the universal five-page sheet as five physical pages, [combined PDF](Printable%20Forms/pdf/character-sheet-complete-5-pages.pdf) or one PDF per page in [Printable Forms/pdf](Printable%20Forms/README.md). Optional module sheets and supporting records are separately selectable in [Module Sheets](Printable%20Forms/Module%20Sheets) and [Supporting Records](Printable%20Forms/Supporting%20Records). The editable layout masters are the HTML files beside each PDF. See the [Printable Forms README](Printable%20Forms/README.md).
+2. **[Character Sheet Guide](Guide/README.md)**: the separate player-facing explanation of every field (what it is, how to complete it, where the starting value comes from, calculation, when it changes, what to record in play, related fields, common mistakes, examples and controlling rules). The working sheets carry labels and writing space only; the explanations live in the guide.
+
+**Development and verification resources (not player-ready).** The Markdown masters below and the [Field Map](Field%20Map.md) keep complete source references, approval classifications, formula provenance and field-level traceability. They run to many printed pages, carry development metadata and are not meant to be printed or used at the table.
+
+**Core sheet masters (five logical pages)**
 
 - [Page 1 - Primary Character Sheet](Core%20Sheet%20Page%201%20-%20Primary%20Character%20Sheet.md)
 - [Page 2 - Competencies and Advancement](Core%20Sheet%20Page%202%20-%20Competencies%20and%20Advancement.md)
@@ -16,26 +21,15 @@ Printable Markdown masters of the paper character record. Each aid carries the s
 - [Page 4 - Finances and Resources](Core%20Sheet%20Page%204%20-%20Finances%20and%20Resources.md)
 - [Page 5 - Character Dossier](Core%20Sheet%20Page%205%20-%20Character%20Dossier.md)
 
-**Supporting records (print when the situation arises)**
+**Supporting record masters**
 
 - [Supplementary Condition Records](Supplementary%20Condition%20Records.md)
 - [Development Ledger and Credential Record](Development%20Ledger%20and%20Credential%20Record.md)
 - [Party Record](Party%20Record.md)
 
-**Module add-on sheets (print only if the campaign switches the module on)**
+**Module sheet masters**
 
-- [Abilities, Talents and Classes](Module%20Sheet%20-%20Abilities%20Talents%20and%20Classes.md)
-- [Magic and Spellcasting](Module%20Sheet%20-%20Magic%20and%20Spellcasting.md)
-- [Rituals and Enchantment](Module%20Sheet%20-%20Rituals%20and%20Enchantment.md)
-- [Divine and Supernatural](Module%20Sheet%20-%20Divine%20and%20Supernatural.md)
-- [Psychic Abilities](Module%20Sheet%20-%20Psychic%20Abilities.md)
-- [Summoning and Transformation](Module%20Sheet%20-%20Summoning%20and%20Transformation.md)
-- [Alchemy, Curses and Corruption](Module%20Sheet%20-%20Alchemy%20Curses%20and%20Corruption.md)
-- [Technology and Augmentation](Module%20Sheet%20-%20Technology%20and%20Augmentation.md)
-- [Companions and Mounts](Module%20Sheet%20-%20Companions%20and%20Mounts.md)
-- [Species Profile](Module%20Sheet%20-%20Species%20Profile.md)
-- [Belief, Membership and Obligations](Module%20Sheet%20-%20Belief%20Membership%20and%20Obligations.md)
-- [Followers and Helpers](Module%20Sheet%20-%20Followers%20and%20Helpers.md)
+- [Abilities, Talents and Classes](Module%20Sheet%20-%20Abilities%20Talents%20and%20Classes.md); [Magic and Spellcasting](Module%20Sheet%20-%20Magic%20and%20Spellcasting.md); [Rituals and Enchantment](Module%20Sheet%20-%20Rituals%20and%20Enchantment.md); [Divine and Supernatural](Module%20Sheet%20-%20Divine%20and%20Supernatural.md); [Psychic Abilities](Module%20Sheet%20-%20Psychic%20Abilities.md); [Summoning and Transformation](Module%20Sheet%20-%20Summoning%20and%20Transformation.md); [Alchemy, Curses and Corruption](Module%20Sheet%20-%20Alchemy%20Curses%20and%20Corruption.md); [Technology and Augmentation](Module%20Sheet%20-%20Technology%20and%20Augmentation.md); [Companions and Mounts](Module%20Sheet%20-%20Companions%20and%20Mounts.md); [Species Profile](Module%20Sheet%20-%20Species%20Profile.md); [Belief, Membership and Obligations](Module%20Sheet%20-%20Belief%20Membership%20and%20Obligations.md); [Followers and Helpers](Module%20Sheet%20-%20Followers%20and%20Helpers.md)
 
 **Assembly by campaign configuration (paper only; no software; no Blackbox defaults)**
 
@@ -45,7 +39,7 @@ Printable Markdown masters of the paper character record. Each aid carries the s
 - Continuation: carry the same pages forward and use the ledger and Page 2 records; revise nothing by memory.
 - Campaign-configuration values (slot bases, CDR thresholds, personal competency budget, lifestyle costs, starting funds) are left blank: the Foundation supplies none.
 
-**Layout status.** The five core "pages" are logical pages: in digital render the Markdown masters run to several printed pages each, and tables with eight or more columns read better in landscape. Final one-page layout, styling, PDF and fillable forms remain open (see [Character Sheets](../Character%20Sheets.md)). No physical print, insertion, readability or playtest check has been performed.
+**Layout status.** The printable forms render to exactly five US Letter portrait pages for the core sheet (digital render; no physical print test). Module sheets and supporting records are US Letter landscape forms of one to four pages each. Physical print, handwriting-space, readability and human usability testing are not performed. See the [print verification record](../../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/Character%20Sheet%20Print%20Verification.md).
 
 ## Subject ownership
 

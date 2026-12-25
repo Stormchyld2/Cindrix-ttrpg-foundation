@@ -31,7 +31,7 @@ Source: [Combat, Resolution](../../../Rules%20and%20Mechanics/Combat.md#resoluti
 | 1 Declare | Intent, target, feasibility. Routine and impossible are settled before rolling. |
 | 2 Attack target | Existing relevant skill, contextual attribute adjustment, highest applicable competency bonus, difficulty and distinct modifiers. Possible uncertain target clamps to 1–99. |
 | 3 Defense | An aware eligible defender with a reaction declares **DEX evasion** or an applicable **Close Combat defense** before dice. |
-| 4 Roll | One D100 each. Natural 01 critical success; 100 critical failure. Exceptional ≤ floor(T/5); strong ≤ floor(T/2); standard ≤ T; otherwise failure. Compare category, then signed margin. |
+| 4 Roll | One D100 each. Natural 01 critical success; 100 critical failure. Exceptional ≤ floor(T/5); strong ≤ floor(T/2); standard ≤ T; otherwise failure. Compare category, then signed margin (within the same category an opposed side's signed margin is its final target minus its natural roll, T − r; the larger wins, equal is a tie; a side that fails does not win; [Resolution, Before the roll, step 4](../../../Rules%20and%20Mechanics/Resolution.md#before-the-roll); a clarification with no mechanical effect, which the NPC group-conflict text labels provisional, see finding F-B1-07). |
 | 5 Harm | A successful harmful attack rolls harm (section 3). |
 | 6 Consequences | Protection, injury, conditions, resource changes. |
 
@@ -41,6 +41,22 @@ Source: [Combat, Resolution](../../../Rules%20and%20Mechanics/Combat.md#resoluti
 - Position is abstract: **engaged, near, far, out of reach.** Equipment defines feasibility. Complete obstruction prevents a direct attack.
 - Cover: partial **−10**, substantial **−20** on the attack, only when not already included in difficulty. Never double-count cover, armor or impairment.
 - Unarmed, ranged, offensive spells and other applicable abilities use this same procedure.
+
+### Standard actions (F11A; approved working procedures, playtest required, U21-D10)
+Source: [Time and Actions F11A](../../../Rules%20and%20Mechanics/Time%20and%20Actions.md#f11a--standard-actions). Each round: one main action, one movement allowance, one reaction; nothing is banked; brief speech and dropping an item are incidental. If an action is not listed the GM sorts it by what it demands (a hand and a moment is a movement, concentration or effort is a main action, an instant answer to something done to the character is a reaction).
+| Action | Costs | Check | Effect |
+|---|---|---|---|
+| Attack | Main | Skill, against a reaction | Strike, shoot or throw |
+| Grab, restrain, escape | Main | Opposed Close Combat or Athletics | Establish, tighten or break a hold |
+| Reload or clear | Movement or main per equipment entry | None unless a malfunction | Ready a weapon again |
+| Move; Dash | Movement; main (a second movement allowance) | None | Walk the allowance |
+| Stand up | Movement | None | End prone (dropping prone is incidental) |
+| **Help** | Main | None | Materially assist one ally within reach; the ally's next check before the helper's next turn gets +5 (the R02 helper bonus: up to two helpers, total never above +10); helper shares R02 consequences; cannot raise a reaction already declared |
+| **Take cover** | Movement | None | Reach partial or substantial cover (−10 or −20 to attacks against you); already beside the cover is incidental; cover that does not block a line of fire gives nothing |
+| **Use item** | Free if incidental and in hand; movement to draw or switch a ready item; main to retrieve from a pack or use anything complex | Only the check the owning system names | Spends the action it costs; no extra action |
+| **Operate or interact** | Movement if brief; main if strength, care or two steps | Only if uncertain | Open an unlocked door, work a lever, hand an item over; a locked or jammed barrier is not interaction (physical security, F15A) |
+| Observe or search; Stabilize; Defend; Communicate | Main; main; reaction; incidental or main | PER/Search; Medicine; DEX evasion or Close Combat; social skill only if uncertain | Owners: F15, F13, F12, F16 |
+**Not active (Proposed, deferred outside v1.0; Decision F, CF-295):** Aim, the dedicated Hide action, Hunker down, Ready, Delay and the special surprise procedure. Hiding still works by ordinary resolution (one opposed Stealth check where the fiction offers something to hide behind).
 
 ## 3. Harm and protection
 Source: [Combat, Harm and protection](../../../Rules%20and%20Mechanics/Combat.md#harm-and-protection), CAN-005#harm-and-protection; [2. Universal harm system](../../../Rules%20and%20Mechanics/Combat.md#2-universal-harm-system).

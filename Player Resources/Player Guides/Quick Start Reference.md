@@ -20,10 +20,11 @@ One page to start playing. Everything here is stated in full by the rule it cite
 3. **Friends help.** One or two helpers add +5 each (maximum +10) if they can really contribute.
 4. **Rounds are six seconds.** On your turn you get one main action, one movement and one reaction.
 5. **When someone is hit, roll one D20** for harm and use the Player Combat Sheet; at 0 HP you are down, not dead.
+6. **Contests are opposed.** In an attack the defender chooses evasion or Close Combat before the dice; both roll; the attacker must **succeed and strictly win**: the higher degree of success wins, and at the same degree the larger signed margin (your target minus your natural roll) wins. A tie, or both failing, means nothing happens (no hit).
 
 ## Where to find things on your sheet
 
-Page 1: attributes (Base and Modifier), skills, derived statistics and initiative. Page 2: competencies. Page 3: equipment and weapons. Page 4: money. Page 5: who you are. Combat details are in the Player Combat Sheet, not on the character sheet.
+Print the five-page [character sheet](../../Characters/Character%20Sheets/Printable%20Forms/README.md) and keep the [Character Sheet Guide](../../Characters/Character%20Sheets/Guide/README.md) beside you for how to fill in each field. Page 1: attributes (Base and Modifier), skills, derived statistics and initiative. Page 2: competencies. Page 3: equipment and weapons. Page 4: money. Page 5: who you are. Combat details are in the Player Combat Sheet, not on the character sheet. Optional module sheets are used only if your table has switched that module on.
 
 ## Next steps
 

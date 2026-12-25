@@ -50,7 +50,7 @@ Optional, game content. The record states what it is, who judges, what *unmet* m
 ## 8. Starting experience (CAN-059#10-starting-experience-e02-m1-d04-rd-010)
 Only **Standard creation** has numbers. A profile slot exists for other configurations; they are proposed by the game and approved with balance verification before use. Labels such as Novice or Experienced carry no mechanics, grant no competency and give no second budget. Pregenerated characters use the same validation.
 
-## 9. On the sheet (CAN-059 §11 (no Index row))
+## 9. On the sheet (CAN-059#11-records-and-sheets)
 Only where the module is used: class (and subclass or specialization) by name, granted ability records each marked learned or membership-dependent, and any obligation note. A classless character shows none.
 
 ## 10. Tests that must remain true (CAN-059 §13 (no Index row))

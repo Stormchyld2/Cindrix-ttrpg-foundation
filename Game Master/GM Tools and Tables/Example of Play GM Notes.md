@@ -9,7 +9,7 @@ Foundation baseline: Cindrix-ttrpg-foundation, branch claude/project-thread-x9cv
 Aid revision: CP2-2 (2026-12-25)
 Controlling rules: CAN-023 Resolution; CAN-027 Time and Actions; CAN-005 Combat; CAN-014 Injuries and Recovery; CAN-022 Psychology; CAN-094 Universal Progress Tracking; CAN-016 Investigation; Game Master Rules (GM-02 telling the players); Campaign Management (GM-18 minimum session record)
 Modules required: none
-Status classes shown: Approved; [PROVISIONAL] where marked. GM-02, GM-18 and F12C parts are classified Unresolved in the Rule-Level Index while their approvals are reconciled (Closing Package 2 finding R-1); this aid points to them as the owning text and does not certify them.
+Status classes shown: Approved; [PROVISIONAL] where marked. GM-02, GM-18 and F12C are classified in the Rule-Level Index by the CF-305 reconciliation (none Unresolved; F12C Mixed with its numbers Provisional); this aid points to them as the owning text and does not certify them.
 This aid is derived. It is not rules authority.
 ```
 

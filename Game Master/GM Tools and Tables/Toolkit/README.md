@@ -21,7 +21,7 @@ Print what you need and lay the sheets on the table, keep them in a binder, or h
 
 - Core sheets need no optional module. Optional-module sheets name the module they need; leave out sheets for disabled modules.
 - Sheets marked GM ONLY (paired BEGIN and END bands) are for the GM. Do not display them to players.
-- Labels: [PROVISIONAL] provisional value; [PLAYTEST] approved, playtest required; [UNRESOLVED] classified Unresolved in the Canon Rule-Level Index and shown as written, not certified. Proposed and Superseded rules are not on any sheet.
+- Labels: [PROVISIONAL] provisional value; [PLAYTEST] approved, playtest required; [UNRESOLVED] is not used: no section is Unresolved in the Canon Rule-Level Index after the CF-305 reconciliation. Proposed and Superseded rules are not on any sheet.
 - Content is genre-neutral. Hazard and animal catalogue entries are not reproduced; use the game's own entries.
 - Session Zero is not duplicated: use the GM-16 printable worksheet in [Campaign Management](../../Campaign%20Management.md).
 - Digital checks and coverage are recorded in the [coverage and print checks](../../../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/GM%20Toolkit%20Coverage%20and%20Print%20Checks.md). Physical validation has not been performed.

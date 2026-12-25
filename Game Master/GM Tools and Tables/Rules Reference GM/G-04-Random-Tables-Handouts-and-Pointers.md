@@ -30,8 +30,8 @@ Source: [Game Master Rules](../../Game%20Master%20Rules.md). GM-11 and GM-13: **
 - **At the table:** hand over when found; let players write on them; do not explain a misreading (correction comes through another route); keep a GM copy with reliability notes; paper is enough.
 - Source example (illustrative, any setting) and judgment-call register: [source](../../Game%20Master%20Rules.md#6-example-illustrative-any-setting). Not playtested (F36).
 
-## 3. Rules kept in their own files (pointers; GM Rules holds no copy) **[UNRESOLVED in the Rule-Level Index: see Findings F-GM-01]**
-Each rule has one home; the former copies are archived ([U20 archive](../../../Archive/Superseded%20Material/U20%20GM%20Rules%20and%20Campaign%20Management.md)). Rule-Level Index status for these pointer headings is Unresolved; this aid restates **no** operative rule from them. Use the owning file and its own classification:
+## 3. Rules kept in their own files (pointers; GM Rules holds no copy)
+Each rule has one home; the former copies are archived ([U20 archive](../../../Archive/Superseded%20Material/U20%20GM%20Rules%20and%20Campaign%20Management.md)). The pointer headings are classified Approved GM guidance pointers in the Rule-Level Index (CF-305 reconciliation); this aid restates **no** operative rule from them. Use the owning file and its own classification:
 | Reference | Owning rule |
 |---|---|
 | MC-06 learning queue and eligibility | [Advancement and Training, MC-06](../../../Rules%20and%20Mechanics/Advancement%20and%20Training.md#mc-06-learning-queue-and-eligibility-flow-coregm-handbook) |

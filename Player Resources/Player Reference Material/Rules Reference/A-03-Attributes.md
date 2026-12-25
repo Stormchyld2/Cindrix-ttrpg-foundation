@@ -64,7 +64,7 @@ The primary award may come from a game-defined creation pathway rather than an o
 | Initiative | floor((DEX + PER) / 2) |
 | Movement index | floor((STR + DEX + CON) / 3) |
 | Recovery index | floor((2 × CON + WIL) / 3) |
-| Carry reference | STR × 0.5 kg |
+| Carry reference | STR × 0.5 kg (equivalently STR × 1.10231 lb, the Game Foundations glossary form used on sheets and in Inventory Rules; not a hard maximum) |
 Skill base uses **Base** attribute: floor(Base / 2).
 
 ## 5. Generating the seven scores (creation)

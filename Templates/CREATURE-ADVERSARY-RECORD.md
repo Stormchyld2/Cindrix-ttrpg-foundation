@@ -7,10 +7,10 @@ Aid: Creature and Adversary Record | Kind: template (printable record)
 Audience: GM (observable facts only may be shown to players)
 Foundation baseline: Cindrix-ttrpg-foundation main at Closing Package 1 acceptance (CF-305) plus Closing Package 2
 Aid revision: CP2-1 (2026-12-25)
-Controlling rules: CAN-034#e102-the-creature-record; CAN-034#e101-record-tiers-rd-004-topic-43; CAN-034#e103-roles-optional-aid-rd-004-topic-44; CAN-034#e104-groups-e10-m1-d03-rd-004-topic-45-binding-clarification-8; CAN-034#e105-morale-e10-m1-d01-rd-004-topic-46-binding-clarification-7; CAN-034#e106-withdrawal-retreat-and-nonlethal-defeat-rd-004-topic-47; CAN-034#e1010-attributes-above-100-are-for-creature-records-only-e10-m2-d01; CAN-034#e1011-four-different-things-binding-clarification-12; CAN-034#e1012-special-abilities-and-extreme-harm-e10-m2-d02 (all Approved, GM); CAN-034#gm-05a--generic-actor-and-creature-quick-builds-od-30 ([UNRESOLVED: see Findings] in the Index; text states owner approval OD-30, working calibration); CAN-058 Species and Physiology; CAN-057 Abilities and Talents
+Controlling rules: CAN-034#e102-the-creature-record; CAN-034#e101-record-tiers-rd-004-topic-43; CAN-034#e103-roles-optional-aid-rd-004-topic-44; CAN-034#e104-groups-e10-m1-d03-rd-004-topic-45-binding-clarification-8; CAN-034#e105-morale-e10-m1-d01-rd-004-topic-46-binding-clarification-7; CAN-034#e106-withdrawal-retreat-and-nonlethal-defeat-rd-004-topic-47; CAN-034#e1010-attributes-above-100-are-for-creature-records-only-e10-m2-d01; CAN-034#e1011-four-different-things-binding-clarification-12; CAN-034#e1012-special-abilities-and-extreme-harm-e10-m2-d02 (all Approved, GM); CAN-034#gm-05a--generic-actor-and-creature-quick-builds-od-30 (Approved optional GM aid in the Index; text states owner approval OD-30, working calibration); CAN-058 Species and Physiology; CAN-057 Abilities and Talents
 Modules required: none for an individual creature; E01 profile where the game defines one; E03 for special abilities; F12C group procedures for a collective entity
 Excluded when module disabled: the sections for a disabled module are not printed
-Status classes shown: Approved (E10-M1 and E10-M2, accepted CF-218 and CF-220; calibration and playtesting outstanding) | Provisional (F12C numbers marked (P); morale mapping calibration outstanding) [PROVISIONAL] | [UNRESOLVED: see Findings] (GM-05A quick builds: no authority is mapped in the Canon Rule-Level Index although the text cites OD-30; used for structure only, the classification is not asserted here)
+Status classes shown: Approved (E10-M1 and E10-M2, accepted CF-218 and CF-220; calibration and playtesting outstanding) | Provisional (F12C numbers marked (P); morale mapping calibration outstanding) [PROVISIONAL] | Approved optional GM aid (GM-05A quick builds, OD-30; working calibration outstanding; Rule-Level Index status basis R, CF-305 reconciliation)
 This aid is derived. It is not rules authority.
 ```
 
@@ -31,7 +31,7 @@ This aid is derived. It is not rules authority.
 
 ## 2. Attributes and derived statistics (E10.2; E10.10 and E10.11 when above 100)
 
-Built from the existing quick builds (GM-05A: General adult, Small elusive, Medium active, Large powerful; animal records) [UNRESOLVED: see Findings for the GM-05A classification] within current limits, or by the existing attribute rules.
+Built from the existing quick builds (GM-05A: General adult, Small elusive, Medium active, Large powerful; animal records) within current limits, or by the existing attribute rules.
 
 | STR | CON | DEX | INT | PER | WIL | PRE |
 |---|---|---|---|---|---|---|

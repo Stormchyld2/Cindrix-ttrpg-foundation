@@ -7,10 +7,10 @@ Aid: NPC Statistics Record | Kind: template (printable record; adapts the printa
 Audience: GM (the NPCs reference is a GM-only file; a player-facing handout shows only what is observable)
 Foundation baseline: Cindrix-ttrpg-foundation main at Closing Package 1 acceptance (CF-305) plus Closing Package 2
 Aid revision: CP2-1 (2026-12-25)
-Controlling rules: CAN-034#e101-record-tiers-rd-004-topic-43 (Approved, GM); CAN-034#gm-05--npc-quick-build-and-archetype-reference, CAN-034#printable-npc-card, CAN-034#derived-stats--when-a-full-npc-record-is-required and CAN-034#f12c--minor-npcs-npc-groups-and-group-conflict (classification [UNRESOLVED: see Findings] in the Canon Rule-Level Index; the text states owner approvals OD-31 and the Block 4 decisions, and F12C is (P) Provisional); CAN-005#5-universal-defense-and-armor; CAN-004 Character Creation
+Controlling rules: CAN-034#e101-record-tiers-rd-004-topic-43 (Approved, GM); CAN-034#gm-05--npc-quick-build-and-archetype-reference, CAN-034#printable-npc-card, CAN-034#derived-stats--when-a-full-npc-record-is-required and CAN-034#f12c--minor-npcs-npc-groups-and-group-conflict (GM-05 Mixed and F12C Mixed in the Canon Rule-Level Index, CF-305 reconciliation; the text states owner approvals OD-31 and the Block 4 decisions, and F12C is (P) Provisional); CAN-005#5-universal-defense-and-armor; CAN-004 Character Creation
 Modules required: none for a supporting or major record; F12C group procedures are optional (a minor NPC is available in every preset at GM discretion)
 Excluded when module disabled: the NPC Group section is not printed when group procedures are not used
-Status classes shown: Approved (E10-M1 record tiers, accepted CF-218) | Provisional (minor NPC and NPC Group numbers, marked (P), playtest required) [PROVISIONAL] | [UNRESOLVED: see Findings] (GM-05 archetype profiles and the printable NPC card: no authority is mapped in the Canon Rule-Level Index although the text cites OD-31; shown for structure only, the classification is not asserted here)
+Status classes shown: Approved (E10-M1 record tiers, accepted CF-218) | Provisional (minor NPC and NPC Group numbers, marked (P), playtest required) [PROVISIONAL] | Approved GM aid per OD-31 (GM-05 archetype profiles and the printable NPC card; GM-05 is Mixed in the Index and the aid follows its Approved parts; calibration outstanding)
 This aid is derived. It is not rules authority.
 ```
 
@@ -25,7 +25,7 @@ This aid is derived. It is not rules authority.
 | Tier | Existing basis | Record only |
 |---|---|---|
 | ☐ **Minor** | The minor NPC of F12C section 1 (one-hit rule) [PROVISIONAL] | Name or description, immediate purpose, relevant capabilities, any necessary condition. No full sheet: complete section 2 only |
-| ☐ **Supporting** | An existing archetype and tier record (GM-05) or a GM-05A quick build [UNRESOLVED: see Findings for the classification of GM-05 and GM-05A] | Identity, motives, relevant attributes, skills, equipment, applicable derived statistics, relationships, persistent conditions: sections 2 to 7 |
+| ☐ **Supporting** | An existing archetype and tier record (GM-05) or a GM-05A quick build | Identity, motives, relevant attributes, skills, equipment, applicable derived statistics, relationships, persistent conditions: sections 2 to 7 |
 | ☐ **Major** | A full character record where its mechanical involvement justifies it | Full record, resources, relationships, persistent state: sections 2 to 8, with the Character Sheets for the rest |
 
 **Documentation tier never determines combat strength.** Not every NPC needs seven fully allocated attributes or an occupation: record only what is relevant.

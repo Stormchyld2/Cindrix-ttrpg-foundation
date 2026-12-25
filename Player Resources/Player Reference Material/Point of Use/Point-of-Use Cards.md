@@ -13,7 +13,7 @@ This aid is derived. It is not rules authority.
 
 **State is written once.** Each card says where the real record lives (your character sheet, the campaign's Universal Progress Tracking record, the Resource Availability record, the clock). Do not copy that state onto the card.
 
-**Organized by table activity:** A character action · B combat · C travel · D resource use · E recovery · F project work. (GM preparation and administration cards: see the Gamemaster Reference Toolkit.)
+**Organized by table activity:** A character action · B combat · C travel · D resource use · E recovery · F project work. (Six of the eight RD-027 table activities are here; the other two, NPC preparation and campaign administration, are GM material in the Gamemaster Reference Toolkit.) (GM preparation and administration cards: see the Gamemaster Reference Toolkit.)
 
 ---
 
@@ -25,7 +25,7 @@ This aid is derived. It is not rules authority.
 | **Prerequisite** | The GM has said the action is **uncertain** and has stated the stakes. Routine actions succeed and impossible ones fail without a roll. |
 | **Cost** | The action or time the GM declares before the roll. |
 | **Resolution** | Choose **skill** if learned technique matters, otherwise the **full effective attribute** for raw capacity. Target = base + one difficulty (+30 to −40 in steps of 10) + distinct modifiers + highest competency bonus once. Clamp 1 to 99. Roll D100 at or under the target. |
-| **Outcome** | 01 critical success; strong/exceptional/critical are fictional extra benefits only (no numeric bonus); failure means the intent is not achieved and a declared consequence applies; 100 critical failure adds a complication. |
+| **Outcome** | 01 critical success; strong, exceptional and critical success are fictional extra benefits and add no number **unless an owning rule gives one** (combat harm bonus, extended-task progress); failure means the intent is not achieved and a declared consequence applies; 100 critical failure adds a complication. |
 | **Restrictions** | One difficulty per task; each modifier once; no repeating an unchanged failed attempt. Your effective attribute is Base plus its signed temporary modifier, read once. |
 | **State lives in** | Your character sheet (attributes, skills, competencies). |
 | **Source** | [Resolution R01](../../../Rules%20and%20Mechanics/Resolution.md#r01-direct-attribute-checks), [R03](../../../Rules%20and%20Mechanics/Resolution.md#r03-difficulty-and-modifier-handling), [D100 bands](../../../Rules%20and%20Mechanics/Resolution.md#d100-outcome-bands-r06), [Reading results](../../../Rules%20and%20Mechanics/Resolution.md#table-communication-and-reading-results) |
@@ -71,7 +71,54 @@ This aid is derived. It is not rules authority.
 ## B. Combat
 
 ### B1. Take a turn
-**One main action, one movement, one reaction per six-second round.** Attack = D100 against your target, defender declares evasion or Close Combat before dice, attacker must succeed and strictly win; harm = one D20 as on the Player Combat Sheet. **State lives in** your HP, stamina, injury and condition records and the encounter record the GM keeps. **Source:** [Player Combat Sheet](../../../Player%20Resources/Player%20Reference%20Material/Combat/Player%20Combat%20Sheet.md). Conditions: [Condition Reference](../../../Player%20Resources/Player%20Reference%20Material/Combat/Condition%20Reference.md).
+| | |
+|---|---|
+| **Prerequisite** | You are in the initiative order and it is your place. Awareness limits reactions: you cannot react to an attack you have not noticed. |
+| **Cost** | Each six-second round: **one main action, one movement allowance, one reaction**. A main action may become a second movement (Dash). Nothing is banked; unused actions expire. Brief speech and dropping an item are incidental. |
+| **Resolution** | Choose from the action list in section 1A of the [Player Combat Sheet](../../../Player%20Resources/Player%20Reference%20Material/Combat/Player%20Combat%20Sheet.md). Movement allowance = max(1, floor(M / 5)) metres, M = floor((STR + DEX + CON) / 3). |
+| **Restrictions** | Aim, dedicated Hide, Hunker down, Ready, Delay and the special surprise procedure are Proposed and inactive. Help, Take cover, Use item and Operate or interact are approved working procedures **[PROVISIONAL]**. |
+| **State lives in** | The initiative score the GM keeps for the encounter; your HP, stamina, injury and condition records. |
+| **Source** | [Time and Actions 4](../../../Rules%20and%20Mechanics/Time%20and%20Actions.md#4-encounter-action-economy); [F11A](../../../Rules%20and%20Mechanics/Time%20and%20Actions.md#f11a--standard-actions) |
+
+### B2. Initiative
+| | |
+|---|---|
+| **Cost** | None; rolled once when the encounter begins (or when you join). |
+| **Resolution** | **D20 + IM**, IM = floor((Initiative − 50) / 10), Initiative = floor((DEX + PER) / 2) from effective attributes. Highest score acts first; players and NPCs interleave. |
+| **Outcome** | Natural 1 or 20 has no special effect. **Ties:** higher score, then higher Initiative stat, then higher effective PER; still tied, declare together and the GM adjudicates conflicts. |
+| **Restrictions** | Not re-rolled each round; if effective DEX or PER changes, recompute IM but keep the die. **[PROVISIONAL]** IM values need playtest. Joining: roll when you join; act in your position this round if it has not passed, otherwise next round (approved working procedure, **[PROVISIONAL]**). |
+| **Source** | [Time and Actions 4.1](../../../Rules%20and%20Mechanics/Time%20and%20Actions.md#41-initiative-roll-d20), [4.4](../../../Rules%20and%20Mechanics/Time%20and%20Actions.md#44-joining-and-leaving-mid-encounter) |
+
+### B3. Attack and defense (opposed check)
+| | |
+|---|---|
+| **Prerequisite** | Engaged, near or far as the weapon record allows; out of reach is infeasible for every weapon; complete obstruction prevents a direct attack. An aware defender with a reaction left declares **DEX evasion or Close Combat defense before dice**. |
+| **Resolution** | Attacker and defender each make one D100 against their own target. The attacker must **succeed and strictly win**: compare outcome degree first; at the same degree the larger **signed margin** (target − natural roll) wins; equal margins tie. |
+| **Outcome** | A tie, or both failing, means **no hit**. No reaction available: an ordinary check with nothing opposing it. |
+| **Restrictions** | Cover −10 partial or −20 substantial, only if not already counted in the difficulty. No extra attacks from retreat; no bonus for multiple opponents; never count cover, armor or impairment twice. |
+| **Source** | [Combat, Resolution](../../../Rules%20and%20Mechanics/Combat.md#resolution); [Resolution, Before the roll](../../../Rules%20and%20Mechanics/Resolution.md#before-the-roll) |
+
+### B4. Harm from a hit
+| | |
+|---|---|
+| **Resolution** | One **D20**: 1 to 5 = 1, 6 to 10 = 2, 11 to 15 = 3, 16 to 20 = 4. Add the weapon's profile (Low +0, Moderate +1, High +2, Extreme +3) and the degree bonus (standard +0, strong +1, exceptional +2, critical +3); subtract armor (0 to 3, once). |
+| **Outcome** | Penetrating harm = max(0, base + profile + degree − armor). Injury: 0 none, 1 minor, 2 to 3 moderate (−10), 4 to 6 severe (−20), 7+ critical (−30 or infeasible). HP drops by the penetrating harm, not below 0. |
+| **Restrictions** | No minimum harm, no armor roll. Environmental harm uses the same D20 and profile with no degree bonus. Stacked protection never exceeds 3. |
+| **State lives in** | Your HP and injury records. |
+| **Source** | [Combat, Harm and protection](../../../Rules%20and%20Mechanics/Combat.md#harm-and-protection); [F13 Injury from penetrating harm](../../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#injury-from-penetrating-harm) |
+
+### B5. A teammate is at zero HP
+| | |
+|---|---|
+| **Prerequisite** | Applicable medical training (a Medicine check) and suitable supplies. |
+| **Cost** | Your **main action**; a trauma kit is used up on every attempt, success or failure. |
+| **Resolution** | One D100 Medicine check. Success stabilizes. Ordinary failure spends the action and resources. Critical failure also adds one deterioration box. |
+| **Outcome** | Stabilization halts deterioration; it does not restore HP, consciousness or readiness. An unstable character marks one box at the end of each later unstable round (three by default). |
+| **Restrictions** | No rescue roll, bonus or free action. Another eligible teammate may try on a later turn. |
+| **Source** | [F13, Saving a fallen teammate](../../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#saving-a-fallen-teammate-existing-stabilization-rules) |
+
+### B6. A condition is on you
+Read the [Condition Reference](../../../Player%20Resources/Player%20Reference%20Material/Combat/Condition%20Reference.md): every active condition lists its effect, trigger, duration, how it ends and how it stacks. The same condition never stacks with itself; distinct conditions are ordinary modifiers; in Quick Start, Casual and Standard the combined injury, stress and condition penalty is capped at −30 (feasibility is judged first on the raw sum, over −40 is infeasible). **State lives in** the conditions area of your character sheet (source and expiry). **Source:** [Combat F12B 1](../../../Rules%20and%20Mechanics/Combat.md#1-conditions).
 
 ---
 
@@ -100,13 +147,18 @@ This aid is derived. It is not rules authority.
 
 ## D. Resource use
 
-### D1. Daily needs
+### D1. Daily needs and shortages
 | | |
 |---|---|
-| **Rule** | Each character needs **1 food unit and 1 water unit per eligible day** unless the GM declares altered demand before the interval. Available stock is allocated once; unmet demand records a **shortage** (never negative stock). Review once per category per day. |
-| **Outcome** | The current deprivation reference governs shortage consequences (stamina loss within available stamina; no automatic HP loss or mortality clock). |
-| **State lives in** | The physical inventory record and the supply record; do not keep a second stock. |
-| **Source** | [Survival F20](../../../Rules%20and%20Mechanics/Survival.md#f20-survival-and-resources) (see "Current deprivation reference") |
+| **Rule** | Each character needs **1 food unit and 1 water unit per eligible day** unless the GM declares altered demand before the interval. Available stock is allocated once; unmet demand records a **shortage** (never negative stock). Review once per category per day; food and water are kept separate. |
+| **Whole-day method** (Quick Start, Casual, Standard) | Count whole days a category went unsupplied (**half a ration or more counts as supplied**); every four consecutive fully supplied days remove one counted day; **5 stamina per unmet category per day**, applied within available stamina. |
+| **Fractional method** (Advanced, Simulation) | Each day add the missing fraction of the declared demand to that category's counter; a fully met day subtracts 0.25 (minimum 0). A fully unmet category costs 5 stamina; a partial shortage costs ceil(5 × missing fraction). No double charge for the same day. |
+| **Thresholds** | **Deprived** water 2+ days or food 4+: −10 physical tasks, no HP recovery. **Severely deprived** water 3+ or food 7+: −20, no HP or sleep-based stamina recovery. **Critical deprivation** water 5+ or food 21+: −30 or infeasible. Shortage stamina stays unrecovered until both counters clear and is not automatically refunded. |
+| **Restrictions** | Never combine the two methods (a switch keeps both counters exactly; see Survival Block 5, B05). No automatic HP loss or mortality clock. **[PROVISIONAL]** (approved, playtest required). |
+| **State lives in** | The physical inventory record (stock) and the supply record; keep **one** shortage record per person and category. |
+| **Source** | [Survival F20, Current deprivation reference](../../../Rules%20and%20Mechanics/Survival.md#current-deprivation-reference-2026-11-30-balance-revision); [Deprivation quick reference](../../../Rules%20and%20Mechanics/Survival.md#deprivation-quick-reference--approved-playtest-required) |
+
+---
 
 ### D2. A depleting supply **[module: Resource Depletion and Availability]** **[PROVISIONAL values]**
 | | |

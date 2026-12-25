@@ -71,3 +71,26 @@ Module and supporting forms were built from the corresponding development master
 - Monochrome: forms use black ink on white by design. No ink-coverage or grayscale measurement was run.
 - Row-count reductions on page 3 and the omitted notes need owner awareness; the Guide must cover them.
 - Verification here is by the building session and is not independent closure.
+
+## 6. Review and finishing pass (fork S1b, same day)
+
+Every page of the five core pages, the 12 module sheets and the supporting records was rendered (pdftoppm, 90 dpi) and looked at. No clipping, overlap or missing writing space was found; the core page 3 and page 5 footer tolerance noted in section 5 improved after prose was removed.
+
+**Removed to meet the owner directive (no lengthy mechanical explanations, no explanation prose on working forms).** All substance is in the Character Sheet Guide (checked by search in the guide files):
+- Page 1: "Effective = Base + Modifier" note (no Effective field is printed or implied); "Minimum eligible rest" line (guide 10).
+- Page 3: "Over 200% of C'" movement rule line (guide 03); the load-class table with checkboxes stays as a point-of-use field.
+- Page 5: "Ceiling on uncertain feasible checks" table line (guide 05); the personality-trait lines shortened to fit one line.
+- Supplementary condition records: minimum eligible rest, stress outcome, recovery and group-days-of-supply notes, and the B = max(0, D - 0.25 x R) conversion formula text (guide 10); the fields for method change and conversion stay.
+- Development ledger: ledger and language-modality notes (guide 11). Belief sheet and Followers sheet explanatory lines (guide 09).
+No field was removed: the field comparison in section 3 is unchanged (156 master rows; 130 automatic matches, 18 by hand, 8 deliberate changes as listed).
+
+**Skills rows.** Pages 1 print the 30 skills of the Foundation general skill library (Skills section 2, owner-recommended retention; "each game selects the applicable skills") plus one blank write-in row per column. The names come from the Foundation library, not game content. Because a game selects its own subset, a derived game may need to strike or replace rows; this is a layout dependency to confirm (finding below).
+
+**Re-run checks (Chromium, computed style over every text node).** All 23 HTML masters: minimum font 9.0 pt; 0 clipped cells; 0 pages with overflow. Core combined PDF 5 pages 612 x 792 pt; per-page PDFs 1 page each; 12 module sheets 1 page each at 792 x 612 pt; supplementary condition records 4 pages; development ledger 3; party record 2; optional fictional dependence record 1; continuation sheets 3. PDFs regenerated from the edited masters.
+
+**Remaining compromises and items for an owner decision.**
+1. Page 3 has fewer equipment, weapon and armor rows than the master (see section 3, item 5): a layout conflict at the 9 pt minimum, not a field removal; continuation sheets add rows.
+2. Module sheets and supporting records are US Letter landscape; the directive specified portrait only for the five-page sheet. Confirm orientation.
+3. The Character Creation Worksheet has no printable form (development master only).
+4. Skills library rows (above): confirm that the full 30-skill library printed by default is acceptable or whether blank write-in rows only are preferred.
+5. Physical printing, handwriting space, readability and human usability remain untested.

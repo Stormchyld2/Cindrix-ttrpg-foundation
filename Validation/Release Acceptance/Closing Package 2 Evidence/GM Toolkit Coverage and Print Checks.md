@@ -160,7 +160,7 @@ Where a subject has **no approved GM-screen procedure**, this record says so: (a
 | Social interaction | core-15; ws-03 | Partial. Law and authority (F16A, F16B) are pointers only |
 | Exploration and survival | opt-03, 04, 05; ws-04 | Built; navigation only as far as opt-05 and opt-14 state it |
 | Equipment | opt-19, opt-20 | Built (crafting and repair only as the equipment records state) |
-| Organizations | opt-06, opt-21, 22, 23 | Built, with Unresolved F23 sections not shown and settlement values Provisional |
+| Organizations | opt-06, opt-21, 22, 23 | Built; F23 standing, independent actions, territory and projects (Approved, CF-056/CF-057) are on opt-06; settlement values Provisional |
 | World simulation | opt-07, 08; ws-05 | Built |
 | Supernatural modules | opt-09, 10, 11, 17, 31 to 39 | Built for the listed modules |
 | Specialized combat | opt-12 to 16 | Built |
@@ -188,7 +188,7 @@ Values were checked by reading the controlling paragraph in the rule file, not b
 | opt-22, 23 | Service rating 6/5/4/3/2/1/0 by delivered share; capacity = min(installed, staffing, input); function-unit rows and utility need table | Property and Facilities lines 115, 204 and function-unit table | Matches; utility need table cells are R-5 (shown [PROVISIONAL]) |
 | opt-24 to 27 | RT-01 to RT-10 entries | Parsed programmatically from the tables in Game Master Rules (GM-11) and compared to the output | Matches |
 | opt-28 | Recovery progress is half the interval count rounded up; rest +10 and exposure −10; treatment removes one interval once per illness | Disease and Poison rules, paragraphs at lines 113, 116, 123–126, 152–153, 162–163 | Matches |
-| opt-29, 30 | Grade rows 3 and 4 (−20/8, −30/12); operation 3 to 6 beats; Noticed −10 | Investigation rules, grade table and operation paragraph | Matches; specialized target numbers omitted (R-3) |
+| opt-29, 30 | Grade rows 3 and 4 (−20/8, −30/12); operation 3 to 6 beats; Noticed −10 | Investigation rules, grade table and operation paragraph | Matches; specialized targets 2/3/3/5 and defender trace progress 3/6 restored in the rejection-correction round (R-3) |
 | opt-33, 34 | Command limit and form formulas; 350-point total not applicable | Summoning and Transformation section 3 | Matches |
 | opt-36, 37 | Fields passive and active; one existing reaction | Technology rules | Matches |
 | opt-38, 39 | Host states; protection cap of 3 and range 0 to 3 | Rituals and Enchantment Part 2 | Matches |
@@ -196,18 +196,46 @@ Values were checked by reading the controlling paragraph in the rule file, not b
 
 Two statements in my own first drafts were corrected after in-context reading: an ammunition and valuables reference to the wrong page of a record, and a transformation line that said a form change on a player character is "not available" (replaced with the source's willing/unwilling statement).
 
+## 7a. Rejection-correction round: in-context verification (CF-305 follow-up)
+
+Method: the sheet text was extracted and each claim read against the controlling paragraph in context (value, condition, preset or module applicability, exception, outcome); tables were compared row by row with a script that requires every cell of a sheet row to occur, in order, in a single source table row (an any-number-anywhere match was not used); unmatched rows (204 of 554 table rows, mostly re-laid-out or transposed tables and two-column procedure lists) were read by hand. Cited CAN references were re-derived from the rebuilt Rule-Level Index (no Unresolved row remains).
+
+**Read in full against the controlling text (no value, condition or exception error found):** core-01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14, 16 (Resolution R01 to R06 and GM-01, Combat F12/F12B, Time and Actions F11/F11A, Injuries and Recovery, Universal Progress Tracking, NPCs E10.2/E10.5/E10.6, Psychology). Initiative modifier table recomputed from floor((I-50)/10) for every band; success-chance table at T = 10, 30, 50, 70, 90 recomputed from the degree bands; stress thresholds recomputed for P = 50.
+
+**Table rows hand-checked against the source after the script flagged them:** opt-18 (training multipliers 1.50, 1.75, 2.00), opt-19 (encumbrance bands and penalties), opt-21 (standing bands), opt-22/opt-23 (function units: food 100 sq ft and 2.5 staff, water 0 and 1, power 0 and 2, transport 1,000 and 2), opt-03 (deprivation counts and penalties), opt-30 (grade table, with the grade 0 to 4 rows matching Investigation).
+
+| Sheet | Error or gap found | Before | After |
+|---|---|---|---|
+| core-13 | Omitted approved GM-05 content now classified (Mixed) | Section 2 and 3 tagged [UNRESOLVED]; no profile-adaptation step; no support-skill rule; no carry row | Tagged [PROVISIONAL] (OD-31 working defaults, calibration pending); step 5 (contextual deficit) added; supporting skills 15 below the lead (minimum 15); base carry STR x 0.5 kg (= STR x 1.10231 lb) with the F17A adjustment added |
+| core-15, ws-03 | Stale "unresolved in the Index" citation notes | Standing and GM-05 cited as unresolved | Standing cited as Approved (CF-056, CF-057); note removed |
+| opt-06 | Entire sheet tagged [UNRESOLVED] | "Shown as written; not certified" | Standing, independent actions, territory, influence and projects shown as Approved (U18-05 to U18-07, CF-059); base faction-record field list and preset phrases stated as not shown (no separate approval located) |
+| opt-15, opt-16 | [UNRESOLVED] tag on F12C forces | Unresolved | Provisional (approved for provisional tabletop use; approval is not balance validation) |
+| opt-21 | F23 faction sections "not shown" | Unresolved, not shown | Points to opt-06 |
+| opt-30 | R-3: specialized targets omitted | "Not printed; two statements differ" | Both quantities stated separately: tracker sizes 4/6/8/12 (CF-052, CF-053) and the specialized complex-objective targets 2/3/3/5 for grades 1 to 4, defender trace progress 3 (grades 1 to 2) and 6 (grades 3 to 4); grade 0 has no target (Investigation, physical grade paragraph) |
+| ws-06 | GM-18 tagged [UNRESOLVED] | Unresolved | Approved GM guidance (2026-12-01) and the minimum session record (U20-D05, CF-072) |
+| core-01, core-06 | R-7: signed margin named but undefined | "Compare degree, then signed margin" | Definition added from Resolution before-the-roll step 4: final target minus natural D100 roll, larger wins, equal is a tie |
+| all 62 | Status-class footer | "[UNRESOLVED] = classification unresolved ... not certified" | "No section is Unresolved in the Rule-Level Index after the CF-305 reconciliation; Mixed sections show only their Approved and Provisional parts" |
+
+**Not verifiable or not completed in this pass (stated, not claimed):**
+- The remaining optional-module sheets (opt-01, 02, 04, 05, 07 to 17, 20, 24 to 29, 31 to 39 and ws-01 to ws-05, ws-07) were checked only by the row-matching script, the cited-status audit (every cited CAN row's status taken from the rebuilt index; all cited rows are Approved except Mixed rows, whose provisional and proposed parts the sheets already label or exclude) and the earlier authors' in-context reading recorded in section 7. They were not re-read line by line in this round. Independent verification should sample them.
+- No new inserts were built for F23 content beyond opt-06 and for GM-18 or E17/E18 content beyond ws-06, because the sheets already carry the operative E17-M2/E18 procedures and no further approved GM-screen procedure was identified; this is a judgment, not a verified negative.
+- opt-19 states that water at 2.1 lb per US quart applies to Advanced and Simulation load only (Inventory Rules item (d)); Rules Reference A-11 states it without that scope (not a toolkit file; reported to the lead).
+- No physical print, insertion, readability, handwriting-space, photocopy or A4 check was performed.
+
+Digital re-run after the edits (all 62 sheets): 62 of 62 render to exactly 1 page of 792 x 612 pt; 0 px vertical and horizontal overflow; minimum rendered font 9 pt; 0 colored pixels in the grayscale render; per-sheet figures in `/tmp/t1/results.json` and the table in section 1 (unchanged within rounding).
+
 ## 8. Findings (exact)
 
-1. **Unresolved classification.** The Canon Rule-Level Index classifies these as Unresolved: NPCs GM-05 archetype tiers, derived statistics and F12C forces; Factions and Followers F23 sections (standing, independent actions, territory, projects) although the source text records owner approval (CF-056, CF-057); Campaign Management GM-18 and worksheets; Game Master Rules GM-01, GM-03, GM-07, GM-08 and GM-09 pointer copies. The Production Standard section 3 says Unresolved material is not placed on active play aids unless labeled. These provisions appear on sheets labeled [UNRESOLVED] (core-13, core-15, opt-06, opt-15, ws-03, ws-06) and are shown as written, not certified. The label is [UNRESOLVED], not the longer form "[UNRESOLVED: see Findings]". The owner or verifier should decide whether to keep, reclassify or remove them.
-2. **Source inconsistency.** The Combat quick reference and F11A quick reference mark Aim and Ready as (P), while the Time and Actions judgment-call register calls Aim, Hide and Hunker "Proposed". They were excluded from all inserts. An owner decision on their classification is needed.
+1. **Unresolved classification (R-1), resolved in the index.** The CF-305 reconciliation classified every formerly Unresolved row (GM-05 Mixed, F12C forces Provisional, F23 standing, independent actions, territory and projects Approved, GM-18 and its worksheets Approved GM guidance). The sheets core-13, core-15, opt-06, opt-15, opt-16, opt-21, ws-03 and ws-06 were corrected in the rejection-correction round and carry no [UNRESOLVED] tag. Open owner confirmations O-1 to O-3, C-1 to C-5, G-1 and D-1 to D-3 are listed in the Index Rebuild Record.
+2. **Aim, Ready, Delay, dedicated Hide, Hunker down, special surprise procedure (R-6).** Resolved by Decision F as recorded in Time and Actions F11A Marking: Proposed, inactive, deferred outside v1.0. Excluded from all inserts; core-05 names them as not active.
 3. **Catalogues not reproduced.** The hazard (H-xx) and animal (AN-xx) catalogues are Blackbox-derived configurable catalogues classified Provisional in the Index. They are not reproduced; opt-04 states the one exposure procedure and points to the game's own entries.
 4. **Provisional numbers shown.** F12C force-clash values (marked (P)), Resource Depletion and Availability numerics and table figures (provisional working defaults), and several F19B travel and F19C hazard values (approved, playtest required) appear with [PROVISIONAL] or [PLAYTEST] labels.
 5. **Coverage gaps remaining.** Not built: a complete example of play, a separate boss record, a check-record sheet, and plot-thread or notes sheets beyond GM-18. Everything else in the directive section 5 list is covered in section 4.
 6. **A4.** No A4 variant was produced or tested; the A4 content box is shorter (about 7.27 in) than the 7.5 in the sheets use.
 7. **Panel arrangements.** The default and alternate arrangements are design suggestions, not tested in use.
 8. **Blank panel assignments.** The configuration records leave the panel assignments blank for the GM to fill in.
-9. **R-3 investigation security target numbers.** The sources conflict. opt-30 omits the specialized objective and trace target numbers and labels the gap [UNRESOLVED: see Findings] until the pending reconciliation settles it.
-10. **R-1 F23 unresolved sections.** F23 standing, projects and territory sections are Unresolved in the Index and only F23A (provisional) appears on opt-21.
+9. **R-3 investigation security target numbers: resolved.** 4/6/8/12 are the tracker sizes (CF-052, CF-053); 2/3/3/5 are the separately preserved specialized complex-objective targets; defender trace progress is 3 (grades 1 to 2) and 6 (grades 3 to 4). opt-30 now prints both quantities and says they differ in kind.
+10. **F23 content.** Standing, independent actions, territory and influence, and projects are on opt-06; F23A followers on opt-21. The base faction-record field list and the preset phrases in Change and continuity (baseline text with no separate approval located; owner confirmation O-1) are not shown.
 11. **R-5 utility need table.** The cells are shown [PROVISIONAL] (CF-305); settlement demand has no set rule in the source.
 12. **F22F values.** Facility capacity, service and function-unit values are Provisional.
 13. **Water mass scope.** The 2.1 lb per quart rule is author-approved for Advanced and Simulation load only. The Rules Reference aid A-11 states it without that scope; owner or Rules Reference maintainer should correct the aid. This toolkit states the scope.
