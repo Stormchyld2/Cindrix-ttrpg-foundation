@@ -994,3 +994,7 @@ After Atlas's independent verification the owner formally accepted E12-Mc at `2b
 ### E13-M1 implemented — 2026-12-25
 
 E13-M1 (mass combat and siege warfare) was implemented and self-verified (CH-0075). **Independent verification and owner acceptance are outstanding; nothing is accepted.** E17-M2 starts when E13-M1 is accepted. Evidence: [Wave 8 Evidence](../Validation/Release%20Acceptance/Wave%208%20Evidence/Implementation%20and%20Verification.md).
+
+### E13-M1 and SUP-2b accepted; supplementary track complete; Wave 9 released — 2026-12-25 (02:17Z)
+
+After Atlas's independent verification the owner formally accepted E13-M1 and SUP-2b at `cda09f0` (CF-293). The supplementary expansion track (SUP-1 to SUP-5) is fully accepted. Wave 9 (E17-M2, the consolidated threat assessment) is released; Wave 10 (E18-M2) stays gated on E17-M2 acceptance. Calibration, playtesting and release acceptance are outstanding.

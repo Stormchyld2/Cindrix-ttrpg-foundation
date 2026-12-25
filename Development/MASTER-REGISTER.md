@@ -80,3 +80,4 @@ Verification status of the integration is recorded in the [verification report](
 | CM-0061 | 2026-12-25 | Phase 2 | SUP-2b implemented and self-verified | Awaiting Atlas's independent verification and owner acceptance | see Development Register | CH-0073; DL-0085 |
 | CM-0062 | 2026-12-25 | Phase 2 | E12-Mc formally accepted; Wave 8 (E13-M1) released | Acceptance recorded; implementation follows | see Development Register | CF-292; CH-0074; DL-0086 |
 | CM-0063 | 2026-12-25 | Phase 2 | E13-M1 implemented and self-verified | Awaiting Atlas's independent verification and owner acceptance | see Development Register | CH-0075; DL-0087 |
+| CM-0064 | 2026-12-25 | Phase 2 | E13-M1 and SUP-2b formally accepted; supplementary track fully accepted; Wave 9 released | Acceptance recorded; implementation of E17-M2 follows | see Development Register | CF-293; CH-0076; DL-0088 |

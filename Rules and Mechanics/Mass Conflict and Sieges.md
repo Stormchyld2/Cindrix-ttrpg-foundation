@@ -1,6 +1,6 @@
 # Mass Conflict and Sieges
 
-**Status of this file.** E13-M1 (mass combat and siege warfare) is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted and not closed.** Approval authority: owner decisions E13-M1-D01 to D05 (Option A each, CF-261 to CF-265; D01 resolves Development Plan Decision 16) and binding clarifications 30 and 31 (CF-256), released by the owner's acceptance of E12-Mc (CF-292).
+**Status of this file.** E13-M1 (mass combat and siege warfare) is **implemented and self-verified on 2026-12-25, independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-293, accepted baseline `cda09f0`). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Approval authority: owner decisions E13-M1-D01 to D05 (Option A each, CF-261 to CF-265; D01 resolves Development Plan Decision 16) and binding clarifications 30 and 31 (CF-256), released by the owner's acceptance of E12-Mc (CF-292).
 
 **What this file is.** An **optional module, off by default**, that **extends the existing F12C force clash** ([NPCs](../Game%20Master/NPCs.md), section F12C 4) to battles, fronts, fortifications and sieges. **There is no second engine, no grid, no tokens, no battle score or track, no wall Health, no siege damage table, no blockade number, no equipment table and no new number.** The only numbers here are the existing F12C and UPT values it cites.
 
@@ -36,7 +36,7 @@ Where this file and an owner differ, **the owner governs.**
 1. **Mass combat is the F12C force clash, extended**: a force is a record with a **rating of 1 to 5**; a clash round is **one opposed D100 check per side's leader** (Leadership, or Resource Management for a logistics-driven clash) with the **existing distinct modifiers**, resolved and **losses applied by the existing loss table**. This file adds **no engine**, no battle score or track, no tokens and no grid.
 2. **The sentence "No mass combat system is authorized" in NPCs is replaced** by a reference to this file (archived with SHA-256). The F12C text, ratings, size bands and modifiers are unchanged.
 3. **A larger army is several forces of rating 5 or less**, **each with its own leader**. **No rating above 5 exists** and no sixth rating is created (judgment J1). A game states how many forces a side has; **no number is supplied**.
-4. **No artificial subdivision.** **A force is not divided into several forces to multiply its mechanical effectiveness** (clarification 30): dividing a force **allocates its actual people, equipment and resources** (section 5 rule 5) and **never adds rating, modifiers, checks or capacity**.
+4. **No artificial subdivision, but legitimate allocation.** **A force is not divided into several forces to multiply its mechanical effectiveness** (clarification 30): such a division **never adds rating, modifiers, checks or capacity.** **Allocating a force's actual people, equipment and resources to separate fronts is legitimate** (section 5 rule 5): **each front is a separate clash that requires its existing clash procedure and its own leader**, and the allocated parts together never exceed the actual force.
 
 ## 4. The battle (E13-M1-D02)
 
@@ -44,7 +44,7 @@ Where this file and an owner differ, **the owner governs.**
 2. **A battle is a sequence of clash rounds** (a round of about a minute to a quarter hour, as the fiction sets, F12C). **No battle score, victory track or point total exists.** The battle ends when the fiction or an objective ends it, or when a side withdraws, surrenders, is routed (rating 0) or is relieved.
 3. **Several fronts are separate clashes with separate leaders and checks** (clarification 30). Each front's clash uses the **forces actually allocated to it before resolution** (section 5 rule 5). **One commander cannot give incompatible simultaneous leadership** to several fronts: a leader leads one clash at a time and delegates the others to other leaders, whose checks are their own.
 4. **Withdrawal, surrender and relief are legitimate outcomes.** **An uncontested withdrawal needs no roll.** A contested withdrawal is the Exceptional-category result of F12C ("the loser must withdraw or surrender") or follows the existing morale and withdrawal rules (NPCs E10.5, E10.6); **no new roll type** is created.
-5. **Player characters are not abstracted.** Between clash rounds the GM runs their scenes at personal scale (F12) or as an F15A-style task; **their success or failure gives the leader the existing character modifier of F12C (up to ±10 in total)** and **never more**. **Characters are never averaged into a force**, and a character who commands a force is an **individual leader** whose personal actions remain their own.
+5. **Player characters are not abstracted.** Between clash rounds the GM runs their scenes at personal scale (F12) or as an F15A-style task; **their success or failure gives the leader the existing character modifier of F12C (up to ±10 in total)** as the **direct character contribution modifier**, and **never more**. **That limit does not prevent player characters from achieving meaningful fictional objectives that affect the battle** (holding a gate, taking a bridge, capturing a leader, firing a signal): such achievements change the fiction, and the GM reflects them through the existing distinct modifiers (ground, supply and morale, surprise), the objectives set before the clash, or the situation of the next round, **never through a second character modifier**. **Characters are never averaged into a force**, and a character who commands a force is an **individual leader** whose personal actions remain their own.
 6. **Reinforcement and relief** add **actual forces** to a front under section 5 rule 5; they **never replenish losses already taken**.
 
 ## 5. The force record (E13-M1-D03, clarifications 30 and 31)
@@ -93,7 +93,7 @@ Use the [Force Record template](../Templates/FORCE-RECORD.md) (one per force) an
 
 1. Mass combat is the F12C clash extended; there is no second engine, battle score, track, grid or token.
 2. Force ratings stay 1 to 5; a larger army is several forces, each with its own leader.
-3. A force is never divided to multiply effectiveness; splitting never adds rating, checks or modifiers.
+3. A force is never divided to multiply effectiveness; splitting never adds rating, checks or modifiers; allocation to separate fronts is legitimate when each front keeps its own clash procedure and leader.
 4. Objectives and the price of failure are set before the first clash.
 5. Several fronts are separate clashes with separate leaders and checks; actual forces are allocated before resolution; one commander cannot lead incompatible fronts at once.
 6. Splitting, reinforcing and recombining preserve losses and expenditure; nothing is repaired or replenished by them.
@@ -102,7 +102,7 @@ Use the [Force Record template](../Templates/FORCE-RECORD.md) (one per force) an
 9. A fortification is an F22 structure record with F22C states; breaching, works and siege labor are UPT projects; a danger tracker only for a real escalating threat.
 10. Passive starvation stays under F20, exposure and World Simulation; a supply shortage is recorded once; UPT never duplicates deprivation.
 11. Losses are rating steps, not death counts; recovery is the F24 period with a game-value duration.
-12. Player characters and named leaders are individuals; characters are never averaged into a force; the character modifier is at most ±10 in total.
+12. Player characters and named leaders are individuals; characters are never averaged into a force; the direct character contribution modifier is at most ±10 in total, and characters may still achieve meaningful fictional objectives that affect the battle without a second modifier.
 13. Surrender, withdrawal and relief are legitimate; uncontested withdrawal needs no roll.
 14. With the module off, the F12C clash works as before.
 
@@ -130,7 +130,7 @@ Use the [Force Record template](../Templates/FORCE-RECORD.md) (one per force) an
 | # | Judgment | Where |
 |---|---|---|
 | J1 | A larger army is several forces of rating 5 or less; no sixth rating | Section 3 rule 3 |
-| J2 | The character modifier of F12C (up to ±10 in total) is the only way characters affect a clash | Section 4 rule 5 |
+| J2 | The ±10 limit governs the direct character contribution modifier; it does not prevent characters from achieving meaningful fictional objectives that affect the battle | Section 4 rule 5 |
 | J3 | A breached position loses the prepared-position modifier only if its condition record says so | Section 6 rule 6 |
 | J4 | The F12C "P" items stay Proposed; none is promoted | Classification |
 
@@ -138,4 +138,4 @@ Use the [Force Record template](../Templates/FORCE-RECORD.md) (one per force) an
 
 (a) Every decision E13-M1-D01 to D05, Decision 16 and clarifications 30 and 31 has complete rules, templates, examples and tests; (b) off means nothing changes; (c) one profile and several, any genre; (d) one authoritative state per force, loss, supply and structure; (e) references resolve; (f) desk checks recorded in the Wave 8 evidence; (g) paper only, no grid.
 
-**Outstanding:** independent verification, owner acceptance, calibration and human playtesting. Nothing here is accepted.
+E13-M1 is accepted (CF-293). **Outstanding:** calibration, human playtesting and paper-play usability.

@@ -5,7 +5,7 @@ Controlling standard: [Rules Development Standards](../Governance/RULES-DEVELOPM
 Failures follow written dependencies only. No capacity figure. Repair is a UPT project.
 
 - **Network and owner:** <!-- Describe. -->
-- **Elements:** <!-- Each with its F22 condition state and utility state (Available, Limited, Unavailable). -->
+- **Elements:** <!-- Each with its utility state (Available, Limited, Unavailable) and a reference to its authoritative condition record (F22C structure condition, equipment condition). Reference the condition; never copy or restate the condition value here. -->
 - **Depends on:** <!-- Per element. -->
 - **Served:** <!-- Who or what, by place and function. -->
 - **Alternatives:** <!-- Redundancy, stores, manual operation, isolation points. -->

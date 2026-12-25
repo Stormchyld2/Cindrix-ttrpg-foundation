@@ -35,3 +35,7 @@ Results: see the read-back note. Unresolved findings: none known. Gates: Atlas's
 ## 6. Read-back (self-verification)
 
 Fresh clone of `main` at `99335e9` (implementation commit): 45 of 45 E13-M1 scripted checks passed (decision and clarification coverage, key rule statements, 12-cell module row with E13-MASS no longer Undeveloped, 49 templates and inventory counts, MI-065 and MI-066 in both tables, CAN-091, CH-0075, DL-0087, CM-0063, archive SHA-256 recomputation, NPCs sentence replaced, E17-M2 not implemented); the 51-check acceptance regression passed in the working tree; 0 broken links in 186 files except one pre-existing relative link inside the verbatim archive file `Blackbox Superseded Passages.md`. Self-verification only.
+
+## 7. Owner acceptance (2026-12-25, CF-293)
+
+Atlas's independent substantive verification passed and the owner formally accepted E13-M1 at accepted baseline `cda09f0`. Sections 1 to 6 are the historical record. **Superseding wording:** judgment J2 now reads that the ±10 limit governs the direct character contribution modifier and does not prevent characters from achieving meaningful fictional objectives; section 3 of this record's tests (no subdivision to multiply effectiveness) is read together with the clarification that allocation to separate fronts, each with its own clash procedure and leader, is legitimate. Calibration, human playtesting, paper-play usability and final release acceptance are outstanding.

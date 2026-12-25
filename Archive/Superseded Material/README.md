@@ -35,6 +35,7 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 - [E12-Mc Implementation](E12-Mc%20Implementation.md): pointers and rows replaced by the implementation of E12-Mc (CH-0072), originals verbatim with SHA-256
 - [E12-Mc Acceptance Record](E12-Mc%20Acceptance%20Record.md): status wording and the VEHICLE-RECORD Hull field replaced when the owner accepted E12-Mc (CF-292), originals verbatim with SHA-256
 - [E13-M1 Implementation](E13-M1%20Implementation.md): the NPCs sentence, Combat row and Optional Rules rows replaced by the implementation of E13-M1 (CH-0075), originals verbatim with SHA-256
+- [E13-M1 and SUP-2b Acceptance Record](E13-M1%20and%20SUP-2b%20Acceptance%20Record.md): status wording and the three editorial clarifications replaced when the owner accepted E13-M1 and SUP-2b (CF-293), originals verbatim with SHA-256
 
 ## Subject ownership
 
