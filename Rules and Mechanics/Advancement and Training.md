@@ -351,7 +351,7 @@ Source: [Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md](https:
 
 # F10A — Everyday life and personal development
 
-Status: scope approved by Jason; working procedures proposed for tabletop playtest. F07A, F10, F11, F16, F17, F18, F21–24 remain the authorities for their mechanics. No additional dice, resource pool, mandatory schedule or advancement reward.
+Status: scope Approved (U06-13); working procedures Provisional, playtest required (owner confirmation O-2, 2026-12-25, CF-307; CF-301). F07A, F10, F11, F16, F17, F18, F21–24 remain the authorities for their mechanics. No additional dice, resource pool, mandatory schedule or advancement reward.
 
 ## 1. Structured downtime (Block 5.1)
 
@@ -462,7 +462,7 @@ Source: [Mechanics/Characters/F10B-Advancement-Checkpoints.md](https://github.co
 
 # F10B — Advancement Checkpoints (skill checkpoint rolls and attribute advancement)
 
-Fictional tabletop reference. Companion to F09, F10 and F06. **Status: Proposed, playtest required; the three rulings of 2026-12-01 in section 7 are approved.** F10 stays the authority for what earns a mark, how much a roll grants and the caps. F10B adds the one thing F10 left loose: *when* the checks are made, in what order, and what a record must contain, so a table or a program can run them the same way. It adds no die, pool or track.
+Fictional tabletop reference. Companion to F09, F10 and F06. **Status: Mixed (owner decision D-3, 2026-12-25, CF-307: no blanket approval). Approved 2026-12-01 (section 7 register): A1 (attribute eligibility needs at least 20 active hours of relevant work in the month), A2 (order at a close) and A5 (no bar on nominating the same attribute in consecutive months); material that restates approved F10 is unchanged. Proposed, inactive, playtest required: A3 (a failed attribute check uses the month and cannot reuse its evidence), A4 (ledger entry types and required fields) and the *(P)* pace figures of section 3.** F10 stays the authority for what earns a mark, how much a roll grants and the caps. F10B adds the one thing F10 left loose: *when* the checks are made, in what order, and what a record must contain, so a table or a program can run them the same way. It adds no die, pool or track.
 
 **Marking.** *(P)* marks an originally proposed number or judgment call. The dated approvals and §7 disposition take precedence over historical *(P)* labels. Everything not marked *(P)* restates approved F10 and historical DESIGN-NOTES text.
 

@@ -235,6 +235,8 @@ All archetype attributes total **350**; tier changes skill effectiveness, **not 
 | NPC-12 | Researcher | Research | Nonhostile expert |
 
 ## Derived stats — when a full NPC record is required
+**Restatement (owner confirmation C-3, 2026-12-25, CF-307).** These formulas restate the derived statistics owned by [Attributes](../Rules%20and%20Mechanics/Attributes.md) and [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md); those rules remain authoritative and govern if this table ever differs.
+
 | Stat | Formula |
 |---|---|
 | Health | max(1, floor((STR+CON)/10)) |
@@ -250,6 +252,8 @@ All archetype attributes total **350**; tier changes skill effectiveness, **not 
 Use the **existing** NPC-03 record: STR55 CON55 DEX50 INT40 PER55 WIL50 PRE45; Health11, Stamina52, Resilience52, Initiative52, Movement index53 (walk10m/round), base carry60 lb 10 oz (before F17A Athletics adjustment), Recovery53. **Competent** lead Search50; Surveillance, Close Combat, Persuasion and Communications each35. Variable disposition; wants to keep employment and avoid trouble. Armor0–1 only when supplied by actual kit. May negotiate or withdraw. These are existing archetype values, **not** a newly generated opponent.
 
 ## Printable NPC card
+**Retained for traceability (owner confirmation C-4, 2026-12-25, CF-307).** The production template is the [NPC Statistics Record](../Templates/NPC-STATISTICS-RECORD.md); this card is the historical GM aid and is superseded for production use by that template. It is preserved unchanged.
+
 | Field | Entry |
 |---|---|
 | Name / ID / archetype / tier | __________________________ |
@@ -327,6 +331,8 @@ The number of hits is capped by the number of minor NPCs who can reach the targe
 **Mixed groups.** A mixed group may be divided into NPC Groups by relevant equipment or capabilities. A named NPC leader acts separately.
 
 ## 3. Defending against an NPC Group
+**Classification (owner decision C-5, 2026-12-25, CF-307).** Compared clause by clause with the F12C group procedure, F12 and the Block 4 decisions ([C-5 NPC Group Defense Comparison](../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/C-5%20NPC%20Group%20Defense%20Comparison.md)); the passage creates no defense mechanic and is Approved procedure applying the Provisional working numbers of F12C.
+
 
 A target facing an NPC Group has the usual options: evade, use cover, retreat, parley, or use the environment. Numbers matter: a lone character in the open facing six minor NPCs is in real danger and the GM should signal it clearly before it escalates (a warning of intent, a visible group). Surrender and withdrawal are legitimate (F12). A group of minor NPCs will often break before the characters do.
 
@@ -352,7 +358,7 @@ For events larger than a scene (a settlement defense, a convoy ambush, a standof
    - **Supply and morale:** well supplied or fresh +10; short or exhausted −10.
    - **Surprise:** the surprising side +10 for the first round only.
    - Player-character actions in the scene (see 3 below) can add up to **+10** in total.
-2. **Compare** with the normal opposed procedure (category then margin, ties no change). The winner inflicts losses. *(P clarification)* Where the table says "margin", it means the winner's margin over the loser's (each side's target minus its roll, then the difference). A winner whose category is Failure inflicts no loss:
+2. **Compare** with the normal opposed procedure (category then margin, ties no change). The winner inflicts losses. Where the table says "margin", it means the winner's margin over the loser's: each side's signed margin is its final target minus its natural D100 roll (M = T − r, owner-confirmed 2026-12-25, CF-307; see [Resolution](../Rules%20and%20Mechanics/Resolution.md)), and the winner's margin over the loser's is the difference of the two. A winner whose category is Failure inflicts no loss:
 
 | Winner's category | Loser's force |
 |---|---|

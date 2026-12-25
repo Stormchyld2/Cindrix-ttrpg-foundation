@@ -17,7 +17,7 @@ Page 5 is the personal dossier: who the character is away from work, languages, 
 - **All identity prompts are optional**; two or three answers are enough. Use short notes or references to existing records.
 - **No entry gives a modifier, resource, entitlement or compulsory behavior.** A character's personality always belongs to the player; no prompt forces a decision. The GM may build a scene from a bond or complication, offered and never forced.
 - Leave restricted information with the GM. Record only what the character may know.
-- *Status.* The identity prompts and traits are not an approved mechanic (F07A section 1 is Proposed, and they have no mechanical effect by default); the languages (F07B) are a standard mechanic whose numbers are [PROVISIONAL].
+- *Status.* The identity prompts and traits are optional and carry no mechanic (F07A is Provisional overall, owner confirmation O-2, CF-307; the section 1 prompts and trait catalogue are an Approved part of it, and they have no mechanical effect by default); the languages (F07B) are a standard mechanic whose numbers are [PROVISIONAL].
 - *Rules.* [F07A section 1](../../../Rules%20and%20Mechanics/Character%20Creation.md#1-personal-identity-prompts-optional) (`CAN-004#1-personal-identity-prompts-optional`); [personal dossier](../../../Rules%20and%20Mechanics/Character%20Creation.md#personal-dossier) (`CAN-004#personal-dossier`).
 
 ## A. Detailed identity

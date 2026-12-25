@@ -94,3 +94,15 @@ No field was removed: the field comparison in section 3 is unchanged (156 master
 3. The Character Creation Worksheet has no printable form (development master only).
 4. Skills library rows (above): confirm that the full 30-skill library printed by default is acceptable or whether blank write-in rows only are preferred.
 5. Physical printing, handwriting space, readability and human usability remain untested.
+
+## 7. Owner decisions on the open layout questions (2026-12-25, CF-307)
+
+| Question raised above or by verification | Owner decision |
+|---|---|
+| 9 pt working minimum versus the 10 pt of the Production Standard (a 10 pt test copy clips cells on pages 1, 2, 3 and 5) | **9 pt is the provisional working minimum for character sheets**, subject to physical readability and usability testing; the conflict is resolved as a provisional decision, not as a validated size. The Production Standard section 6 and section 8 are updated |
+| Fewer equipment, weapon and armor rows on page 3 than the master | Retained: no approved field removed, no additional mandatory core page; continuation sheets add rows |
+| Orientation: core pages portrait; module sheets; supporting records | Core five pages portrait retained; module sheets landscape retained; supporting records either orientation as practical |
+| Default skill rows on page 1 | All 30 Foundation general skills print by default; derived games may customize applicable skill lists without redesigning the sheet |
+| Character Creation Worksheet | Printable form built (3 working pages plus an instructions page): [Character Creation Worksheet Verification](Character%20Creation%20Worksheet%20Verification.md) |
+
+Digital checks above remain digital only. Physical readability and usability testing of the 9 pt minimum is still outstanding.

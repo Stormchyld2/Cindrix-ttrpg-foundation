@@ -36,9 +36,16 @@ Qualified references use the form of the [Canon Rule-Level Index](../Development
 ## 6. Layout and accessibility (RD-029, RD-027)
 - Standard sheet: US Letter. Screen inserts: US Letter landscape, 11 in wide x 8.5 in high, proposed 0.5 in margins, single page where practical. A4 may be provided without changing content.
 - No state conveyed by color alone; use text labels, checkboxes, segmented boxes or symbols with words. Print legibly in monochrome. No background fill behind writing space; pencil-friendly.
-- Minimum body text: 9 pt for screen inserts and 10 pt for ordinary sheets (a proposed working minimum, subject to physical validation; never shrink below it to fit, split or reduce content instead). Explicit units. Descriptive headings. Repeat table headings on continuation pages.
+- Minimum body text: 9 pt for screen inserts and 10 pt for other ordinary sheets (a proposed working minimum, subject to physical validation). **Character sheets: 9 pt is the owner-approved PROVISIONAL working minimum** (owner decision 2026-12-25, CF-307), subject to physical readability and usability testing; the 10 pt figure does not apply to the character sheets. Never shrink below the applicable minimum to fit; split or reduce content instead, and never silently drop an approved field. Explicit units. Descriptive headings. Repeat table headings on continuation pages.
 - Record state once: sheets reference the one authoritative record (UPT, RDA, character sheet) rather than adding another tracker for the same state.
 - Page title, aid revision and page n of m on every page.
 
 ## 7. Verification claims
 - Digital checks (link integrity, reference resolution, value comparison with sources, page-fit render) may be performed and reported. Physical print, insertion, fit, margin, printer compatibility, readability under ordinary lighting, human playtest, user accessibility testing and calibration are **not** performed and must never be claimed.
+
+## 8. Character sheet decisions (owner, 2026-12-25, CF-307)
+- Core sheet: five actual US Letter portrait pages; no additional mandatory core page; approved fields are not removed. Optional module sheets: landscape. Supporting records: whichever orientation best serves their practical purpose.
+- Page 1 prints all 30 Foundation general skills by default (Skills section 2); a derived game may customize its applicable skill list without redesigning the sheet.
+- The Character Sheet Guide carries all explanation (the working sheets carry labels, writing space and essential formulas only). The detailed Markdown masters and the Field Map are retained as development and verification resources.
+- The printable Character Creation Worksheet is a creation resource, not a mandatory session page.
+- Actual pregenerated characters and introductory adventures belong to derived games (approved scope disposition); the Foundation supplies templates, procedures, the worksheet, guidance and the example of play.

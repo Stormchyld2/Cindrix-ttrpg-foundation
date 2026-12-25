@@ -74,7 +74,7 @@ Link and anchor re-check after edits: 185 relative links in the B1 files, 0 brok
 - F-B1-02, F-B1-03, F-B1-04 (F20A 5a, F20D, F18B status): re-check against the rebuilt index: F20A 5a now Approved; F20D Provisional; F18B Mixed. Aid labels follow these.
 - F-B1-05 (revised): Property utility table. The Approved text restates no cell-level requirement beyond U17-28. This refines the Closing Package 1 acceptance record's statement that no cell is separately approved. Awaits independent verification or owner confirmation.
 - F-B1-06: DR-20 (2026-12-09) classified F18C limits "Provisional, not mandatory"; U21-D11 (2026-12-24) classifies them "Proposed, not used". The aid follows the later decision and excludes them. Rule-text inconsistency: Economics and Trade.md line 447 still says category limits apply at Limited or worse.
-- F-B1-07: Signed margin definition (R-7) is a clarification with no mechanical effect; the NPC text still labels the margin provisional.
+- F-B1-07: Signed margin definition (R-7): resolved by owner confirmation M = T − r (2026-12-25, CF-307); the NPC text now uses the same definition.
 
 ## 2. Findings (exact issues only)
 

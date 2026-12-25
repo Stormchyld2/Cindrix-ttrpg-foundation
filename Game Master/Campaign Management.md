@@ -216,7 +216,7 @@ This section adds no rule, number or requirement. Where it differs from an ownin
 **Introducing a setting.** Offer it at three depths: (1) essentials: era, year, place and what an ordinary person there knows at the campaign date; (2) campaign-relevant: the region, institutions and people the premise uses; (3) reference: further detail characters would plausibly know or could discover. Provide initial information appropriate to the characters' knowledge and the campaign date. Additional information may be discovered during play through existing procedures. Undiscovered GM-only facts and future events remain restricted until their disclosure is appropriate under the established setting and campaign-date rules.
 
 # GM-18 — Campaign creation and continuity
-Status: Owner-approved GM guidance (2026-12-01); reference scenarios passed; production and human playtest gates remain; F11, F16, F23, F24 and F26 remain authoritative. Restored Stage 1 campaign guidance and optional starting-rank table alongside the later approved continuity rulings (2026-12-03). No new dice, skill or mandatory objective.
+Status: Owner-approved GM guidance (2026-12-01; this is the file's own historical approval statement, and no separate Decision Register record or transcript of that decision has been located; the owner's confirmation of 2026-12-25, CF-307, G-1, is a distinct, later act); reference scenarios passed; production and human playtest gates remain; F11, F16, F23, F24 and F26 remain authoritative. Restored Stage 1 campaign guidance and optional starting-rank table alongside the later approved continuity rulings (2026-12-03). No new dice, skill or mandatory objective.
 
 ## What a campaign is
 A campaign is a shared place and history in which characters pursue their own purposes. It may follow a single case, a sequence of contracts, an ordinary household, a business, an institution or the rebuilding of a community. The GM establishes circumstances and portrays people whose lives do not depend on the party accepting a job. Players decide which possibilities matter. Structured adventures and open exploration may coexist; neither is compulsory. Prepare only what the next meaningful decisions require.
@@ -457,7 +457,7 @@ Not playtested; F36 must test whether the sizes feel right against the campaign'
 
 # Mission boards (universal procedure)
 
-Status: universal procedure; the source game's sample mission boards, per-mission skill tables and resolution notes are archived intact (CF-036) in the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md). The statements below are the universal provisions of that section, stated without the source game's missions.
+Status: universal procedure, Approved GM guidance and not a mandatory mechanical subsystem (owner confirmation C-1, 2026-12-25, CF-307); the source game's sample mission boards, per-mission skill tables and resolution notes are archived intact (CF-036) in the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md). The statements below are the universal provisions of that section, stated without the source game's missions.
 
 Columns of a mission posting: **Where**, **Client**, **The job**, **Stakes and deadline**, **Approaches**, **Pay in kind**.
 

@@ -3,7 +3,7 @@
 Controlling standard: [Rules Development Standards](../Governance/RULES-DEVELOPMENT-STANDARDS.md); [NPCs](../Game%20Master/NPCs.md) (`CAN-034`): GM-05 NPC archetypes and the printable NPC card, E10.1 record tiers (E10-M1, `CAN-061`), and F12C sections 1 and 2 (minor NPCs and NPC Groups, optional) . Follow [AGENTS.md](../AGENTS.md) and the [Phase 4 Production Standard](PHASE-4-PRODUCTION-STANDARD.md). This template **adapts the existing printable NPC card and the E10 record tiers** to one record for a person-type NPC. It adds no statistic, level, tracker, die or action category. Creatures use the [Creature and Adversary Record](CREATURE-ADVERSARY-RECORD.md). The lore, identity and narrative record stays the [NPC or Creature](NPC-OR-CREATURE.md) template. The 36 existing archetype profiles are already written in NPCs and are not copied here.
 
 ```
-Aid: NPC Statistics Record | Kind: template (printable record; adapts the printable NPC card)
+Aid: NPC Statistics Record | Kind: template (printable record; the production replacement of the printable NPC card, owner decision C-4, CF-307; the historical card is retained in NPCs for traceability)
 Audience: GM (the NPCs reference is a GM-only file; a player-facing handout shows only what is observable)
 Foundation baseline: Cindrix-ttrpg-foundation main at Closing Package 1 acceptance (CF-305) plus Closing Package 2
 Aid revision: CP2-1 (2026-12-25)

@@ -59,7 +59,7 @@ Before the characters commit to a course that could be Serious or Grave, describ
 
 ## 5. What the example avoids
 
-No aim bonus, no special surprise handling, no Delay or Ready (all Proposed and inactive); no extra attack from withdrawal; no numeric multiple-opponent bonus; no signed margin was needed because every opposed pair differed in degree (the controlling definition of the signed margin is the subject of Closing Package 2 finding R-7; this example does not depend on it).
+No aim bonus, no special surprise handling, no Delay or Ready (all Proposed and inactive); no extra attack from withdrawal; no numeric multiple-opponent bonus; no signed margin was needed because every opposed pair differed in degree (the signed margin M = T − r is owner-confirmed, CF-307; this example does not depend on it).
 
 ## 6. Session record (GM-18 minimum session record, one record)
 

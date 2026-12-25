@@ -96,7 +96,7 @@ The existing approved D100 roll-under workmanship system remains authoritative.
 
 For a successful check, let `T` represent the adjusted target and `r` the natural roll.
 
-**Success margin:** `M = T − r`.
+**Success margin:** `M = T − r` (the signed-margin definition of [Resolution](Resolution.md), owner-confirmed 2026-12-25, CF-307).
 
 | Quality | Requirement |
 | --- | --- |

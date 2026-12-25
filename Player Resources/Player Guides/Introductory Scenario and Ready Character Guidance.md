@@ -32,8 +32,23 @@ This aid is derived. It is not rules authority.
 - Use the Adventure or Scenario template; keep GM-only background in its GM-only section.
 - No grid or map is required; position is in words and bands.
 
-## Open items (not done)
+<a id="constructing-an-introductory-scenario"></a>
+## Constructing an introductory scenario
 
-Pregenerated characters; an introductory scenario; **human onboarding tests** with players new to the rules. These are recorded in the Closing Package 2 report; the exact derived-game dependencies and the owner-direction questions are in [Pregenerated Characters and Introductory Scenario Dependencies](Pregenerated%20Characters%20and%20Introductory%20Scenario%20Dependencies.md).
+This steps through the existing authorities in order. It adds no rule, roll or tracker; [F26 Adventures and Campaign Design](../../Game%20Master/Campaign%20Management.md#f26-adventures-and-campaign-design) and the owning rules stay controlling.
+
+1. **Choose the stages to teach.** Use the [teaching sequence](../../Game%20Master/Campaign%20Management.md#zero-day-teaching-sequence) as an optional outline: briefing, accessible evidence, interview, location investigation, optional independent dice example, deduction, meaningful danger or alternative resolution, debrief. Each stage teaches one core procedure.
+2. **Fill the Adventure or Scenario template** section by section: premise and scope, player introduction, GM background (GM-only), scenes and choices, required rules and materials, outcomes, continuity and disclosure.
+3. **Validate clues.** Every essential conclusion has two independent routes ([Investigation, Case construction](../../Rules%20and%20Mechanics/Investigation.md#case-construction)); a failed roll changes time, trust, resources or exposure, not the existence of the evidence.
+4. **State stakes and dangers before commitment**, and provide a routine action, an impossible action, an interesting failure and a nonviolent route.
+5. **Prepare handouts** and keep GM-only truth out of them.
+6. **Use ready or custom characters** built by the creation procedure and validated by the pregenerated-character template. Custom characters are always valid; no occupation is mandatory.
+7. **Close** with consequences and an advancement review, without automatic awards.
+
+Setting, people, places, clues and the manuscript itself come from the derived game, which also supplies playtesting (F36).
+
+## Scope disposition
+
+Actual pregenerated characters and introductory adventures belong to derived games (owner decision CF-307). See [Pregenerated Characters and Introductory Scenario Dependencies](Pregenerated%20Characters%20and%20Introductory%20Scenario%20Dependencies.md). Human onboarding tests with players new to the rules have not been performed.
 
 Sources: [Character Creation 7.1.14](../../Rules%20and%20Mechanics/Character%20Creation.md#7114-character-validation); [7.1.16](../../Rules%20and%20Mechanics/Character%20Creation.md#7116-character-finalization); [Investigation, Case construction](../../Rules%20and%20Mechanics/Investigation.md#case-construction).

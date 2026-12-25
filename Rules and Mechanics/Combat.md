@@ -171,7 +171,7 @@ I recommend introducing an expandable harm-type library.
 | Supernatural | Arcane, divine, necrotic, psychic |
 | Technological | Directed energy, radiation, exotic energy |
 
-These are proposed classifications, not approved resistance or damage rules.
+These are proposed classifications, not approved resistance or damage rules. Owner decision D-3 (2026-12-25, CF-307): the harm-type library receives no blanket approval and stays an inactive Proposed illustration; no resistance, immunity, vulnerability or damage rule is approved.
 
 Each game would select the harm types it requires. The applicable armor, resistance, immunity or vulnerability rules would determine how those effects interact with a target.
 

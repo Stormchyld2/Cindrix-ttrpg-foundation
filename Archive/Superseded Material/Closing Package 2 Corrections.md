@@ -433,3 +433,289 @@ Active replacement:
 ~~~~~~
 | Next authorized action | **Closing Package 2 was rejected by the owner (CF-306) and the completion round is implemented as self-verification** (report: `Validation/Release Acceptance/Closing Package 2 Evidence/Closing Package 2 Completion Report.md`). The next step is **Atlas's independent verification and Jay's explicit acceptance**. No merge to main, no Closing Package 3, human playtesting, calibration, physical print validation or v1.0 certification begins before that. Open owner decisions: sheet working minimum, optional confirmations in the Index Rebuild Record, pregenerated character and scenario direction |
 ~~~~~~
+
+## Entry W2-1: Rules and Mechanics/Factions and Followers.md
+
+- Reason: O-1: classify the identified baseline provisions as Provisional
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `ee4cfad529688a28a5c8de1c92ea6db6ba46f44be7401ff33c76c12603a64bb0`
+
+Original:
+
+~~~~~~
+(CF-057, 2026-12-24); playtest required.
+
+## Faction record
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+(CF-057, 2026-12-24); playtest required. **Owner confirmation O-1 (2026-12-25, CF-307):** the baseline F23 text not covered by U18-05 to U18-08 or CF-057, namely the base field list of the Faction record and the preset phrases and aid list of Change and continuity, is **Provisional** (an owner-approved working foundation requiring playtest); separately approved rules are unaffected and no number or procedure is added.
+
+## Faction record
+~~~~~~
+
+## Entry W2-2: Rules and Mechanics/Character Creation.md
+
+- Reason: O-2/D-3: F07A status wording distinguishes Approved parts from Provisional working procedures
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `5a7063a5539b857cb9fb23522789a7cf1d5f05adf3189d7db6f5b7e78134b101`
+
+Original:
+
+~~~~~~
+**Status: Proposed, playtest required, except section 2.4 (starting age bands, approved as standard) and the Gentle and No death variants (approved optional rules), all approved by Jason on 2026-12-01.**
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+**Status (owner confirmation O-2, 2026-12-25, CF-307; CF-301): Provisional. The working procedures approved by Jason on 2026-12-01 stay Provisional and require playtesting. Approved: section 2.4 (starting age bands, approved as standard), the Gentle and No death variants (approved optional rules), and the section 1 personal identity prompts and trait catalogue (Migration Register author approval; U04-08 dossier). Proposed content not named here is not promoted.**
+~~~~~~
+
+## Entry W2-3: Rules and Mechanics/Advancement and Training.md
+
+- Reason: O-2: F10A working procedures confirmed Provisional
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `db8f4cf424488a1e7ad8577e46fa933b1144be7c5b0cd68ad4eec541859a12ee`
+
+Original:
+
+~~~~~~
+Status: scope approved by Jason; working procedures proposed for tabletop playtest.
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+Status: scope Approved (U06-13); working procedures Provisional, playtest required (owner confirmation O-2, 2026-12-25, CF-307; CF-301).
+~~~~~~
+
+## Entry W2-4: Rules and Mechanics/Advancement and Training.md
+
+- Reason: D-3: F10B status distinguishes register entries A1, A2, A5 (Approved) from A3, A4 and pace figures (Proposed)
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `eee1c2c9a92c6be2d0b9f468341dbf6b3fdb9fba0dac2308922d16ea783b478d`
+
+Original:
+
+~~~~~~
+**Status: Proposed, playtest required; the three rulings of 2026-12-01 in section 7 are approved.**
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+**Status: Mixed (owner decision D-3, 2026-12-25, CF-307: no blanket approval). Approved 2026-12-01 (section 7 register): A1 (attribute eligibility needs at least 20 active hours of relevant work in the month), A2 (order at a close) and A5 (no bar on nominating the same attribute in consecutive months); material that restates approved F10 is unchanged. Proposed, inactive, playtest required: A3 (a failed attribute check uses the month and cannot reuse its evidence), A4 (ledger entry types and required fields) and the *(P)* pace figures of section 3.**
+~~~~~~
+
+## Entry W2-5: Rules and Mechanics/Combat.md
+
+- Reason: D-3: harm-type restrictions preserved and made explicit
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `0d331f02c8767f366aec589b282a9b3ac7c3b3f5e22767f1a527454bb54b10c3`
+
+Original:
+
+~~~~~~
+These are proposed classifications, not approved resistance or damage rules.
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+These are proposed classifications, not approved resistance or damage rules. Owner decision D-3 (2026-12-25, CF-307): the harm-type library receives no blanket approval and stays an inactive Proposed illustration; no resistance, immunity, vulnerability or damage rule is approved.
+~~~~~~
+
+## Entry W2-6: Rules and Mechanics/Property and Facilities.md
+
+- Reason: D-1: utility need table classification confirmed
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `6b479bd85609bc95f94186a37162ed5a3124d20528a340e227efa529828dab3d`
+
+Original:
+
+~~~~~~
+The table, its values, applicability and mechanical behavior are unchanged.** The framework was approved
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+The table, its values, applicability and mechanical behavior are unchanged. Owner confirmation D-1 (2026-12-25, CF-307): the function-specific requirements stay Provisional unless a separate explicit approval is cited for them; the Approved universal utility dependency procedures and CF-305 are preserved.** The framework was approved
+~~~~~~
+
+## Entry W2-7: Rules and Mechanics/Agriculture.md
+
+- Reason: D-2: DR-26C file-level authority accepted with source-recovery obligation
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `3b9b3ab352c2851f25efab148922043167892bb5611ae4629647432c21fa8725`
+
+Original:
+
+~~~~~~
+rules approved by the author, DR-26C, 2026-12-09), not canonical until
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+rules approved by the author, DR-26C, 2026-12-09; owner decision D-2, 2026-12-25, CF-307: the documented file-level authority for DR-26C is accepted, and the source-recovery obligation for the original DR-26C decision stays open until the Blackbox records are next consulted), not canonical until
+~~~~~~
+
+## Entry W2-8: Game Master/Campaign Management.md
+
+- Reason: C-1: mission boards confirmed as approved GM guidance
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `c62bafc2b79ac917c643a04809bea95d7a69caaea735aa97c2911bd841fd6531`
+
+Original:
+
+~~~~~~
+Status: universal procedure; the source game's
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+Status: universal procedure, Approved GM guidance and not a mandatory mechanical subsystem (owner confirmation C-1, 2026-12-25, CF-307); the source game's
+~~~~~~
+
+## Entry W2-9: Game Master/Campaign Management.md
+
+- Reason: G-1: historical GM-18 approval recorded with source attribution
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `6ec48fe3fed9ebd95627915fc850688d5b6077b1a1040572672f4236aa05d00f`
+
+Original:
+
+~~~~~~
+Status: Owner-approved GM guidance (2026-12-01);
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+Status: Owner-approved GM guidance (2026-12-01; this is the file's own historical approval statement, and no separate Decision Register record or transcript of that decision has been located; the owner's confirmation of 2026-12-25, CF-307, G-1, is a distinct, later act);
+~~~~~~
+
+## Entry W2-10: Game Master/NPCs.md
+
+- Reason: C-3: derived-statistic formulas confirmed as restatements
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `7dea95886bd098ea1c1d24f9525a643a39566dcb733acdc630a9c577874d287a`
+
+Original:
+
+~~~~~~
+## Derived stats — when a full NPC record is required
+| Stat |
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+## Derived stats — when a full NPC record is required
+**Restatement (owner confirmation C-3, 2026-12-25, CF-307).** These formulas restate the derived statistics owned by [Attributes](../Rules%20and%20Mechanics/Attributes.md) and [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md); those rules remain authoritative and govern if this table ever differs.
+
+| Stat |
+~~~~~~
+
+## Entry W2-11: Game Master/NPCs.md
+
+- Reason: C-4: NPC Statistics Record confirmed as production replacement
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `3571d028fa59984e5888ae48e9158d9684527bcaca60082dc968f2ca33276580`
+
+Original:
+
+~~~~~~
+## Printable NPC card
+
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+## Printable NPC card
+**Retained for traceability (owner confirmation C-4, 2026-12-25, CF-307).** The production template is the [NPC Statistics Record](../Templates/NPC-STATISTICS-RECORD.md); this card is the historical GM aid and is superseded for production use by that template. It is preserved unchanged.
+
+
+~~~~~~
+
+## Entry W2-12: Game Master/NPCs.md
+
+- Reason: C-5: classification recorded after comparison
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `4d057883398aa160cbb64ecfb645adf9eaa89f54e4e7e54fda705fb0eb882269`
+
+Original:
+
+~~~~~~
+## 3. Defending against an NPC Group
+
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+## 3. Defending against an NPC Group
+**Classification (owner decision C-5, 2026-12-25, CF-307).** Compared clause by clause with the F12C group procedure, F12 and the Block 4 decisions ([C-5 NPC Group Defense Comparison](../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/C-5%20NPC%20Group%20Defense%20Comparison.md)); the passage creates no defense mechanic and is Approved procedure applying the Provisional working numbers of F12C.
+
+
+~~~~~~
+
+## Entry W2-13: Game Master/NPCs.md
+
+- Reason: Signed margin: provisional label removed; definition owner-confirmed
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `a2efdfa994fd62e41638aad43ada1c26bf4ab11e47e8e09174bc259b1adb7381`
+
+Original:
+
+~~~~~~
+*(P clarification)* Where the table says "margin", it means the winner's margin over the loser's (each side's target minus its roll, then the difference).
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+Where the table says "margin", it means the winner's margin over the loser's: each side's signed margin is its final target minus its natural D100 roll (M = T − r, owner-confirmed 2026-12-25, CF-307; see [Resolution](../Rules%20and%20Mechanics/Resolution.md)), and the winner's margin over the loser's is the difference of the two.
+~~~~~~
+
+## Entry W2-14: Rules and Mechanics/Resolution.md
+
+- Reason: Signed margin: owner confirmation replaces the no-effect clarification wording
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `594e3211b54ce4f3ced70f9f615bdbd7cfaaf66c8f8faa5a2fb2f6987468a17c`
+
+Original:
+
+~~~~~~
+   **Signed margin (clarification; no mechanical effect).** Within the same category, an opposed side's signed margin is its final target minus its natural D100 roll (T − r); the larger signed margin wins, and equal margins are a tie. A side that fails does not win. This is the definition that reproduces every figure of the opposed-probability table in R06 (checked by complete enumeration of the 10,000 roll pairs for all six rows), and it is the same definition used by Crafting (success margin M = T − r) and the NPC group-conflict text (where it is labeled a provisional clarification). It adds no rule, die or modifier; the ordering of categories, strict-win requirement and tie handling above are unchanged.
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+   **Signed margin (owner-confirmed 2026-12-25).** Within the same outcome category, an opposed side's signed margin is M = T − r: its final target T minus its natural D100 roll r. Compare outcome degree first, then signed margin; the larger signed margin wins and equal margins are a tie. The strict-win requirement, the tie procedure and the failure handling are unchanged: a side that fails does not win. This is the existing definition, confirmed by the owner (final owner decisions 2026-12-25, CF-307); it reproduces every figure of the opposed-probability table in R06 (checked by complete enumeration of the 10,000 roll pairs for all six rows) and is the definition used by Crafting (success margin M = T − r) and the NPC group-conflict text. It changes no outcome category, target calculation, opposed-check behavior or probability table.
+~~~~~~
+
+## Entry W2-15: Rules and Mechanics/Crafting.md
+
+- Reason: Signed margin: consistency pointer
+- Authority: Owner final decisions 2026-12-25 19:51Z (CF-307)
+- SHA-256 of removed text: `35969df6fc31fd2993812bbf1aff512a978480b6d9e715583aa6fcd31e106759`
+
+Original:
+
+~~~~~~
+**Success margin:** `M = T − r`.
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+**Success margin:** `M = T − r` (the signed-margin definition of [Resolution](Resolution.md), owner-confirmed 2026-12-25, CF-307).
+~~~~~~
