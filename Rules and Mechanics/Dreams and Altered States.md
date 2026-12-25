@@ -1,6 +1,6 @@
 # Dreams and Altered States
 
-**Status of this file.** SUP-5 area 1 (dreams and altered states) is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted and not closed.** Approval authority: owner decision SUP5-D01 (Option A, CF-287) and the E14-M2 virtual-scene contract (CF-244, binding clarification 20), accepted by the owner (CF-290).
+**Status of this file.** SUP-5 area 1 (dreams and altered states) is **implemented and self-verified on 2026-12-25, independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-291, accepted baseline `4357b84`). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Approval authority: owner decision SUP5-D01 (Option A, CF-287) and the E14-M2 virtual-scene contract (CF-244, binding clarification 20), accepted by the owner (CF-290).
 
 **What this file is.** An **optional module, off by default**, that lets a game use dreams, visions, trances, drugged or fevered states and similar altered states **by reusing the one scene contract** of [Technology section 12](Technology.md#12-virtual-scenes-e14-m2-d02-binding-clarification-20). **It adds no new record form, no second Health pool, no resource and no number.** Ordinary dreams need **no check and no record**.
 

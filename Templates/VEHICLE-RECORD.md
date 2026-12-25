@@ -10,7 +10,7 @@ Controlling standard: [Rules Development Standards](../Governance/RULES-DEVELOPM
 - **Controller:** <!-- Who steers or directs; for a mount, the rider; counts toward the command limit where Mounts and Companions applies. -->
 - **Environment profiles:** <!-- Existing E12-Mb profiles the vehicle operates in. -->
 - **Relative state:** <!-- Range band to other parties (engaged, near, far, out of reach), boarding or pursuit status. Theater of the mind; no grid. -->
-- **Condition:** <!-- Usable, Degraded, Unusable (Inventory Rules). Disabled state if reached: held for at least one round, no automatic death, no countdown tracker. -->
+- **Condition:** <!-- Usable, Degraded, Unusable (Inventory Rules). Disabled state if reached: disablement alone never causes automatic occupant death; immediate collision, impact and destruction harm resolves normally; surviving occupants receive at least one round to respond before a subsequent developing hazard completes, with no immunity from existing harm and no countdown, action or tracker. -->
 - **Resources:** <!-- Fuel, power, ammunition: owner and where recorded once. -->
 - **Passengers and cargo:** <!-- Carried once; recorded at the owning record. -->
 - **Notes and approvals:** <!-- Owner approval reference for any game value used. -->

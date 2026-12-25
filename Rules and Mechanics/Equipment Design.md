@@ -1,6 +1,6 @@
 # Equipment Design
 
-**Status of this file.** The E16 milestone E16-M1 (equipment creation method, item limits, shields and records, part 1) is **implemented and self-verified on 2026-12-24, independently verified by Atlas (corrections at `c246b0e`) and formally accepted by the owner (CF-218). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Approval authority: owner decisions E16-M1-D01 to D03 (Option A each) of the [Wave 3 package](../Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md), binding clarification 9, and the approved research decision RD-022 (operator versus equipment resources), approved 2026-12-24 23:20Z and recorded as CF-172. Dependencies met: E01-M1 (accepted). **Part 2 (E16-M2: advanced equipment and enchantment integration, sections 14 to 25 below) is implemented and self-verified on 2026-12-25** under owner decisions E16-M2-D01 to D04 (Option A each, CF-252 to CF-255) and binding clarifications 13, 16, 23 to 28 where they apply (CF-244), after the owner accepted E05-M2 (CF-290); **its independent verification and the owner's acceptance are outstanding. It is not accepted and not closed.** SUP-2b waits for E16-M2 acceptance.
+**Status of this file.** The E16 milestone E16-M1 (equipment creation method, item limits, shields and records, part 1) is **implemented and self-verified on 2026-12-24, independently verified by Atlas (corrections at `c246b0e`) and formally accepted by the owner (CF-218). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Approval authority: owner decisions E16-M1-D01 to D03 (Option A each) of the [Wave 3 package](../Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md), binding clarification 9, and the approved research decision RD-022 (operator versus equipment resources), approved 2026-12-24 23:20Z and recorded as CF-172. Dependencies met: E01-M1 (accepted). **Part 2 (E16-M2: advanced equipment and enchantment integration, sections 14 to 25 below) is implemented and self-verified on 2026-12-25** under owner decisions E16-M2-D01 to D04 (Option A each, CF-252 to CF-255) and binding clarifications 13, 16, 23 to 28 where they apply (CF-244), after the owner accepted E05-M2 (CF-290); **it was independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-291, accepted baseline `4357b84`); calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** SUP-2b is released by that acceptance.
 
 **What this file is.** One optional module that says **how a designer builds a balanced item, what limits every item respects, how shields work and how an item is recorded.** It defines **no item, no catalogue, no property list, no value table, no price and no number.** Every item a game uses is written by that game and approved and calibrated there. The only numbers in this file are existing rules it cites.
 
@@ -115,7 +115,7 @@ Use the existing equipment, weapon and recipe records and the [Equipment templat
 | # | Item | Owner |
 |---|---|---|
 | 1 | Item catalogues, property values, shield values and prices | Games; owner |
-| 2 | Enchantment integration and advanced equipment | Part 2 below (E16-M2, implemented; verification and acceptance outstanding) |
+| 2 | Enchantment integration and advanced equipment | Part 2 below (E16-M2, accepted CF-291) |
 | 3 | Technology device records and protective fields | E14 |
 | 4 | Calibration and playtesting | Closing calibration and playtest work (FEX-40) |
 
@@ -225,5 +225,5 @@ Desk check (not verification or playtest): (a) every decision E16-M2-D01 to D04 
 | # | Open item | Owner |
 |---|---|---|
 | 1 | Item catalogues, property values, material lists, prices | Games; owner |
-| 2 | Independent verification and owner acceptance of Part 2; calibration and playtesting | Atlas; owner; closing calibration (FEX-40) |
+| 2 | Calibration, human playtesting and paper-play usability of Part 2 (verification and acceptance complete, CF-291) | Owner; closing calibration (FEX-40) |
 

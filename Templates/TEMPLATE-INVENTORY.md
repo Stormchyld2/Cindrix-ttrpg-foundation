@@ -56,10 +56,10 @@ Approval and verification status: the imported templates were accepted with fram
 | [NETWORK-RECORD](NETWORK-RECORD.md) | Infrastructure and utilities (the network record only; partial) | Created under the Supplementary Track implementation (CF-280) | Information and World Activity (SUP-2a) | Scope authorized by CF-280; self-verified 2026-12-25, independently verified by Atlas and accepted by the owner 2026-12-25 (CF-290) |
 | [ENTERPRISE-RECORD](ENTERPRISE-RECORD.md) | Commercial enterprises (the enterprise record only; partial) | Created under the Supplementary Track implementation (CF-283) | Commercial Enterprises (SUP-3) | Scope authorized by CF-283; self-verified 2026-12-25, independently verified by Atlas and accepted by the owner 2026-12-25 (CF-290) |
 | [CONTEST-RECORD](CONTEST-RECORD.md) | Recreation and competition (the contest record only; partial) | Created under the Supplementary Track implementation (CF-284) | Personal Life (SUP-4a) | Scope authorized by CF-284; self-verified 2026-12-25, independently verified by Atlas and accepted by the owner 2026-12-25 (CF-290) |
-| [VEHICLE-RECORD](VEHICLE-RECORD.md) | Supplementary (Wave 6) | Created with E12-Ma | Mounted and Vehicle Combat; Combat F12B | Self-verified 2026-12-25; verification and acceptance outstanding |
-| [ADVANCED-ITEM](ADVANCED-ITEM.md) | Supplementary (Wave 6) | Created with E16-M2 | Equipment Design Part 2 | Self-verified 2026-12-25; verification and acceptance outstanding |
-| [LIFEPATH-TABLE](LIFEPATH-TABLE.md) | Supplementary (SUP-4b) | Created with SUP-4b | Lifepath; Character Creation F07A | Self-verified 2026-12-25; verification and acceptance outstanding |
-| [HUSBANDRY-RECORD](HUSBANDRY-RECORD.md) | Supplementary (SUP-5) | Created with SUP-5 | Animal Husbandry; Agriculture; Mounts and Companions | Self-verified 2026-12-25; verification and acceptance outstanding |
+| [VEHICLE-RECORD](VEHICLE-RECORD.md) | Supplementary (Wave 6) | Created with E12-Ma | Mounted and Vehicle Combat; Combat F12B | Self-verified 2026-12-25; independently verified and accepted with its rule (CF-291) |
+| [ADVANCED-ITEM](ADVANCED-ITEM.md) | Supplementary (Wave 6) | Created with E16-M2 | Equipment Design Part 2 | Self-verified 2026-12-25; independently verified and accepted with its rule (CF-291) |
+| [LIFEPATH-TABLE](LIFEPATH-TABLE.md) | Supplementary (SUP-4b) | Created with SUP-4b | Lifepath; Character Creation F07A | Self-verified 2026-12-25; independently verified and accepted with its rule (CF-291) |
+| [HUSBANDRY-RECORD](HUSBANDRY-RECORD.md) | Supplementary (SUP-5) | Created with SUP-5 | Animal Husbandry; Agriculture; Mounts and Companions | Self-verified 2026-12-25; independently verified and accepted with its rule (CF-291) |
 
 ## Roadmap Phase 4 coverage (24 types)
 

@@ -1,6 +1,6 @@
 # Lifepath
 
-**Status of this file.** SUP-4b (the optional lifepath character creation procedure, FEX-32) is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted and not closed.** Approval authority: owner decision SUP4b-D01 (Option A, CF-286) and binding clarification 38 (CF-270), released by the owner's acceptance of SUP-4a, with E01-M1 and E02-M1 already accepted (CF-290).
+**Status of this file.** SUP-4b (the optional lifepath character creation procedure, FEX-32) is **implemented and self-verified on 2026-12-25, independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-291, accepted baseline `4357b84`). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Approval authority: owner decision SUP4b-D01 (Option A, CF-286) and binding clarification 38 (CF-270), released by the owner's acceptance of SUP-4a, with E01-M1 and E02-M1 already accepted (CF-290).
 
 **What this file is.** One **optional procedure, off by default**, that helps a player **suggest background events** for a character with the **F07A prompts** and a table a game supplies. **The Foundation supplies the procedure only. It supplies no table, no outcome, no modifier, no skill, no ability and no number.** Individual games supply their own approved lifepath tables (clarification 38).
 

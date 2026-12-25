@@ -127,3 +127,7 @@ F19A section 4 says a rider attacks with −10 at a gallop and no extra penalty 
 Each Wave 6 milestone is written as soon as its gate clears. E12-Ma extends Combat (F12B), Travel and Environment and the vehicle record, and adds a mounted and vehicle combat section, templates, examples and tests, including the plan's required cases (car chase unchanged, mounted charge, aerial pursuit, boarding, sinking without automatic deaths, a crew that never multiplies actions, no map). E16-M2 extends Equipment Design and its templates with advanced and enchanted items. Registers, a fresh-clone read-back and one consolidated verification follow. No accepted rule is reopened. Calibration and playtesting stay outstanding.
 
 **Recommendation: A for all eleven decisions.**
+
+## 7. Outcome
+
+E12-Ma and E16-M2 were implemented (CH-0069), corrected (CH-0070), independently verified by Atlas and formally accepted by the owner on 2026-12-25 at `4357b84` (CF-291). Decision 15 is in effect.

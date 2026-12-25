@@ -1,6 +1,6 @@
 # Animal Husbandry
 
-**Status of this file.** SUP-5 area 2 (animal husbandry and breeding) is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted and not closed.** Approval authority: owner decision SUP5-D02 (Option A, CF-288) and binding clarification 39 (CF-270).
+**Status of this file.** SUP-5 area 2 (animal husbandry and breeding) is **implemented and self-verified on 2026-12-25, independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-291, accepted baseline `4357b84`). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Approval authority: owner decision SUP5-D02 (Option A, CF-288) and binding clarification 39 (CF-270).
 
 **What this file is.** An **optional module, off by default**, for **training and breeding animals** as **projects on the animal's existing record**. It extends [Agriculture section 6](Agriculture.md#6-livestock-structure-approved-2026-12-08-biological-figures-proposed) (livestock; the biological figures there stay **Proposed** and are **not changed here**), [Mounts and Companions](Mounts%20and%20Companions.md) (E11-M1) and the animal rules of [Travel and Environment](Travel%20and%20Environment.md). **It supplies no breeding schedule, yield table, duration or number.**
 

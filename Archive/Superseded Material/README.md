@@ -31,6 +31,7 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 - [Wave 5 and SUP Acceptance Record](Wave%205%20and%20SUP%20Acceptance%20Record.md): status wording, rows and pointers replaced when the owner formally accepted Wave 5 and SUP-1, SUP-2a, SUP-3 and SUP-4a (CF-290), and the obsolete Optional Rules E01-E10 and E14-E18 placeholder rows, originals verbatim with SHA-256
 - [Wave 6, SUP-4b and SUP-5 Implementation](Wave%206%2C%20SUP-4b%20and%20SUP-5%20Implementation.md): status wording, Optional Rules rows, Equipment Design banner and register pointers replaced by the implementation of Wave 6, SUP-4b and SUP-5 (CH-0069), originals verbatim with SHA-256
 - [Wave 6 and SUP-5 Corrections](Wave%206%20and%20SUP-5%20Corrections.md): disabled-vehicle response, coating harm, altered-state persistence and husbandry module-independence passages replaced by the owner's corrections (CH-0070), originals verbatim with SHA-256
+- [E12-Ma, E16-M2, SUP-4b and SUP-5 Acceptance Record](E12-Ma%2C%20E16-M2%2C%20SUP-4b%20and%20SUP-5%20Acceptance%20Record.md): status wording and rows replaced when the owner formally accepted the four packages (CF-291), originals verbatim with SHA-256
 
 ## Subject ownership
 

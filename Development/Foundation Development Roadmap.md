@@ -974,3 +974,7 @@ After Atlas's independent verification at `e0c5ca6` the owner formally accepted 
 ### Wave 6, SUP-4b and SUP-5 implemented — 2026-12-25
 
 Wave 6 (E12-Ma, E16-M2), SUP-4b and SUP-5 were implemented and self-verified (CH-0069). **Independent verification and owner acceptance are outstanding. Nothing is accepted.** SUP-2b waits for E16-M2 acceptance; Waves 7 to 10 stay dependency-gated. Evidence: [Wave 6, SUP-4b and SUP-5 Evidence](../Validation/Release%20Acceptance/Wave%206%20and%20SUP%20Evidence/Implementation%20and%20Verification.md).
+
+### E12-Ma, E16-M2, SUP-4b and SUP-5 accepted; Wave 7 and SUP-2b released — 2026-12-25 (01:54Z)
+
+After Atlas's independent verification and closure of W6-V01, W6-V02, SUP5-V01 and SUP5-V02 the owner formally accepted E12-Ma, E16-M2, SUP-4b and SUP-5 at `4357b84` (CF-291). Decision 15 is in effect. Wave 7 (E12-Mc) and SUP-2b are released. Waves 8 to 10 stay dependency-gated. Calibration, playtesting, paper-play usability and release acceptance are outstanding.
