@@ -1,0 +1,3 @@
+# Point-of-Use Information (Player)
+
+Derived aids from RD-027 (Point-of-use Information): [Point-of-Use Cards](Point-of-Use%20Cards.md), organized by table activity (character action, combat, travel, resource use, recovery, project work). Each card gives prerequisite, cost, resolution, outcome, restrictions, where the state lives and a direct source locator. Cards are not rules authority and add no tracker. GM-audience cards (NPC preparation, campaign administration) are delivered in the Gamemaster Reference Toolkit. Authoring standard: [Phase 4 Production Standard](../../../Templates/PHASE-4-PRODUCTION-STANDARD.md).

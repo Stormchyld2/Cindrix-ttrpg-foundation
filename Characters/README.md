@@ -7,8 +7,8 @@ Character creation, advancement and paper records: owns character records, chara
 ## Intended contents
 
 - [Character Creation Worksheet](Character%20Creation%20Worksheet.md) and [Character Sheets](Character%20Sheets.md): the genre-neutral Foundation worksheet and five-page sheet structure, recovered from the approved source and verified against the approved mechanics (self-verification; IS-003). The unaltered source versions are in the [Blackbox reference archive](../Archive/Blackbox%20Reference/Source%20Recovery/Characters/).
-- [Character Sheets](Character%20Sheets/README.md): directory for a derived game's printable sheet assets.
-- [Pre-generated Characters](Pre-generated%20Characters/README.md): the permanent directory for a derived game's own game-specific pre-generated characters (decision CF-016). The Foundation holds none.
+- [Character Sheets](Character%20Sheets/README.md): printable Markdown masters of the five core sheet pages, supporting records (condition records, development ledger, party record), twelve module add-on sheets and a [Field Map](Character%20Sheets/Field%20Map.md) to controlling rules (Phase 4; self-verified, layout deferred).
+- [Pre-generated Characters](Pre-generated%20Characters/README.md): the permanent directory for a derived game's own game-specific pre-generated characters (decision CF-016). The Foundation holds none; it holds only a [record template](Pre-generated%20Characters/Pregenerated%20Character%20Record%20Template.md).
 - **Inherited reference characters (relocated).** The 17 Blackbox-derived pregenerated characters and their index were moved intact, with content, filenames and history preserved, to [Archive/Blackbox Reference/Pregenerated Characters](../Archive/Blackbox%20Reference/Pregenerated%20Characters/README.md) under the mechanical remediation (IS-006, 2026-12-22; the separately authorized reclassification that CF-016 reserved). They are game-specific historical reference, not Foundation characters, and are excluded from derived-game initialization.
 
 ## Subject ownership

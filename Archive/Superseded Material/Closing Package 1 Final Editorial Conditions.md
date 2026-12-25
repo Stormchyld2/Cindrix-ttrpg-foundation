@@ -59,3 +59,39 @@ Original:
 ~~~~~~
 
 Active replacement: "**Utility need table (D3; classified by the owner, CF-305: the universal utility dependency procedures and any separately explicitly approved function-specific requirements are Approved; the remaining function-specific requirements are Provisional; see the status statement of this section).**"
+
+## Entry 5: Development/DEVELOPMENT-REGISTER.md (applicable owner approvals)
+
+- Reason: CF-305 recorded
+- Authority: CF-305
+- SHA-256 of removed text: `96fe9b8fda0c37bd73d87b35e23fea1b067a9ba40fac70f268653fbcd8856344`
+
+Original:
+
+~~~~~~
+| Applicable owner approvals | CF-001 to CF-304 ([Decision Register](DECISION-REGISTER.md)); U01 to U21 ([Phase 1 Owner Approval Register](Phase%201%20Owner%20Approval%20Register.md)) |
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+| Applicable owner approvals | CF-001 to CF-305 ([Decision Register](DECISION-REGISTER.md)); U01 to U21 ([Phase 1 Owner Approval Register](Phase%201%20Owner%20Approval%20Register.md)) |
+~~~~~~
+
+## Entry 6: Development/DEVELOPMENT-REGISTER.md (next authorized action)
+
+- Reason: Closing Package 1 accepted and Closing Package 2 implemented
+- Authority: CF-305
+- SHA-256 of removed text: `0acf5e400d5776cd0b21f27197fdd55010959c9274c044586c03f599dc47c4cd`
+
+Original:
+
+~~~~~~
+| Next authorized action | **Closing Package 1 final targeted corrections are complete as self-verification** (report: `Validation/Release Acceptance/Closing Package 1 Evidence/Closing Package 1 Final Targeted Corrections Report.md`). The next step is **Atlas's independent verification and the owner's acceptance of Closing Package 1**. On that verification and acceptance the conditionally authorized Phase 4 scope proceeds without another implementation authorization (CF-295, owner direction of 2026-12-25 05:24Z). No Phase 4 deliverable, human playtest, certification, template activation, repository archival or visibility change begins before that gate |
+~~~~~~
+
+Active replacement:
+
+~~~~~~
+| Next authorized action | **Closing Package 2 (Phase 4) is implemented as self-verification** (report: `Validation/Release Acceptance/Closing Package 2 Evidence/Closing Package 2 Report.md`; CF-305, CH-0086). The next step is **independent verification of Closing Package 2 and the owner's acceptance decision**, together with the carried-forward Closing Package 1 verification obligations. Human playtesting, calibration, physical print and insertion validation and Foundation v1.0 certification are not begun and require separate direction |
+~~~~~~

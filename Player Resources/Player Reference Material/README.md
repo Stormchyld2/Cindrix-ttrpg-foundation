@@ -6,7 +6,7 @@ Own quick-reference tables and summaries for use at the table.
 
 ## Intended contents
 
-- Reference cards and tables for players, derived from authoritative rules.
+- Reference cards and tables for players, derived from authoritative rules (Closing Package 2): [Rules Reference](Rules%20Reference/README.md), [Combat](Combat/README.md), [Point of Use](Point%20of%20Use/README.md).
 
 ## Subject ownership
 

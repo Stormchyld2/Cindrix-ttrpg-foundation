@@ -43,3 +43,12 @@ Controlling standard: [Rules Development Standards](../Governance/RULES-DEVELOPM
 - **Morale:** <!-- Default (group lead's WIL, or the collective record's WIL, or own WIL) or a stated behavioral exception. No statistic. -->
 - **Withdrawal and defeat:** <!-- Unopposed, contested or extended; nonlethal outcomes. -->
 - **If split or combined:** <!-- Injuries, losses and capabilities carried over; no Health restored; no action multiplied. -->
+
+## Statistics records (Closing Package 2, Phase 4 pointer)
+
+<!-- Added 2026-12-25 (CF-305). Existing sections above are unchanged. This template stays the narrative and identity record. The statistics live once, in the dedicated records; do not copy them here. -->
+
+- **Person-type NPC statistics:** use the [NPC Statistics Record](NPC-STATISTICS-RECORD.md) (adapts the printable NPC card and the E10.1 record tiers; minor NPC and NPC Group in its section 8).
+- **Creature or adversary statistics:** use the [Creature and Adversary Record](CREATURE-ADVERSARY-RECORD.md) (mirrors NPCs E10.2 to E10.6 and, for attributes above 100, E10.10 to E10.12).
+- **Species and physiology of a creature:** use the [Species Mechanical Profile](SPECIES-MECHANICAL-PROFILE.md), changed lines only.
+- **Special abilities:** the [Ability](ABILITY.md) record and the printable [Spell and Ability Card](SPELL-AND-ABILITY-CARD.md).

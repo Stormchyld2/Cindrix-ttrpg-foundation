@@ -50,7 +50,31 @@ Added under decision CF-063 (Universal Calendar Standard):
 
 - [CAMPAIGN-CALENDAR-CONFIGURATION](CAMPAIGN-CALENDAR-CONFIGURATION.md) (any number of calendars of any shape; no mechanics)
 
-The [Template Inventory](TEMPLATE-INVENTORY.md) records every template, which Foundation Roadmap Phase 4 template types they cover, which remain outstanding and what each outstanding template depends on. **The standardized-template requirement is not fulfilled by the sixteen imported templates;** see the inventory.
+Added by the supplementary and expansion tracks (recorded in the Template Inventory; earlier README lists omitted them):
+
+- [ADVANCED-ITEM](ADVANCED-ITEM.md)
+- [ARC-RECORD](ARC-RECORD.md)
+- [BATTLE-RECORD](BATTLE-RECORD.md)
+- [FORCE-RECORD](FORCE-RECORD.md)
+- [HUSBANDRY-RECORD](HUSBANDRY-RECORD.md)
+- [LIFEPATH-TABLE](LIFEPATH-TABLE.md)
+- [RESEARCH-RECORD](RESEARCH-RECORD.md)
+- [VEHICLE-RECORD](VEHICLE-RECORD.md)
+- [VESSEL-SECTION](VESSEL-SECTION.md)
+
+Added under Closing Package 2, Phase 4 (CF-305), structure only and supplying no values, species, spells, recipes, hazards or catalogue entries:
+
+- [SPECIES-MECHANICAL-PROFILE](SPECIES-MECHANICAL-PROFILE.md) (printable species profile (E01 section 18); no species supplied)
+- [EQUIPMENT-STATISTICS-RECORD](EQUIPMENT-STATISTICS-RECORD.md) (weapon, armor and shield statistics, structure only; no values)
+- [CRAFTING-RECIPE](CRAFTING-RECIPE.md) (recipe record, structure only; no recipe data)
+- [HAZARD-RECORD](HAZARD-RECORD.md) (environmental hazard record (thirteen fields); no hazard supplied)
+- [NPC-STATISTICS-RECORD](NPC-STATISTICS-RECORD.md) (NPC statistics by record tier, with minor NPC and NPC Group)
+- [CREATURE-ADVERSARY-RECORD](CREATURE-ADVERSARY-RECORD.md) (creature and adversary record (E10.2 to E10.15))
+- [SPELL-AND-ABILITY-CARD](SPELL-AND-ABILITY-CARD.md) (printable ability table reference and holder state; no spell list)
+
+Production rules for every Phase 4 aid: [Phase 4 Production Standard](PHASE-4-PRODUCTION-STANDARD.md).
+
+The [Template Inventory](TEMPLATE-INVENTORY.md) records every template, which Foundation Roadmap Phase 4 template types they cover, which remain outstanding and what each outstanding template depends on. **The standardized-template requirement is not fulfilled by the sixteen imported templates alone;** see the inventory for the current count and the status of each Phase 4 type.
 
 ## Directory guide
 
