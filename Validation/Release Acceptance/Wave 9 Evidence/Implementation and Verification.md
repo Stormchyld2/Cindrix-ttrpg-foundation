@@ -44,3 +44,7 @@ J1 (parenthetical presentation of the Grave provision), J2 (capability prompts a
 ## 5. Results and remaining gates
 
 Results: see the read-back note. Unresolved findings: none known. Gates: Atlas's independent verification and owner acceptance of E17-M2, then E18-M2 (Wave 10) releases; Wave 10 is not started.
+
+## 6. Read-back (self-verification)
+
+Fresh clone of `main` at `dd1b1c4`: 36 of 36 E17-M2 scripted checks passed (decision and clarification coverage, five words, Grave presented as Severe, GM-02A formula and example intact, no new number or rating, 49 templates, 12-cell E17-THREAT row, MI-067 in both tables, CAN-092, CH-0077, DL-0089, CM-0065, archive SHA-256 recomputation, E18-M2 not implemented, CF-293 acceptance and the three editorial clarifications present); the 51-check acceptance regression passed in the working tree; 0 broken links in 190 files except one pre-existing relative link inside the verbatim archive file `Blackbox Superseded Passages.md`. Self-verification only.
