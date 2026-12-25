@@ -35,7 +35,7 @@ E11-M1 owns: the **mount record**; the **familiar record and its link**; **compa
 
 1. **Gaits, load and feed for animals other than the horse are game values** written in the record. The Foundation supplies **no gait table, no load factor and no catalogue** for any other animal.
 2. **Horse results and F19A travel values are unchanged.** The horse's profile remains what F19A states. Another animal's profile is written by a game and approved there.
-3. **Flying and swimming mounts state their mode in words** (what it can cross, how long it can stay, what it needs). **Combat in those modes waits for E12** and is not written here; until then a flying or swimming mount is used for travel and positioning in words, and anything that would be an attack from or against it follows the existing range bands and positions with GM judgment, and **no new modifier**.
+3. **Flying and swimming mounts state their mode in words** (what it can cross, how long it can stay, what it needs). **Combat in those modes is written in [Mounted and Vehicle Combat](Mounted%20and%20Vehicle%20Combat.md) (E12-Ma, module E12-COMBAT)**; with that module off, a flying or swimming mount is used for travel and positioning in words, and anything that would be an attack from or against it follows the existing range bands and positions with GM judgment, and **no new modifier**.
 4. **The mount acts on its own turn.** Riding takes **no extra action** for the rider and **no shared reaction**; the mount's action is its own (Time and Actions). Mounting and dismounting costs the movement allowance (F19A section 4).
 5. **The shared command limit applies.** A mount **directed by the rider in an encounter counts toward the one limit** (Summoning and Transformation section 3), like any being under effective player tactical control. A mount that acts from its own motives under the GM does not.
 6. **Care and resources.** The mount's feed, water and stamina are **the animal's own** and are recorded at the animal. **Rider and mount resources stay distinct** (RD-022): the rider's check does not supply feed, and a rested mount does not confer riding skill.
@@ -91,7 +91,7 @@ The rider's or partner's sheet carries, only where the module is used, the mount
 *[game value] marks something a game would supply.*
 
 1. **A riding animal other than a horse.** An E10 creature record plus a section 6 profile with gaits and load [game values]; the horse results are unchanged.
-2. **A flying mount.** The record states its mode in words; combat in that mode waits for E12.
+2. **A flying mount.** The record states its mode in words; combat in that mode follows [Mounted and Vehicle Combat](Mounted%20and%20Vehicle%20Combat.md) where module E12-COMBAT is on.
 3. **A familiar's link.** It shares what the familiar perceives; the partner learns it in the partner's own turn and gains no extra observation action, no second check and no extra investigation action.
 4. **A familiar carries a message.** Its action, on its own turn; the partner gains no extra action.
 5. **A partner's touch effect delivered through the familiar.** One activation, the partner's, one governing procedure.

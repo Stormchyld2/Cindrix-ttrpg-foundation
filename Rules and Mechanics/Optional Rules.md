@@ -368,7 +368,7 @@ This mapping supersedes corresponding broad coverage rows. Guided/compact presen
 | F19B burden effects | Feasibility | Feasibility | Declared burden where applicable | F17A derived bands | F17A derived bands | Compatible F17/F17A mode |
 | F19B bicycle, vehicle and boat travel | Guided if used | Compact | Approved travel reference | Segment records | Detailed schedules | Approved reference |
 | F19A mounts and working animals: gait, stamina, load and care | When animals are used | Same | Same | Same | Same | Same; which animals exist is campaign configuration |
-| Mounted combat; mount profiles beyond F19A | Not used | Not used | Not used | Not used | Not used | Not used |
+| Mounted combat; mount profiles beyond F19A | Not a preset default; elective module E12-COMBAT | Not a preset default; elective module E12-COMBAT | Not a preset default; elective module E12-COMBAT | Not a preset default; elective module E12-COMBAT | Not a preset default; elective module E12-COMBAT | Not a preset default; elective module E12-COMBAT |
 | F19C environmental hazards; F19C.1 hidden obstacles and scene hazards | Whenever a hazard arises | Same | Same | Same, with event records | Same, with event records | Mandatory when applicable |
 | F19D exploration activities and team assistance | When the activity occurs | Same | Same | Same | Same | Same |
 | F19D extended research and negotiations | When the activity occurs | Same | Same | Same | Same | Same |

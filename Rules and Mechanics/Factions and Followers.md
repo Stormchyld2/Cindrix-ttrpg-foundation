@@ -138,7 +138,7 @@ Source: [owner-approved tabletop OD-29](https://github.com/Stormchyld2/Blackbox-
 | **Hireling** | Someone paid for a defined job | A contract: scope, pay, duration (F18 obligation) | GM, directed by the hirer within scope |
 | **Follower** | A long-term companion, apprentice or retainer who has tied their path to a character | Loyalty; F16 standing | GM, with the player's direction in scenes |
 
-A helper is always a full NPC: seven attributes, the usual derived statistics, general skills and the same rules for harm, recovery and stress. There is no separate NPC advancement system ([NPCs](../Game%20Master/NPCs.md)). Use the three archetype tiers (Novice, Competent, Expert) to set their skills.
+A helper is an NPC at the record tier the GM chooses ([NPCs E10.1](../Game%20Master/NPCs.md#e101-record-tiers-rd-004-topic-43)); where a full record is kept it has seven attributes, the usual derived statistics, general skills and the same rules for harm, recovery and stress. There is no separate NPC advancement system ([NPCs](../Game%20Master/NPCs.md)). Use the three archetype tiers (Novice, Competent, Expert) to set their skills.
 
 ## 2. In a scene
 

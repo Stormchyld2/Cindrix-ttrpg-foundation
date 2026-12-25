@@ -14,7 +14,7 @@
 
 ## 1. Scope and ownership
 
-E08-M1 owns: the **entity contract**; the **shared command limit**; **termination** of a contract; and **identity** when a character is restored, copied or transferred. It does **not** own: how a being is summoned, bound or transformed (E08-M2), creatures ([NPCs, E10-M1 and E10-M2](../Game%20Master/NPCs.md)), followers and hirelings ([Factions and Followers](Factions%20and%20Followers.md)), the ability record ([Abilities and Talents](Abilities%20and%20Talents.md)) or the action budget ([Time and Actions](Time%20and%20Actions.md)).
+E08-M1 owns: the **entity contract**; how the one **shared command limit** applies to entities (the limit itself, max(1, floor(PRE / 25)), is owned by Factions and Followers F23A, OD-29, and is not restated as a new value here); **termination** of a contract; and **identity** when a character is restored, copied or transferred. It does **not** own: how a being is summoned, bound or transformed (E08-M2), creatures ([NPCs, E10-M1 and E10-M2](../Game%20Master/NPCs.md)), followers and hirelings ([Factions and Followers](Factions%20and%20Followers.md)), the ability record ([Abilities and Talents](Abilities%20and%20Talents.md)) or the action budget ([Time and Actions](Time%20and%20Actions.md)).
 
 **Summoning establishes an entity's presence; binding establishes a constraint, obligation or control relationship.** Neither implies the other. A summoned ally may stay autonomous; a bound entity may already exist (RD-015).
 

@@ -277,7 +277,7 @@ Source: [Combat.md](../Rules%20and%20Mechanics/Combat.md) (source lines 227–31
 
 # F12C — Minor NPCs, NPC Groups and Group Conflict
 
-Fictional tabletop reference. Companion to F12, F12A, F12B and F23. **Status: Optional, owner-approved Block 4 decisions on Minor NPCs and NPC Groups; playtest required.** Stage 1 owner approval retains the existing optional force-clash numerical values without expansion; balance remains subject to playtesting. Detailed strategic and mass-play systems are reserved for the future supplement after the initial twelve planned books. Historical references to the former terms refer to the same mechanics. F12 deliberately has no numeric multiple-opponent bonus, and this file keeps that. It gives the GM two speed tools for human opposition whose individual records are not needed (**minor NPCs** and **NPC Groups**) and one optional abstraction for larger clashes (**forces**). Combat stays one D100 check, one D20 harm roll and one reaction per round. No new die is added.
+Fictional tabletop reference. Companion to F12, F12A, F12B and F23. **Status: Optional, owner-approved Block 4 decisions on Minor NPCs and NPC Groups; playtest required.** Stage 1 owner approval retains the existing optional force-clash numerical values without expansion; balance remains subject to playtesting. Mass combat and sieges beyond the force clash are written in [Mass Conflict and Sieges](../Rules%20and%20Mechanics/Mass%20Conflict%20and%20Sieges.md) (E13-M1, module E13-MASS). Historical references to the former terms refer to the same mechanics. F12 deliberately has no numeric multiple-opponent bonus, and this file keeps that. It gives the GM two speed tools for human opposition whose individual records are not needed (**minor NPCs** and **NPC Groups**) and one optional abstraction for larger clashes (**forces**). Combat stays one D100 check, one D20 harm roll and one reaction per round. No new die is added.
 
 **Marking.** *(P)* marks a new number or judgment call; section 6 lists them.
 
@@ -446,7 +446,9 @@ A creature is built with the **existing quick builds** (GM-05A: General adult, S
 
 **Constructs and other non-living creatures** use the same record with an E01 physiology profile; no separate rule exists. **Creature catalogues belong to games**; none is supplied.
 
-**A strong single opponent (E10-M1-D02).** An elite or leader is built from the same record: higher attributes **within the current limits**, an E03 special ability where it needs one, and bodyguards or followers as a group. It takes **no extra action, no extra reaction and no action exception**; anything requiring attributes above 100 waits for E10-M2.
+**A strong single opponent (E10-M1-D02).** An elite or leader is built from the same record: higher attributes **within the current limits**, an E03 special ability where it needs one, and bodyguards or followers as a group. It takes **no extra action, no extra reaction and no action exception**; anything requiring attributes above 100 follows E10.10 (creature records only; E10-M2).
+
+**Which Stamina formula applies (IS-014; no value changes).** A creature **record built under this section** takes Stamina from the quick-build formula, floor((CON+WIL)/2). The **travel stamina of a ridden or carrying animal** is the F19A section 2 rule, floor(CON/2), and applies to travel and to the animal's own care ([Mounts and Companions](../Rules%20and%20Mechanics/Mounts%20and%20Companions.md)); the two are never both applied to the same quantity, and the F19A horse results are unchanged.
 
 ## E10.3 Roles (optional aid; RD-004, topic 44)
 
@@ -527,7 +529,7 @@ Escape is **never guaranteed**. A group split by withdrawal keeps its injuries (
 1. **Swarm.** One collective record resolved under F12C; reduced by one-hit attrition; if it splits into two collectives, each keeps its remaining members and neither regains any.
 2. **Leader with followers.** A commander (supporting tier) with a coordinated group. The commander falls; leadership loss triggers one group morale check on the next named lead's WIL; a standard success gives Hesitant.
 3. **Construct.** Same record with an E01 physiology profile; its record states it never yields.
-4. **Very large creature.** Within current limits only; above 100 waits for E10-M2.
+4. **Very large creature.** Within current limits only; above 100 follows E10.10 (creature records only; E10-M2).
 
 ## E10.8 Scenario tests that must remain true
 

@@ -7,7 +7,7 @@ Built on the [NPC or creature record](NPC-OR-CREATURE.md). A companion is **coun
 - **Record ID:**
 - **Creature record reference:** <!-- E10 tier and record. -->
 - **Kind:** <!-- Mount, familiar or companion. -->
-- **Mount profile (mounts):** <!-- Gaits and movement modes; stamina and recovery; carrying and pulling capacity; rider eligibility and handling; food, water and care; terrain limitations. Flying or swimming modes stated in words (combat waits for E12). -->
+- **Mount profile (mounts):** <!-- Gaits and movement modes; stamina and recovery; carrying and pulling capacity; rider eligibility and handling; food, water and care; terrain limitations. Flying or swimming modes stated in words (combat in those modes follows Mounted and Vehicle Combat where module E12-COMBAT is on). -->
 - **Link (familiars):** <!-- An E03 ability record: what is shared, contact needs, what ends it, what loss causes (no automatic penalty). Shared perception grants no extra action. -->
 - **Directed by:** <!-- Counts toward the shared command limit when directed by the player. -->
 - **Training state and trained behaviors:** <!-- Each recorded once, at the companion. -->

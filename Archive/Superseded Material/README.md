@@ -64,3 +64,4 @@ Superseded text is never active. Moving text here requires documented authority,
 
 Foundation development.
 - [SUP-2b Implementation](SUP-2b%20Implementation.md): status wording, a module row and two templates replaced by the implementation of SUP-2b (CH-0073), originals verbatim with SHA-256
+- [Closing Package 1 Corrections](Closing%20Package%201%20Corrections.md): stale status banners (E01, E02, E03), a stale E12 pointer in Mounts and Companions, command-limit ownership wording, one NPC pointer, README status text, MI-010 and two Development Register checkpoint rows replaced by Phase 5 validation (CF-295 closing directive), originals verbatim with SHA-256
