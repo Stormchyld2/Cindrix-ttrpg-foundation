@@ -92,4 +92,4 @@ No blocker prevents the verification gate. Findings (details and evidence in the
 
 ## 13. Fresh-clone read-back results
 
-See the Closing Package 2 section of the Development Log (DL-0098): a fresh clone of the pushed branch was read back after the final commit; results are recorded there so the record does not need to precede the commit it describes.
+Fresh clone of branch `claude/project-thread-x9cvol` at content commit `a302010` (GitHub, 2026-12-25): 748 tracked files; `Templates/` 60 files; Toolkit `pdf/` 39 PDFs (spot check: 1 page, 792 x 612 pt); player Rules Reference folder 53 files (52 aids + index); GM Rules Reference 10 files (9 aids + index); Character Sheets folder 22 files; CF-305 present in the Decision Register; corrected F22F wording present and the "ASSUMPTIONs for approval" sentence absent from the status line; working tree clean and identical to the pushed branch. Link check on the clone's changed files was run before the push (1,624 links, 0 broken). The read-back is a presence and consistency check, not independent verification.
