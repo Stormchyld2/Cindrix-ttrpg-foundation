@@ -25,6 +25,7 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 - [E02 to E16 Wave Corrections](E02-E16%20Wave%20Corrections.md): the E03 Part 2 not-developed stub and status wording, the module-table rows, the Mechanical Index MI-010 and MI-036 text, the Template Inventory counts, the proposed 1 to 5 durability scale in Crafting, and pointer sentences in Character Creation, Combat, Inventory Rules, Advancement and Training and the READMEs (26 entries) replaced under CF-172 to CF-194, and, in its second part, the three passages replaced by the owner's corrections of 2026-12-24 23:39Z (7 entries, CF-195), archived intact in the same way.
 - [E04 to E17 Wave 4 Corrections](E04-E17%20Wave%204%20Corrections.md): the replaced status lines, open-item rows and pointer text of the Wave 4 implementation (E04-M2 to E17-M1), originals verbatim with SHA-256
 - [E04 to E18 Wave 5 Corrections](E04-E18%20Wave%205%20Corrections.md): the status wording changed by Wave 4 acceptance and the module rows, status lines and open items replaced by the Wave 5 implementation (E05-M2 to E18-M1), originals verbatim with SHA-256
+- [Supplementary Track SUP-1 to SUP-4a Corrections](Supplementary%20Track%20SUP-1%20to%20SUP-4a%20Corrections.md): the status wording, pointers and template counts replaced by the Supplementary Track implementation (SUP-1, SUP-2a, SUP-3, SUP-4a, including emergency exertion) and the E11-COMPANION to E11-MOUNT identifier correction, originals verbatim with SHA-256
 
 ## Subject ownership
 

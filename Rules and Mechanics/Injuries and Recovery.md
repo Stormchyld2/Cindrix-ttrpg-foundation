@@ -165,7 +165,7 @@ Eligible quiet rest restores one-quarter of maximum stamina per hour, rounded do
 
 Adequate eight-hour sleep restores remaining stamina instead of duplicating hourly recovery.
 
-Zero stamina prevents strenuous activity.
+Zero stamina prevents strenuous activity. (The optional emergency exertion module, off by default, may permit one immediate, consequential attempt: [Personal Life](Personal%20Life.md) section 5. With the module off this rule is unchanged.)
 
 Stamina depletion does not automatically cause HP loss.
 

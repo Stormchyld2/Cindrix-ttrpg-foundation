@@ -2,7 +2,7 @@
 
 Complete inventory of standardized development templates (Foundation Development Roadmap, Phase 4; decision CF-010). It identifies imported templates, newly completed templates, outstanding templates, governing dependencies and approval and verification status.
 
-**The complete standardized template requirement is NOT fulfilled.** Thirty-four templates exist (sixteen imported, eighteen newly completed). Of the 24 template types listed in Roadmap Phase 4, 6 remain outstanding or only partially covered because they depend on unfinished mechanical packages. The Roadmap's Phase 4 requirement stays open until their governing mechanics are completed and approved.
+**The complete standardized template requirement is NOT fulfilled.** Forty-one templates exist (sixteen imported, twenty-five newly completed). Of the 24 template types listed in Roadmap Phase 4, 6 remain outstanding or only partially covered because they depend on unfinished mechanical packages. The Roadmap's Phase 4 requirement stays open until their governing mechanics are completed and approved.
 
 Approval and verification status: the imported templates were accepted with framework v1.0 as part of the framework's own acceptance (a desk-based acceptance; no game was developed from them). None has been exercised in a Cindrix game, and no independent verification of any template within Cindrix has been performed.
 
@@ -27,7 +27,7 @@ Approval and verification status: the imported templates were accepted with fram
 | [PHASE-CLOSURE-REPORT](PHASE-CLOSURE-REPORT.md) | Governance record | Imported verbatim (exact blob equal to source; see manifest) | None | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 | [PUBLICATION-READINESS-REPORT](PUBLICATION-READINESS-REPORT.md) | Governance record | Imported with framework v1.0; required Gamemaster Manual check added 2026-12-24 (CF-062) and extended to eight subjects with a completeness check (CF-069, CF-072), so no longer identical to the source. The original is unchanged in Archive/Template History | Publication Standards | Inherited with framework v1.0 (TF-007); not exercised in a Cindrix game |
 
-## Newly completed templates (18)
+## Newly completed templates (25)
 
 | Template | Roadmap Phase 4 type | Status | Governing dependencies | Approval and verification |
 |---|---|---|---|---|
@@ -49,6 +49,13 @@ Approval and verification status: the imported templates were accepted with fram
 | [SCENE-CONTRACT](SCENE-CONTRACT.md) | Spells and abilities (the virtual scene contract only; partial) | Created under the E14-M2 implementation (CF-221 to CF-243) | Technology Part 2 (E14-M2) | Scope authorized by CF-221; self-verified only; not exercised on paper play; independent verification and owner acceptance outstanding |
 | [AUGMENTATION](AUGMENTATION.md) | Equipment and items (the augmentation record only; partial) | Created under the E15-M1 implementation (CF-221 to CF-243) | Cybernetics and Augmentation (E15-M1); Technology | Scope authorized by CF-221; self-verified only; not exercised on paper play; independent verification and owner acceptance outstanding |
 | [LOCATION](LOCATION.md) | Locations (the adventure location record) | Created under the E18-M1 implementation (CF-221 to CF-243) | Campaign Management E18-M1; F19C.1; F24 | Scope authorized by CF-221; self-verified only; not exercised on paper play; independent verification and owner acceptance outstanding |
+| [MEMBERSHIP-RECORD](MEMBERSHIP-RECORD.md) | Factions; membership (the membership record only; partial) | Created under the Supplementary Track implementation (CF-271) | Institutions and Membership (SUP-1) | Scope authorized by CF-271; self-verified 2026-12-25; independent verification and owner acceptance outstanding |
+| [DISPUTE-RECORD](DISPUTE-RECORD.md) | Legal and jurisdiction (the dispute record only; partial) | Created under the Supplementary Track implementation (CF-272) | Institutions and Membership (SUP-1) | Scope authorized by CF-272; self-verified 2026-12-25; independent verification and owner acceptance outstanding |
+| [CONNECTION-RECORD](CONNECTION-RECORD.md) | Significant characters (the connection record only; partial) | Created under the Supplementary Track implementation (CF-276) | Institutions and Membership (SUP-1) | Scope authorized by CF-276; self-verified 2026-12-25; independent verification and owner acceptance outstanding |
+| [CHANNEL-RECORD](CHANNEL-RECORD.md) | Information and communication (the channel record only; partial) | Created under the Supplementary Track implementation (CF-278) | Information and World Activity (SUP-2a) | Scope authorized by CF-278; self-verified 2026-12-25; independent verification and owner acceptance outstanding |
+| [NETWORK-RECORD](NETWORK-RECORD.md) | Infrastructure and utilities (the network record only; partial) | Created under the Supplementary Track implementation (CF-280) | Information and World Activity (SUP-2a) | Scope authorized by CF-280; self-verified 2026-12-25; independent verification and owner acceptance outstanding |
+| [ENTERPRISE-RECORD](ENTERPRISE-RECORD.md) | Commercial enterprises (the enterprise record only; partial) | Created under the Supplementary Track implementation (CF-283) | Commercial Enterprises (SUP-3) | Scope authorized by CF-283; self-verified 2026-12-25; independent verification and owner acceptance outstanding |
+| [CONTEST-RECORD](CONTEST-RECORD.md) | Recreation and competition (the contest record only; partial) | Created under the Supplementary Track implementation (CF-284) | Personal Life (SUP-4a) | Scope authorized by CF-284; self-verified 2026-12-25; independent verification and owner acceptance outstanding |
 
 ## Roadmap Phase 4 coverage (24 types)
 
