@@ -48,3 +48,7 @@ Results: see the read-back note. Unresolved findings: none known. Gates: Atlas's
 ## 6. Read-back (self-verification)
 
 Fresh clone of `main` at `dd1b1c4`: 36 of 36 E17-M2 scripted checks passed (decision and clarification coverage, five words, Grave presented as Severe, GM-02A formula and example intact, no new number or rating, 49 templates, 12-cell E17-THREAT row, MI-067 in both tables, CAN-092, CH-0077, DL-0089, CM-0065, archive SHA-256 recomputation, E18-M2 not implemented, CF-293 acceptance and the three editorial clarifications present); the 51-check acceptance regression passed in the working tree; 0 broken links in 190 files except one pre-existing relative link inside the verbatim archive file `Blackbox Superseded Passages.md`. Self-verification only.
+
+## 7. Owner acceptance (2026-12-25, CF-294)
+
+Atlas's independent substantive verification passed without findings requiring remediation and the owner formally accepted E17-M2 at accepted baseline `0c101af`, including judgments J1 to J3. Sections 1 to 6 are the historical record. The three Wave 8 and SUP-2b editorial corrections were independently verified. Calibration, human playtesting, paper-play usability and final release acceptance are outstanding.

@@ -1015,7 +1015,7 @@ These are the existing recovered values (preserved in the archive); they are **a
 
 | # | Item | Owner |
 |---|---|---|
-| 1 | The final threat check across every capability milestone | Done in E17.9 (E17-M2); independent verification and owner acceptance outstanding |
+| 1 | The final threat check across every capability milestone | Done in E17.9 (E17-M2); accepted (CF-294) |
 | 2 | Calibration and playtesting of the guidance | Closing calibration and playtest work (FEX-40) |
 
 ---
@@ -1024,7 +1024,7 @@ These are the existing recovered values (preserved in the archive); they are **a
 
 ## E17.9 The final threat check (E17-M2-D01, E17-M2-D02, binding clarification 32)
 
-**Status.** E17-M2 is **implemented and self-verified on 2026-12-25; independent verification and the owner's formal acceptance are outstanding. It is not accepted and not closed.** Authority: owner decisions E17-M2-D01 and D02 (Option A each, CF-266 and CF-267) and binding clarification 32 (CF-256), released by the owner's acceptance of E13-M1 and every earlier capability milestone (CF-293). Dependency met: E17-M1, E10-M1 and every capability milestone through E13-M1 (accepted).
+**Status.** E17-M2 is **implemented and self-verified on 2026-12-25, independently verified by Atlas and formally accepted by the owner on 2026-12-25 (CF-294, accepted baseline `0c101af`, including judgments J1 to J3). Calibration, human playtesting, paper-play usability and final release acceptance remain outstanding.** Authority: owner decisions E17-M2-D01 and D02 (Option A each, CF-266 and CF-267) and binding clarification 32 (CF-256), released by the owner's acceptance of E13-M1 and every earlier capability milestone (CF-293). Dependency met: E17-M1, E10-M1 and every capability milestone through E13-M1 (accepted).
 
 **What this is.** One **consolidated check** of every accepted capability milestone against the **five threat words** (Minimal, Manageable, Significant, Severe, Overwhelming), written as **descriptive prompts** for **observable cues, warning and context**. **It adds no number, roll, rating, modifier, challenge rating, score, Condition Rating or mandatory calculation, and it changes no accepted mechanic.** GM-02, GM-02A and E17-M1 stay controlling; their formula, examples and results are unchanged.
 
@@ -1116,5 +1116,5 @@ Every capability milestone through E13-M1 was read against the five words, the w
 
 (a) E17-M2-D01 and D02 and clarification 32 are covered; (b) the check covers every accepted capability family; (c) one profile and several, any genre; (d) no new record, number or scale; (e) references resolve; (f) desk checks recorded in the Wave 9 evidence; (g) paper only.
 
-**Outstanding:** independent verification, owner acceptance, calibration and human playtesting. Nothing here is accepted.
+E17-M2 is accepted (CF-294). **Outstanding:** calibration, human playtesting and paper-play usability.
 

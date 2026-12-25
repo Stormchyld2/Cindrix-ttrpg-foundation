@@ -155,3 +155,7 @@ The four milestones are written in order as each gate clears, each with its own 
 ## 9. After these four milestones
 
 The plan lists the integration pass across all packages as the step after E18-M2. The supplementary track (SUP-1 to SUP-5, the RD-031 areas) and the closing work (FEX-35 to FEX-40) are separate from the E series. Several SUP groups (SUP-1, SUP-2a, SUP-3, SUP-4a) were eligible from Wave 0, and SUP-4b (lifepath) is eligible now that E01-M1 and E02-M1 are accepted. The plan gives them no decision list of their own. They need their own package when you want them started, and I can prepare one next.
+
+## 10. Outcome to date
+
+E12-Mc (CF-292), E13-M1 (CF-293) and E17-M2 (CF-294) were implemented, independently verified and formally accepted on 2026-12-25. E18-M2 was released by CF-294.
