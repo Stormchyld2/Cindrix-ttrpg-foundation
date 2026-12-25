@@ -1,5 +1,7 @@
 # Advancement and Training
 
+**(P) marker (CF-301).** A (P) on an owner-approved working value or judgment call means **Provisional**, with playtesting or calibration outstanding. A genuinely unapproved mechanic marked (P) is **Proposed** and deferred outside v1.0. The marker alone establishes neither approval nor classification; the controlling owner decision determines the status. See the [glossary ruling](Game%20Foundations.md#block-3-glossary-supplement-p).
+
 > **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
 
 ## U06 — Full recovered owner-approved design provisions
@@ -578,7 +580,7 @@ Open learners must satisfy the same sequential level, supporting prerequisites (
 The hour formula and complexity values are in [Base hours](#base-hours) below; the level tables are in [Competencies](Competencies.md) (source file: `TRAINING-PROGRESSION-REVISION-2026-11-26.md`). Historical figures do not establish current playtest acceptance.
 
 ## Integration status
-The tabletop catalogue is [Competencies](Competencies.md): 550 competencies, whose 2,750 level rows follow from the seven shared complexity tables. It was migrated from `SKILL-NOTES.md`; the source's assessment and resource records are recorded here and in [Competency Assessment Approval](Competency%20Assessment%20Approval.md#individual-assessment-records). All level rows use the approved effective-hour and cumulative-active-day progression; the retired global minimum-character-CDR column is absent. Occupational and manuscript concordance and observed human playtesting remain outstanding.
+The tabletop catalogue is [Competencies](Competencies.md): 550 historical competencies (350 active and 200 retained in the Blackbox reference configuration), whose 2,750 level rows follow from the seven shared complexity tables. It was migrated from `SKILL-NOTES.md`; the source's assessment and resource records are recorded here and in [Competency Assessment Approval](Competency%20Assessment%20Approval.md#individual-assessment-records). All level rows use the approved effective-hour and cumulative-active-day progression; the retired global minimum-character-CDR column is absent. Occupational and manuscript concordance and observed human playtesting remain outstanding.
 
 
 ---
@@ -587,7 +589,7 @@ Source: [Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md](https
 
 # Approved training progression revision — 2026-11-26
 
-**Status: approved and incorporated into the canonical 550-record/2,750-level competency catalogue.** This specification replaces conflicting historical training-time defaults in CCDD-19/20/22 and MC-03. Occupational and manuscript concordance and human playtesting remain outstanding.
+**Status: approved and incorporated into the canonical 550-record (350 active, 200 retained in the Blackbox reference configuration)/2,750-level competency catalogue.** This specification replaces conflicting historical training-time defaults in CCDD-19/20/22 and MC-03. Occupational and manuscript concordance and human playtesting remain outstanding.
 
 ## Base hours
 Incremental training target at level t (I=1…V=5): U(c,t)=H(c) × 2^(t−1) for complexity 1–5. For complexity 6–7, levels I–IV use H(c) × 2^(t−2), while level V uses H(c) × 16, absent an explicit catalogue override. New H(c): complexity 1=4, 2=8, 3=16, 4=40, 5=80, 6=100, 7=180 hours. Level I–V cumulative: c1=124, c2=248, c3=496, c4=1240, c5=2480, c6=2350, c7=4230 hours. C6 levels I–V: 50/100/200/400/1600 hours. C7 levels I–V: 90/180/360/720/2880 hours. Complexity 7 full I–V requires 264.375 active days at eight actual hours/day and 2× credit (265 if rounded up). At complexity 7, level V alone is 2880 raw hours, or 1440 effective real hours with exceptional 200% credit. At 6–8 qualifying hours per active day this is 240–180 active days, not elapsed calendar days.

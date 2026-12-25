@@ -1,5 +1,7 @@
 # Disease Profiles — F20A GM reference
 
+**(P) marker (CF-301).** A (P) on an owner-approved working value or judgment call means **Provisional**, with playtesting or calibration outstanding. A genuinely unapproved mechanic marked (P) is **Proposed** and deferred outside v1.0. The marker alone establishes neither approval nor classification; the controlling owner decision determines the status. See the [glossary ruling](../Rules%20and%20Mechanics/Game%20Foundations.md#block-3-glossary-supplement-p).
+
 **GM ONLY — BEGIN**
 
 OD-31: owner-approved fictional working defaults, provisional pending F36; no clinical guidance or real-world timing implied. Source and player-facing procedure: [Disease](../Rules%20and%20Mechanics/Disease.md). Apply case effects only to the fictional characters and use the agreed scenario boundaries. The settlement clocks remain optional, off unless expressly elected.

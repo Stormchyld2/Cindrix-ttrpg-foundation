@@ -25,7 +25,7 @@ Complete 17; partial 3 (Spells and abilities, Creatures and adversaries, NPC sta
 - **Ownership wording:** the shared command limit is owned by Factions and Followers F23A (OD-29); Summoning and Transformation now says it owns how the limit applies to entities.
 - **Issue Register reconciliation corrections:** C-1 revision date set to 2026-12-25 (the last accepted mechanical change); C-2 preset row for mounted combat; C-3 stale "future supplement" sentence replaced by a pointer to Mass Conflict and Sieges; C-4 one statement of which Stamina formula applies to a creature record and which to a travel animal (both existing formulas, horse results unchanged); C-7 helper "always a full NPC" now points to the E10.1 record tiers. **Not applied:** C-5 (optional) and C-6 (the "human" minor NPC wording), because C-6 needs the owner's confirmation of reach. IS-012 to IS-016, IS-018 and IS-019 moved to "Remediated, pending verification".
 - **Records:** CH-0081, DL-0093, CM-0069 (no new CF: no owner decision was made). CAN-094 to CAN-099 added with classification left unresolved at section level.
-- **Archive:** [Closing Package 1 Corrections](../../../Archive/Superseded%20Material/Closing%20Package%201%20Corrections.md): 47 entries, each with the removed text verbatim and its SHA-256.
+- **Archive:** [Closing Package 1 Corrections](../../../Archive/Superseded%20Material/Closing%20Package%201%20Corrections.md): 49 entries, each with the removed text verbatim and its SHA-256.
 
 ## 4. Verification run (self-verification)
 

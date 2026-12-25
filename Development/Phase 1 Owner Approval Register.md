@@ -359,6 +359,31 @@ Owner approved; universal application documented in owning rules; full integrati
 - U01-19: version stability.
 - U01-20: controlled development.
 
+**Concordance of U01 decisions to current identifiers and locations (CF-302, owner direction 2.1).** The decision identifiers above are original; the owning file [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md) lists the same twenty principles as FP-01 to FP-20 in its section 1 table, in the same order and with the same subjects (Phase 1 Source Recovery: "FP-01 to 20 are the twenty U01 principles"). Both identifiers stay valid. The FP table's column heading was "Proposed direction"; U01 is owner approved, and the controlling approval record, not the column name, determines status (the (P) convention, CF-301).
+
+| U01 decision | Subject (as listed above) | Current identifier | Primary location | Supporting locations (topic match, not identifier evidence) |
+|---|---|---|---|---|
+| U01-01 | Universal identity | FP-01 | Game Foundations section 1 | Section 2 boundaries; F01.01 |
+| U01-02 | Tabletop independence | FP-02 | Game Foundations section 1 | F01.03 |
+| U01-03 | D100 and D20 | FP-03 | Game Foundations section 1 | Resolution |
+| U01-04 | Seven attributes | FP-04 | Game Foundations section 1 | Attributes |
+| U01-05 | Skill-based development | FP-05 | Game Foundations section 1 | Skills; Advancement and Training |
+| U01-06 | Class, occupation, classless | FP-06 | Game Foundations section 1 | F01.04; Classes and Specializations |
+| U01-07 | Modular mechanics | FP-07 | Game Foundations section 1 | F01.05, F01.06; Optional Rules |
+| U01-08 | Six complexity configurations | FP-08 | Game Foundations section 1 | Optional Rules presets |
+| U01-09 | Genre independence | FP-09 | Game Foundations section 1 | F01.05 |
+| U01-10 | Player agency | FP-10 | Game Foundations section 1 | Gamemaster and Player Authority |
+| U01-11 | GM authority | FP-11 | Game Foundations section 1 | Gamemaster and Player Authority |
+| U01-12 | Persistent worlds | FP-12 | Game Foundations section 1 | World Simulation |
+| U01-13 | Accessibility | FP-13 | Game Foundations section 1 | F01.08 |
+| U01-14 | Homebrew | FP-14 | Game Foundations section 1 | F01.09 |
+| U01-15 | Single authority | FP-15 | Game Foundations section 1 | Canon Register (one owner per subject) |
+| U01-16 | Independent games | FP-16 | Game Foundations section 1 | Section 2 boundaries |
+| U01-17 | Independent worldbuilding | FP-17 | Game Foundations section 1 | Section 2 boundaries |
+| U01-18 | Configurable realism | FP-18 | Game Foundations section 1 | Optional Rules |
+| U01-19 | Version stability | FP-19 | Game Foundations section 1 | F01.10 |
+| U01-20 | Controlled development | FP-20 | Game Foundations section 1 | Section 3 (existing Blackbox material); section 5 |
+
 ## U02 — Attributes and Derived Statistics
 
 Owner approved; universal application documented in owning rules; full integration and substantive verification pending.
@@ -408,6 +433,25 @@ Owner approved; universal application documented in owning rules; full integrati
 - U04-11: ownership distinctions.
 - U04-12: validation.
 - U04-13: version and exception records.
+
+**U04 identifier collision and qualified identifiers (CF-302, owner direction 2.2).** The list above was recorded as a summary reconstruction; the table "Decisions requiring approval" in [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md) (section 7) uses the same identifiers U04-01 to U04-13 for differently ordered decisions. Both records are kept and neither is renumbered. **Qualified identifiers:** an identifier from this register is cited as `U04-nn[AR]` (Approval Register) and one from the Character Creation table as `U04-nn[CC]`. An unqualified `U04-nn` in an existing reference keeps the meaning of the file in which it appears (in Character Creation, `[CC]`; in this register, `[AR]`). The topic concordance below matches subjects only and is a reading aid, not a claim that the two lists are the same decisions.
+
+| Register `[AR]` subject | Closest Character Creation `[CC]` entry (topic match) |
+|---|---|
+| U04-01[AR] Configurable creation sequence | U04-01[CC] Eighteen-stage creation framework |
+| U04-02[AR] Optional species and culture | U04-06[CC] Optional species, ancestry, culture and origin modules |
+| U04-03[AR] Class, occupation, classless, hybrid pathways | U04-02[CC] Class-based, occupation-based, classless and hybrid configurations |
+| U04-04[AR] Shared advancement | U04-03[CC] Skill-based and training-based advancement across configurations |
+| U04-05[AR] Existing attribute defaults | U04-04[CC] Existing numerical creation budgets as configurable defaults |
+| U04-06[AR] Background and personal allocations | U04-05[CC] Primary and secondary background allocations |
+| U04-07[AR] Competency budgets configurable | U04-04[CC] (budgets as configurable defaults) |
+| U04-08[AR] Optional abilities and qualifications | U04-07[CC] Optional classes, subclasses, talents and abilities |
+| U04-09[AR] Dossier | U04-08[CC] Universal narrative character dossier |
+| U04-10[AR] Setting-specific resources | U04-09[CC] Starting resources and equipment allocation; U04-12[CC] historical archive |
+| U04-11[AR] Ownership distinctions | No exact topic match in the CC table (covered in the ownership rules of Inventory Rules) |
+| U04-12[AR] Validation | U04-10[CC] Character validation and dependency management |
+| U04-13[AR] Version and exception records | U04-11[CC] Ruleset version and authorized exception recording |
+| (no AR entry) | U04-13[CC] Overlapping grants without unauthorized stacking |
 
 ## U05 — Skills, Competencies and Occupations
 

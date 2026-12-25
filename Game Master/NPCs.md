@@ -1,5 +1,7 @@
 # NPC archetypes — 12 archetypes at three tiers, 36 baseline profiles
 
+**(P) marker (CF-301).** A (P) on an owner-approved working value or judgment call means **Provisional**, with playtesting or calibration outstanding. A genuinely unapproved mechanic marked (P) is **Proposed** and deferred outside v1.0. The marker alone establishes neither approval nor classification; the controlling owner decision determines the status. See the [glossary ruling](../Rules%20and%20Mechanics/Game%20Foundations.md#block-3-glossary-supplement-p).
+
 Status: **Approved by Jason 2026-11-25 (format and content direction); OD-31 approves the 36 existing numeric profiles as GM working defaults. Calibration remains provisional pending F36; no human playtesting has taken place.** Owning book: GM Handbook (adversaries and NPCs), reused by Zero Day, Signal Lost and Dead Zone. Generated from the formulas below; if the formulas change, regenerate.
 
 ## How NPC profiles work
@@ -283,7 +285,7 @@ Fictional tabletop reference. Companion to F12, F12A, F12B and F23. **Status: Op
 
 ## 1. Minor NPCs *(P)*
 
-A **minor NPC** is an NPC the GM designates as a human NPC whose role in the current encounter warrants simplified resolution: an unnamed guard, a hired opponent or a frightened person caught up in the conflict. A minor NPC is built like any NPC (Novice tier, [NPC archetypes](../Game%20Master/NPCs.md#gm-05--npc-quick-build-and-archetype-reference)). Only two things differ:
+A **minor NPC** is a character-built NPC (a person in the game's own terms, built from the NPC archetype tiers rather than a creature record) that the GM designates, whose role in the current encounter warrants simplified resolution: an unnamed guard, a hired opponent or a frightened person caught up in the conflict. A minor NPC is built like any NPC (Novice tier, [NPC archetypes](../Game%20Master/NPCs.md#gm-05--npc-quick-build-and-archetype-reference)). Only two things differ:
 
 - **One-hit rule.** The first time a minor NPC takes harm after armor (1 or more), it is **out of the fight**. It is not necessarily dead: it falls, flees, surrenders, or is incapacitated. Roll no HP. The GM decides which, from the fiction and the harm profile.
 - **No heroics.** Simplified resolution concerns the immediate encounter, not the person's motives or agency: if half or more of their group are down, remaining minor NPCs may flee or surrender (GM's call, not a roll).
@@ -370,7 +372,7 @@ A force is assessed for threat **descriptively** with the six prompts of [Game M
 
 | Situation | Tool |
 |---|---|
-| A few human opponents using simplified records | Minor NPCs: first harm takes them out |
+| A few character-built (person) opponents using simplified records | Minor NPCs: first harm takes them out |
 | A crowd of up to 8 the same | NPC Group: one check per target; strong or better can hit twice or more |
 | A settlement or convoy clash | Forces: leader's opposed check, ratings fall |
 | A named opponent | Full NPC; no one-hit rule |

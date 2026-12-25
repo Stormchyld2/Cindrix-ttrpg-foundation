@@ -26,7 +26,7 @@ CDR remains a development record, not a spendable currency or task modifier.
 
 ### 5. Universal competency library
 
-Rather than archiving all 550 competencies simply because they originated in Blackbox, I recommend retaining them as a reusable content library.
+Rather than archiving all 550 historical competencies simply because they originated in Blackbox, I recommend retaining them as a reusable content library.
 
 Each competency would have an applicability classification.
 
@@ -56,19 +56,19 @@ See [Skills](Skills.md) for U05-01–20, unified content templates and the appro
 ## U05 — Rebuilt universal provisions
 
 ### Competency catalogue and class interface
-Preserve 550 records (355 general,195 professional), all progression rows, prerequisites, training and assessment evidence. Applicability categories universal, technology-dependent, profession-dependent, environment-dependent, setting-dependent, supernatural; classification of individual records is not yet certified. Records include ID, associated skill, scope/exclusions, complexity1–7, levels I–V, prerequisites, training hours, resources, assessment, equivalency, approval status and provenance. Highest applicable bonus only (0/5/10/15/20); no duplicate credit or stacking. CDR is a non-spendable training record used to determine concurrent training capacity; it is not itself a slot count or currency. Classes may define ability eligibility and unlocks through competency attainment or separately approved training. General skills remain open; class-specific abilities may be restricted. Illustrative Guardian sacred abilities and fantasy skill names are not approved Avendria mechanics. Classless characters do not need a substitute class.
+Preserve 550 historical records (350 active; 200 retained in the Blackbox reference configuration; 355 general, 195 professional), all progression rows, prerequisites, training and assessment evidence. Applicability categories universal, technology-dependent, profession-dependent, environment-dependent, setting-dependent, supernatural; classification of individual records is not yet certified. Records include ID, associated skill, scope/exclusions, complexity1–7, levels I–V, prerequisites, training hours, resources, assessment, equivalency, approval status and provenance. Highest applicable bonus only (0/5/10/15/20); no duplicate credit or stacking. CDR is a non-spendable training record used to determine concurrent training capacity; it is not itself a slot count or currency. Classes may define ability eligibility and unlocks through competency attainment or separately approved training. General skills remain open; class-specific abilities may be restricted. Illustrative Guardian sacred abilities and fantasy skill names are not approved Avendria mechanics. Classless characters do not need a substitute class.
 
 Reconstructed from retained owner decisions and existing source rules; original transcript parity not certified. Existing source and approval classifications retained.
 
 
 ## Owner-approved universal application — U05
 
-Retain all 550 records and statuses; classify universal, technology, profession, environment, setting or supernatural applicability. Levels I–V, complexity1–7, bonuses0/5/10/15/20 highest only; retain costs, prerequisites, assessments and equivalency. Records include ID, skill, scope, complexity, levels, resources, assessment and status. Class abilities may unlock through competencies or explicit separate requirements.
+Retain all 550 historical records (350 active, 200 in the Blackbox reference configuration) and statuses; classify universal, technology, profession, environment, setting or supernatural applicability. Levels I–V, complexity1–7, bonuses0/5/10/15/20 highest only; retain costs, prerequisites, assessments and equivalency. Records include ID, skill, scope, complexity, levels, resources, assessment and status. Class abilities may unlock through competencies or explicit separate requirements.
 
 Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
 
 
-All 550 named game records, governing skill, complexity and supporting prerequisites are listed. Level tables are shared by complexity (below). Resource summaries for all 550 entries are in [Advancement and Training](Advancement%20and%20Training.md), and individual assessment records for all 550 are in [Competency Assessment Approval](Competency%20Assessment%20Approval.md#individual-assessment-records). Those records are recovered working drafts (G-100 accepted under D2) and need playtest.
+The 350 active Foundation records, with governing skill, complexity and supporting prerequisites, are listed; the 200 further historical records are retained in the Blackbox reference configuration (550 historical records in all). Level tables are shared by complexity (below). Resource summaries for all 550 historical entries are in [Advancement and Training](Advancement%20and%20Training.md), and individual assessment records for all 550 historical records are in [Competency Assessment Approval](Competency%20Assessment%20Approval.md#individual-assessment-records). Those records are recovered working drafts (G-100 accepted under D2) and need playtest.
 
 Source: [Mechanics/Characters/SKILL-NOTES.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Characters/SKILL-NOTES.md) · blob `ae0330117c089369f6b0dc60b603da24bf483277`.
 
@@ -79,7 +79,7 @@ Canonical named competency roster. [Advancement and Training](Advancement%20and%
 | Publication | General | Occupational | Total |
 |---|---:|---:|---:|
 | *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Competencies.md).* | | | |
-| Total | 355 | 195 | 550 |
+| Total (historical: 350 active plus 200 retained in the Blackbox reference configuration) | 355 | 195 | 550 |
 
 ## Approved training progression and active days (2026-11-26)
 
@@ -585,7 +585,7 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 
 ## Approved training progression and active days (2026-11-26)
 
-Use the complexity in each roster entry to select its level table. These seven tables cover all 550 entries. Roster and assessment approval statuses remain separate.
+Use the complexity in each roster entry to select its level table. These seven tables cover all 350 active entries and the 200 retained historical entries. Roster and assessment approval statuses remain separate.
 
 ### Complexity 1
 

@@ -29,3 +29,7 @@ Evidence here records what was actually checked, at which revision, by whom. Nev
 ## Development scope
 
 Foundation development and derived-game development.
+
+## Historical exceptions (CF-302)
+
+Two anchor warnings remain in the preserved historical evidence file `IS-006 Evidence/Property and Facilities.md` (a self-link to a heading that the snapshot does not contain). The file is a preserved snapshot of the state at the time of the IS-006 work and is deliberately not rewritten to remove the warnings. They affect no active rule, template or governance link. The active tree has no other broken internal link.

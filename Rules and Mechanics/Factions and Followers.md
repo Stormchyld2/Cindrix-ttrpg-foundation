@@ -1,5 +1,7 @@
 # Factions and Followers
 
+**(P) marker (CF-301).** A (P) on an owner-approved working value or judgment call means **Provisional**, with playtesting or calibration outstanding. A genuinely unapproved mechanic marked (P) is **Proposed** and deferred outside v1.0. The marker alone establishes neither approval nor classification; the controlling owner decision determines the status. See the [glossary ruling](Game%20Foundations.md#block-3-glossary-supplement-p).
+
 Source approval and playtest status retained. Hidden campaign records remain GM-controlled; no actual confidential setting dossiers included.
 
 Source: [Rules/World-Systems/F23-Factions-and-Organizations.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F23-Factions-and-Organizations.md) · blob `19a35f0a61727c46dbb1bafd6bad66faef5e7440`.

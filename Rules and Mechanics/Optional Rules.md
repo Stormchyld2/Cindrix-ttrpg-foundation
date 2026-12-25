@@ -1,5 +1,7 @@
 # Optional Rules
 
+**(P) marker (CF-301).** A (P) on an owner-approved working value or judgment call means **Provisional**, with playtesting or calibration outstanding. A genuinely unapproved mechanic marked (P) is **Proposed** and deferred outside v1.0. The marker alone establishes neither approval nor classification; the controlling owner decision determines the status. See the [glossary ruling](Game%20Foundations.md#block-3-glossary-supplement-p).
+
 ## U17 — Construction, agriculture, property and facilities configuration
 
 **Owner-approved 2026-12-20:** U17-01–33 in full. The complete operative provisions are in [Construction](Construction.md#u17--construction-full-owner-approved-provisions), [Agriculture](Agriculture.md#u17--agriculture-full-owner-approved-provisions) and [Property and Facilities](Property%20and%20Facilities.md#u17--property-and-facilities-full-owner-approved-provisions). The following completes the approved configuration, integration and reference corrections. No complexity setting, setting profile or game selection may turn a Proposed value into approved canon; approved adjustable references retain their playtest caveats. The earlier F28 matrices below remain source records, subject to the explicit U17 reconciliation in F28.6.

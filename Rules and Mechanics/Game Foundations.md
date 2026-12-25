@@ -1,5 +1,7 @@
 # Game Foundations
 
+**(P) marker (CF-301).** A (P) on an owner-approved working value or judgment call means **Provisional**, with playtesting or calibration outstanding. A genuinely unapproved mechanic marked (P) is **Proposed** and deferred outside v1.0. The marker alone establishes neither approval nor classification; the controlling owner decision determines the status. See the [glossary ruling](Game%20Foundations.md#block-3-glossary-supplement-p).
+
 ## U01 — Full recovered owner-approved design provisions
 
 **Source:** Jay-supplied discussion text, 20 December 2026, lines 864–1177; explicit owner approval at line 1187. This is the detailed approved package content, not an abbreviated approval-register entry. Original proposal wording, examples, and status qualifications are retained; proposal wording in a package approved as a whole does not promote individually provisional mechanics, illustrative examples, or future module requirements to executable rules. Existing calibrated procedures and later owner rulings remain authoritative for their scope.
@@ -16,7 +18,7 @@ The existing F01 and F02 principles contain a considerable amount of reusable ma
 
 ### 1. Foundational design principles
 
-| ID | Principle | Proposed direction |
+| ID | Principle | Direction (U01 decision, owner approved; status is set by the Phase 1 Owner Approval Register, not by this column name) |
 | --- | --- | --- |
 | FP-01 | Universal identity | Genre-independent tabletop RPG development foundation. |
 | FP-02 | Tabletop independence | Every mechanic must be playable using traditional tabletop materials without software. |
@@ -663,7 +665,7 @@ The former global CDR eligibility matrix is retired. Supporting-prerequisite equ
 
 ## Block 3 glossary supplement (P)
 
-Source definitions, not new mechanics. (P) denotes Proposed source rules; approved sources retain their status.
+Source definitions, not new mechanics. **Glossary ruling on (P) (CF-301, owner F-1):** a (P) on an owner-approved working value or judgment call means Provisional, with playtesting or calibration outstanding; a genuinely unapproved mechanic marked (P) is Proposed and deferred outside v1.0; the marker alone establishes neither approval nor classification, and the controlling owner decision determines the status. Approved sources retain their status. A case that cannot be settled from the located owner decision stays unresolved (Canon Management) and is recorded in the Decision Register, never inferred.
 
 | Term | Definition | Source |
 |---|---|---|
@@ -766,13 +768,13 @@ Identifiers are unique. **F18B** is purchase financing ([Economics and Trade](Ec
 | F20A (Disease) | [Disease catalogue](Disease.md) | D-01–D-12, the illness case procedure and the GM profile values approved as working defaults (OD-31), playtest required. Epidemic clock approved as optional, off by default. F13 and F14 govern existing effects and recovery. | [Disease](Disease.md) |
 | F22 | Construction and settlements | Approved | [Construction](Construction.md) |
 | F22A | Property and headquarters | Approved scope | [Property and Facilities](Property%20and%20Facilities.md) |
-| F22B | Property acquisition and operating costs (lease formula withdrawn) | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
-| F22C | Maintenance and deterioration (annual interval approved) | Backlog model approved (DR-05, 2026-12-08); household maintenance (section 5) Proposed; 50% completion threshold Provisional | [Property and Facilities](Property%20and%20Facilities.md) |
-| F22D | Construction scale extension, crew, profile, infrastructure (scales approved) | Proposed section 6 | [Construction](Construction.md) |
-| F22E | Ownership and claims (bases approved) | Proposed ladder details | [Property and Facilities](Property%20and%20Facilities.md) |
-| F22F | Facility service capacity | Proposed (framework approved, DR-10, 2026-12-09; all values Proposed) | [Property and Facilities](Property%20and%20Facilities.md) |
-| F22G | Property valuation and rental reference | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
-| F22H | Construction materials, trade units, equipment | Proposed | [Construction](Construction.md) |
+| F22B | Property acquisition and operating costs (lease formula withdrawn) | Mixed (CF-298): acquisition routes Approved (U17-20); cost and operating parameters Proposed, deferred outside v1.0 | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22C | Maintenance and deterioration (annual interval approved) | Mixed (CF-297, CF-298): backlog model Approved (DR-05); 50% threshold Provisional (D-P5-01); household maintenance (section 5) and building repair (section 6a) Provisional within their scope (U17-24, U17-25); restoration labor and unusable consequences Approved | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22D | Construction scale extension, crew, profile, infrastructure (scales approved) | Mixed (CF-297): scales, mappings, hours and complexity factors Approved as adjustable defaults; section 6 Provisional adjustable defaults (DR-06 to DR-09); unapproved remainder Proposed | [Construction](Construction.md) |
+| F22E | Ownership and claims (bases approved) | Mixed (CF-297): bases of holding Approved; no-market claim ladder Provisional (U17-22); exact step wording and evidence ordering await approval | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22F | Facility service capacity | Mixed (CF-298): framework, approved service units and capacity relationship Approved (DR-10, U17-29); function-specific parameters Proposed and adjustable, deferred outside v1.0 | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22G | Property valuation and rental reference | Mixed (CF-297, CF-298): wage reference, rent procedure, reference wage table and land value Provisional (DR-11 to DR-13, RF-62, RF-64); RF-08 land quote decision Approved with its procedure Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22H | Construction materials, trade units, equipment | Mixed (CF-297): 17 forms, units and packages Approved (DR-14), prices held; prices, valuations, masses, labor hours, availability and equipment records Proposed | [Construction](Construction.md) |
 
 ## Repository architecture note — nonmechanical documentation amendment (2026-12-22)
 

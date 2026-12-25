@@ -1,5 +1,7 @@
 # Construction
 
+**(P) marker (CF-301).** A (P) on an owner-approved working value or judgment call means **Provisional**, with playtesting or calibration outstanding. A genuinely unapproved mechanic marked (P) is **Proposed** and deferred outside v1.0. The marker alone establishes neither approval nor classification; the controlling owner decision determines the status. See the [glossary ruling](Game%20Foundations.md#block-3-glossary-supplement-p).
+
 > **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
 
 ## U17 — Construction: full owner-approved provisions
@@ -207,9 +209,10 @@ Routine maintenance is annual, 10% of construction labor hours, labor only, with
 
 Source: [Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md) · blob `aade12c70f20e24630f66c8acb4b0bfbe70781e5`.
 
-# F22D — Construction scale extension and facility mapping (PROPOSED, D7)
+<a id="f22d--construction-scale-extension-and-facility-mapping-proposed-d7"></a>
+# F22D — Construction scale extension and facility mapping (Mixed, classified by provision; CF-297)
 
-Status: **Proposed (P) for section 6. Scales 8 to 10, supervising leads, mandatory stages from scale 8, the 14 facility mappings, 2.0 hours per square foot and the complexity factors were approved by the author on 2026-12-07 as adjustable defaults; section 6 (crew valuation, era mechanization, infrastructure) is not canonical.** Developed under the author's decision of 2026-12-07 ("approved to develop, not automatically approved as final mechanics"). DESIGN-NOTES 7.4 is not edited. Every typical area and complexity factor is an ASSUMPTION for approval; facilities are illustrative sizes, not canon.
+Status: **Mixed; classified by provision (CF-297). Approved by the author on 2026-12-07 as adjustable defaults (values calibrated under FEX-35): scales 8 to 10, supervising leads, mandatory stages from scale 8, the 14 facility mappings, 2.0 hours per square foot and the complexity factors. Section 6 is Provisional within its located decisions (author Option B, adjustable defaults with documented findings): the crew mix (DR-06), the profile, site and curing factors and the stacking calculation (DR-07), the infrastructure rates (DR-08, provisional) and the source-authority and size-class precedence (DR-09). Any part of section 6 that no located decision approves remains Proposed.** Developed under the author's decision of 2026-12-07 ("approved to develop, not automatically approved as final mechanics"). DESIGN-NOTES 7.4 is not edited. Every typical area and complexity factor is an ASSUMPTION for approval; facilities are illustrative sizes, not canon.
 
 ## 1. Extension of the approved ladder
 **OD-29 — owner-directed source recovery.** The original scales 1–7 are restored exactly from [DESIGN-NOTES §7.4](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md#74-crafting-and-construction-math-approved-2026-11-25--user-decision-provisional-calibration-playtest-required), blob `e6530996cc1ce96d8a65fa3802650baa477e73e5` (approved 2026-11-25; provisional calibration). The later approved scales 8–10, actual era/site-adjusted hours, crew maxima, competency and mandatory major-stage rules remain controlling. Use the first scale whose labor-hour ceiling covers final labor hours; the ceiling is not a requirement to spend that many hours. The superseded source generic crew sizes and older repair/quality wording are not reactivated.
@@ -273,7 +276,8 @@ Eleven of the fourteen exceed the original scale 7 ceiling of 1,200 hours. Infra
 ## 5. Open decisions
 Approved: scales, the 2.0 hours per square foot, complexity factors, typical areas, supervising leads. See DR-06 for crew mix, DR-07 for profile, site and curing defaults and DR-08 for provisional infrastructure rates. The service-unit rule is replaced by the function-specific capacities of block D.
 
-## 6. Crew valuation, profile mechanization and infrastructure (PROPOSED, added 2026-12-07)
+<a id="6-crew-valuation-profile-mechanization-and-infrastructure-proposed-added-2026-12-07"></a>
+## 6. Crew valuation, profile mechanization and infrastructure (Provisional adjustable defaults, DR-06 to DR-09; added 2026-12-07)
 The author approved scales 8, 9 and 10, supervising leads at 9 and 10, mandatory declared stages from scale 8, the 14 facility mappings, 2.0 hours per square foot (low mechanization) and the complexity factors as **adjustable defaults**. This section adds the pieces the author required. Crew shares, profile factors, site factors, curing days and infrastructure rates began as assumptions subject to the decisions below (the Core factor is the BLS 1969 ratio, 0.82 / 2.0).
 
 ### 6.1 Five things kept apart
@@ -564,9 +568,10 @@ Profile assignments are illustrative. Shed and cabin areas are proposed. Their h
 
 Source: [Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md) · blob `6fd00453923ab255df8018c922ba75c17c44ba48`.
 
-# F22H — Construction materials, trade units and equipment (PROPOSED)
+<a id="f22h--construction-materials-trade-units-and-equipment-proposed"></a>
+# F22H — Construction materials, trade units and equipment (Mixed, classified by provision; CF-297)
 
-**Mixed status.** The overall set remains proposed. Apply §8 to the 17 forms and their package definitions, then §9 to exact unit pricing. Net and shipping mass estimates are separate from authorized unit definitions. The table below rounds some prices for display. Use §9 for calculations.
+**Mixed status (classified by provision, CF-297).** The 17 forms (MAT-086 to MAT-102), their trade-unit and measurement definitions and their bulk and small-package definitions are **Approved** (DR-14), with every price held. Every price and valuation, net and shipping mass, labor-hour figure, availability default and the equipment records remain **Proposed** (section 8). Apply §8 to the 17 forms and their package definitions, then §9 to exact unit pricing. Net and shipping mass estimates are separate from authorized unit definitions. The table below rounds some prices for display. Use §9 for calculations.
 
 ## 1. Reuse before adding
 Existing records stay: softwood MAT-001, plywood MAT-003, sand MAT-047, gravel MAT-048, mild steel MAT-006, steel sheet MAT-007, nails MAT-016, mortar MAT-049, paint MAT-035. In the source game's reference configuration the existing catalogue valuations are reused where an item exists: glass panes DZ-LOCAL-064, copper wire DZ-LOCAL-031, pipe fittings DZ-LOCAL-106, scrap steel DZ-LOCAL-134, tarpaulins DZ-LOCAL-151, planks and timber, straw, hand-forged and used nails, pulley wheels DZ-LOCAL-111. A crowbar already exists (SKU-EQ-034). Steel sections are a **form** of the steel family, not a new family. Seventeen forms are added (ids MAT-086 to MAT-102); no duplicate of an existing record is created.

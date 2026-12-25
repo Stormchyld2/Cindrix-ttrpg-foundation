@@ -80,6 +80,78 @@ Assess applicability during project definition. Required, optional and not appli
 
 Baseline: 2026-12-24, main `1700a67`. Existing MI identifiers retained; MI-028–035 are new navigation identifiers (MI-036 was added with E03 Part 1 on 2026-12-24), not new rule IDs. This is a subsystem-level initial index, not a complete individual-rule inventory. Complexity ratings below are preliminary editorial workload assessments, not gameplay values or approved classifications of individual rules. Low/moderate/high describe player, GM and integration burden independently; variable means configuration-dependent; — means not assessed/not applicable. These ratings are separate from F28's six play presets. Core/optional classification is explicit only where established: MI-002 core resolution, MI-028 binding Foundation principles, MI-026 optional, MI-027 single authoritative extended-task procedure when applicable. Other subsystem classifications remain to be reconciled at rule level; derived-game applicability stays Unassessed until owner-approved project definition. No row promotes proposed or provisional material. See [Integration Guide](Foundation%20Integration%20Guide.md).
 
+**Identifier namespaces (CF-302, owner direction 2.6).** This file holds two tables that both number rows MI-nnn: the subsystem table above (cited as `MI-nnn[SI]`) and the integration directory below (cited as `MI-nnn[ID]`). For 67 numbers both tables carry the same identifier, in most cases for the same subsystem seen from two views (the directory is a navigation view), but the names differ and a reader cannot tell from the number alone which table is meant. No identifier is renumbered and no historical reference changes: an unqualified `MI-nnn` keeps the meaning it has in the file that cites it (in the module table and Canon Register, the subsystem table `[SI]`; in the RD-003 integration records, the directory `[ID]`). Numbers appearing in only one table are unambiguous. Concordance of the shared numbers:
+
+| Identifier | Subsystem table `MI-nnn[SI]` | Integration directory `MI-nnn[ID]` |
+|---|---|---|
+| MI-001 | Character creation | Character setup |
+| MI-002 | Resolution | Core resolution |
+| MI-003 | Advancement | Character growth |
+| MI-004 | Social interaction | Social |
+| MI-005 | Exploration | Travel |
+| MI-006 | Equipment | Items |
+| MI-007 | Economics | Economy |
+| MI-008 | Environmental effects | Hazards |
+| MI-009 | Recovery | Health |
+| MI-010 | Magic and extraordinary abilities | Supernatural |
+| MI-011 | Character records | Records |
+| MI-012 | Conflict resolution | Combat |
+| MI-013 | GM procedures | GM |
+| MI-014 | Skills and competencies | Character capability |
+| MI-015 | Crafting and manufacturing | Production |
+| MI-016 | Construction | Projects |
+| MI-017 | Agriculture | Production |
+| MI-018 | Property and facilities | Assets |
+| MI-019 | Survival | Needs |
+| MI-020 | Psychology, stress and fear | Pressure |
+| MI-021 | Disease | Health |
+| MI-022 | Investigation | Investigation |
+| MI-023 | Factions and followers | Organizations |
+| MI-024 | World simulation | Campaign |
+| MI-025 | Optional rules and complexity presets | Configuration |
+| MI-026 | Resource depletion and availability | Resources |
+| MI-027 | Universal progress tracking | Extended tasks |
+| MI-028 | Foundation principles | Foundation principles |
+| MI-029 | Campaign profiles | Campaign profiles |
+| MI-030 | Catalogue interfaces | Catalogue interfaces |
+| MI-031 | Occupational framework | Occupational framework |
+| MI-032 | Hazard and animal references | Hazard and animal references |
+| MI-033 | NPC preparation and group conflict | NPC preparation and group conflict |
+| MI-034 | Campaign and Session Zero | Campaign and Session Zero |
+| MI-035 | Availability reference tables | Availability reference tables |
+| MI-036 | Universal ability framework and talents (E03 Parts 1 and 2) | Universal ability framework |
+| MI-038 | Classes, subclasses and specializations (E02-M1) | Classes, subclasses and specializations |
+| MI-039 | Magic and spellcasting (E04-M1) | Magic and spellcasting |
+| MI-040 | Creature and adversary record, groups and morale (E10-M1) | Creature and adversary record |
+| MI-041 | Equipment design (E16-M1) | Equipment design |
+| MI-042 | Rituals and enchantment (E05-M1, E05-M2) | Rituals and enchantment |
+| MI-043 | Divine and supernatural abilities (E06-M1) | Granted powers |
+| MI-044 | Psychic abilities (E07-M1) | Psychic abilities |
+| MI-045 | Summoning, binding and transformation (E08-M1, E08-M2) | Entity contract and command limit |
+| MI-046 | Alchemy (E09-M1) | Alchemical substance |
+| MI-047 | Curses and corruption (E09-M2) | Curse and corruption record |
+| MI-048 | Technology, devices, power, robots and AI, scenes and fields (E14-M1, E14-M2) | Device, power, robot and AI, scene contract and field record |
+| MI-049 | Threat assessment and the encounter record (E17-M1) | Threat assessment |
+| MI-050 | Mounts, familiars and companions (E11-M1) | Mount, familiar and companion record |
+| MI-051 | Environment profiles (E12-Mb) | Environment profile |
+| MI-052 | Cybernetics and augmentation (E15-M1) | Augmentation record |
+| MI-053 | Adventure and location design (E18-M1) | Location record |
+| MI-054 | Institutions and membership (SUP-1) | Membership, dispute, status, family, education, treaty, sanction and connection records |
+| MI-055 | Religion and belief, layers 1 and 2 (SUP-1) | Belief, institution and oath records |
+| MI-056 | Information and world activity (SUP-2a) | Channel, disaster chain, network and research records |
+| MI-057 | Commercial enterprises (SUP-3) | Enterprise record |
+| MI-058 | Recreation, reserve characters and emergency exertion (SUP-4a) | Contest, reserve character and emergency exertion |
+| MI-059 | Mounted and vehicle combat (E12-Ma) | Mounted and vehicle combat |
+| MI-060 | Advanced equipment, modification, materials and coatings (E16-M2) | Advanced equipment, modification, materials and coatings |
+| MI-061 | Optional lifepath (SUP-4b) | Optional lifepath |
+| MI-062 | Dreams and altered states (SUP-5) | Dreams and altered states |
+| MI-063 | Animal husbandry and breeding (SUP-5) | Animal husbandry and breeding |
+| MI-064 | Large vessels and spacecraft (E12-Mc) | Large Vessels and Spacecraft |
+| MI-065 | Advanced infrastructure, communications and research (SUP-2b) | Information and World Activity Part 2 |
+| MI-066 | Mass combat and siege warfare (E13-M1) | Mass Conflict and Sieges |
+| MI-067 | Final threat check across capability milestones (E17-M2) | Final threat check (E17.9) |
+| MI-068 | Campaign arcs and adventure patterns (E18-M2) | Campaign arcs and adventure patterns (E18.8 to E18.18) |
+
 | MI | Domain | Existing rule/package locators | Purpose | Integration points | Permitted configuration (subject to owning rules) | Player | GM | Integration |
 |---|---|---|---|---|---|---|---|---|
 | MI-001 | Character setup | F07, U04 | Allocate and validate characters | Attributes, skills, occupations, competencies; creation validation | Game-specific catalogues and authorized creation parameters | Moderate | Moderate | High |

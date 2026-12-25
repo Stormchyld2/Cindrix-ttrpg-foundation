@@ -44,7 +44,7 @@ Computing (INT) governs G-081–089, P-018, P-045 and P-101–110, including P-1
 
 ## Individual assessment records
 
-Recovered 2026-12-13 from `Mechanics/Characters/SKILL-NOTES.md`, source commit `c7802a998b21f92d883dadb69f96e56fb7d1db89`, under the Phase 1 decisions D7 and Q1. All 550 competencies have a record. **Status: recovered working draft, playtest required.** The source wrote these as shared evidence families bound to each competency's title and focus, not as individually scripted scenarios. Recovery confers no new approval.
+Recovered 2026-12-13 from `Mechanics/Characters/SKILL-NOTES.md`, source commit `c7802a998b21f92d883dadb69f96e56fb7d1db89`, under the Phase 1 decisions D7 and Q1. All 550 historical competencies (350 active and 200 retained in the Blackbox reference configuration) have a record. **Status: recovered working draft, playtest required.** The source wrote these as shared evidence families bound to each competency's title and focus, not as individually scripted scenarios. Recovery confers no new approval.
 
 **Use.** Find the competency ID in the record table. Read its family row for the target level, putting the competency title in place of [discipline]. Before the assessment the GM states the case and its measurable tolerances. Apply any additional requirement in the record. Apply any existing specific assessment requirement and the full scope boundary. Fail for unmet predefined acceptance criteria, unsupported evidence, critical safety or authorization breach, or assistance beyond the level allowance. Regulated and hazardous activities use qualified fictional supervision or simulation; no real-world qualification implied.
 
