@@ -602,6 +602,8 @@ Availability of paid work (RF-76), land access (RF-77), tenant sizing (RF-75), c
 
 ## Food energy reference (Blackbox reference Dead Zone values)
 
+**Applicability (CF-304).** The four approved interpretations below (DZ-LOCAL-042, 083, 073 and 140) and the energy values in this section are approved **Blackbox reference interpretations** of that game's own catalogue records. They are not universal Foundation defaults and no derived game inherits them. The universal food and ration procedures (the method line below, the food and water rules of this file and the food and local-supply fields of [Catalogue Interfaces](Catalogue%20Interfaces.md#1-food-and-local-supply-entries)) operate on a derived game's own approved catalogue and need no Blackbox record. The interpretations keep their complete content, values, source identifiers and approval history.
+
 - **Decision** — DR-01 Option B with safeguards, 2026-12-08; follow-up interpretations approved 2026-12-08
 - **Decision Note** — C5 (author, 2026-12-10): approval conditional on individual verification; all records passed: 23 with verified energy values, 2 not human food (no ration units), the remainder convert by identified contents. The four earlier interpretations are preserved.
 - **Status** — Approved (author, 2026-12-10, C5) after individual verification; salt carries no caloric value; animal feed and hay give no ration units

@@ -344,6 +344,8 @@ Original approval and playtest statuses retained. Market profile, disrupted-mark
 
 ### Catalogue lookup across profile behaviors
 
+**Universal procedure and inherited examples (CF-304).** The universal procedure is identical in every campaign: match the product or record ID in the campaign's own catalogue before consulting a listing or supplier link; resolve an alias to its referenced identity without adding a price or counting stock twice; apply the current availability context's access and supply tests separately; and honor the audience restrictions before disclosing terms. The counts, identifiers and alias pairs in the table below (2,060 products, 2,146 listings, 450 records, 2,417 links, 176 provisional local identities, 173 price entries, 265 links, and the DZ-LOCAL aliases) belong to the Blackbox source catalogues. They are preserved unchanged as approved reference examples and historical comparisons; a derived game applies the same steps to its own catalogue and needs no Blackbox record.
+
 | Lookup (the source game's retained catalogues; a campaign reads its own the same way) | How to read the retained inventory |
 |---|---|
 | market and disrupted-market profiles | Match the product ID before consulting a listing. The shared retained set has 2,060 products and 2,146 listings (EQ-146 added 2026-12-13, D-P2-01). A second listing or an era-specific market reference does not create a second product. Apply the current availability context's access and supply tests separately. |
@@ -368,7 +370,7 @@ Use the exact catalogue ID, package, profile and date first. Retain the last app
 
 **GM ONLY — BEGIN**
 
-For the [Blackbox reference: Dead Zone local references](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
+(Inherited Blackbox example; the universal alias and stock procedure is stated before the table above. CF-304.) For the [Blackbox reference: Dead Zone local references](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
 
 **GM ONLY — END**
 
