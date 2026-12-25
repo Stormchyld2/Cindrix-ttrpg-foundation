@@ -53,3 +53,7 @@ E12-Ma J1 to J3 and E16-M2 J1 to J3 (Mounted and Vehicle Combat section 15; Equi
 ## 7. Results and remaining gates
 
 Results: see the read-back note below. **Unresolved findings:** none known. **Remaining gates:** Atlas's independent verification and owner acceptance of E12-Ma, E16-M2, SUP-4b and SUP-5; SUP-2b waits for E16-M2 acceptance; Waves 7 to 10 (E12-Mc, E13-M1, E17-M2, E18-M2) are dependency-gated and not started. Human playtesting, calibration and paper-play usability remain outstanding.
+
+## 8. Read-back (self-verification)
+
+Fresh clone of `main` at `a715bdc` (implementation commit): 74 of 74 scripted checks passed; 0 broken links across 151 Development, Rules, Templates, Game Master, archive-index and evidence files; the 51-check acceptance regression passed in the working tree. This is self-verification only. Two pre-existing anchor warnings in the IS-006 evidence file were already present and are outside this work.
