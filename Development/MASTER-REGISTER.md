@@ -89,3 +89,4 @@ Verification status of the integration is recorded in the [verification report](
 | CM-0070 | 2026-12-25 | Closure | P-1 GM screen specification recorded | Documentation only; physical validation outstanding | see Decision Register | CF-296; CH-0082; DL-0094 |
 | CM-0071 | 2026-12-25 | Closure | Closing Package 1 final remediation | Awaiting Atlas verification and owner acceptance; not v1.0 certification | see Closing Package 1 Report | CF-297 to CF-303; CH-0083; DL-0095 |
 | CM-0072 | 2026-12-25 | Closure | Closing Package 1 final targeted corrections | Awaiting Atlas verification and owner acceptance; not v1.0 certification | see Closing Package 1 Final Targeted Corrections Report | CF-304; CH-0084; DL-0096 |
+| CM-0073 | 2026-12-25 | Closure | Closing Package 1 acceptance record and final editorial corrections | Owner conditional acceptance; editorial conditions complete; not v1.0 certification | see Closing Package 1 Acceptance Record | CF-305; CH-0085; DL-0097 |
