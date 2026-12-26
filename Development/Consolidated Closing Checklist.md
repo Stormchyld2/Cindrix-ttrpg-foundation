@@ -13,7 +13,7 @@ Owner authorization: 2026-12-25. Jay directs recording this checklist first, con
 | CL-07 | Reconcile development registers, credit previous verification and address genuine evidence gaps. | Reconciled, prior evidence credited; OD-30/31 restored verbatim; R-14 corrected (CF-310); unrecovered DR-26B/C transcripts explicit |
 | CL-08 | Perform targeted final regression checks. | Targeted prior regression passed; all 20 R-14/transfer desk checks passed; targeted checks and issue dispositions recorded; full fresh-clone regression not rerun |
 | CL-09 | Close and merge Closing Package 2, incorporating any remaining applicable Package 3 requirements. | Merged PR #2 to main with owner approval; merge commit 9abe21e; closed |
-| CL-10 | Final owner acceptance, mechanical freeze and Foundation v1.0 release. | CL-09 merged; final owner release acceptance and explicit v1.0 freeze remain pending; no human test gates remain |
+| CL-10 | Final owner acceptance, mechanical freeze and Foundation v1.0 release. | Owner accepted 2026-12-25; Foundation v1.0 mechanical baseline frozen and release accepted, with recorded evidence limitations and deferred derived-game testing |
 
 ## Credit existing work
 
@@ -21,7 +21,7 @@ U01–U21 implemented; 31 primary expansion milestones and supplementary track a
 
 ## Consolidated evidence and remaining gate
 
-[Closing Package 2 Targeted Completion Report](../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/Closing%20Package%202%20Targeted%20Completion%20Report.md). Owner approved both decisions 2026-12-25: R-14 correction CF-310 (formerly C6 50/100/200/400/1600 = 2350 hours; corrected C6 85/170/340/680/1600 = 2875, rounded cumulative 6/16/38/80/180 active days at 2× and eight qualifying hours/day); CF-311 physical print/readability and human onboarding transfer. No unresolved owner decision remains in this scope. Only the bounded independent verification of the outstanding corrections and existing CP2/final release acceptance gates remain. Do not perform or claim unperformed human tests, or broaden/restart the earlier verification.
+[Closing Package 2 Targeted Completion Report](../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/Closing%20Package%202%20Targeted%20Completion%20Report.md). Owner approved both decisions 2026-12-25: R-14 correction CF-310 (formerly C6 50/100/200/400/1600 = 2350 hours; corrected C6 85/170/340/680/1600 = 2875, rounded cumulative 6/16/38/80/180 active days at 2× and eight qualifying hours/day); CF-311 physical print/readability and human onboarding transfer. No unresolved owner decision remains in this scope. Targeted cross-reference verification and owner release acceptance are recorded below; the specified unperformed tests remain explicitly unclaimed. Do not perform or claim unperformed human tests, or broaden/restart the earlier verification.
 
 ## CL-05 closure update — 2026-12-25
 
@@ -30,3 +30,7 @@ Commit `cfe4925` records bounded targeted verification and closes IS-003, IS-004
 ## CL-09 owner-approved merge record
 
 Owner explicitly approved merging PR #2 after targeted verification of the six remaining issue dispositions. GitHub reported `merged: true` for PR #2, merge commit `9abe21eaea1c07f03c14646c062f32be13d00eaa`. CL-09 is closed. This records a merge, not Foundation v1.0 certification. CL-10 remains pending separate explicit owner release acceptance and freeze; prior evidence limitations and derived-game testing dispositions persist.
+
+## CL-10 — owner acceptance and Foundation v1.0 mechanical freeze (2026-12-25)
+
+Owner explicitly approved CL-10 following the owner-approved merge of PR #2. **CL-10 closed: Foundation v1.0 mechanical baseline frozen; v1.0 release accepted.** The frozen baseline is the approved mechanics on `main` as of this release acceptance, with no retroactive approval of Proposed material, missing source records or unperformed tests. Future mechanical changes require a separately approved development package and traceable change record; setting profiles and elective modules remain governed by their recorded approval boundaries. The two missing separate source transcripts DR-26B/DR-26C remain documented evidence gaps. Human gameplay tests, setting-specific calibration, physical print/readability and onboarding validation are transferred to derived games under CF-309/CF-311, not falsely certified as completed. Targeted desk review was bounded; exhaustive fresh-clone, historical-record reauthentication and full PDF field-by-field rerun were not newly performed at closure. Release acceptance is an owner governance decision, not an assertion of perfect balance or universal empirical validation. CL-01 through CL-10 are closed under these stated dispositions.
