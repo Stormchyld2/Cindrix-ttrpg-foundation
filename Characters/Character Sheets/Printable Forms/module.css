@@ -1,0 +1,10 @@
+/* Cindrix Foundation optional module forms and supporting records: US Letter LANDSCAPE. Editable master stylesheet. */
+@import url("sheet.css");
+@page { size: 11in 8.5in; margin: 0; }
+.page { width: 11in; height: 8.5in; }
+.pbody { display: flex; flex-direction: column; padding-bottom: 18pt; }
+.pbody > * { flex: 0 0 auto; }
+.pbody > .grow { flex: 1 1 0; min-height: 0; display: flex; }
+.pbody > .grow > table { height: 100%; }
+.pbody > .foot { position: absolute; flex: none; }
+.grow tr:first-child { height: 1px; } .grow tr + tr td { height: auto; }

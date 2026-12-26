@@ -1,0 +1,11 @@
+/* Character Creation Worksheet: editable master stylesheet. US Letter portrait, monochrome, 9 pt working minimum.
+   Builds on ../sheet.css (shared with the character sheet forms). */
+@import url("../sheet.css");
+.ws .sec small { font-weight: normal; }
+.ws .ptr { font-size: 9pt; font-style: normal; }
+.ws td.l { white-space: normal; }
+.ws .ln { border-bottom: 0.6pt solid #000; height: 15pt; margin: 0; }
+.ws .tag { font-size: 9pt; border: 0.75pt solid #000; padding: 0 3pt; font-weight: bold; }
+.ws .cfg { background: #fff; }
+.ws ol, .ws ul { margin: 1pt 0 1pt 12pt; padding: 0; }
+.ws .lead { font-size: 9pt; margin: 1pt 0 2pt 0; }

@@ -322,7 +322,7 @@ Each step is an event that changes F16 standing by the usual ±1, ±2 or ±3 onl
 | Serious | 5 (charge or judgment) |
 | Grave | 6 (sanction) |
 
-**Legal clocks (Proposed 2026-12-13, retained and corrected under D-P2-07; playtest required).** When step 5 opens, the GM records the clock size from the severity of the case: 4 segments for a minor case (only if it was raised to reach step 5), 6 for serious, 8 for grave, as in the step 5 row. The clock advances 1 for each recorded milestone, such as a hearing session or new evidence. When it fills, the enforcer gives judgment once, on the evidence and hearing results recorded, and the clock closes. A judgment against the character leads to step 6 only where severity and the ladder allow it. A settlement or withdrawal closes the clock early with no judgment.
+**Legal clocks (Provisional: OD-29, 2026-12-18 approves the existing sections 1 to 9 severity, legal ladder and clock as working game rules; retained and corrected under D-P2-07; U11-15; playtest required).** When step 5 opens, the GM records the clock size from the severity of the case: 4 segments for a minor case (only if it was raised to reach step 5), 6 for serious, 8 for grave, as in the step 5 row. The clock advances 1 for each recorded milestone, such as a hearing session or new evidence. When it fills, the enforcer gives judgment once, on the evidence and hearing results recorded, and the clock closes. A judgment against the character leads to step 6 only where severity and the ladder allow it. A settlement or withdrawal closes the clock early with no judgment.
 
 ## 5. Defense and resolution
 

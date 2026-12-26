@@ -113,7 +113,7 @@ Each paradigm is balanced with the twelve-question review ([Abilities and Talent
 
 ## 13. Records and sheets
 
-Only the selected paradigm, the applicable skills, the available spell records and the **actual** resources or restrictions appear on a sheet. Common rules live in this file. A user of no magic records nothing. The [Paradigm template](../Templates/PARADIGM.md) carries the record; printable ability cards are Phase 4.
+Only the selected paradigm, the applicable skills, the available spell records and the **actual** resources or restrictions appear on a sheet. Common rules live in this file. A user of no magic records nothing. The [Paradigm template](../Templates/PARADIGM.md) carries the record; the printable [Spell and Ability Card](../Templates/SPELL-AND-ABILITY-CARD.md) template exists (Phase 4, Closing Package 2).
 
 ## 14. Examples (non-normative; they approve nothing)
 

@@ -397,7 +397,7 @@ Source: [Rules/Combat-and-Health/F11A-Standard-Actions.md](https://github.com/St
 
 Fictional tabletop reference. Companion to F11 section 4 (action economy), F12 and F12A. **Status (U21-D10, 2026-12-24): Help, basic Take cover, Use item, and Operate or interact are approved working procedures; Aim, the dedicated Hide action and Hunker down are Proposed. Playtest required.** This file gives the table one plain list of the things a character can do with a main action, a movement or a reaction. It adds no die, pool or track. Everything uncertain is one D100 check on the R03 ladder.
 
-**Marking.** *(P)* marks an action that is still Proposed. Section 5 lists them all. Rules that already exist are only pointed to, never restated: F11 owns the budget, F12 owns attacks, grappling and reloading, F13 owns stabilizing, F15 owns searching.
+**Marking.** *(P)* marks an action that is still Proposed. On a whole action or procedure in this file, *(P)* means Proposed: inactive, not part of any preset and deferred outside v1.0 (Decision F, CF-295; the (P) glossary ruling CF-301), never Provisional. The Proposed actions are Aim, the dedicated Hide action, Hunker down, and Ready and Delay (F11 4.3); the special surprise procedure (F11 4.2) is also Proposed. Help, basic Take cover, Use item, Operate or interact, and joining and returning to combat are separately approved working procedures (U21-D10, CF-097) and are not Proposed. Section 5 lists them all. Rules that already exist are only pointed to, never restated: F11 owns the budget, F12 owns attacks, grappling and reloading, F13 owns stabilizing, F15 owns searching.
 
 ## 1. The budget (existing rule, F11 section 4)
 

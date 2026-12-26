@@ -50,7 +50,7 @@ Version 1.3 — 2026-12-22; section 11 added 2026-12-24 (CF-166), extended 2026-
 
 ## 6. Phase completion and advancement
 The authoritative lifecycles are defined in Governance/DEVELOPMENT-LIFECYCLE.md: the Foundation development lifecycle (the Foundation Development Roadmap) and the derived-game lifecycle. The former five-step completion sequence is a validation workflow within them, not a competing lifecycle. Formal phase closure and advancement require owner approval. Continue authorized work until completion or a genuine blocker; do not carry incomplete required mechanics forward.
-Human playtesting and physical print testing must be distinguished from agent verification. Never claim unperformed tests. Publication requires the approved tabletop validation gate.
+Human playtesting, physical print/readability testing and human onboarding/accessibility trials must be distinguished from digital and agent verification. Never claim unperformed tests. Foundation v1.0 acceptance excludes human playtesting, setting-specific calibration (CF-309), physical print/readability and human onboarding tests (CF-311); these are derived-game validation requirements. Retain digital layout, field coverage, accessibility/readability desk checks, applicable universal mechanical desk checks, independent verification and owner acceptance. Publication of a derived game requires its approved tabletop and production validation gate. Credit existing accepted verification and check only genuine outstanding requirements.
 These milestones are distinct and must not be conflated: organizational integration completion, mechanical implementation completion, mechanical desk verification, cross-system integration verification, human playtesting, mechanical calibration and balancing, and final owner release acceptance. Desk verification is not a substitute for human playtesting. Do not certify the Foundation as fully playtested, mechanically balanced or release-ready without satisfying the applicable acceptance requirements.
 
 ## 7. Verification and definition of done
@@ -130,7 +130,7 @@ The following is the owner's directive, recorded in full. It applies to the rema
 - Do not create multiple audits, readiness assessments or redundant administrative verification stages.
 - Do not expand acceptance criteria without substantive justification.
 - Distinguish substantive mechanical deficiencies from nonblocking editorial improvements.
-- Human playtesting, numerical calibration and paper-play usability remain scheduled validation activities.
+- Human playtesting, setting-specific numerical calibration, physical print/readability and human onboarding tests belong to derived-game validation (CF-309, CF-311). Applicable universal mechanical checks and digital paper-play usability verification remain Foundation validation activities.
 - Maintain existing owner authority, independent verification and acceptance requirements.
 
 **Further acceleration (owner-approved 2026-12-24 23:12Z, CF-171).** The owner extended this directive with the following requirements. They narrow no earlier requirement and waive no gate.

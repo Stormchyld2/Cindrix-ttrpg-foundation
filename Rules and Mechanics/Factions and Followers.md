@@ -8,7 +8,7 @@ Source: [Rules/World-Systems/F23-Factions-and-Organizations.md](https://github.c
 
 # F23 Factions and Organizations
 
-This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F23, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative. The provisions marked U18-05 to U18-08 are owner-approved (CF-056, 2026-12-24), and so is [Succession, splits, mergers and dissolution](#succession-splits-mergers-and-dissolution) (CF-057, 2026-12-24); playtest required.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F23, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative. The provisions marked U18-05 to U18-08 are owner-approved (CF-056, 2026-12-24), and so is [Succession, splits, mergers and dissolution](#succession-splits-mergers-and-dissolution) (CF-057, 2026-12-24); playtest required. **Owner confirmation O-1 (2026-12-25, CF-307):** the baseline F23 text not covered by U18-05 to U18-08 or CF-057, namely the base field list of the Faction record and the preset phrases and aid list of Change and continuity, is **Provisional** (an owner-approved working foundation requiring playtest); separately approved rules are unaffected and no number or procedure is added.
 
 ## Faction record
 Stable ID, purpose, leadership, membership, assets, territory, influence, relationships, objectives, projects, known/hidden information and history. F16 owns individual reputation/authority; F17 assets; F22 facilities; F24 event queue. No single global score: faction strength is read from ledgers, and attitude is recorded as **standing** toward a named audience (below).

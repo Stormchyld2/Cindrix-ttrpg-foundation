@@ -459,7 +459,7 @@ Owner approved; universal application documented in owning rules; full integrati
 
 - U05-01: Retain 30 skills.
 - U05-02: selectable expandable catalogues.
-- U05-03: formulas and attributes.
+- U05-03: formulas and attributes. Historical approval preserved; CF-308 (BAL-01 to BAL-03) supersedes exactly three default attribute assignments, while retaining the formulas and all other assignments.
 - U05-04: competency levels and complexity.
 - U05-05: bonuses costs prerequisites.
 - U05-06: retain 550 competencies.

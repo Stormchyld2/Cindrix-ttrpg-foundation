@@ -7,6 +7,8 @@ Own GM tools, tables and generators for a derived game.
 ## Intended contents
 
 - Random tables, encounter and event tools, and other GM aids that rest on approved mechanics.
+- [Gamemaster Reference Toolkit](Toolkit/README.md): paper-first, independently printable GM screen inserts and worksheets (Closing Package 2), with a manifest, panel arrangements, configuration records and print instructions. Derived aids, not rules authority.
+- [Rules Reference GM](Rules%20Reference%20GM/): GM rules reference aids.
 
 ## Subject ownership
 

@@ -74,7 +74,7 @@ Retain the existing five proficiency levels and seven complexity ratings, includ
 | 3 | 16 | 32 | 64 | 128 | 256 | 496 |
 | 4 | 40 | 80 | 160 | 320 | 640 | 1,240 |
 | 5 | 80 | 160 | 320 | 640 | 1,280 | 2,480 |
-| 6 | 50 | 100 | 200 | 400 | 1,600 | 2,350 |
+| 6 | 85 | 170 | 340 | 680 | 1,600 | 2,875 |
 | 7 | 90 | 180 | 360 | 720 | 2,880 | 4,230 |
 
 These are incremental effective training hours for each level.
@@ -248,17 +248,17 @@ The supernatural and class-specific extensions are new design provisions. Their 
 | 3 | 16 | 32 | 64 | 128 | 256 | 496 |
 | 4 | 40 | 80 | 160 | 320 | 640 | 1240 |
 | 5 | 80 | 160 | 320 | 640 | 1280 | 2480 |
-| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 |
+| 6 | 85 | 170 | 340 | 680 | 1600 | 2875 |
 | 7 | 90 | 180 | 360 | 720 | 2880 | 4230 |
 
-Preserve the C6/C5 inversion for owner review. Skill advancement checks exclude task modifiers; failed checks consume marks; no roll farming. Attribute checks follow skill advancement. Training states planned, locked, ready, active, paused, assessment pending, completed; only active and assessment pending consume concurrent slots. Pausing preserves credit; failed assessment retains hours and requires corrective practice. Context adaptation deficits 0/5/10/15/20/25, largest only; distinct milestone reduces by at least five, normally eight active hours and demonstration or equivalent field evidence. No era stacking. Language modalities are separate projects without automatic CDR, PCP or credit multipliers. F10A everyday life and F10B failed-check evidence reuse and detailed ledger fields remain proposed; credential D3 provisional. Class ability acquisition may require a competency level or separate instruction and assessment; not every ability is a five-level competency. Detailed multiclass balance deferred.
+The C6/C5 training-hour inversion is resolved by the owner-approved R-14 correction (CF-310, 2026-12-25): C6 incremental hours are 85/170/340/680/1600. No other training parameter changes. Skill advancement checks exclude task modifiers; failed checks consume marks; no roll farming. Attribute checks follow skill advancement. Training states planned, locked, ready, active, paused, assessment pending, completed; only active and assessment pending consume concurrent slots. Pausing preserves credit; failed assessment retains hours and requires corrective practice. Context adaptation deficits 0/5/10/15/20/25, largest only; distinct milestone reduces by at least five, normally eight active hours and demonstration or equivalent field evidence. No era stacking. Language modalities are separate projects without automatic CDR, PCP or credit multipliers. F10A everyday life and F10B failed-check evidence reuse and detailed ledger fields remain proposed; credential D3 provisional. Class ability acquisition may require a competency level or separate instruction and assessment; not every ability is a five-level competency. Detailed multiclass balance deferred.
 
 Recovered from retained approval context; original transcript parity not certified. Existing source and approval classifications retained.
 
 
 ## Owner-approved universal application — U06
 
-Skill marks per meaningful scenario or 40 active hours; D100 above underlying, D20 quarter-band +1–4, cap99; failed attempt consumes mark. Attribute monthly checkpoint 30 days and 20 active hours evidence, GM approval, D100 above Base +1 cap100. Preserve competency hours and credit modes 1/1.25/1.5/1.75/2; C6/C5 inversion flagged. CDR concurrent capacity, not XP or currency. No duplicate credit; retain prerequisites, assessment, ledgers, downtime, adaptation and language rules. Classes and supernatural/technology abilities use shared training with explicit unlocks; no mandatory global levels or fresh creation grants.
+Skill marks per meaningful scenario or 40 active hours; D100 above underlying, D20 quarter-band +1–4, cap99; failed attempt consumes mark. Attribute monthly checkpoint 30 days and 20 active hours evidence, GM approval, D100 above Base +1 cap100. Preserve all competency hours except the separately approved C6 correction (CF-310); preserve credit modes 1/1.25/1.5/1.75/2. CDR concurrent capacity, not XP or currency. No duplicate credit; retain prerequisites, assessment, ledgers, downtime, adaptation and language rules. Classes and supernatural/technology abilities use shared training with explicit unlocks; no mandatory global levels or fresh creation grants.
 
 Existing detailed procedures and source statuses below remain authoritative; setting-specific content is reference configuration. New modules require explicit calibration. [Approval register](../Development/Phase%201%20Owner%20Approval%20Register.md).
 
@@ -351,7 +351,7 @@ Source: [Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md](https:
 
 # F10A — Everyday life and personal development
 
-Status: scope approved by Jason; working procedures proposed for tabletop playtest. F07A, F10, F11, F16, F17, F18, F21–24 remain the authorities for their mechanics. No additional dice, resource pool, mandatory schedule or advancement reward.
+Status: scope Approved (U06-13); working procedures Provisional, playtest required (owner confirmation O-2, 2026-12-25, CF-307; CF-301). F07A, F10, F11, F16, F17, F18, F21–24 remain the authorities for their mechanics. No additional dice, resource pool, mandatory schedule or advancement reward.
 
 ## 1. Structured downtime (Block 5.1)
 
@@ -462,7 +462,7 @@ Source: [Mechanics/Characters/F10B-Advancement-Checkpoints.md](https://github.co
 
 # F10B — Advancement Checkpoints (skill checkpoint rolls and attribute advancement)
 
-Fictional tabletop reference. Companion to F09, F10 and F06. **Status: Proposed, playtest required; the three rulings of 2026-12-01 in section 7 are approved.** F10 stays the authority for what earns a mark, how much a roll grants and the caps. F10B adds the one thing F10 left loose: *when* the checks are made, in what order, and what a record must contain, so a table or a program can run them the same way. It adds no die, pool or track.
+Fictional tabletop reference. Companion to F09, F10 and F06. **Status: Mixed (owner decision D-3, 2026-12-25, CF-307: no blanket approval). Approved 2026-12-01 (section 7 register): A1 (attribute eligibility needs at least 20 active hours of relevant work in the month), A2 (order at a close) and A5 (no bar on nominating the same attribute in consecutive months); material that restates approved F10 is unchanged. Proposed, inactive, playtest required: A3 (a failed attribute check uses the month and cannot reuse its evidence), A4 (ledger entry types and required fields) and the *(P)* pace figures of section 3.** F10 stays the authority for what earns a mark, how much a roll grants and the caps. F10B adds the one thing F10 left loose: *when* the checks are made, in what order, and what a record must contain, so a table or a program can run them the same way. It adds no die, pool or track.
 
 **Marking.** *(P)* marks an originally proposed number or judgment call. The dated approvals and §7 disposition take precedence over historical *(P)* labels. Everything not marked *(P)* restates approved F10 and historical DESIGN-NOTES text.
 
@@ -559,7 +559,7 @@ Source: [Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md](https:
 
 # Open learning and competency advancement — approved reconciliation
 
-**Approved 2026-11-26.** Open learning is an access route, not a separate hours economy or automatic competency grant. The same level-specific hour targets, including compressed complexity 6–7 levels I–IV, apply regardless of occupation, formal school, or independent learning.
+**Approved 2026-11-26.** Open learning is an access route, not a separate hours economy or automatic competency grant. The same level-specific hour targets, including the separately specified complexity 6 and 7 targets, apply regardless of occupation, formal school, or independent learning.
 
 ## Qualifying modes
 - Independent reading, self-study, research and appropriate guided manuals: **1.00×** effective credit per actual qualifying hour.
@@ -592,7 +592,7 @@ Source: [Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md](https
 **Status: approved and incorporated into the canonical 550-record (350 active, 200 retained in the Blackbox reference configuration)/2,750-level competency catalogue.** This specification replaces conflicting historical training-time defaults in CCDD-19/20/22 and MC-03. Occupational and manuscript concordance and human playtesting remain outstanding.
 
 ## Base hours
-Incremental training target at level t (I=1…V=5): U(c,t)=H(c) × 2^(t−1) for complexity 1–5. For complexity 6–7, levels I–IV use H(c) × 2^(t−2), while level V uses H(c) × 16, absent an explicit catalogue override. New H(c): complexity 1=4, 2=8, 3=16, 4=40, 5=80, 6=100, 7=180 hours. Level I–V cumulative: c1=124, c2=248, c3=496, c4=1240, c5=2480, c6=2350, c7=4230 hours. C6 levels I–V: 50/100/200/400/1600 hours. C7 levels I–V: 90/180/360/720/2880 hours. Complexity 7 full I–V requires 264.375 active days at eight actual hours/day and 2× credit (265 if rounded up). At complexity 7, level V alone is 2880 raw hours, or 1440 effective real hours with exceptional 200% credit. At 6–8 qualifying hours per active day this is 240–180 active days, not elapsed calendar days.
+Incremental training target at level t (I=1…V=5): U(c,t)=H(c) × 2^(t−1) for complexity 1–5. For complexity 6, levels I–IV use 85 × 2^(t−1) and level V remains 1600 effective hours (CF-310; R-14). For complexity 7, levels I–IV use H(7) × 2^(t−2), while level V uses H(7) × 16, absent an explicit catalogue override. H(c) for complexities 1–5 and 7: 1=4, 2=8, 3=16, 4=40, 5=80, 7=180 hours. Level I–V cumulative: c1=124, c2=248, c3=496, c4=1240, c5=2480, c6=2875, c7=4230 hours. C6 levels I–V: 85/170/340/680/1600 effective hours; at 2× and eight qualifying hours per actual day this totals 179.6875 active days (180 rounded up). C7 levels I–V: 90/180/360/720/2880 hours. Complexity 7 full I–V requires 264.375 active days at eight actual hours/day and 2× credit (265 if rounded up). At complexity 7, level V alone is 2880 raw hours, or 1440 effective real hours with exceptional 200% credit. At 6–8 qualifying hours per active day this is 240–180 active days, not elapsed calendar days.
 
 ## Learning-credit modes
 Training progress is tracked as **effective hours**, not necessarily elapsed clock hours. Standard structured study: 1.00 effective hour per actual hour; supervised practical training: 1.25; relevant documented field application: 1.50; qualified supervised field application with actionable feedback: 1.75; exceptional structured intensive training: 2.00. Exceptional credit requires advance GM approval, appropriate resources, qualified supervision, measurable objectives and a verified record. Modes are mutually exclusive per actual hour; no stacking, double booking, or applying the same hour to multiple projects. Mode must be justified by the target's competency scope. No credit for trivial repetition or mere presence. These multipliers are **alternatives to**, not cumulative with, the older advanced/simulation surplus discount. The older discount is retired for new projects to prevent double acceleration; existing projects retain their snapshotted target unless voluntarily migrated with no lost earned progress.
@@ -1017,7 +1017,7 @@ Publication reference only. The approved November 26 progression applies. CDR gr
 | 3 | 16 | 32 | 64 | 128 | 256 | 496 |
 | 4 | 40 | 80 | 160 | 320 | 640 | 1240 |
 | 5 | 80 | 160 | 320 | 640 | 1280 | 2480 |
-| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 |
+| 6 | 85 | 170 | 340 | 680 | 1600 | 2875 |
 | 7 | 90 | 180 | 360 | 720 | 2880 | 4230 |
 
 ### MC-04 Complexity 4 worked example (Core)
@@ -1121,6 +1121,8 @@ Examples: Computing references are 15 (SL) and 25 (DZ). Two applicable Signal Lo
 
 ### Source table 1: Transitional Skill Deficit System — delegated extension to 1.7
 
+Default governing attributes follow [F09 Skills](Skills.md#framework) as amended by CF-308; profile slots and adaptation deficits are unchanged.
+
 | Skill | Default governing attribute | Profile-supplied values (slot; see [Campaign Profiles](Campaign%20Profiles.md#pt-02)) |
 |---|---|---|
 | Athletics | STR | PS-015 |
@@ -1132,7 +1134,7 @@ Examples: Computing references are 15 (SL) and 25 (DZ). Two applicable Signal Lo
 | Vehicle Operation | DEX | PS-021 |
 | Search | PER | PS-022 |
 | Surveillance | PER | PS-023 |
-| Forensics | INT | PS-024 |
+| Forensics | PER | PS-024 |
 | Research | INT | PS-025 |
 | Streetwise | PER | PS-026 |
 | Electronics | INT | PS-027 |
@@ -1144,14 +1146,14 @@ Examples: Computing references are 15 (SL) and 25 (DZ). Two applicable Signal Lo
 | Crafting | DEX | PS-033 |
 | Construction | INT | PS-034 |
 | Agriculture | INT | PS-035 |
-| Animal Husbandry | INT | PS-036 |
+| Animal Husbandry | PER | PS-036 |
 | Survival | CON | PS-037 |
 | Navigation | PER | PS-038 |
 | Scavenging | PER | PS-039 |
 | Resource Management | INT | PS-040 |
 | Persuasion | PRE | PS-041 |
 | Intimidation | PRE | PS-042 |
-| Leadership | PRE | PS-043 |
+| Leadership | WIL | PS-043 |
 | Deception | PRE | PS-044 |
 
 ### Source table 2: Occupational career examples — manuscript reference
