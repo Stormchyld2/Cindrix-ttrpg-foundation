@@ -6,7 +6,7 @@ Repository governance and proportionate validation checks: the location for repo
 
 ## Intended contents
 
-- Currently only this README. The repository has no workflows, no issue or pull-request templates and no template configuration. GitHub template status is deliberately disabled until the owner accepts the completed Foundation v1.0 release.
+- Currently only this README. The repository has no workflows, no issue or pull-request templates and no template configuration. The owner has designated the repository as the official GitHub template (CF-313); activation is a repository setting, not a file, and its status is recorded in the Consolidated Closing Checklist (v2.1 section).
 
 ## Subject ownership
 

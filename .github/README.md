@@ -37,7 +37,7 @@ Stop at the first adequate approach. The Foundation remains the universal master
 
 ## Development status
 
-The inherited organizational framework is accepted at v1.0. The mechanical Foundation remains in development; no mechanical v1.0 release has been accepted. Verification, calibration and human playtesting remain distinct requirements. GitHub template activation is deliberately deferred until owner acceptance.
+The inherited organizational framework is accepted at v1.0. The mechanical Foundation is v2.1, mechanically frozen and owner-accepted (CF-312). Verification, calibration and human playtesting remain distinct requirements; the last two belong to derived games. The repository is the owner-designated official GitHub template (CF-313); see the [Consolidated Closing Checklist (v2.1 section)](../Development/Consolidated%20Closing%20Checklist.md#foundation-v21-release-promotion--2026-12-26) for activation status.
 
 Consult the [current development checkpoint](../Development/DEVELOPMENT-REGISTER.md) and [roadmap](../Development/Foundation%20Development%20Roadmap.md) for current package status rather than treating this introduction as a separate status register.
 

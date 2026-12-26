@@ -1,6 +1,6 @@
 # Chaos-Inspired World Dynamics
 
-Optional v1.1 integration module — owner authorized 2026-12-25. Independent verification PASS (Atlas, 2026-12-26); final owner acceptance pending. No change to the frozen mechanical baseline.
+Optional v1.1 integration module — owner authorized 2026-12-25. Independent verification PASS (Atlas, 2026-12-26); **formally accepted by the owner 2026-12-26 (CF-312) and the CWD development package closed.** Incorporated into Foundation v2.1; retains its module designation v1.1. Optional and disabled by default. No change to the frozen mechanical baseline.
 
 ## Purpose and selection
 
@@ -42,7 +42,7 @@ The examples exercise written dependency propagation, an alternative stopping pr
 
 ## Independent verification — Atlas, 2026-12-26
 
-**Result: PASS within the authorized integration scope; owner acceptance pending.** Source review performed independently of the implementing agent at `bc24a93906c6ca22a0cae86c39e0cbe4fd829afa`, against the frozen v1.0 baseline `8128d2266be6ebb75db09b56a898f85b6ea56b6c` and CWD implementation `29d6dea3cb174b25edba203d0aed86cf4f07da43`.
+**Result: PASS within the authorized integration scope; owner acceptance given 2026-12-26 (CF-312).** Source review performed independently of the implementing agent at `bc24a93906c6ca22a0cae86c39e0cbe4fd829afa`, against the frozen v1.0 baseline `8128d2266be6ebb75db09b56a898f85b6ea56b6c` and CWD implementation `29d6dea3cb174b25edba203d0aed86cf4f07da43`.
 
 - All twelve governing rule files (World Simulation, Information and World Activity, Property and Facilities, Resource Depletion and Availability, Economics and Trade, Factions and Followers, Construction, Universal Progress Tracking, Travel and Environment, Survival, Time and Actions, and Resolution) retain identical Git blob SHAs at the frozen baseline and reviewed revision. The integration introduces no new mechanic, value, record, modifier, die, clock, roll, threshold or automatic module activation.
 - All eleven guide links resolve, including the F24 update-cycle anchor. The optional-rule entry is Elective, Off in all six presets; F24 is required and other procedures apply only when elected and relevant. The mechanical index points to existing owning rules.
