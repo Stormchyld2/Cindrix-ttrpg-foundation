@@ -111,3 +111,7 @@ Chronological log of development activity. The Master Register indexes substanti
 | DL-0103 | 2026-12-25 | Consolidated CL-01–08 targeted follow-ups, corrections, digital PDF read-back, issue-register dispositions and source-record reconciliation; existing evidence credited. R-14 and physical/onboarding disposition referred to owner; new corrections awaiting independent verification. | Implemented and evidence recorded; no merge or release | CF-309; CH-0091; CP2 targeted completion report |
 
 | DL-0104 | 2026-12-25 | Owner approves both final substantive decisions. CF-310 corrects R-14 C6 hours and dependent cumulative days; CF-311 transfers print/readability and onboarding to derived games. Current implementation checks pass 20/20; source archived, owning and reference tables synchronized, no other values changed. | Implemented; awaiting final targeted independent verification and acceptance | CF-310; CF-311; CH-0092 |
+
+## 2026-12-25 — CWD v1.1 integration
+
+Owner authorized the optional chaos-inspired integration guide, with no redesign or new mechanics without prior discussion. Implemented in `29d6dea3cb174b25edba203d0aed86cf4f07da43`; existing F24, SUP2a and RDA procedures reused. Module registration and navigation updated. Source-based desk checks only; independent verification and acceptance pending.
