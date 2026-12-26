@@ -225,3 +225,7 @@ Baseline: 2026-12-24, main `1700a67`. Existing MI identifiers retained; MI-028â€
 ### Maintenance and remaining coverage
 
 Use existing rule IDs (F/R/GM, U packages and decision references) rather than inventing mechanical identifiers. Expand individual-rule entries within this index as source review proceeds; link to owning sections, identify mandatory/optional applicability, actual prerequisites, integration points, permitted configuration and evidence. Distinguish references from dependencies. Review complexity ratings against actual selected procedures, not character power. The initial expansion does not certify all individual rules, links to section anchors, classifications, dependencies or playtest status. Update this index with each approved addition, modification, supersession or retirement. Keep superseded identifiers traceable; never duplicate authoritative rule text. Check current Canon, Issue, Decision and Development registers for status; do not overwrite their authority.
+
+## v1.1 optional integration
+
+CWD â€” [Chaos-Inspired World Dynamics](../Rules%20and%20Mechanics/Chaos-Inspired%20World%20Dynamics.md). Reuses MI-024, MI-056 when elected, MI-026 when elected, MI-007, MI-018, MI-023 and MI-027 as applicable. No new resolution, record or numerical mechanic. Owner authorized 2026-12-25; implemented, independent verification and acceptance pending.
