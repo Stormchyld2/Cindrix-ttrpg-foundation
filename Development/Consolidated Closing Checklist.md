@@ -4,14 +4,14 @@ Owner authorization: 2026-12-25. Jay directs recording this checklist first, con
 
 | ID | Remaining task | Status |
 |---|---|---|
-| CL-01 | Finish character sheet, guide and creation worksheet verification. | Digital checks and existing coverage confirmed; physical print/readability and human onboarding transferred (CF-311); final independent review of new field-map correction remains |
-| CL-02 | Verify remaining unchecked Rules Reference passages. | Targeted corrections completed; owner-approved R-14 correction implemented (CF-310); final independent review only |
+| CL-01 | Finish character sheet, guide and creation worksheet verification. | Digital checks and existing coverage confirmed; physical print/readability and human onboarding transferred (CF-311); bounded source/field-map review recorded; full PDF field-by-field rerun not claimed |
+| CL-02 | Verify remaining unchecked Rules Reference passages. | Targeted corrections completed; owner-approved R-14 correction implemented (CF-310); bounded cross-reference review recorded; wider regression not claimed |
 | CL-03 | Finish GM Reference Toolkit verification. | Targeted desk verification and two printable corrections completed; physical testing transferred (CF-311); final independent review only |
-| CL-04 | Complete outstanding example-of-play calculation checks. | All prior 69 checks rerun; six cumulative totals, final clock and scene-6 roll verified; new text awaits independent review |
-| CL-05 | Resolve remaining issue-register findings using existing evidence. | 15 issues closed; 6 remediated pending targeted verification; no unsatisfied open issue disposition |
+| CL-04 | Complete outstanding example-of-play calculation checks. | All prior 69 checks rerun; six cumulative totals, final clock and scene-6 roll verified; targeted text review recorded; no human session |
+| CL-05 | Resolve remaining issue-register findings using existing evidence. | 21 findings dispositioned closed after bounded targeted cross-reference review; see Issue Register limitations |
 | CL-06 | Update governance to remove Foundation-level human playtesting and transfer setting-specific calibration to derived games. | Implemented (CF-309, CF-311); all human/setting-dependent testing transferred; digital checks and applicable independent verification retained |
 | CL-07 | Reconcile development registers, credit previous verification and address genuine evidence gaps. | Reconciled, prior evidence credited; OD-30/31 restored verbatim; R-14 corrected (CF-310); unrecovered DR-26B/C transcripts explicit |
-| CL-08 | Perform targeted final regression checks. | Targeted prior regression passed; all 20 R-14/transfer desk checks passed; latest read-back and final independent verification required |
+| CL-08 | Perform targeted final regression checks. | Targeted prior regression passed; all 20 R-14/transfer desk checks passed; targeted checks and issue dispositions recorded; full fresh-clone regression not rerun |
 | CL-09 | Close and merge Closing Package 2, incorporating any remaining applicable Package 3 requirements. | Prepared; merge/closure pending final targeted independent verification and owner acceptance |
 | CL-10 | Final owner acceptance, mechanical freeze and Foundation v1.0 release. | Dependent on CL-09 and owner release acceptance; no human test gates remain |
 
@@ -22,3 +22,7 @@ U01–U21 implemented; 31 primary expansion milestones and supplementary track a
 ## Consolidated evidence and remaining gate
 
 [Closing Package 2 Targeted Completion Report](../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/Closing%20Package%202%20Targeted%20Completion%20Report.md). Owner approved both decisions 2026-12-25: R-14 correction CF-310 (formerly C6 50/100/200/400/1600 = 2350 hours; corrected C6 85/170/340/680/1600 = 2875, rounded cumulative 6/16/38/80/180 active days at 2× and eight qualifying hours/day); CF-311 physical print/readability and human onboarding transfer. No unresolved owner decision remains in this scope. Only the bounded independent verification of the outstanding corrections and existing CP2/final release acceptance gates remain. Do not perform or claim unperformed human tests, or broaden/restart the earlier verification.
+
+## CL-05 closure update — 2026-12-25
+
+Commit `cfe4925` records bounded targeted verification and closes IS-003, IS-004, IS-012, IS-016, IS-017 and IS-021 in the Issue Register. All 21 findings now have closed dispositions. Evidence scope is limited to the cited source/specification and rule cross-references; no new exhaustive audit, full PDF field-by-field rerun, fresh clone, physical print, human onboarding or playtest is claimed. CL-09 merge and CL-10 final owner release acceptance remain outstanding. Preserve the two DR-26B/C source-record gaps as documented rather than inventing approvals.
