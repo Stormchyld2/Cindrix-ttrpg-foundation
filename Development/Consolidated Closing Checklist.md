@@ -12,8 +12,8 @@ Owner authorization: 2026-12-25. Jay directs recording this checklist first, con
 | CL-06 | Update governance to remove Foundation-level human playtesting and transfer setting-specific calibration to derived games. | Implemented (CF-309, CF-311); all human/setting-dependent testing transferred; digital checks and applicable independent verification retained |
 | CL-07 | Reconcile development registers, credit previous verification and address genuine evidence gaps. | Reconciled, prior evidence credited; OD-30/31 restored verbatim; R-14 corrected (CF-310); unrecovered DR-26B/C transcripts explicit |
 | CL-08 | Perform targeted final regression checks. | Targeted prior regression passed; all 20 R-14/transfer desk checks passed; targeted checks and issue dispositions recorded; full fresh-clone regression not rerun |
-| CL-09 | Close and merge Closing Package 2, incorporating any remaining applicable Package 3 requirements. | Prepared; merge/closure pending final targeted independent verification and owner acceptance |
-| CL-10 | Final owner acceptance, mechanical freeze and Foundation v1.0 release. | Dependent on CL-09 and owner release acceptance; no human test gates remain |
+| CL-09 | Close and merge Closing Package 2, incorporating any remaining applicable Package 3 requirements. | Merged PR #2 to main with owner approval; merge commit 9abe21e; closed |
+| CL-10 | Final owner acceptance, mechanical freeze and Foundation v1.0 release. | CL-09 merged; final owner release acceptance and explicit v1.0 freeze remain pending; no human test gates remain |
 
 ## Credit existing work
 
@@ -26,3 +26,7 @@ U01–U21 implemented; 31 primary expansion milestones and supplementary track a
 ## CL-05 closure update — 2026-12-25
 
 Commit `cfe4925` records bounded targeted verification and closes IS-003, IS-004, IS-012, IS-016, IS-017 and IS-021 in the Issue Register. All 21 findings now have closed dispositions. Evidence scope is limited to the cited source/specification and rule cross-references; no new exhaustive audit, full PDF field-by-field rerun, fresh clone, physical print, human onboarding or playtest is claimed. CL-09 merge and CL-10 final owner release acceptance remain outstanding. Preserve the two DR-26B/C source-record gaps as documented rather than inventing approvals.
+
+## CL-09 owner-approved merge record
+
+Owner explicitly approved merging PR #2 after targeted verification of the six remaining issue dispositions. GitHub reported `merged: true` for PR #2, merge commit `9abe21eaea1c07f03c14646c062f32be13d00eaa`. CL-09 is closed. This records a merge, not Foundation v1.0 certification. CL-10 remains pending separate explicit owner release acceptance and freeze; prior evidence limitations and derived-game testing dispositions persist.
