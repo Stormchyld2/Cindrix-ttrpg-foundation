@@ -44,11 +44,11 @@ Full rules: [Competencies](../../../Rules%20and%20Mechanics/Competencies.md); le
 | 3 | 16 | 32 | 64 | 128 | 256 | 496 | 31 |
 | 4 | 40 | 80 | 160 | 320 | 640 | 1240 | 78 |
 | 5 | 80 | 160 | 320 | 640 | 1280 | 2480 | 155 |
-| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 | 147 |
+| 6 | 85 | 170 | 340 | 680 | 1600 | 2875 | 180 |
 | 7 | 90 | 180 | 360 | 720 | 2880 | 4230 | 265 |
 
 
-*Tables reproduced exactly as the rule states them. Note for the verifier: the complexity 6 step-V hours (1600) and totals (2350) are not proportional to complexity 5 (2480 total); the rule is not changed here (finding R-14).*
+*Tables reproduce the owner-approved CF-310 correction (R-14): Complexity 6 now totals 2,875 effective hours; level V remains 1,600. All other levels and PCP/CDR values remain unchanged.*
 
 **Credit per actual qualifying hour.** Independent or structured study 1.00x; supervised practical 1.25x; documented relevant field application including independent practice 1.50x; qualified mentored practical with feedback 1.75x; exceptional preapproved intensive supervised learning 2.00x (requires qualified supervision, appropriate resources, measurable objectives, evidence and GM approval). Modes never stack; overlapping hours cannot be double-booked or credited to multiple projects. Retired advanced/simulation surplus discounts do not apply. Log actual hours, mode, effective hours, evidence and approval. Paused projects and failed assessments retain earned credit; a failed assessment requires corrective practice. Mandatory non-discountable supervised or credential durations remain elapsed hours. All learners use identical hour targets, prerequisites or scoped equivalencies, resources and assessments. Hours allow an assessment attempt, not proficiency or legal authority. **There is no global character-CDR eligibility threshold for competency advancement.** CDR gains are awarded after successful assessment and are not spent.
 
@@ -108,11 +108,11 @@ Full rules: [Competencies](../../../Rules%20and%20Mechanics/Competencies.md); le
 
 | Level | Effective hours | Cumulative active days (2×, 8h/day) | PCP total | CDR gain | Competency CDR total | Bonus |
 |---|---:|---:|---:|---:|---:|---:|
-| I | 50 | 4 | 6 | 600 | 600 | +0 |
-| II | 100 | 10 | 12 | 1200 | 1800 | +5 |
-| III | 200 | 22 | 24 | 2400 | 4200 | +10 |
-| IV | 400 | 47 | 48 | 4800 | 9000 | +15 |
-| V | 1600 | 147 | 96 | 9600 | 18600 | +20 |
+| I | 85 | 6 | 6 | 600 | 600 | +0 |
+| II | 170 | 16 | 12 | 1200 | 1800 | +5 |
+| III | 340 | 38 | 24 | 2400 | 4200 | +10 |
+| IV | 680 | 80 | 48 | 4800 | 9000 | +15 |
+| V | 1600 | 180 | 96 | 9600 | 18600 | +20 |
 
 #### Complexity 7
 

@@ -97,3 +97,5 @@ Verification status of the integration is recorded in the [verification report](
 | CM-0078 | 2026-12-25 | Closure | Consolidated closing checklist and owner-directed validation scope | Recorded; human playtesting and setting-dependent calibration transferred to derived games; remaining applicable gates retained | see Consolidated Closing Checklist | CF-309; CH-0090; DL-0102 |
 
 | CM-0079 | 2026-12-25 | Closure | Consolidated targeted closure execution, evidence and corrections | 15/21 issues closed; six remediated pending final independent checks; CL-09/10 gate not passed | `c687cdf` and this follow-up | CF-309; CH-0091; DL-0103; consolidated checklist |
+
+| CM-0080 | 2026-12-25 | Closure | Both remaining owner decisions approved and implemented: correction R-14 and testing-scope disposition | 20/20 targeted desk checks; no unresolved scope decision; independent verification and acceptance remain | Parent `b61e09b`; this change | CF-310; CF-311; CH-0092; DL-0104 |

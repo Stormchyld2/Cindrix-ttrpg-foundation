@@ -944,3 +944,216 @@ SHA-256 (LF joined, no final newline): `73c3febc051ed020277867f41dfe097820361d56
 ~~~~~~
 | Debt and financing: arrears, one installment per cycle | [Economics and Trade § purchase-financing-f18b](../../Rules%20and%20Mechanics/Economics%20and%20Trade.md#purchase-financing-f18b) | CAN-011#purchase-financing-f18b | Approved | Section verified (field list read against sheet) |
 ~~~~~~
+
+
+## CF-310 R-14 training-hour correction and CF-311 validation-scope transfer
+
+Original lines replaced by owner-authorized corrections, from the exact branch baseline `b61e09bcca8b871b94bef17d1c107be2ea6f43fc`. Historical approvals and earlier evidence remain intact. For the R-14 numerical change, no other values or rules were authorized. Each entry preserves the entire original line group and SHA-256 over LF-joined UTF-8 text without a final newline.
+
+### CL-C28 — Rules and Mechanics/Advancement and Training.md, original 77–77
+
+SHA-256: `ac7f97662832bebe5d631b549199e11c630d115b0ed562302ee99bf507c3da7f`
+
+~~~~~~
+| 6 | 50 | 100 | 200 | 400 | 1,600 | 2,350 |
+~~~~~~
+
+### CL-C29 — Rules and Mechanics/Advancement and Training.md, original 251–251
+
+SHA-256: `fcc44464f8aecfd544529d9df1553b4090b59358e14aa1defb4760328fd677bf`
+
+~~~~~~
+| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 |
+~~~~~~
+
+### CL-C30 — Rules and Mechanics/Advancement and Training.md, original 254–254
+
+SHA-256: `e1dcd2e1eba8d6a96b6a64cdbe00baa145048575c74e181c178c6ebe8b63a17b`
+
+~~~~~~
+Preserve the C6/C5 inversion for owner review. Skill advancement checks exclude task modifiers; failed checks consume marks; no roll farming. Attribute checks follow skill advancement. Training states planned, locked, ready, active, paused, assessment pending, completed; only active and assessment pending consume concurrent slots. Pausing preserves credit; failed assessment retains hours and requires corrective practice. Context adaptation deficits 0/5/10/15/20/25, largest only; distinct milestone reduces by at least five, normally eight active hours and demonstration or equivalent field evidence. No era stacking. Language modalities are separate projects without automatic CDR, PCP or credit multipliers. F10A everyday life and F10B failed-check evidence reuse and detailed ledger fields remain proposed; credential D3 provisional. Class ability acquisition may require a competency level or separate instruction and assessment; not every ability is a five-level competency. Detailed multiclass balance deferred.
+~~~~~~
+
+### CL-C31 — Rules and Mechanics/Advancement and Training.md, original 261–261
+
+SHA-256: `e63b6beb4a21edd07f80b3438c195693399bfe35102b65388c643632627d0afa`
+
+~~~~~~
+Skill marks per meaningful scenario or 40 active hours; D100 above underlying, D20 quarter-band +1–4, cap99; failed attempt consumes mark. Attribute monthly checkpoint 30 days and 20 active hours evidence, GM approval, D100 above Base +1 cap100. Preserve competency hours and credit modes 1/1.25/1.5/1.75/2; C6/C5 inversion flagged. CDR concurrent capacity, not XP or currency. No duplicate credit; retain prerequisites, assessment, ledgers, downtime, adaptation and language rules. Classes and supernatural/technology abilities use shared training with explicit unlocks; no mandatory global levels or fresh creation grants.
+~~~~~~
+
+### CL-C32 — Rules and Mechanics/Advancement and Training.md, original 562–562
+
+SHA-256: `126413a5c62fa71a32d2baee5865bee0d6c3a119dc6ee75b03186ee850cbeeba`
+
+~~~~~~
+**Approved 2026-11-26.** Open learning is an access route, not a separate hours economy or automatic competency grant. The same level-specific hour targets, including compressed complexity 6–7 levels I–IV, apply regardless of occupation, formal school, or independent learning.
+~~~~~~
+
+### CL-C33 — Rules and Mechanics/Advancement and Training.md, original 595–595
+
+SHA-256: `959a0504604970a2fe6790b0b30e3025e03c535ff3ab1ab1a03c9b5e8658a3e2`
+
+~~~~~~
+Incremental training target at level t (I=1…V=5): U(c,t)=H(c) × 2^(t−1) for complexity 1–5. For complexity 6–7, levels I–IV use H(c) × 2^(t−2), while level V uses H(c) × 16, absent an explicit catalogue override. New H(c): complexity 1=4, 2=8, 3=16, 4=40, 5=80, 6=100, 7=180 hours. Level I–V cumulative: c1=124, c2=248, c3=496, c4=1240, c5=2480, c6=2350, c7=4230 hours. C6 levels I–V: 50/100/200/400/1600 hours. C7 levels I–V: 90/180/360/720/2880 hours. Complexity 7 full I–V requires 264.375 active days at eight actual hours/day and 2× credit (265 if rounded up). At complexity 7, level V alone is 2880 raw hours, or 1440 effective real hours with exceptional 200% credit. At 6–8 qualifying hours per active day this is 240–180 active days, not elapsed calendar days.
+~~~~~~
+
+### CL-C34 — Rules and Mechanics/Advancement and Training.md, original 1020–1020
+
+SHA-256: `fcc44464f8aecfd544529d9df1553b4090b59358e14aa1defb4760328fd677bf`
+
+~~~~~~
+| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 |
+~~~~~~
+
+### CL-C35 — Rules and Mechanics/Competencies.md, original 86–86
+
+SHA-256: `7fd6d78f15ccd3cdc5962b7d42bbff46df130ef57c5ae0ac5f48dcd9bf90e1de`
+
+~~~~~~
+Incremental effective hours by complexity and level are below. Cumulative active days assume eight actual qualifying hours daily at the exceptional 2.00× credit rate, rounded up. They are not calendar days or automatic proficiency. At 1.00×, actual training hours are twice the 2.00× case.
+~~~~~~
+
+### CL-C36 — Rules and Mechanics/Competencies.md, original 95–95
+
+SHA-256: `3dd2d4e49b76e1d129e64834285b66ffd310fc9e9b8778d5066b5a841ff33bb6`
+
+~~~~~~
+| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 | 147 |
+~~~~~~
+
+### CL-C37 — Rules and Mechanics/Competencies.md, original 648–652
+
+SHA-256: `ea41180a120e1fc1c10a722e2cdeecb3cd61aa17ab64c1114b6e79b086cbb3f6`
+
+~~~~~~
+| I | 50 | 4 | 6 | 600 | 600 | +0 |
+| II | 100 | 10 | 12 | 1200 | 1800 | +5 |
+| III | 200 | 22 | 24 | 2400 | 4200 | +10 |
+| IV | 400 | 47 | 48 | 4800 | 9000 | +15 |
+| V | 1600 | 147 | 96 | 9600 | 18600 | +20 |
+~~~~~~
+
+### CL-C38 — Player Resources/Player Reference Material/Rules Reference/A-05-Competencies.md, original 47–47
+
+SHA-256: `3dd2d4e49b76e1d129e64834285b66ffd310fc9e9b8778d5066b5a841ff33bb6`
+
+~~~~~~
+| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 | 147 |
+~~~~~~
+
+### CL-C39 — Player Resources/Player Reference Material/Rules Reference/A-05-Competencies.md, original 51–51
+
+SHA-256: `398aaaccbf42d4d5ddcaa0e95ee9512d8560c53faf602bf7eb03cdb68311d048`
+
+~~~~~~
+*Tables reproduced exactly as the rule states them. Note for the verifier: the complexity 6 step-V hours (1600) and totals (2350) are not proportional to complexity 5 (2480 total); the rule is not changed here (finding R-14).*
+~~~~~~
+
+### CL-C40 — Player Resources/Player Reference Material/Rules Reference/A-05-Competencies.md, original 111–115
+
+SHA-256: `ea41180a120e1fc1c10a722e2cdeecb3cd61aa17ab64c1114b6e79b086cbb3f6`
+
+~~~~~~
+| I | 50 | 4 | 6 | 600 | 600 | +0 |
+| II | 100 | 10 | 12 | 1200 | 1800 | +5 |
+| III | 200 | 22 | 24 | 2400 | 4200 | +10 |
+| IV | 400 | 47 | 48 | 4800 | 9000 | +15 |
+| V | 1600 | 147 | 96 | 9600 | 18600 | +20 |
+~~~~~~
+
+### CL-C41 — Player Resources/Player Reference Material/Rules Reference/A-08-Advancement-and-Training.md, original 67–67
+
+SHA-256: `d7670667eabfd5555ce8c1cdba03abdb0d3f74af74db1c7b1d01e75946dffeb2`
+
+~~~~~~
+**Base hours (U(c,t)):** for complexity 1 to 5, incremental target at level t (I = 1 to V = 5) = H(c) × 2^(t−1); for complexity 6 and 7, levels I to IV use H(c) × 2^(t−2) and level V uses H(c) × 16. H: c1 = 4, c2 = 8, c3 = 16, c4 = 40, c5 = 80, c6 = 100, c7 = 180. The C6/C5 inversion (complexity 6 hours lower than complexity 5 at early levels) is flagged for owner review and preserved as written.
+~~~~~~
+
+### CL-C42 — Player Resources/Player Reference Material/Rules Reference/A-08-Advancement-and-Training.md, original 75–75
+
+SHA-256: `fcc44464f8aecfd544529d9df1553b4090b59358e14aa1defb4760328fd677bf`
+
+~~~~~~
+| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 |
+~~~~~~
+
+### CL-C43 — Rules and Mechanics/Character Creation.md, original 468–468
+
+SHA-256: `00f6dcf9b43de671e82561ff8b14ee81fa1ac87e583a3bb91c87f61b31e8844e`
+
+~~~~~~
+**Ruleset version (author decision D-P3-01, 2026-12-14).** The ruleset version is the authoritative rules revision date in YYYY-MM-DD format. **Current rules revision date: 2026-12-25.** (Date of the last owner-approved mechanical rules change: BAL-01 to BAL-08 (CF-308), 2026-12-25, amending three skill defaults and clarifying the existing resolution and competency rules; preceding it, the E18-M2 campaign arcs and adventure patterns implementation, 2026-12-25 (CF-268, CF-269; accepted CF-295, commit `f909469`); the approved mechanical changes of 2026-12-25 before it (Waves 5 to 10 and the supplementary track) and the E01 species, ancestry and physiology implementation of 2026-12-24 (CF-168) are earlier. The approved rules changes of 2026-12-24 (U18 to U21 and E03 Part 1) had not updated this date, finding F13; an earlier recorded date, 2026-12-20, was the U17 construction, agriculture and property implementation, Cindrix commit `7fbe156`; calibration pending F36. The previous entry, 2026-12-18, recorded the OD-30 universal synchronization and was stale after the U01 to U17 approvals of 2026-12-20; corrected under IS-010. The organizational integration of 2026-12-22, the remediation edits that restore or reclassify existing text, and the Closing Package 1 and Closing Package 2 classification and wording corrections (CF-304, CF-305) are not mechanical revisions and do not change this date.) Update this date whenever an approved rules change is made.
+~~~~~~
+
+### CL-C44 — AGENTS.md, original 53–53
+
+SHA-256: `ea3434add4dac22e25d4484ce552ed7f7c0a98fcee7f065ca2605bc368c17d11`
+
+~~~~~~
+Human playtesting and physical print testing must be distinguished from agent verification. Never claim unperformed tests. Publication requires the approved tabletop validation gate. Foundation v1.0 acceptance excludes human playtesting and setting-specific calibration under the owner's 2026-12-25 decision; these remain derived-game requirements. Credit existing accepted verification and check only genuine outstanding requirements.
+~~~~~~
+
+### CL-C45 — AGENTS.md, original 133–133
+
+SHA-256: `5d23132d2356c422d02d4281ff3cfafa3525834c2cec04b1282c7195edbc1e4a`
+
+~~~~~~
+- Human playtesting and setting-specific numerical calibration belong to derived-game validation; applicable universal mechanical checks and paper-play usability remain Foundation validation activities.
+~~~~~~
+
+### CL-C46 — Governance/AUDIT-AND-VALIDATION-PROTOCOLS.md, original 10–10
+
+SHA-256: `694c6a012b16cd703e5f0ed9a5860d052903554348a3a50d1ec0294a49aecdb6`
+
+~~~~~~
+Verification evidence is recorded in Validation/ (Mechanical Verification, Playtesting, Release Acceptance). The existing playtest package is Game Master/Human Playtest.md; retain it for derived-game use. As directed by the owner (CF-309), human playtesting and setting-dependent calibration are not Foundation acceptance gates. No human playtest has been recorded. Applicable universal desk validation and targeted mechanical balance checks still apply.
+~~~~~~
+
+### CL-C47 — Governance/TEMPLATE-MAINTENANCE.md, original 16–16
+
+SHA-256: `7e717d73c6d08b54ce3c3d017eb71339312e9fe222a3bf87c175b89f3ce18eef`
+
+~~~~~~
+Foundation v1.0 acceptance requires, at minimum: completion of the outstanding mechanical development packages; the Roadmap Phase 5 validation (including cross-system integration verification); applicable mechanical verification and targeted calibration of universal rules, crediting existing accepted evidence; satisfaction of the adapted acceptance checklist, including the requirement that Blackbox-specific setting material does not become active default content in derived games; and the owner's explicit acceptance. Do not certify the Foundation as fully playtested, mechanically balanced or release-ready without satisfying the applicable acceptance requirements. Human playtesting and setting-specific calibration are required in derived-game development, not Foundation acceptance. This owner decision of 2026-12-25 supersedes the previous Foundation human playtesting gate; no unperformed testing is represented as complete. GitHub template status remains disabled until that acceptance.
+~~~~~~
+
+### CL-C48 — Governance/PUBLICATION-STANDARDS.md, original 2–2
+
+SHA-256: `6c90b860d495f436f8ee360d2d6ef5fe774f3ed207831a9e3a966c29a23a14b6`
+
+~~~~~~
+Publication begins only after approved comprehensive tabletop validation. Freeze the approved baseline; corrections require documented reason, authorization, impact assessment and targeted verification. Reconcile manuscripts, references and character sheets against canon; check audience boundaries, accessibility, layout and rights. Record artwork, licensed material and relevant AI-generated asset provenance. Do not claim physical print or human playtesting without evidence.
+~~~~~~
+
+### CL-C49 — Validation/TEMPLATE-ACCEPTANCE-CHECKLIST.md, original 41–41
+
+SHA-256: `6127b87ed3d44e85a78f77536a47d5b49d4904a2d65ca74cdf20b7b6f0c4f044`
+
+~~~~~~
+- Universal mechanical desk checks and applicable targeted balance/calibration evidence; setting-dependent economic, construction and other game-specific calibration belong to derived games (CF-309). Physical print/readability and onboarding checks remain separately identified; do not assert they were performed.
+~~~~~~
+
+### CL-C50 — Validation/README.md, original 17–17
+
+SHA-256: `21cc7257f53300764b9294a544d5adbe8dc25ac53d01e92db4f1a32531235017`
+
+~~~~~~
+Before the Foundation is declared ready for use, the Roadmap requires verification that there are: no active dependencies on Blackbox-specific content; no missing foundational mechanics; no contradictory or duplicated mechanical authorities; no broken internal references; compatibility between mandatory and optional modules; preservation of existing approved decisions; clear separation of approved and proposed mechanics; mechanical desk validation and applicable universal balance checks; and version control and inheritance procedures. Human playtesting and setting-dependent calibration are transferred to derived games (CF-309). Credit existing evidence and consult the current Development Register and Consolidated Closing Checklist for outstanding items. The acceptance requirements are in [Template Maintenance](../Governance/TEMPLATE-MAINTENANCE.md).
+~~~~~~
+
+### CL-C51 — Templates/PHASE-4-PRODUCTION-STANDARD.md, original 39–39
+
+SHA-256: `f353ebb74ff9f63423c14bc336221962232ab1eb2ef4e6c0670d1e4e8005f334`
+
+~~~~~~
+- Minimum body text: 9 pt for screen inserts and 10 pt for other ordinary sheets (a proposed working minimum, subject to physical validation). **Character sheets: 9 pt is the owner-approved PROVISIONAL working minimum** (owner decision 2026-12-25, CF-307), subject to physical readability and usability testing; the 10 pt figure does not apply to the character sheets. Never shrink below the applicable minimum to fit; split or reduce content instead, and never silently drop an approved field. Explicit units. Descriptive headings. Repeat table headings on continuation pages.
+~~~~~~
+
+### CL-C52 — Templates/PHASE-4-PRODUCTION-STANDARD.md, original 44–44
+
+SHA-256: `3f46a37fe567f655ad9316e2243b5adc8804c8ce65f200785c0a4888b5dc49e2`
+
+~~~~~~
+- Digital checks (link integrity, reference resolution, value comparison with sources, page-fit render) may be performed and reported. Physical print, insertion, fit, margin, printer compatibility, readability under ordinary lighting, human playtest, user accessibility testing and calibration are **not** performed and must never be claimed.
+~~~~~~

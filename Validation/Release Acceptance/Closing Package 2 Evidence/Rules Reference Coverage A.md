@@ -758,3 +758,6 @@ This section supersedes the earlier word-overlap and value-presence method for t
 | A-14 Psychology | Pressure table (5/10/20; 0, floor(I/2), I, I+5) and the balance reference (expected 3.05, 6.3, 12.55 at target 50, recomputed: (2×25+5×49+10)/100 = 3.05) | None | Disuse and recovery tables read, not re-derived |
 
 Claims not verifiable from the repository: none beyond the table. Genuine findings carried forward to the owner package: R-14 (A-05), none other.
+
+
+**R-14 disposition (CF-310, 2026-12-25).** Owner approved and implementation synchronized C6 85/170/340/680/1600 effective hours, total 2875, cumulative active days 6/16/38/80/180 at 2× and eight qualifying hours/day. Existing Level V, PCP/CDR, other complexities and rules preserved. Earlier inversion descriptions in this evidence are historical; independent verification of the correction remains separate.

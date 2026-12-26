@@ -1022,3 +1022,8 @@ The owner authorized BAL-01 to BAL-08 before final mechanical freeze considerati
 
 ## Current closing directive — 2026-12-25
 The owner authorizes CL-01–10 in the [Consolidated Closing Checklist](Consolidated%20Closing%20Checklist.md). This supersedes the separate Package 3 human playtesting phase and earlier Foundation human testing gates. Credit accepted verification, complete genuine outstanding checks, then proceed to closure and release subject to substantive evidence. Historical status entries above remain historical, not current requirements.
+
+
+### Consolidated closure scope — CF-310 and CF-311 (2026-12-25)
+
+Owner approved R-14's targeted correction of Complexity 6 effective training hours (85/170/340/680/1600, 2875 total, 180 rounded active days at 2× and eight qualifying hours/day). The existing human playtesting and setting-dependent calibration transfer under CF-309 is extended to physical print/readability and human onboarding tests under CF-311. Those are derived-game validation requirements, not Foundation gates; the 9 pt provisional minimum remains and applicable digital paper-play, field coverage, minimum-size and layout checks remain. No human test is certified. Independent verification and the owner's acceptance remain necessary; proceed directly from consolidated closure to applicable final release steps without re-auditing accepted scope.

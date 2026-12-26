@@ -64,7 +64,7 @@ No automatic monthly award or healing. After a success, dependent statistics rec
 | Qualified mentored practical training with actionable feedback | x1.75 |
 | Intensive supervised training (exceptional; advance GM approval, resources, qualified supervision, measurable objectives, evidence) | x2.00 |
 Multipliers describe the **activity**, not the learner. Modes are mutually exclusive per actual hour; no stacking, no double booking, no hour applied to two projects. Progress is tracked in **effective hours**. Mentored or intensive credit cannot be claimed without the required mentor or program. The retired advanced/simulation surplus discount does not apply to new projects. **Same hour targets for everyone**: open learners meet the same sequential levels, prerequisites (or scoped equivalency), resources, safety, mandatory actual supervised or credential hours, and assessments. Hours establish eligibility to attempt assessment, not proficiency, CDR, licensing or authorization. Mandatory non-discountable supervised or credential durations remain actual elapsed time. When a listed resource or competent assessor is unavailable, training is queued or paused rather than waived; an equivalent resource qualifies only if it supports the same assessment evidence; a manual alone never unlocks professional training.
-**Base hours (U(c,t)):** for complexity 1 to 5, incremental target at level t (I = 1 to V = 5) = H(c) × 2^(t−1); for complexity 6 and 7, levels I to IV use H(c) × 2^(t−2) and level V uses H(c) × 16. H: c1 = 4, c2 = 8, c3 = 16, c4 = 40, c5 = 80, c6 = 100, c7 = 180. The C6/C5 inversion (complexity 6 hours lower than complexity 5 at early levels) is flagged for owner review and preserved as written.
+**Base hours (U(c,t)):** for complexity 1 to 5, incremental target at level t (I = 1 to V = 5) = H(c) × 2^(t−1); for complexity 6, I–IV use 85 × 2^(t−1) and V remains 1,600 effective hours (CF-310, R-14); for complexity 7, I–IV use H(7) × 2^(t−2) and V uses H(7) × 16. H: c1 = 4, c2 = 8, c3 = 16, c4 = 40, c5 = 80, c7 = 180. Complexity 6 totals 2,875 effective hours; all existing PCP, CDR, learning-credit modes and prerequisite rules are unchanged.
 | Complexity | I | II | III | IV | V | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | 1 | 4 | 8 | 16 | 32 | 64 | 124 |
@@ -72,7 +72,7 @@ Multipliers describe the **activity**, not the learner. Modes are mutually exclu
 | 3 | 16 | 32 | 64 | 128 | 256 | 496 |
 | 4 | 40 | 80 | 160 | 320 | 640 | 1240 |
 | 5 | 80 | 160 | 320 | 640 | 1280 | 2480 |
-| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 |
+| 6 | 85 | 170 | 340 | 680 | 1600 | 2875 |
 | 7 | 90 | 180 | 360 | 720 | 2880 | 4230 |
 
 Complexity 7, levels I–V together: 264.375 active days at eight actual hours per day with 2× credit (265 if rounded up). Level V alone is 2,880 raw hours, or 1,440 effective real hours at exceptional 200% credit, which is 240 to 180 active days at 6 to 8 qualifying hours per day (active days, not elapsed calendar days).
