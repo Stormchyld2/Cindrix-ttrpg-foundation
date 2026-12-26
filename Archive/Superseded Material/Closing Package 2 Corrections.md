@@ -936,3 +936,11 @@ SHA-256 (LF joined, no final newline): `4a6f330a538043c477ffdb3a731c0211705c1471
 ~~~~~~
 Each cell marked declared is a need only when the facility record states it. Residential has no default need. **Classification of the cells.** The Approved text of U17-28 states that a clinic and a food function require water and sanitation, that power is required when their facility profile declares a dependence, and that other functions declare applicable needs in their record. Every cell of the table restates that text (the "declared" cells are the "other functions declare applicable needs in their record" rule; for residential use Standard requires no routine utility bookkeeping, shortages handled under Survival), so each need shown is stated by Approved U17-28 and no cell has been found that goes beyond it. CF-305 does not enumerate cells and its Provisional class covers any function-specific requirement beyond that text; none was identified in this table. This is the aid author's reading of the source and awaits independent verification and owner confirmation (finding F-B1-05). Sanitation is a declared condition (served / not served); no sanitation function or installed units are required (a latrine pit and shelter, a sanitation system or a profile equivalent serves it); where units are recorded it can be rated like the other services.
 ~~~~~~
+
+### CL-C27 — Characters/Character Sheets/Field Map.md, original at `2adf392`
+
+SHA-256 (LF joined, no final newline): `73c3febc051ed020277867f41dfe097820361d568938f6ac5cab50414b732e01`
+
+~~~~~~
+| Debt and financing: arrears, one installment per cycle | [Economics and Trade § purchase-financing-f18b](../../Rules%20and%20Mechanics/Economics%20and%20Trade.md#purchase-financing-f18b) | CAN-011#purchase-financing-f18b | Approved | Section verified (field list read against sheet) |
+~~~~~~
