@@ -719,3 +719,220 @@ Active replacement:
 ~~~~~~
 **Success margin:** `M = T − r` (the signed-margin definition of [Resolution](Resolution.md), owner-confirmed 2026-12-25, CF-307).
 ~~~~~~
+
+
+## Consolidated closure targeted corrections (CF-309)
+
+The previous operative source and derived text below is preserved verbatim; the corrections restore accepted rule scope and clarify existing procedures only. Baselines: `e8c2c79` for the seven aids corrected at `c687cdf`; `c687cdf` for subsequent targeted corrections. PDF originals were kept unchanged at their original Git blobs (worksheet `c6c49edc49c0730676a78f8066afb91503f5d1ad`, disease insert `7dff6acbd547ebb58c7cded9f2afe605c2a42e92`).
+
+### CL-C1 — Game Master/GM Tools and Tables/Toolkit/worksheets/ws-01-encounter-preparation.html, original 19–19
+
+SHA-256 (LF joined, no final newline): `dd3b0289d655f5d11ec77383acfc163062b2794c1f6f96082c7acd5c4179d101`
+
+~~~~~~
+<p><span class="box"></span> <b>Manageable:</b> a failure costs time, resources or a light injury; they can recover or leave.<br><span class="box"></span> <b>Serious:</b> a failure could cause serious injury or significant loss.<br><span class="box"></span> <b>Grave:</b> a character could plausibly fall or be permanently lost, or there is no practical way out or no way to treat the fallen.</p>
+~~~~~~
+
+### CL-C2 — Game Master/GM Tools and Tables/Toolkit/worksheets/ws-01-encounter-preparation.html, original 24–24
+
+SHA-256 (LF joined, no final newline): `2f5da5d018b44868f23097d4eb78baac37e3b43983c41b32c206e0b33ba53884`
+
+~~~~~~
+<table class="write"><tr><td class="tall">Warning: what the players can perceive or reasonably know. Before a Serious or Grave course, tell them what they can see, what failure could cost in plain terms, whether another route, a delay or a withdrawal appears possible, and what they cannot tell. Reveal no GM-only fact to warn.</td></tr>
+~~~~~~
+
+### CL-C3 — Game Master/GM Tools and Tables/Toolkit/inserts/opt-28-disease-and-poison.html, original 10–10
+
+SHA-256 (LF joined, no final newline): `6e0003c865e1e9a8256f3d2007e27f39e70c74b13bdaaec12814ea1802016083`
+
+~~~~~~
+<p>An entry gives potency (harm profile), route, contagion (the CON difficulty to avoid infection; Routine means no check), incubation, interval and count, effect, treatment and prevention.</p><ol><li>The fiction establishes an exposure; warn the player only if the character could perceive it.</li><li>One D100 <b>CON infection check</b> at the contagion difficulty per established exposure; success avoids infection.</li><li><b>Incubation:</b> infected, unaffected until the first interval.</li><li>Each interval, one D100 <b>CON resistance check</b>: strong or better, no harm and <b>1 recovery progress</b>; standard success, half the D20 harm rounded down and 1 progress; failure, full harm; critical failure, full harm and a declared complication (never an extra interval).</li><li>The illness ends after the last interval unless the entry says otherwise.</li></ol></div><div class="sec flow"><h2>4. Recovery and conditions <span class="t prov">[PROVISIONAL]</span></h2>
+~~~~~~
+
+### CL-C4 — Player Resources/Player Reference Material/Rules Reference/B1-Injuries-Recovery-Disease.md, original 108–108
+
+SHA-256 (LF joined, no final newline): `6c002c059874156cbd5feb335295c30c0af7fe2ca4ea77b6c4340b35b36d3e4a`
+
+~~~~~~
+- **Partial relief:** any progress below the target halves the effect (−5; the 1 m walking reduction becomes 0 after the first progress). At or above the target the injury resolves. No repeated rolls for the same interval. Aids (cane, lenses, brace) reduce the effect while used but are not progress.
+~~~~~~
+
+### CL-C5 — Player Resources/Player Reference Material/Rules Reference/B1-Injuries-Recovery-Disease.md, original 114–114
+
+SHA-256 (LF joined, no final newline): `aaae167519149934ae44554690910102cfc6360e18f4733de208fdf749520892`
+
+~~~~~~
+- **Procedure:** (1) The fiction establishes an exposure; tell the player of a chance of exposure only if the character could perceive it. (2) One D100 CON **infection check** at the contagion difficulty per established exposure; success avoids infection. (3) **Incubation:** infected but unaffected until the first interval. (4) At each interval one D100 **CON resistance check**: strong or better, no harm and **1 recovery progress**; standard success, half the D20 harm rounded down and 1 progress; failure, full harm; critical failure, full harm and a declared complication (never an extra interval). (5) The illness ends after the last interval unless the entry says otherwise.
+~~~~~~
+
+### CL-C6 — Player Resources/Player Reference Material/Rules Reference/B1-Property-Facilities.md, original 81–81
+
+SHA-256 (LF joined, no final newline): `5c8acdd1b80817b681c1c4bfc223bc2bff606c7fd30cdd23da70d626fa4e07d6`
+
+~~~~~~
+**Operational capacity = min(installed capacity × condition factor × operating-time fraction, staffing-supported capacity, input-supported capacity); 0 if a needed utility is absent.** Condition factor: usable 1, degraded 0.5, unusable/destroyed 0. Operating time: the actual share of the interval open or powered (1 by default). Staffing-supported units = staff present ÷ staff per 10 units × 10, counting only staff holding the competency. Input-supported units come from actual usable stock. A new room, bed or machine adds installed capacity only. **Delivered = min(recorded demand, operational capacity); shortfall = max(0, demand − delivered).** A shortfall does not by itself cause profit, casualties, hostility, political control or population change. Worked: clinic installed 10, staffing 6, input 4 gives 4; degraded with full staff and supplies gives 5; no needed power/water gives 0; a kitchen of 12 food units open half the interval gives 6; a 3-station workshop with two qualified workers gives 2; 20 students demand 4 education units and declared limits 5/3/4 deliver 3 with 1 short.
+~~~~~~
+
+### CL-C7 — Player Resources/Player Reference Material/Rules Reference/B1-Agriculture-Husbandry.md, original 87–87
+
+SHA-256 (LF joined, no final newline): `e2db72e2df584b487cae7f0386e8244a179d6eeee25188106a8e38480eec1ca9`
+
+~~~~~~
+Universal framework: acquisition and holding rights, housing and land, feed and water, daily care and actual labor, condition and health, breeding, products, trade, losses. Track actual animal or herd identity and count, availability and holding, shelter/land, feed and water stock, caretaker and time, condition, events and actual products or transfers. No automatic products, reproduction, survival or income without an established setting profile and resources. Species-specific biological, mortality, reproduction and production values need separate approval; none are invented. Livestock are a supplement, not the staple. Feed and water are care obligations; daily water per animal is the shared table in [Travel and Environment](B1-Travel-Environment.md). Stored products suffer the 10% carry loss. **Underfeeding:** fed at least three quarters (exactly counts) gives full output; from one half up to three quarters (one half counts) output 75%; below half output 40%, no births that year, mortality doubled. Limitations recorded: hens return far less food energy than they consume (value is protein, variety, trade); each draft animal needs 1 acre of forage beyond the cultivated acres it serves, on fertile non-irrigated land only, and winter needs stored hay.
+~~~~~~
+
+### CL-C8 — Player Resources/Player Reference Material/Rules Reference/B1-Agriculture-Husbandry.md, original 100–100
+
+SHA-256 (LF joined, no final newline): `7f43661338865da54bd04ed55bde92b621ca6b063241971dabbe881855498e8f`
+
+~~~~~~
+Excluded: livestock biological table (forage acres, care days, water, mortality, weaning, usable rations per animal; Proposed), the food-price comparison table (Proposed), cataloged food ID rows (pointer-only), the reference scenarios and per-case F20D results tables (pointer-only), historical findings RF-70 to RF-94 beyond the rules above, F20D "Dead Zone only" scope statement, Open decisions for the creator. Superseded: annual-only supported-fraction approximation (for timed play), 266 paid-day affordability readings, the 39.9-day quarter. GM-only: none.
+~~~~~~
+
+### CL-C9 — Player Resources/Player Guides/Example of Play.md, original 30–30
+
+SHA-256 (LF joined, no final newline): `d78674b485357f2d799fbe44be284e213d820b8e2ab39a325e654702c0b3edd5`
+
+~~~~~~
+| Skills | Research 55 (competency III, +10); Close Combat 40 (competency II, +5) | Medicine 50 |
+~~~~~~
+
+### CL-C10 — Player Resources/Player Guides/Example of Play.md, original 139–139
+
+SHA-256 (LF joined, no final newline): `14524160cc8d589a19dbfa7942352536617b853ea368b0b93720189a1c0b0af3`
+
+~~~~~~
+Later the same afternoon Rin wants to carry the ledger case up a ladder. The GM rules this is a physically demanding task directly affected by her injury and sets it **challenging (−10)**. Rin's Athletics is **45**.
+~~~~~~
+
+### CL-C11 — Player Resources/Player Guides/Example of Play.md, original 143–143
+
+SHA-256 (LF joined, no final newline): `6e879dd1cde690c8b319c6d41b9a4c08039b90fd86d580073f8c0f566e00b260`
+
+~~~~~~
+**Target.** 45 − 20 − 10 = **15**.
+~~~~~~
+
+### CL-C12 — Player Resources/Player Guides/Example of Play.md, original 147–147
+
+SHA-256 (LF joined, no final newline): `a548e6c78dac276cb9ce82bd145bb01d9713746c4c750a640232c87b5f661d5a`
+
+~~~~~~
+The group spends 10 minutes securing the scene: clock **13:25:12**. Oskar tends Rin. The GM then advances the clock **one 24-hour recovery interval**. The GM may skip the narration of the day; mechanical durations are unchanged by how quickly the story moves ([GM authority over time advancement](../../Rules%20and%20Mechanics/Time%20and%20Actions.md#gm-authority-over-time-advancement-owner-approved-2026-12-24)).
+~~~~~~
+
+### CL-C13 — Player Resources/Player Guides/Example of Play.md, original 161–161
+
+SHA-256 (LF joined, no final newline): `827cef4f54f5aa6740983c5729b50e5d613f334c2e65d6003810a9b3e0076bfd`
+
+~~~~~~
+It does not set a default tone, setting, weapon, armor or difficulty. The GM's choices (difficulties, durations, intensity, the caretaker's willingness to stop) are scene choices inside existing rules. It uses no Proposed procedure: no aim bonus, no special surprise handling and no Delay or Ready. It has **not been playtested** and no human has used it to learn the rules; that test is outstanding. The arithmetic was recomputed step by step by script; see [Example of Play Verification](../../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/Example%20of%20Play%20Verification.md).
+~~~~~~
+
+### CL-C14 — Game Master/GM Tools and Tables/Example of Play GM Notes.md, original 44–44
+
+SHA-256 (LF joined, no final newline): `93a971e2a738ceb0c00f4787a9ab25fb4e44e85b8b02437fa13fb46e828f7846`
+
+~~~~~~
+Before the characters commit to a course that could be Serious or Grave, describe the danger they could perceive and the exits available (Game Master Rules, "Telling the players", GM-02). The example does: Garrick blocks the door with a heavy tool, and the side lane, calling for help, talking and standing ground are all open. Do not reveal what the characters could not perceive, and do not prescribe the player's choice. The pressure event is a distinct consequential event at moderate intensity (10); routine tension or an unchanged repeated stimulus gets no roll.
+~~~~~~
+
+### CL-C15 — Game Master/GM Tools and Tables/Example of Play GM Notes.md, original 58–58
+
+SHA-256 (LF joined, no final newline): `19ab8762b6ca77ce70720280cdc862368a56733e773d5c8b6b5aec03f2bd32d2`
+
+~~~~~~
+| Care assessment by Oskar with adequate supplies | F13 Recovery |
+~~~~~~
+
+### CL-C16 — Game Master/GM Tools and Tables/Example of Play GM Notes.md, original 70–70
+
+SHA-256 (LF joined, no final newline): `e51d8c4acf110f49abf9f1eab47b44429e34f326c4d7b343227661c2b723d0a0`
+
+~~~~~~
+| Resources | No consumables recorded; care used Oskar's supplies |
+~~~~~~
+
+### CL-C17 — Rules and Mechanics/Optional Rules.md, original 396–396
+
+SHA-256 (LF joined, no final newline): `0c8434c8888c3fa775223f49dcc3e13af217033c9ba91bb21206eacb2ece3f70`
+
+~~~~~~
+- F19A sections 1 to 8 are the working rules for animals in play (OD-29): gait ratios, animal stamina, load factors, riding modifiers, feed, water and care. Which animals exist is a campaign configuration; the universal Foundation does not restrict riding animals or other mounts to horses (CF-024; the source game's horses-only restriction is preserved as an archived Blackbox configuration). The existing profiles cover horses as mounts and cattle, dogs and goats/sheep in draft, pack and herd roles; no other mount profile is approved (E11, E12). Mounted combat has not been developed (E12), and the animal travel rules do not supply it.
+~~~~~~
+
+### CL-C18 — Player Resources/Player Reference Material/Rules Reference/A-10-Universal-Progress-Tracking.md, original 77–77
+
+SHA-256 (LF joined, no final newline): `7508a95116eecf1a81e4d71ab9a4e73a5acc80b18097a9d2d9ac872685c0b332`
+
+~~~~~~
+| Factions and Followers | Faction project clocks already use sizes 4, 6, 8 and 12; one tracker per project; each accomplishment credited once; cap at target and real prerequisites, costs, labor, time and standing tiers unchanged. |
+~~~~~~
+
+### CL-C19 — Game Master/NPCs.md, original 286–286
+
+SHA-256 (LF joined, no final newline): `34c97f99d5e2bcb5829c864129f56638b5a5d023ecb3fb6ea2199cd43509033d`
+
+~~~~~~
+Fictional tabletop reference. Companion to F12, F12A, F12B and F23. **Status: Optional, owner-approved Block 4 decisions on Minor NPCs and NPC Groups; playtest required.** Stage 1 owner approval retains the existing optional force-clash numerical values without expansion; balance remains subject to playtesting. Mass combat and sieges beyond the force clash are written in [Mass Conflict and Sieges](../Rules%20and%20Mechanics/Mass%20Conflict%20and%20Sieges.md) (E13-M1, module E13-MASS). Historical references to the former terms refer to the same mechanics. F12 deliberately has no numeric multiple-opponent bonus, and this file keeps that. It gives the GM two speed tools for human opposition whose individual records are not needed (**minor NPCs** and **NPC Groups**) and one optional abstraction for larger clashes (**forces**). Combat stays one D100 check, one D20 harm roll and one reaction per round. No new die is added.
+~~~~~~
+
+### CL-C20 — Game Master/NPCs.md, original 497–497
+
+SHA-256 (LF joined, no final newline): `7c13db95b13f9ef91149983e2c27ecb624c9f47df4ae16d005a56e1a548e2afe`
+
+~~~~~~
+**No morale statistic, no morale tracker, and no mandatory check each round.** Morale is **event-driven.**
+~~~~~~
+
+### CL-C21 — Rules and Mechanics/Property and Facilities.md, original 409–409 at `c687cdf`
+
+SHA-256 (LF joined, no final newline): `ee7d31d5a81005bf56d5839798e2f6b3383b6e6ff7e1c49dbe880be79a7a52d3`
+
+~~~~~~
+| storage | storage unit = 50 sq ft usable floor, about 250 cubic ft stacked (P) | 62.5 | 0.5 | none | none |
+~~~~~~
+
+### CL-C22 — Rules and Mechanics/Property and Facilities.md, original 412–415 at `c687cdf`
+
+SHA-256 (LF joined, no final newline): `a9a28cb493c1ce65a9f91691631c51e05e130c14d74485c60798fa1d952a8e39`
+
+~~~~~~
+| power | power unit = 1 kW installed for 8 operating hours (P) | 0 | 2 | electrical competency: G-071 Electrical fundamentals, SL-G-011 in disrupted-market profile temporary installations, DZ-G-047 in the no-market profile (F22D 6.4b, decision D1) | fuel, sun or flow |
+| livestock | animal housed (P) | 50 | 0.5 | stock handling | feed and water (F20A) |
+| residential | person housed (P) | 200 | 0 | none | none |
+| transport | vehicle bay or loading position (P) | 1000 | 2 | driving or handling | fuel or draft feed |
+~~~~~~
+
+### CL-C23 — Rules and Mechanics/Property and Facilities.md, original 418–418 at `c687cdf`
+
+SHA-256 (LF joined, no final newline): `accf27df28e8a9ee953ee81ebc43ee9bb92cbd7b4d70939801cd94660f7ad65a`
+
+~~~~~~
+Water and power have no floor-area basis: they come from infrastructure (a lined hand-dug well gives 5 water units, a small power installation 3 power units for the 3 kW example of F22D section 6.4, since one power unit is 1 kW installed). Approved units are marked; the others are proposed.
+~~~~~~
+
+### CL-C24 — Rules and Mechanics/Property and Facilities.md, original 446–447 at `c687cdf`
+
+SHA-256 (LF joined, no final newline): `cbf249bf401232f2e93941377e8ae504addc82394f3f0fff8c025e8679d08727`
+
+~~~~~~
+## 6. Open decisions
+Approve or change the floor-area densities, staffing ratios, unit definitions marked proposed (storage, power, livestock housing, residential, transport), the well and power defaults, and the minimum of one unit. Conversion of storage units to F17 stock volume and of livestock housing to F20A animals is by item volume and animal count and is not set here. The 8.4 text is not edited; its units stand.
+~~~~~~
+
+### CL-C25 — Player Resources/Player Reference Material/Rules Reference/B1-Property-Facilities.md, original 120–120 at `c687cdf`
+
+SHA-256 (LF joined, no final newline): `d003c74867a44ba43b20be1475f79e0eee119f13f7b689b136d7457f07bdca03`
+
+~~~~~~
+**Utility need table (classified by CF-305; every cell restates Approved U17-28 text, see below):** a function needs a utility when the table says so or the facility record declares it.
+~~~~~~
+
+### CL-C26 — Player Resources/Player Reference Material/Rules Reference/B1-Property-Facilities.md, original 128–128 at `c687cdf`
+
+SHA-256 (LF joined, no final newline): `4a6f330a538043c477ffdb3a731c0211705c1471426d41d2a888bc681c1ade9c`
+
+~~~~~~
+Each cell marked declared is a need only when the facility record states it. Residential has no default need. **Classification of the cells.** The Approved text of U17-28 states that a clinic and a food function require water and sanitation, that power is required when their facility profile declares a dependence, and that other functions declare applicable needs in their record. Every cell of the table restates that text (the "declared" cells are the "other functions declare applicable needs in their record" rule; for residential use Standard requires no routine utility bookkeeping, shortages handled under Survival), so each need shown is stated by Approved U17-28 and no cell has been found that goes beyond it. CF-305 does not enumerate cells and its Provisional class covers any function-specific requirement beyond that text; none was identified in this table. This is the aid author's reading of the source and awaits independent verification and owner confirmation (finding F-B1-05). Sanitation is a declared condition (served / not served); no sanitation function or installed units are required (a latrine pit and shelter, a sanitation system or a profile equivalent serves it); where units are recorded it can be rated like the other services.
+~~~~~~

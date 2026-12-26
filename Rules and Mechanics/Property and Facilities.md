@@ -406,16 +406,16 @@ Each facility has one or more **functions**. Each function has an **installed ca
 |---|---|---:|---:|---|---|
 | medical | patient under care (approved) | 150 | 3.3 | medical competency | medical supplies |
 | workshop | worker-station (approved) | 200 | 10 | trade competency of the shop | materials and fuel or power |
-| storage | storage unit = 50 sq ft usable floor, about 250 cubic ft stacked (P) | 62.5 | 0.5 | none | none |
+| storage | storage unit = 50 sq ft usable floor, about 250 cubic ft stacked (Provisional) | 62.5 | 0.5 | none | none |
 | food | food unit = one day's food for 10 people (approved) | 100 | 2.5 | food preparation | food stock, fuel, water |
 | water | water unit = one day's water for 10 people (approved) | 0 | 1 | plumbing or well competency: G-043 Plumbing fundamentals, or DZ-G-051 for a lined hand-dug well (F22D 6.4) | power or labor to lift |
-| power | power unit = 1 kW installed for 8 operating hours (P) | 0 | 2 | electrical competency: G-071 Electrical fundamentals, SL-G-011 in disrupted-market profile temporary installations, DZ-G-047 in the no-market profile (F22D 6.4b, decision D1) | fuel, sun or flow |
-| livestock | animal housed (P) | 50 | 0.5 | stock handling | feed and water (F20A) |
-| residential | person housed (P) | 200 | 0 | none | none |
-| transport | vehicle bay or loading position (P) | 1000 | 2 | driving or handling | fuel or draft feed |
+| power | power unit = 1 kW installed for 8 operating hours (Provisional) | 0 | 2 | electrical competency: G-071 Electrical fundamentals, SL-G-011 in disrupted-market profile temporary installations, DZ-G-047 in the no-market profile (F22D 6.4b, decision D1) | fuel, sun or flow |
+| livestock | animal housed (Provisional) | 50 | 0.5 | stock handling | feed and water (F20A) |
+| residential | person housed (Provisional) | 200 | 0 | none | none |
+| transport | vehicle bay or loading position (Provisional) | 1000 | 2 | driving or handling | fuel or draft feed |
 | education | 5 students (approved) | 150 | 3.3 | teaching | materials |
 
-Water and power have no floor-area basis: they come from infrastructure (a lined hand-dug well gives 5 water units, a small power installation 3 power units for the 3 kW example of F22D section 6.4, since one power unit is 1 kW installed). Approved units are marked; the others are proposed.
+Water and power have no floor-area basis: they come from infrastructure (a lined hand-dug well gives 5 water units, a small power installation 3 power units for the 3 kW example of F22D section 6.4, since one power unit is 1 kW installed). Approved units are marked; the other existing function-specific unit definitions are Provisional and adjustable under U17-29 and CF-304. This does not approve any new unit or change a value.
 
 ## 4. Installed units for the 14 mapped facilities
 | Facility | Area (sq ft) | Installed units by function |
@@ -443,8 +443,8 @@ A built function has at least one unit. Shares of floor area devoted to each fun
 - Workshop with 3 stations and two qualified workers → **2** (one station idle).
 - Family house: 5 persons housed, no further bookkeeping.
 
-## 6. Open decisions
-Approve or change the floor-area densities, staffing ratios, unit definitions marked proposed (storage, power, livestock housing, residential, transport), the well and power defaults, and the minimum of one unit. Conversion of storage units to F17 stock volume and of livestock housing to F20A animals is by item volume and animal count and is not set here. The 8.4 text is not edited; its units stand.
+## 6. Status of former open decisions
+The existing floor-area densities, staffing ratios, function-specific unit definitions (storage, power, livestock housing, residential, transport) and well and power defaults retain their Provisional and adjustable status under U17-29 and CF-304. The minimum of one unit is separately approved under D4 (section 4). Conversion of storage units to F17 stock volume and of livestock housing to F20A animals is by item volume and animal count and is not set here. The 8.4 text is not edited; its units stand.
 
 ## 7. Author decision DR-10 and recorded findings (2026-12-09)
 **Decision (Option B).** The capacity framework, the formula above and every numerical value are kept, as Provisional adjustable defaults (U17-29; CF-304). Two editorial corrections were made without changing any value: the staffing ratio for medical and education now reads 3.3 (it printed a binary floating-point expansion), and the water and power sentence in section 3 now says 3 power units for the 3 kW example, since one power unit is 1 kW installed (the earlier "per kW" wording contradicted the unit definition). No capacity figure, production rate, staffing requirement or function was added.

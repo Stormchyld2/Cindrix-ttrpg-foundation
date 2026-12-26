@@ -283,7 +283,7 @@ Source: [Combat.md](../Rules%20and%20Mechanics/Combat.md) (source lines 227–31
 
 # F12C — Minor NPCs, NPC Groups and Group Conflict
 
-Fictional tabletop reference. Companion to F12, F12A, F12B and F23. **Status: Optional, owner-approved Block 4 decisions on Minor NPCs and NPC Groups; playtest required.** Stage 1 owner approval retains the existing optional force-clash numerical values without expansion; balance remains subject to playtesting. Mass combat and sieges beyond the force clash are written in [Mass Conflict and Sieges](../Rules%20and%20Mechanics/Mass%20Conflict%20and%20Sieges.md) (E13-M1, module E13-MASS). Historical references to the former terms refer to the same mechanics. F12 deliberately has no numeric multiple-opponent bonus, and this file keeps that. It gives the GM two speed tools for human opposition whose individual records are not needed (**minor NPCs** and **NPC Groups**) and one optional abstraction for larger clashes (**forces**). Combat stays one D100 check, one D20 harm roll and one reaction per round. No new die is added.
+Fictional tabletop reference. Companion to F12, F12A, F12B and F23. **Status: Optional, owner-approved Block 4 decisions on Minor NPCs and NPC Groups; playtest required.** Stage 1 owner approval retains the existing optional force-clash numerical values without expansion; balance remains subject to playtesting. Mass combat and sieges beyond the force clash are written in [Mass Conflict and Sieges](../Rules%20and%20Mechanics/Mass%20Conflict%20and%20Sieges.md) (E13-M1, module E13-MASS). Historical references to the former terms refer to the same mechanics. F12 deliberately has no numeric multiple-opponent bonus, and this file keeps that. It gives the GM two speed tools for opposition eligible under F12C and E10.4 whose individual records are not needed (**minor NPCs** and **NPC Groups**) and one optional abstraction for larger clashes (**forces**). Combat stays one D100 check, one D20 harm roll and one reaction per round. No new die is added.
 
 **Marking.** *(P)* marks a new number or judgment call; section 6 lists them.
 
@@ -494,7 +494,7 @@ F12C and Time and Actions are unchanged: splitting, combining or extracting memb
 
 ## E10.5 Morale (E10-M1-D01, RD-004 topic 46, binding clarification 7)
 
-**No morale statistic, no morale tracker, and no mandatory check each round.** Morale is **event-driven.**
+**No morale statistic, no morale tracker, and no mandatory check each round.** Morale is **event-driven.** F23A's follower standing remains its existing relationship measure; this procedure does not add a standing or morale score. F12C's specific no-roll decision for simplified minor groups at half down remains a GM decision; do not duplicate that resolution with a check for the same event. In other circumstances use E10.5 when its conditions apply.
 
 **Triggers.** Significant casualties; loss of leadership (a commander killed, incapacitated or captured); overwhelming opposition; resource exhaustion; failure of the objective; isolation; psychological pressure; changing circumstances. Where the response is **obvious from the fiction, the GM decides it narratively** and no roll is made.
 

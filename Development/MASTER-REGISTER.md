@@ -95,3 +95,5 @@ Verification status of the integration is recorded in the [verification report](
 | CM-0076 | 2026-12-25 | Closure | Closing Package 2 targeted completion | Awaiting Atlas verification and owner acceptance; not v1.0 certification; not merged | see Closing Package 2 Targeted Completion Report | CF-307; CH-0088; DL-0100 |
 | CM-0077 | 2026-12-25 | Closure / targeted balance correction | BAL-01 to BAL-08 approved and implemented | Self-verified; independent verification and owner acceptance outstanding; not merged | see Closing Package 2 Targeted Completion Report | CF-308; CH-0089; DL-0101 |
 | CM-0078 | 2026-12-25 | Closure | Consolidated closing checklist and owner-directed validation scope | Recorded; human playtesting and setting-dependent calibration transferred to derived games; remaining applicable gates retained | see Consolidated Closing Checklist | CF-309; CH-0090; DL-0102 |
+
+| CM-0079 | 2026-12-25 | Closure | Consolidated targeted closure execution, evidence and corrections | 15/21 issues closed; six remediated pending final independent checks; CL-09/10 gate not passed | `c687cdf` and this follow-up | CF-309; CH-0091; DL-0103; consolidated checklist |

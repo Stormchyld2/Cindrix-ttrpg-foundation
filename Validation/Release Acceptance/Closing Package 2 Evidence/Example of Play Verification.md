@@ -221,3 +221,8 @@ print(len(rows),"checks",sum(1 for r in rows if r[4]=="PASS"),"pass")
 | 67 | S7 earliest day injury penalty ends (severe needs 7 eligible days and full HP) | 7 | 7 | F13 A-7: both conditions | PASS |
 | 68 | S7 stress after adequate 8h sleep | 0 | 0 | F14 Recovery: sleep reduces 20, clamp 0 | PASS |
 | 69 | Clock: encounter two rounds | 12 | 12 | F11 4: six seconds per round | PASS |
+
+
+## 7. Targeted closure follow-up (CF-309)
+
+The original 69 checks were rerun (69/69 pass). The original script's running-total checks labelled six rows without comparing expected totals; the follow-up recomputed the six progress totals independently: 1, 1, 2, 4, 5, 6 (target 60; rolls 41, 78, 25, 9, 55, 28). Scene 6 has now been completed in the example: target 15, roll 11, standard success, one minute included in the next scene's already declared ten-minute securing interval. Final clock Day 2 13:25:12; qualified Oskar and supplies made explicit in scene 7. All source rules and figures unchanged; example/GM notes corrections committed `c687cdf` and directly read back. The correction author's check is not independent verification of the new wording. No actual game session claimed.
