@@ -115,3 +115,7 @@ Chronological log of development activity. The Master Register indexes substanti
 ## 2026-12-25 — CWD v1.1 integration
 
 Owner authorized the optional chaos-inspired integration guide, with no redesign or new mechanics without prior discussion. Implemented in `29d6dea3cb174b25edba203d0aed86cf4f07da43`; existing F24, SUP2a and RDA procedures reused. Module registration and navigation updated. Source-based desk checks only; independent verification and acceptance pending.
+
+## 2026-12-26 — CWD v1.1 independent verification
+
+Atlas independently verified the optional CWD integration at `bc24a93906c6ca22a0cae86c39e0cbe4fd829afa`: PASS. Twenty targeted assertions, eleven guide links and twelve unchanged governing-rule blobs against frozen v1.0; all three worked examples agree with their owning procedures (see [CWD independent verification](../Rules%20and%20Mechanics/Chaos-Inspired%20World%20Dynamics.md#independent-verification--atlas-2026-12-26)). No mechanic changed; human playtesting, calibration and formal chaos demonstration not performed. Owner acceptance remains pending. This does not reopen or alter v1.0.

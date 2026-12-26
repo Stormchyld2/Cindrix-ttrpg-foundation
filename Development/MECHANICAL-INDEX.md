@@ -228,4 +228,4 @@ Use existing rule IDs (F/R/GM, U packages and decision references) rather than i
 
 ## v1.1 optional integration
 
-CWD — [Chaos-Inspired World Dynamics](../Rules%20and%20Mechanics/Chaos-Inspired%20World%20Dynamics.md). Reuses MI-024, MI-056 when elected, MI-026 when elected, MI-007, MI-018, MI-023 and MI-027 as applicable. No new resolution, record or numerical mechanic. Owner authorized 2026-12-25; implemented, independent verification and acceptance pending.
+CWD — [Chaos-Inspired World Dynamics](../Rules%20and%20Mechanics/Chaos-Inspired%20World%20Dynamics.md). Reuses MI-024, MI-056 when elected, MI-026 when elected, MI-007, MI-018, MI-023 and MI-027 as applicable. No new resolution, record or numerical mechanic. Owner authorized 2026-12-25; implemented and independently verified by Atlas (PASS, 2026-12-26); owner acceptance pending.

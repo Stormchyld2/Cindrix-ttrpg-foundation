@@ -1,6 +1,6 @@
 # Chaos-Inspired World Dynamics
 
-Optional v1.1 integration module — owner authorized 2026-12-25. Independent verification and final acceptance pending. No change to the frozen mechanical baseline.
+Optional v1.1 integration module — owner authorized 2026-12-25. Independent verification PASS (Atlas, 2026-12-26); final owner acceptance pending. No change to the frozen mechanical baseline.
 
 ## Purpose and selection
 
@@ -39,3 +39,16 @@ Use existing world procedures deliberately to represent path dependence, reinfor
 ## Targeted desk checks
 
 The examples exercise written dependency propagation, an alternative stopping propagation, blocked prerequisites, causal repair, ordinary and exceptional transitions, and optional-module isolation. F24 limits prevent same-instant recurrence; RDA category bounds and continuity remain unchanged. No new numerical defaults or mandatory bookkeeping introduced. These are source-based worked checks, not human playtesting, calibration, independent verification or a formal chaos demonstration.
+
+## Independent verification — Atlas, 2026-12-26
+
+**Result: PASS within the authorized integration scope; owner acceptance pending.** Source review performed independently of the implementing agent at `bc24a93906c6ca22a0cae86c39e0cbe4fd829afa`, against the frozen v1.0 baseline `8128d2266be6ebb75db09b56a898f85b6ea56b6c` and CWD implementation `29d6dea3cb174b25edba203d0aed86cf4f07da43`.
+
+- All twelve governing rule files (World Simulation, Information and World Activity, Property and Facilities, Resource Depletion and Availability, Economics and Trade, Factions and Followers, Construction, Universal Progress Tracking, Travel and Environment, Survival, Time and Actions, and Resolution) retain identical Git blob SHAs at the frozen baseline and reviewed revision. The integration introduces no new mechanic, value, record, modifier, die, clock, roll, threshold or automatic module activation.
+- All eleven guide links resolve, including the F24 update-cycle anchor. The optional-rule entry is Elective, Off in all six presets; F24 is required and other procedures apply only when elected and relevant. The mechanical index points to existing owning rules.
+- All twenty targeted consistency assertions pass. F24 retains a single chronological update cycle, due-event prerequisites, one governing check where meaningful uncertainty exists, one owning-record consequence, completed-event tracking, causal scheduling and protection against recurrence without a changed trigger. Indicator changes and profile transitions are not automatic.
+- Sensitivity example: the clinic stops for a required water outage; an established alternative meeting its water requirement prevents that outage-induced stop, provided all other governing prerequisites (sanitation, required power, staffing and supplies) remain satisfied. SUP-2a dependencies permit isolation and alternatives; outages do not create extra penalties or stock.
+- Feedback example: closure can prevent deliveries and unavailable prerequisites suspend repair. An established alternate delivery route may restore the means to repair; reopening follows actual completion. Existing labor-hour or other owning repair procedures take precedence; UPT applies only if no existing progress measure governs. Never track the same work twice.
+- Escalation example: RDA changes only for an evidenced cause, ordinarily one bounded category step; exceptional larger shifts require GM judgment under its existing procedure. No event grants a new availability roll, erases prior purchases, duplicates a scarcity consequence or automatically changes a world profile. Existing scheduled recovery, replenishment and event rules remain valid; CWD does not grant additional recovery merely because time passes.
+
+No substantive conflict requiring remediation found. This review establishes documentary integration and paper executability, not numerical calibration, human playtesting, or a formal mathematical chaos/stability demonstration. Those limitations do not change the frozen, owner-accepted v1.0 mechanics or transfer any new requirement to v1.0.

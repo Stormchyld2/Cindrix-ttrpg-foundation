@@ -96,4 +96,4 @@ CF-162 / CM-0033 / DL-0057: owner-approved design baseline through Stage 10 and 
 
 ## v1.1 bounded integration assignment — 2026-12-25
 
-Owner authorized CWD, [Chaos-Inspired World Dynamics](../Rules%20and%20Mechanics/Chaos-Inspired%20World%20Dynamics.md), using existing mechanics exclusively. Content commit `29d6dea3cb174b25edba203d0aed86cf4f07da43`. No new mechanical decisions authorized; frozen baseline preserved. Source-based worked checks documented; independent verification and owner acceptance pending. No human playtest or formal chaos demonstration claimed.
+Owner authorized CWD, [Chaos-Inspired World Dynamics](../Rules%20and%20Mechanics/Chaos-Inspired%20World%20Dynamics.md), using existing mechanics exclusively. Content commit `29d6dea3cb174b25edba203d0aed86cf4f07da43`. No new mechanical decisions authorized; frozen baseline preserved. Source-based worked checks documented; targeted independent verification by Atlas PASS 2026-12-26 (reviewed bc24a93); owner acceptance pending. See the guide's independent verification section. No human playtest or formal chaos demonstration claimed.
