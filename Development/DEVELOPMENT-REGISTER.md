@@ -93,3 +93,7 @@ Statuses: Proposed, Approved, In Development, Implemented, Verified, Closed, Blo
 ## Separate research checkpoint — Rules Reference Foundation (2026-12-24)
 
 CF-162 / CM-0033 / DL-0057: owner-approved design baseline through Stage 10 and initial TD-01 vault direction, [full working design](../Research/Cindrix%20Rules%20Reference%20and%20GM%20Screen%20-%20Working%20Design.md), content commit `987aa1d1ae4656403ce27994c4ea965db0883b2f`. Documentation only; separate software project deferred, no repository creation or implementation authorized. Remaining design TD-01 through TD-05 as specified in the working design. This research checkpoint does not change the active mechanical assignment, Wave 0 verification gate, E-series status or Phase 4 toolkit coordination.
+
+## v1.1 bounded integration assignment — 2026-12-25
+
+Owner authorized CWD, [Chaos-Inspired World Dynamics](../Rules%20and%20Mechanics/Chaos-Inspired%20World%20Dynamics.md), using existing mechanics exclusively. Content commit `29d6dea3cb174b25edba203d0aed86cf4f07da43`. No new mechanical decisions authorized; frozen baseline preserved. Source-based worked checks documented; independent verification and owner acceptance pending. No human playtest or formal chaos demonstration claimed.
