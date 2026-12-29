@@ -97,3 +97,7 @@ CF-162 / CM-0033 / DL-0057: owner-approved design baseline through Stage 10 and 
 ## v1.1 bounded integration assignment — 2026-12-25
 
 Owner authorized CWD, [Chaos-Inspired World Dynamics](../Rules%20and%20Mechanics/Chaos-Inspired%20World%20Dynamics.md), using existing mechanics exclusively. Content commit `29d6dea3cb174b25edba203d0aed86cf4f07da43`. No new mechanical decisions authorized; frozen baseline preserved. Source-based worked checks documented; targeted independent verification by Atlas PASS 2026-12-26 (reviewed bc24a93; evidence committed `5374c10`); **owner accepted CWD v1.1 in its entirety 2026-12-26 (CF-312) and the CWD package is closed.** Incorporated into Foundation v2.1; optional, disabled by default. See the guide's independent verification section. No human playtest or formal chaos demonstration claimed.
+
+## 2026-12-29 — Owner-wide AMF instruction activation
+
+Jay authorized adding AMF to agent instruction files across his repositories. Foundation `AGENTS.md` section 12 activated in `7c72ecb6f9acca153c5397fab8154b40f4aa1f78`. AMF authority consulted at `efc82b5495dadb77e9c849c069a046a71e459f5b` (AGENTS.md, AMF.md, AMF-REGISTER.json, BCR-0001–0004); original instructions retained and exact amended file read back. Documentation only; behavioral compliance and software tests not verified. The mechanically frozen v2.1 baseline, phase closure, release acceptance, tag/release obligations and separate future assignment gates remain unchanged. No mechanics, runtime or new administrative process authorized.
