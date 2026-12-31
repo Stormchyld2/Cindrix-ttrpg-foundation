@@ -36,6 +36,7 @@ Template-maintenance issues TA-001 to TA-010 and FAT-001 (all closed in the fram
 | IS-024 | Character sheet page 3 and guide permit premature rounding of base carrying capacity C before Athletics adjustment | Explain unrounded intermediate and final C′ round down only; align Markdown, HTML and PDF | Final ounce matches F17A; examples cover premature-rounding difference | Owner CF-316 PF-03 | Remediated, pending verification | Targeted 500 capacity cases; CH-0095. |
 | IS-025 | Resolution and combat references use ambiguous wording for raw −40 feasibility boundary | Strictly below −40 infeasible; exactly −40 not itself infeasible; preserve separate difficulty and cap | Explicit boundary wording consistent with governing rule | Owner CF-316 PF-04 | Remediated, pending verification | Source wording corrected; CH-0095. |
 | IS-026 | Primary character sheet repeats writable derived values in current-state blocks | Keep authoritative derived values and distinct current state; replace duplicates with pointers | No loss of approved independent fields; one writable place per affected derived value | Owner CF-316 PF-05 | Remediated, pending verification | Page 1 Markdown, guide and printable masters synchronized; CH-0095. |
+| IS-027 | Toolkit manifest headline still reported 62 sheets/PDFs after CF-316 added the 63rd | Reconcile headline and README to actual active sheet count following CF-317 split | 18 core + 39 optional + 7 worksheets = 64 distinct active HTML/PDF pairs; two Markdown references not counted as print sheets | Owner CF-317 | Remediated, pending verification | Manifest count corrected; targeted inventory and link checks; CH-0096. |
 
 
 **Current consolidated closure (CF-309):** opening 21 findings, new 0, reopened 0, 14 newly closed by targeted independent verification of the existing remediation, IS-006 previously closed, 6 remain remediated pending final targeted verification (IS-003, IS-004, IS-012, IS-016, IS-017, IS-021); 15 closed, 6 pending, 0 open, total 21. Earlier counts are historical. R-14 is an existing owner decision item in CP2 coverage A, not a rediscovered IS finding. No source gap or new correction is represented as independently verified merely because it was committed.
@@ -52,3 +53,7 @@ Opening unresolved 0 (21 previously closed); new 2 (IS-022, IS-023); reopened 0;
 ### Paper-first simplification — 2026-12-31 (CF-316)
 
 Opening unresolved 2; new 3 (IS-024–026); reopened 0; closed this package 0; remediated pending independent verification 5 (IS-022–026); open unremediated 0; ending unresolved 5; total recorded 26 (21 previously closed). PF-01, PF-02 and PF-06 are approved presentation/workload improvements, not changes to underlying mechanics.
+
+### Individual GM lookup aids — 2026-12-31 (CF-317)
+
+Opening unresolved 5; new 1 (IS-027 stale count); reopened 0; closed this package 0; remediated pending independent verification 6 (IS-022–027); open unremediated 0; ending unresolved 6; total recorded 27 (21 previously closed). The approved layout separation is a presentation change, not a mechanical defect.

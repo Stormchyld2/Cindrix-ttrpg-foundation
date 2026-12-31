@@ -45,7 +45,7 @@ Deception is normally opposed by the appropriate learned skill or PER for immedi
 | Natural 100 | Critical failure |
 Empty ranges do not apply. At T = 99, 99% total success and 1% critical failure; at T = 1 only a critical success succeeds.
 
-**Exact outcome lookup (CF-316; derived from R06, not a new rule).** Find the final clamped target. Read the highest applicable cutoff; — means no rolls in that band. Natural 01 and 100 always retain their critical results. If no success cutoff applies, the roll fails. [Optional printable desk lookup](../../../Game%20Master/GM%20Tools%20and%20Tables/Toolkit/pdf/core-01a-d100-harm-lookup.pdf).
+**Exact outcome lookup (CF-316; derived from R06, not a new rule).** Find the final clamped target. Read the highest applicable cutoff; — means no rolls in that band. Natural 01 and 100 always retain their critical results. If no success cutoff applies, the roll fails. [Optional printable desk lookup](../../../Game%20Master/GM%20Tools%20and%20Tables/Toolkit/pdf/core-01a-d100-resolution-lookup.pdf).
 
 | Target | Exc. ≤ | Strong ≤ | Std ≤ | Target | Exc. ≤ | Strong ≤ | Std ≤ | Target | Exc. ≤ | Strong ≤ | Std ≤ |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|

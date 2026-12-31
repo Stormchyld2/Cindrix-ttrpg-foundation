@@ -11,7 +11,7 @@
 | Writing | Worksheets keep pencil-friendly white space |
 | Fonts | Minimum 9 pt, checked on the rendered pages; do not shrink to fit |
 
-Files: HTML masters under `inserts/` and `worksheets/`; one PDF per sheet under `pdf/`. The PDFs were produced by a headless Chromium render in the build environment and are the recommended print source.
+Files: HTML masters under `inserts/` and `worksheets/`; individual Markdown versions of the CF-317 lookup aids under `inserts/`; one PDF per sheet under `pdf/`. The baseline PDFs were produced by a headless Chromium render; the two CF-317 lookup PDFs were generated directly from their shared table data with ReportLab and digitally reviewed. PDFs are the recommended print source. No rendering software is required to use the printed aids.
 
 ## Physical validation still outstanding (NOT performed)
 

@@ -84,7 +84,7 @@ Source: [Combat, Harm and protection](../../../Rules%20and%20Mechanics/Combat.md
 
 **Penetrating harm = max(0, base harm + profile adjustment + degree bonus − armor)**, before the current-HP clamp. Roll **one D20** only. No other damage dice, no minimum penetrating damage, no extra harm die, no armor roll.
 
-**Ordinary harmful actions: pre-armor harm lookup (CF-316; F12, derived).** Find the profile, attack degree and D20 band. Subtract applicable capped armor once, minimum 0. No added rolls or bonuses; area and environmental harm use their own existing procedures. [Optional printable desk lookup](../../../Game%20Master/GM%20Tools%20and%20Tables/Toolkit/pdf/core-01a-d100-harm-lookup.pdf).
+**Ordinary harmful actions: pre-armor harm lookup (CF-316; F12, derived).** Find the profile, attack degree and D20 band. Subtract applicable capped armor once, minimum 0. No added rolls or bonuses; area and environmental harm use their own existing procedures. [Optional printable desk lookup](../../../Game%20Master/GM%20Tools%20and%20Tables/Toolkit/pdf/core-07a-ordinary-harm-lookup.pdf).
 
 | Profile | Degree | D20 1–5 | 6–10 | 11–15 | 16–20 |
 |---|---|---:|---:|---:|---:|

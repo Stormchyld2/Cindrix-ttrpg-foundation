@@ -9,13 +9,13 @@ A paper-first set of independently printable one-page GM reference inserts and w
 | [Configuration records](configurations/) | [Master's Tome](configurations/master-s-tome.md) (3 panels, 11.5 x 10 in), [blank](configurations/blank.md) for any other screen, [A4 note](configurations/a4-note.md) |
 | [Print Instructions](PRINT-INSTRUCTIONS.md) | Scale, margins, duplex, ink saving, and the physical validation still outstanding |
 | [print.css](print.css) | Shared print stylesheet (`@page` 11 in x 8.5 in, 0.5 in margin) |
-| `inserts/`, `worksheets/`, `pdf/` | HTML print masters (56 reference inserts and 7 worksheets) and one PDF each |
+| `inserts/`, `worksheets/`, `pdf/` | HTML print masters (57 reference inserts and 7 worksheets) and one PDF each; individual Markdown files for the two CF-317 lookup aids |
 
-Counts: 56 reference inserts (17 core including the optional CF-316 lookup, 39 optional-module) and 7 writable worksheets; 63 sheets and 63 PDFs. Subjects added in revision CP2-1: character management, equipment, settlements and followers, random generation (RT-01 to RT-10, GM ONLY), disease, investigation and evidence, psychic, divine, summoning, transformation, alchemy, technology, advanced enchantment, and an independent progress and danger worksheet (GM ONLY). Where a subject has no approved GM-screen procedure, the coverage record says so.
+Counts: 57 reference inserts (18 core including the two optional CF-317 lookups, 39 optional-module) and 7 writable worksheets; 64 sheets and 64 PDFs. Subjects added in revision CP2-1: character management, equipment, settlements and followers, random generation (RT-01 to RT-10, GM ONLY), disease, investigation and evidence, psychic, divine, summoning, transformation, alchemy, technology, advanced enchantment, and an independent progress and danger worksheet (GM ONLY). Where a subject has no approved GM-screen procedure, the coverage record says so.
 
 ## Using the toolkit without a screen
 
-Print what you need and lay the sheets on the table, keep them in a binder, or hold them as loose leaf. Each sheet stands alone. The shared D100 and Ordinary Harm Lookup is an optional desk aid; use it instead of mental division or the ordinary harm additions, not as a mandatory extra screen panel.
+Print what you need and lay the sheets on the table, keep them in a binder, or hold them as loose leaf. Each sheet stands alone. The shared [D100 Resolution Lookup](pdf/core-01a-d100-resolution-lookup.pdf) and [Ordinary Combat Harm Lookup](pdf/core-07a-ordinary-harm-lookup.pdf) are independent optional desk aids; print either or both to avoid mental division or ordinary harm additions. Neither requires an extra screen panel.
 
 ## Rules for the sheets
 
