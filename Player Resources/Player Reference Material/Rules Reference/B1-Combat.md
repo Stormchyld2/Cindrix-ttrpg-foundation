@@ -83,6 +83,28 @@ Source: [Combat, Harm and protection](../../../Rules%20and%20Mechanics/Combat.md
 | Critical | +3 |
 
 **Penetrating harm = max(0, base harm + profile adjustment + degree bonus − armor)**, before the current-HP clamp. Roll **one D20** only. No other damage dice, no minimum penetrating damage, no extra harm die, no armor roll.
+
+**Ordinary harmful actions: pre-armor harm lookup (CF-316; F12, derived).** Find the profile, attack degree and D20 band. Subtract applicable capped armor once, minimum 0. No added rolls or bonuses; area and environmental harm use their own existing procedures. [Optional printable desk lookup](../../../Game%20Master/GM%20Tools%20and%20Tables/Toolkit/pdf/core-01a-d100-harm-lookup.pdf).
+
+| Profile | Degree | D20 1–5 | 6–10 | 11–15 | 16–20 |
+|---|---|---:|---:|---:|---:|
+| Low | Standard | 1 | 2 | 3 | 4 |
+| Low | Strong | 2 | 3 | 4 | 5 |
+| Low | Exceptional | 3 | 4 | 5 | 6 |
+| Low | Critical | 4 | 5 | 6 | 7 |
+| Moderate | Standard | 2 | 3 | 4 | 5 |
+| Moderate | Strong | 3 | 4 | 5 | 6 |
+| Moderate | Exceptional | 4 | 5 | 6 | 7 |
+| Moderate | Critical | 5 | 6 | 7 | 8 |
+| High | Standard | 3 | 4 | 5 | 6 |
+| High | Strong | 4 | 5 | 6 | 7 |
+| High | Exceptional | 5 | 6 | 7 | 8 |
+| High | Critical | 6 | 7 | 8 | 9 |
+| Extreme | Standard | 4 | 5 | 6 | 7 |
+| Extreme | Strong | 5 | 6 | 7 | 8 |
+| Extreme | Exceptional | 6 | 7 | 8 | 9 |
+| Extreme | Critical | 7 | 8 | 9 | 10 |
+
 - **Armor** 0–3 is subtracted **once**, only for harm types the piece protects against. Several pieces add together, **capped at 3** in total (approved, playtest required). Environmental harm uses the same D20 conversion and profile adjustment with no degree bonus unless specified.
 - HP clamp, injury classification and care: [Injuries and Recovery](B1-Injuries-Recovery-Disease.md). Noninjurious effects use stamina, not HP; declaring an act harmless does not make it so. Zero stamina blocks strenuous activity (no automatic HP conversion).
 - Functional objective (Advanced and Simulation, optional): use the existing **−20** and a temporary functional condition instead of extra harm. No anatomical tables. No called shots exist.

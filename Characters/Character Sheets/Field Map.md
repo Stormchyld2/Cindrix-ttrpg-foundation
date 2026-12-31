@@ -246,3 +246,7 @@ Every field group on the printable character sheets maps to **one controlling ru
 | Work crews counted by labor | [Factions and Followers § 2a-helpers-and-work-crews-u18-08](../../Rules%20and%20Mechanics/Factions%20and%20Followers.md#2a-helpers-and-work-crews-u18-08) | CAN-012#2a-helpers-and-work-crews-u18-08 | Approved | Section verified (field list read against sheet) |
 
 *CP2-1 · derived mapping; the rules govern.*
+
+## CF-316 paper-first field reconciliation (2026-12-31)
+
+Page 1 uses the existing derived Health/Stamina maxima, stress thresholds, Resilience P and Initiative/IM values as the authoritative on-sheet reference; the state block records current values and the existing encounter result, not duplicate maxima or initiative modifiers. Page 3 uses unrounded base C in the F17A Athletics calculation, rounding only final C′ down to the ounce. Its Advanced/Simulation exact limits (50%, 75%, 100% = recorded C′, 150%, 200%) are derived reference values, updated only if capacity changes. Compare actual load without rounding; equal boundaries stay in the lower classification. No new rules, mandatory page, tick, turn, grid, or tracker. Existing owning references and status remain unchanged.

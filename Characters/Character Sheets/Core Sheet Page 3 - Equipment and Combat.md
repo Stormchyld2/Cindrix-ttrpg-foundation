@@ -98,12 +98,20 @@ Recompute load only when something is picked up, dropped or gained that could ch
 
 | Field | Entry | How it is obtained |
 |---|---|---|
-| Base capacity C (lb oz) | | effective STR × 1.10231 lb, rounded down to the ounce |
+| Base capacity C (lb oz) | See page 1 (do not copy) | effective STR × 1.10231 lb, rounded down to the ounce for display only |
 | Athletics rating (underlying) and capacity bonus A | ____ → ☐ +0% ☐ +5% ☐ +10% ☐ +15% ☐ +20% | Athletics 0 to 39 +0%, 40 to 54 +5%, 55 to 69 +10%, 70 to 84 +15%, 85 and over +20%; underlying rating only |
-| Total capacity C′ (lb oz) | | C × (1 + A), round down to the ounce |
+| Total capacity C′ (lb oz) | | effective STR × 1.10231 lb × (1 + A), **unrounded intermediate**, round down only the final C′ to the ounce |
 | Current load L (lb oz) | | sum of carried mass, containers and contents once |
-| Load class R = L ÷ C′ (as a percentage, not rounded) | | band the percentage falls in; exactly 50, 75 and 100 stay in the lower band |
+| Load class R = L ÷ C′ (as a percentage, not rounded) | | compare exact load to the precomputed limits below; retain the governing ratio if needed; equality stays in lower band |
 | Zero capacity with a positive load | | GM adjudicates; no division by zero |
+
+**Exact load limits (computed only when C′ changes; compare current load directly when it changes):**
+
+| 50% of C′ | 75% of C′ | 100% of C′ | 150% of C′ | 200% of C′ |
+|---|---|---|---|---|
+| ___ lb ___ oz | ___ lb ___ oz | use recorded C′ | ___ lb ___ oz | ___ lb ___ oz |
+
+Keep fractional ounces, never round limits or current load. No additional turn, movement or tracking procedure; these are derived weight boundaries under F17A and apply only in Advanced/Simulation. Zero capacity with positive load still requires GM adjudication.
 
 | Band (tick the derived band) | Share of C′ | Penalties printed from the band |
 |---|---|---|

@@ -55,7 +55,7 @@ If an action is not on this list the GM sorts it by what it demands: a hand and 
 
 1. If the action is **routine** (and uncontested) it succeeds with no roll. If it is **impossible**, it fails with no roll. The GM decides this before anyone rolls.
 2. Otherwise compute your **target** (section 3), clamp it to **1 to 99**, and roll D100. Roll **at or under** the target to succeed.
-3. Degrees for target T: **01 critical success; 02 to floor(T/5) exceptional; up to floor(T/2) strong; up to T standard; above T failure; 100 critical failure.** A higher degree always takes precedence.
+3. Use the [exact D100 lookup](../Rules%20Reference/A-02-Resolution.md#3-degrees-of-success) or the following equivalent rules. Degrees for target T: **01 critical success; 02 to floor(T/5) exceptional; up to floor(T/2) strong; up to T standard; above T failure; 100 critical failure.** A higher degree always takes precedence.
 4. **Opposed (attack against a defense).** The attacker must **succeed and strictly win**. Compare the **outcome degree** first (critical success beats exceptional beats strong beats standard; a success beats a failure). If both sides have the **same degree**, compare the **signed margin**: each side's final target minus its natural D100 roll (T − r); the larger signed margin wins and equal margins are a **tie**. A side that fails does not win. A **tie or both failing means no hit** (the status quo stands). The signed-margin definition M = T − r is owner-confirmed (2026-12-25, CF-307) and changes no category, target or tie handling ([Resolution, Before the roll, step 4](../../../Rules%20and%20Mechanics/Resolution.md#before-the-roll)).
 5. **No reaction available** (no reaction left, or unaware): the attack is an ordinary check with nothing opposing it.
 6. **No extra attacks from retreat.** There is **no numeric bonus for multiple opponents**. Complete obstruction prevents a direct attack. Cover (−10 partial, −20 substantial) applies only when not already counted in the difficulty; never count cover, armor or impairment twice.
@@ -74,6 +74,27 @@ If an action is not on this list the GM sorts it by what it demands: a hand and 
 Sources: [Resolution R03](../../../Rules%20and%20Mechanics/Resolution.md#r03-difficulty-and-modifier-handling); [Combat F12B 1, Penalty cap and evaluation order](../../../Rules%20and%20Mechanics/Combat.md#1-conditions); [Resolution, competency bonus](../../../Rules%20and%20Mechanics/Resolution.md#competency-bonus-existing-approved-values); [Resolution R02](../../../Rules%20and%20Mechanics/Resolution.md#r02-assistance-retries-and-extended-checks).
 
 ## 4. Harm from a successful attack (the D20 harm roll)
+
+**Ordinary harmful actions: pre-armor harm lookup (CF-316; F12, derived).** Find the profile, attack degree and D20 band. Subtract applicable capped armor once, minimum 0. No added rolls or bonuses; area and environmental harm use their own existing procedures.
+
+| Profile | Degree | D20 1–5 | 6–10 | 11–15 | 16–20 |
+|---|---|---:|---:|---:|---:|
+| Low | Standard | 1 | 2 | 3 | 4 |
+| Low | Strong | 2 | 3 | 4 | 5 |
+| Low | Exceptional | 3 | 4 | 5 | 6 |
+| Low | Critical | 4 | 5 | 6 | 7 |
+| Moderate | Standard | 2 | 3 | 4 | 5 |
+| Moderate | Strong | 3 | 4 | 5 | 6 |
+| Moderate | Exceptional | 4 | 5 | 6 | 7 |
+| Moderate | Critical | 5 | 6 | 7 | 8 |
+| High | Standard | 3 | 4 | 5 | 6 |
+| High | Strong | 4 | 5 | 6 | 7 |
+| High | Exceptional | 5 | 6 | 7 | 8 |
+| High | Critical | 6 | 7 | 8 | 9 |
+| Extreme | Standard | 4 | 5 | 6 | 7 |
+| Extreme | Strong | 5 | 6 | 7 | 8 |
+| Extreme | Exceptional | 6 | 7 | 8 | 9 |
+| Extreme | Critical | 7 | 8 | 9 | 10 |
 
 | D20 | Base harm |
 |---|---|

@@ -295,7 +295,7 @@ For an ungoverned circumstance independent of ability, see [GM chance roll](#gm-
 
 ## Stacked penalties: order and cap (Quick Start, Casual and Standard)
 Advanced and Simulation keep cumulative penalties with no −30 cap (step 2 is skipped; the raw −40 infeasibility test still applies). Custom uses the steps below, cap included, unless the campaign records "no penalty cap", in which case it follows Advanced (U21-D07).
-1. **Feasible?** Judge on the raw penalties first: raw sum over −40, or impossible in the fiction, means no roll.
+1. **Feasible?** Judge on the raw penalties first: raw sum below −40, or impossible in the fiction, means no roll.
 2. **Cap:** injury (highest once) + stress band (highest once) + conditions, combined no worse than **−30**.
 3. **Difficulty** (R03 ladder) is applied separately, outside the cap.
 4. Add bonuses, clamp 1–99, roll. Example: skill 60 + III (+10), injury −20, pressured −10, condition −10 (raw −40, capped −30), Challenging −10: target 30. Raw −60 is infeasible, not a capped roll.

@@ -16,7 +16,7 @@ One page to start playing. Everything here is stated in full by the rule it cite
 ## The five things to know
 
 1. **Say what your character tries.** The GM says if it is **routine** (it happens), **impossible** (it does not) or **uncertain** (roll). The GM states the stakes first.
-2. **Roll D100 at or under your target.** Target = your skill (or attribute for raw ability) + a difficulty (+30 easiest to −40 hardest, 0 is standard) + any other distinct modifiers. Keep it between 1 and 99. **01** is a critical success, **100** a critical failure. The lower you roll, the better: a **strong** success is at or under half your target, **exceptional** at or under a fifth.
+2. **Roll D100 at or under your target.** Target = your skill (or attribute for raw ability) + a difficulty (+30 easiest to −40 hardest, 0 is standard) + any other distinct modifiers. Keep it between 1 and 99. **01** is a critical success, **100** a critical failure. Use the [exact target lookup](../Player%20Reference%20Material/Rules%20Reference/A-02-Resolution.md#3-degrees-of-success) instead of dividing. The lower you roll, the better: a **strong** success is at or under half your target, **exceptional** at or under a fifth.
 3. **Friends help.** One or two helpers add +5 each (maximum +10) if they can really contribute.
 4. **Rounds are six seconds.** On your turn you get one main action, one movement and one reaction.
 5. **When someone is hit, roll one D20** for harm and use the Player Combat Sheet; at 0 HP you are down, not dead.

@@ -100,7 +100,7 @@ In **Standard** nothing here is computed: the GM calls a load heavy only when it
 **Base capacity C (lb oz).**
 - *Calculation.* Effective STR × 1.10231 lb, rounded **down** to the ounce.
 - *Example (rule's own).* STR 30 gives 33 lb 1 oz; STR 50 gives 55 lb 1 oz; STR 80 gives 88 lb 2 oz.
-- *In play.* Recompute only when effective STR changes.
+- *In play.* Recompute only when effective STR changes. Read the base capacity on page 1; do not copy it into a second writable field.
 
 **Athletics rating and capacity bonus A.**
 - *What it is.* The bonus from your **underlying** Athletics (not the competency bonus and not temporary modifiers): 0 to 39 → +0%; 40 to 54 → +5%; 55 to 69 → +10%; 70 to 84 → +15%; 85 and over → +20% (cap). Competency levels never add capacity, and a temporary loss of Athletics does not lower capacity.
@@ -113,7 +113,7 @@ In **Standard** nothing here is computed: the GM calls a load heavy only when it
 **Current load L (lb oz).** The sum of carried mass, containers and contents once (section A). Standard counts items instead.
 
 **Load class R = L ÷ C′.**
-- *Calculation.* The percentage, **not rounded**. Exactly 50%, 75% and 100% stay in the lower band; any excess enters the next band. Tick the band: Unencumbered (up to 50%, no penalty); Encumbered (over 50% through 75%: Stealth −10); Heavily Encumbered (over 75% through 100%: Stealth and Athletics −10; walk allowance −1 metre, minimum 1); Overloaded (over 100%: Stealth and Athletics −20, Close Combat and Firearms −10; walk allowance halved, rounded down, minimum 1; no sprint or run; foot travel ×0.75 up to 150%, ×0.5 over 150%). The listed penalties do not stack with each other: apply the single listed number per skill.
+- *Calculation.* The percentage, **not rounded**. For a paper shortcut write the exact 50%, 75%, 100% (the recorded C′), 150% and 200% limits once when C′ changes. Compare actual load without rounding or dividing; preserve fractional ounces (including water or other fractional loads). Equality stays in the lower band. This changes no action, movement, time or tracking rule. Exactly 50%, 75% and 100% stay in the lower band; any excess enters the next band. Tick the band: Unencumbered (up to 50%, no penalty); Encumbered (over 50% through 75%: Stealth −10); Heavily Encumbered (over 75% through 100%: Stealth and Athletics −10; walk allowance −1 metre, minimum 1); Overloaded (over 100%: Stealth and Athletics −20, Close Combat and Firearms −10; walk allowance halved, rounded down, minimum 1; no sprint or run; foot travel ×0.75 up to 150%, ×0.5 over 150%). The listed penalties do not stack with each other: apply the single listed number per skill.
 - *Beyond the bands.* Over 200% of C′ the character cannot move under their own power unaided; between 150% and 200% they may take one movement per round and no main action besides dropping load. Weight does not change armor value or harm.
 - *Example (rule's own).* STR 50, Athletics 25, C′ = 55 lb 1 oz. Load 40 lb 1 oz gives R = 72.8% (shown as 72%): **Encumbered**, Stealth −10. With 20 lb more, L = 60 lb 1 oz, R = 109%: **Overloaded**. After training Athletics to 70 (+15%), C′ = 63 lb 6 oz and the same 60 lb 1 oz load is R = 94.8% (shown as 94%): **Heavily Encumbered**, with no travel penalty.
 - *Zero capacity with a positive load.* The GM adjudicates; there is no division by zero.

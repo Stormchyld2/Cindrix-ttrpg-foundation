@@ -39,3 +39,5 @@ The Markdown files in `Characters/Character Sheets/` (Core Sheet Page 1..5, modu
 ## Verification status
 
 Digital checks only (page count, minimum font, overflow, clipping, field comparison). See `Validation/Release Acceptance/Closing Package 2 Evidence/Character Sheet Print Verification.md`. No physical printing, human usability test or playtest has been performed.
+
+CF-316 (2026-12-31): pages 1 and 3 and the combined form include the paper-first consolidation and exact carry limits; affected PDFs were revised from the previous printable layout because Chromium's browser binary was unavailable. See the updated print evidence for checks and outstanding fresh HTML rendering. No additional mandatory core page.

@@ -45,6 +45,44 @@ Deception is normally opposed by the appropriate learned skill or PER for immedi
 | Natural 100 | Critical failure |
 Empty ranges do not apply. At T = 99, 99% total success and 1% critical failure; at T = 1 only a critical success succeeds.
 
+**Exact outcome lookup (CF-316; derived from R06, not a new rule).** Find the final clamped target. Read the highest applicable cutoff; — means no rolls in that band. Natural 01 and 100 always retain their critical results. If no success cutoff applies, the roll fails. [Optional printable desk lookup](../../../Game%20Master/GM%20Tools%20and%20Tables/Toolkit/pdf/core-01a-d100-harm-lookup.pdf).
+
+| Target | Exc. ≤ | Strong ≤ | Std ≤ | Target | Exc. ≤ | Strong ≤ | Std ≤ | Target | Exc. ≤ | Strong ≤ | Std ≤ |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | — | — | — | 34 | 6 | 17 | 34 | 67 | 13 | 33 | 67 |
+| 2 | — | — | 2 | 35 | 7 | 17 | 35 | 68 | 13 | 34 | 68 |
+| 3 | — | — | 3 | 36 | 7 | 18 | 36 | 69 | 13 | 34 | 69 |
+| 4 | — | 2 | 4 | 37 | 7 | 18 | 37 | 70 | 14 | 35 | 70 |
+| 5 | — | 2 | 5 | 38 | 7 | 19 | 38 | 71 | 14 | 35 | 71 |
+| 6 | — | 3 | 6 | 39 | 7 | 19 | 39 | 72 | 14 | 36 | 72 |
+| 7 | — | 3 | 7 | 40 | 8 | 20 | 40 | 73 | 14 | 36 | 73 |
+| 8 | — | 4 | 8 | 41 | 8 | 20 | 41 | 74 | 14 | 37 | 74 |
+| 9 | — | 4 | 9 | 42 | 8 | 21 | 42 | 75 | 15 | 37 | 75 |
+| 10 | 2 | 5 | 10 | 43 | 8 | 21 | 43 | 76 | 15 | 38 | 76 |
+| 11 | 2 | 5 | 11 | 44 | 8 | 22 | 44 | 77 | 15 | 38 | 77 |
+| 12 | 2 | 6 | 12 | 45 | 9 | 22 | 45 | 78 | 15 | 39 | 78 |
+| 13 | 2 | 6 | 13 | 46 | 9 | 23 | 46 | 79 | 15 | 39 | 79 |
+| 14 | 2 | 7 | 14 | 47 | 9 | 23 | 47 | 80 | 16 | 40 | 80 |
+| 15 | 3 | 7 | 15 | 48 | 9 | 24 | 48 | 81 | 16 | 40 | 81 |
+| 16 | 3 | 8 | 16 | 49 | 9 | 24 | 49 | 82 | 16 | 41 | 82 |
+| 17 | 3 | 8 | 17 | 50 | 10 | 25 | 50 | 83 | 16 | 41 | 83 |
+| 18 | 3 | 9 | 18 | 51 | 10 | 25 | 51 | 84 | 16 | 42 | 84 |
+| 19 | 3 | 9 | 19 | 52 | 10 | 26 | 52 | 85 | 17 | 42 | 85 |
+| 20 | 4 | 10 | 20 | 53 | 10 | 26 | 53 | 86 | 17 | 43 | 86 |
+| 21 | 4 | 10 | 21 | 54 | 10 | 27 | 54 | 87 | 17 | 43 | 87 |
+| 22 | 4 | 11 | 22 | 55 | 11 | 27 | 55 | 88 | 17 | 44 | 88 |
+| 23 | 4 | 11 | 23 | 56 | 11 | 28 | 56 | 89 | 17 | 44 | 89 |
+| 24 | 4 | 12 | 24 | 57 | 11 | 28 | 57 | 90 | 18 | 45 | 90 |
+| 25 | 5 | 12 | 25 | 58 | 11 | 29 | 58 | 91 | 18 | 45 | 91 |
+| 26 | 5 | 13 | 26 | 59 | 11 | 29 | 59 | 92 | 18 | 46 | 92 |
+| 27 | 5 | 13 | 27 | 60 | 12 | 30 | 60 | 93 | 18 | 46 | 93 |
+| 28 | 5 | 14 | 28 | 61 | 12 | 30 | 61 | 94 | 18 | 47 | 94 |
+| 29 | 5 | 14 | 29 | 62 | 12 | 31 | 62 | 95 | 19 | 47 | 95 |
+| 30 | 6 | 15 | 30 | 63 | 12 | 31 | 63 | 96 | 19 | 48 | 96 |
+| 31 | 6 | 15 | 31 | 64 | 12 | 32 | 64 | 97 | 19 | 48 | 97 |
+| 32 | 6 | 16 | 32 | 65 | 13 | 32 | 65 | 98 | 19 | 49 | 98 |
+| 33 | 6 | 16 | 33 | 66 | 13 | 33 | 66 | 99 | 19 | 49 | 99 |
+
 **Probability reference (percent), R06.**
 | T | Critical success | Exceptional | Strong | Standard | Failure | Critical failure |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -89,7 +127,7 @@ Choose **one** difficulty for the inherent task; add **distinct** situational mo
 
 ### Stacked penalties: order and cap
 **Source:** [CAN-023#stacked-penalties-order-and-cap-quick-start-casual-and-standard](../../../Rules%20and%20Mechanics/Resolution.md#stacked-penalties-order-and-cap-quick-start-casual-and-standard) (U21-D07).
-- **Quick Start, Casual and Standard** (and Custom by default): (1) **Feasible?** Judge on raw penalties first: a raw sum over −40, or impossible in the fiction, means no roll. (2) **Cap:** injury (highest once) + stress band (highest once) + conditions, combined no worse than **−30**. (3) **Difficulty** is applied separately, outside the cap. (4) Add bonuses, clamp 1 to 99, roll. Example: skill 60 + III (+10), injury −20, pressured −10, condition −10 (raw −40, capped −30), Challenging −10: target 30. Raw −60 is infeasible, not a capped roll.
+- **Quick Start, Casual and Standard** (and Custom by default): (1) **Feasible?** Judge on raw penalties first: a raw sum below −40, or impossible in the fiction, means no roll. (2) **Cap:** injury (highest once) + stress band (highest once) + conditions, combined no worse than **−30**. (3) **Difficulty** is applied separately, outside the cap. (4) Add bonuses, clamp 1 to 99, roll. Example: skill 60 + III (+10), injury −20, pressured −10, condition −10 (raw −40, capped −30), Challenging −10: target 30. Raw −60 is infeasible, not a capped roll.
 - **Advanced and Simulation**: cumulative penalties with no −30 cap (step 2 skipped; the raw −40 infeasibility test still applies). **Custom** follows Advanced if the campaign records "no penalty cap" (U21-D07).
 
 ### Competency bonus

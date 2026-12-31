@@ -242,3 +242,7 @@ Digital re-run after the edits (all 62 sheets): 62 of 62 render to exactly 1 pag
 14. **Random tables.** The RT example entries lean modern; the source allows replace and skip, and the sheets say so. They are approved working guidance, playtest required.
 
 Registers (Decision, Change, Development, Master) are not updated by this record.
+
+## CF-316 — optional D100 and ordinary harm lookup (2026-12-31)
+
+Added one shared, optional reference insert core-01a; 56 inserts and 7 worksheets (63 PDFs), without changing configuration or adding a required sheet. Exact R06 cutoff and F12 pre-armor harm values, source statuses unchanged. Digital verification: 9,900 clamped target/roll cases and 1,280 ordinary harm/armor combinations; one US Letter landscape PDF generated using ReportLab, visually reviewed. PDF SHA-256 `7a1bb4ce9065daf90c20c56f99f58d9e4b926bebf64ab124715c8a3887b7dee3`. HTML source equivalent but not freshly printed (Chromium browser binary unavailable); independent verification and physical table use remain outstanding. Prior historical 62-sheet checks remain a record of the earlier package.

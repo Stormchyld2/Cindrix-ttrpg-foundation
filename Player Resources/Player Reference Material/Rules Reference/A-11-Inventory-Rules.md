@@ -34,7 +34,7 @@ Record fields, where applicable (not every item needs every field): Unique ID; N
 - **Capacity:** C = effective STR × 0.5 kg, recorded in pounds as **C = STR × 1.10231 lb**. The sheet prints C to the ounce, **rounded down**. STR 30 gives 33 lb 1 oz, STR 50 gives 55 lb 1 oz, STR 80 gives 88 lb 2 oz.
 - **Unit reconciliation:** item masses and load totals are recorded in pounds and ounces (16 oz = 1 lb). The kg expression is the original definition. Convert once; do not compare raw pound totals to the unconverted kg figure. Zero capacity with positive load needs GM adjudication (no division by zero).
 - **Load L:** mass carried, containers and contents counted once; remote stock not counted. Capacity is a reference, not a hard maximum.
-- **Total capacity:** C′ = C × (1 + A), with A from the character's **underlying Athletics rating** (not the competency bonus, not temporary modifiers). Round the resulting capacity down to the ounce; use the same recorded C′ for all load classifications.
+- **Total capacity:** C′ = **unrounded** C × (1 + A), with A from the character's **underlying Athletics rating** (not the competency bonus, not temporary modifiers). Use effective STR × 1.10231 lb without intermediate rounding; round the resulting capacity down to the ounce; use the same recorded C′ for all load classifications.
 
 | Underlying Athletics | A |
 |---|---|
@@ -50,7 +50,7 @@ Record fields, where applicable (not every item needs every field): Unique ID; N
 
 ## 4. Encumbrance (Advanced and Simulation only)
 **Source:** [CAN-015#2-encumbrance-bands-p](../../../Rules%20and%20Mechanics/Inventory%20Rules.md#2-encumbrance-bands-p) [PROVISIONAL]; [CAN-015#5-encumbrance](../../../Rules%20and%20Mechanics/Inventory%20Rules.md#5-encumbrance); [CAN-015#encumbrance-and-stock-detail](../../../Rules%20and%20Mechanics/Inventory%20Rules.md#encumbrance-and-stock-detail).
-- **Procedure:** compute R = L / C′ (do not round the ratio). Exactly 50%, 75% and 100% stay in the lower band; any excess enters the next band. Reading R is bookkeeping, not a roll.
+- **Procedure:** compute R = L / C′ (do not round the ratio). Exactly 50%, 75% and 100% stay in the lower band; any excess enters the next band. Reading R is bookkeeping, not a roll. Alternatively precompute the exact weight limits (50%, 75%, 100%, 150%, 200% of C′) once when C′ changes, then compare actual carried weight directly. Preserve fractional ounces in thresholds and load; never round the comparison. Equality stays in the lower band. Zero C′ with positive load is adjudicated under the existing rule. No turn, grid, clock or additional record is created.
 - **Standard:** counts items, not pounds. The GM calls a load heavy only when it is plainly beyond what the character could carry. Optional item bulk (0 to 3) is not added to mass.
 
 | Band | R (share of C′) | Skill checks (D100) | Encounter movement | Foot travel |

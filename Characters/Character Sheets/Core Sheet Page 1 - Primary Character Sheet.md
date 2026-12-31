@@ -49,22 +49,24 @@ Recalculate whenever an attribute Base or Modifier changes. A change to a maximu
 
 | Derived value | Formula printed on the sheet | Working (write the inputs) | Result | Current / used |
 |---|---|---|---|---|
-| Health maximum (HP) | max(1, floor((STR + CON) ÷ 10)) | | | HP now ___ |
-| Stamina maximum | floor((CON + WIL) ÷ 2) | | | Stamina now ___ |
+| Health maximum (HP) | max(1, floor((STR + CON) ÷ 10)) | | | See D (HP now) |
+| Stamina maximum | floor((CON + WIL) ÷ 2) | | | See D (Stamina now) |
 | Resilience (P) | floor((WIL + CON) ÷ 2); distinct from stamina; not spendable | | | — |
 | Initiative | floor((DEX + PER) ÷ 2) | | | — |
-| Initiative modifier IM | floor((Initiative − 50) ÷ 10) | | | Encounter die ___ (see D) |
+| Initiative modifier IM | floor((Initiative − 50) ÷ 10) | | | Encounter die (see F) |
 | Movement index | floor((STR + DEX + CON) ÷ 3) | | | — |
 | Recovery index | floor((2 × CON + WIL) ÷ 3) | | | — |
 | Base carrying reference | STR × 1.10231 lb, rounded down to the ounce (= STR × 0.5 kg); page 3 holds capacity and load | | ___ lb ___ oz | — |
 
 ## D. Health, stamina, stress and conditions
 
-**Health (HP).** Whole number 0 to maximum.  HP ☐ boxes or number: ______ / ______ (current / maximum)
+Keep maximum HP, maximum Stamina, Resilience P and IM in C only; this section references those derived fields. Record initiative die and resulting encounter score, not a copied IM.
+
+**Health (HP).** Whole number 0 to maximum.  HP ☐ boxes or number: ______ (current; maximum in C)
 
 **Zero HP and deterioration** ([Injuries and Recovery](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#zero-hp-and-deterioration)). Mark one box at the end of each *subsequent* round while unstable (not the round HP reaches zero). Three boxes by default; four under Forgiving, two under Unforgiving: cross out the boxes the campaign does not use. Boxes: ☐ ☐ ☐ ☐   Campaign limit ____   ☐ Stable (incapacitated)  ☐ Unstable   Consciousness: ☐ Conscious ☐ Unconscious (recorded separately)
 
-**Stamina.** Current ______ / ______. Zero stamina blocks strenuous actions; it causes no automatic HP loss.
+**Stamina.** Current ______ (maximum in C). Zero stamina blocks strenuous actions; it causes no automatic HP loss.
 
 **Stress** ([Psychology](../../Rules%20and%20Mechanics/Psychology.md#pressure-and-resilience)). Whole number 0 to 100, starting 0 unless agreed history. Thresholds are calculated once from Resilience P and recalculated only if P changes:
 
@@ -145,9 +147,9 @@ A game selects the applicable skills from the library and may add its own ([Skil
 
 ## F. Initiative and the action round
 
-Initiative stat (from C) ____  IM ____. In an encounter each participant rolls one D20 and adds IM, once per encounter ([Time and Actions 4.1](../../Rules%20and%20Mechanics/Time%20and%20Actions.md#41-initiative-roll-d20)). Keep the original die when an adjustment changes the order.
+Use Initiative and IM already recorded in C; do not copy them here. In an encounter each participant rolls one D20 and adds IM, once per encounter ([Time and Actions 4.1](../../Rules%20and%20Mechanics/Time%20and%20Actions.md#41-initiative-roll-d20)). Keep the original die when an adjustment changes the order.
 
-Encounter die ____ + IM ____ = turn order value ____. Per six-second round: one main action, one movement allowance, one reaction.
+Encounter die ____ + IM (from C) = turn order value ____. Per six-second round: one main action, one movement allowance, one reaction.
 
 ## G. Resolve box (optional; Custom only; off by default) [PROVISIONAL]
 
