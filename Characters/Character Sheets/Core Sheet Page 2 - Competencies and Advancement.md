@@ -66,7 +66,7 @@ Hours make a character eligible for assessment; they do not make the character p
 
 ## D. Attribute checkpoint record
 
-One check per character per in-world month (at least 30 days since the last), for one nominated attribute, needing 20 qualifying active hours of evidence and GM approval. D100 above current **Base** gives +1 up to the natural ceiling of 100; a failed check uses that month's checkpoint and the same evidence cannot be reused ([F10B](../../Rules%20and%20Mechanics/Advancement%20and%20Training.md#1-three-checkpoints)). Skill checkpoints are resolved before the attribute checkpoint.
+One check per character per in-world month (at least 30 days since the last), for one nominated attribute, needing 20 qualifying active hours of evidence and GM approval. D100 above current **Base** gives +1 up to the natural ceiling of 100; a failed check uses that month's checkpoint. Whether the same evidence may be reused next month remains Proposed (F10B A3), not an active restriction ([F10B](../../Rules%20and%20Mechanics/Advancement%20and%20Training.md#1-three-checkpoints)). Skill checkpoints are resolved before the attribute checkpoint.
 
 | Date of checkpoint | Attribute nominated | Evidence and hours | D100 roll vs Base | Result (Base change) | Date of last checkpoint |
 |---|---|---|---|---|---|
