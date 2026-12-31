@@ -6,7 +6,7 @@
 
 **Audience.** Basis codes: **M** the section lies between paired `GM ONLY — BEGIN` and `GM ONLY — END` markers; **F** the file is a Game Master file whose declared purpose is GM guidance; **H** the heading itself is a GM rule (GM-series); **D** no GM-only marker applies and the section is Shared. **Shared\*** marks a Shared section that contains GM-only lines (listed in the Note column); those passages stay GM-only.
 
-**Status method (authority mapping).** A section takes its status from the first applicable source:
+**Status method (authority mapping).** A section takes its status from the first applicable source: **CF-318 controlling clarification:** apply the most specific recorded owner decision and explicit record/row classification before section or package inheritance. A container or list cannot activate its Proposed or unresolved children; a `(P)` marker alone establishes neither permission nor status. Reference pointers, examples and historical decisions do not supply operative rule text. Where authority remains unresolved, withhold the affected provision.
 
 1. **E, explicit.** The section's own heading or `Status` line states Approved, Provisional, Proposed, Superseded or Mixed.
 2. **K, package or decision authority.** The section lies in a file (or, where the file lists scope, in a section) that an accepted owner package or decision approves: an accepted U-series package (Phase 1 Owner Approval Register), an accepted E-series milestone, an accepted supplementary package or a binding clarification, as recorded in the owning [Canon Register](CANON-REGISTER.md) entry. The authority is named in the file's key line (A1, A2, A3). The package approval is applied to the section as **Approved**, and nowhere else.
@@ -17,7 +17,7 @@
 
 Package approvals recognize the authority (CF-172 resistance procedure, E03-M1, the twenty-five fields, ability action economy and the other accepted packages); they do not re-approve anything, and for the U01 to U17 packages the register's own words, "individual source classifications retained", still apply to the marked provisions. A K row is a statement that the section falls inside an approved package, not a fresh review of the section's mechanical content.
 
-**Totals:** 1985 operative sections in 65 files. Audience: Shared 1689, Shared* 5, GM 291. Status: Approved 1619, Mixed 293, Provisional 35, Proposed 37, Superseded 1, Unresolved 0. Status basis: E 78, K 1441, KM 262, R 204, N 0. Before CF-305 (CF-304 rebuild): 1933 sections; Approved 1444, Mixed 279, Provisional 16, Proposed 19, Superseded 1, Unresolved 174; status basis E 78, K 1411, KM 270, N 174. Before CF-304: Approved 48, Provisional 6, Proposed 19, Superseded 1, Unresolved 1,859. Closing Package 2 reconciliation (CF-305, 2026-12-25): the 174 Unresolved rows were given explicit dispositions (153 in six Game Master files, 9 Factions and Followers, 7 Competency Assessment Approval, 5 Occupational Attribute Development), 7 incorrectly Mixed rows became Approved, 52 omitted operative sections were added, and the F17B, F17C, F18B and Economics marketplace rows were reclassified; see [Index Rebuild Record](../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/Authority%20Reconciliation/Index%20Rebuild%20Record.md). Final owner decisions (CF-307, 2026-12-25): 1985 sections; Approved 1618, Mixed 294, Provisional 35, Proposed 37, Superseded 1, Unresolved 0; status basis E 78, K 1440, KM 260, R 207, N 0. Changes from the CF-305 state: CAN-001 F10A moved from Approved to Mixed (scope Approved, working procedures Provisional, O-2), and F07A and F10B (already Mixed) changed status basis from KM to R; the other 21 updated rows carry added notes only (the Defending against an NPC Group row was already Mixed with basis R). No row was added, removed or reclassified as Unresolved; the 174 formerly Unresolved rows keep their dispositions.
+**Totals:** 1985 operative sections in 65 files. Audience: Shared 1689, Shared* 5, GM 291. Status: Approved 1619, Mixed 293, Provisional 35, Proposed 37, Superseded 1, Unresolved 0. Status basis: E 78, K 1441, KM 262, R 204, N 0. Before CF-305 (CF-304 rebuild): 1933 sections; Approved 1444, Mixed 279, Provisional 16, Proposed 19, Superseded 1, Unresolved 174; status basis E 78, K 1411, KM 270, N 174. Before CF-304: Approved 48, Provisional 6, Proposed 19, Superseded 1, Unresolved 1,859. Closing Package 2 reconciliation (CF-305, 2026-12-25): the 174 Unresolved rows were given explicit dispositions (153 in six Game Master files, 9 Factions and Followers, 7 Competency Assessment Approval, 5 Occupational Attribute Development), 7 incorrectly Mixed rows became Approved, 52 omitted operative sections were added, and the F17B, F17C, F18B and Economics marketplace rows were reclassified; see [Index Rebuild Record](../Validation/Release%20Acceptance/Closing%20Package%202%20Evidence/Authority%20Reconciliation/Index%20Rebuild%20Record.md). Final owner decisions (CF-307, 2026-12-25): 1985 sections; Approved 1618, Mixed 294, Provisional 35, Proposed 37, Superseded 1, Unresolved 0; status basis E 78, K 1440, KM 260, R 207, N 0. Changes from the CF-305 state: CAN-001 F10A moved from Approved to Mixed (scope Approved, working procedures Provisional, O-2), and F07A and F10B (already Mixed) changed status basis from KM to R; the other 21 updated rows carry added notes only (the Defending against an NPC Group row was already Mixed with basis R). No row was added, removed or reclassified as Unresolved; the 174 formerly Unresolved rows keep their dispositions. **CF-318 targeted reconciliation (2026-12-31):** 1985 rows; Approved 1603, Mixed 297, Unresolved 3, Provisional 36, Proposed 45, Superseded 1; status basis K 1422, KM 243, E 77, R 243. Three explicitly unresolved reference/procedure rows remain inactive. Specific passage/record classifications take precedence over list or package status; a mixed section never confers approval on an unresolved or proposed child. See CF-318, IS-028–034.
 
 ## Rules and Mechanics/Abilities and Talents.md (owner CAN-057)
 
@@ -110,7 +110,7 @@ Controlling authority keys for this file: **A1** = Package U06: Phase 1 Owner Ap
 | CAN-001#10-validation-addendum |  | 10. Validation addendum | Shared | D | Approved | K | A1 |  |
 | CAN-001#approved-supporting-prerequisite-equivalency--2026-11-26 |  | Approved supporting-prerequisite equivalency — 2026-11-26 | Shared | D | Approved | E | E |  |
 | CAN-001#approved-cdr-revision--2026-11-26 |  | Approved CDR revision — 2026-11-26 | Shared | D | Approved | E | E |  |
-| CAN-001#post-play-corrections-p |  | Post-play corrections (P) | Shared | D | Mixed | KM | A1 | marked provisions at lines 338, 341, 343 |
+| CAN-001#post-play-corrections-p |  | Post-play corrections (P) | Shared | D | Unresolved | R | A1 | CF-318: CF-301: no located separate decision; section inactive until owner explicitly approves procedure; existing approved advancement rules unchanged. |
 | CAN-001#f10a--everyday-life-and-personal-development | F10A (section id, repeated) | F10A — Everyday life and personal development | Shared | D | Mixed | R | R | Final owner decisions 2026-12-25 (CF-307) O-2: scope Approved (U06-13); working procedures Provisional, playtest required (CF-301); no blanket promotion |
 | CAN-001#1-structured-downtime-block-51 |  | 1. Structured downtime (Block 5.1) | Shared | D | Approved | K | A1 |  |
 | CAN-001#2-personal-and-group-objectives-block-52 |  | 2. Personal and group objectives (Block 5.2) | Shared | D | Approved | K | A1 |  |
@@ -188,7 +188,7 @@ Controlling authority keys for this file: **A1** = Package U17: Phase 1 Owner Ap
 | CAN-002#5c-i-approval-of-the-verified-energy-conversions-author-approved-2026-12-10-c5 |  | 5c-i. Approval of the verified energy conversions (author-approved 2026-12-10, C5) | Shared | D | Approved | K | A1 |  |
 | CAN-002#5c-ii-r-02--additional-food-conversions-author-approved-2026-12-12 |  | 5c-ii. R-02 — Additional food conversions (author-approved 2026-12-12) | Shared | D | Approved | K | A1 |  |
 | CAN-002#5d-food-price-policy-and-comparison-approved-2026-12-08-the-comparison-table-is-proposed |  | 5d. Food price policy and comparison (approved 2026-12-08; the comparison table is PROPOSE | Shared | D | Mixed | KM | A1 | marked provisions at lines 205, 215, 217 |
-| CAN-002#6-livestock-structure-approved-2026-12-08-biological-figures-proposed |  | 6. Livestock (structure approved 2026-12-08; biological figures PROPOSED) | Shared | D | Mixed | KM | A1 | marked provisions at lines 240 |
+| CAN-002#6-livestock-structure-approved-2026-12-08-biological-figures-proposed |  | 6. Livestock (structure approved 2026-12-08; biological figures PROPOSED) | Shared | D | Mixed | R | A1 | CF-318: U17-18 approved livestock framework; figures and underfeeding/output defaults Proposed inactive except expressly approved water references F19A §6a; approved limitation documentation not approval of values. |
 | CAN-002#7-profiles |  | 7. Profiles | Shared | D | Approved | K | A1 |  |
 | CAN-002#9a-output-to-wage-comparison-and-what-production-means-approved-2026-12-09-rf-70-option-a |  | 9a. Output-to-wage comparison and what production means (approved 2026-12-09, RF-70 Option | Shared | D | Approved | K | A1 |  |
 | CAN-002#10-open-decisions-for-the-creator |  | 10. Open decisions for the creator | Shared | D | Approved | K | A1 |  |
@@ -606,7 +606,7 @@ Controlling authority keys for this file: **A1** = Package U17: Phase 1 Owner Ap
 | CAN-008#3-competencies-materials-and-equipment-existing-records-only |  | 3. Competencies, materials and equipment (existing records only) | Shared | D | Mixed | KM | A1 | marked provisions at lines 269 |
 | CAN-008#4-consequences-for-the-author |  | 4. Consequences for the author | Shared | D | Approved | K | A1 |  |
 | CAN-008#5-open-decisions |  | 5. Open decisions | Shared | D | Mixed | KM | A1 | marked provisions at lines 277 |
-| CAN-008#6-crew-valuation-profile-mechanization-and-infrastructure-provisional-adjustable-defaults-dr-06-to-dr-09-added-2026-12-07 |  | 6. Crew valuation, profile mechanization and infrastructure (Provisional adjustable defaul | Shared | D | Provisional | E | E |  |
+| CAN-008#6-crew-valuation-profile-mechanization-and-infrastructure-provisional-adjustable-defaults-dr-06-to-dr-09-added-2026-12-07 |  | 6. Crew valuation, profile mechanization and infrastructure (Provisional adjustable defaul | Shared | D | Mixed | R | E | CF-318: CF-297 and DR-06/07/08/09: scoped provisional values, approved precedence, unapproved remainder Proposed; later U17 controls. |
 | CAN-008#61-five-things-kept-apart |  | 6.1 Five things kept apart | Shared | D | Approved | K | A1 |  |
 | CAN-008#62-mixed-competency-crew-value-profile-value-unit |  | 6.2 Mixed-competency crew value (profile value unit) | Shared | D | Mixed | E | E |  |
 | CAN-008#63-profile-mechanization |  | 6.3 Profile mechanization | Shared | D | Approved | K | A1 |  |
@@ -616,7 +616,7 @@ Controlling authority keys for this file: **A1** = Package U17: Phase 1 Owner Ap
 | CAN-008#64a-infrastructure-rates-author-decision-dr-08-worked-examples-and-findings |  | 6.4a Infrastructure rates: author decision DR-08, worked examples and findings | Shared | D | Mixed | KM | A1 | marked provisions at lines 358, 390, 392, 401, 403 |
 | CAN-008#64b-competency-mapping-author-decision-d1-2026-12-09 |  | 6.4b Competency mapping: author decision D1 (2026-12-09) | Shared | D | Approved | K | A1 |  |
 | CAN-008#65-design-notes-74-reconciliation |  | 6.5 DESIGN-NOTES 7.4 reconciliation | Shared | D | Approved | K | A1 |  |
-| CAN-008#65a-source-authority-and-generic-size-class-reconciliation-author-decision-dr-09-2026-12-09 |  | 6.5a Source authority and generic size-class reconciliation (author decision DR-09, 2026-1 | Shared | D | Mixed | KM | A1 | marked provisions at lines 420, 422, 426, 431 |
+| CAN-008#65a-source-authority-and-generic-size-class-reconciliation-author-decision-dr-09-2026-12-09 |  | 6.5a Source authority and generic size-class reconciliation (author decision DR-09, 2026-1 | Shared | D | Mixed | R | A1 | CF-318: DR-09 approved precedence; DR-06/07/08 scoped provisional values; all unapproved portions Proposed; old comparison examples subject to later U17 and §6.5b. |
 | CAN-008#65b-generic-size-classes-base-profiles-and-the-wall-author-decision-d2-2026-12-09 |  | 6.5b Generic size classes: base, profiles and the wall (author decision D2, 2026-12-09) | Shared | D | Approved | K | A1 |  |
 | CAN-008#65c-ladder-governs-crews-projects-above-scale-10-are-divided-author-decision-2026-12-09-rf-47 |  | 6.5c Ladder governs crews; projects above scale 10 are divided (author decision 2026-12-09 | Shared | D | Mixed | KM | A1 | marked provisions at lines 473, 477 |
 | CAN-008#7-block-3-ordinary-construction-at-the-table-author-direction-2026-12-09 |  | 7. Block 3: ordinary construction at the table (author direction 2026-12-09) | Shared | D | Approved | K | A1 |  |
@@ -625,18 +625,18 @@ Controlling authority keys for this file: **A1** = Package U17: Phase 1 Owner Ap
 | CAN-008#7b-optional-material-planning-exercise-provisional-r-0334-and-710 |  | 7b. Optional material planning exercise (provisional R-03.3–4 and 7–10) | Shared | D | Mixed | KM | A1 | marked provisions at lines 526, 564 |
 | CAN-008#f22h--construction-materials-trade-units-and-equipment-mixed-classified-by-provision-cf-297 | F22H (section id) | F22H — Construction materials, trade units and equipment (Mixed, classified by provision;  | Shared | D | Mixed | E | E |  |
 | CAN-008#1-reuse-before-adding |  | 1. Reuse before adding | Shared | D | Approved | K | A1 |  |
-| CAN-008#2-forms-trade-units-and-packages |  | 2. Forms, trade units and packages | Shared | D | Approved | K | A1 |  |
-| CAN-008#3-profile-vu-approved-framework-only |  | 3. Profile VU (approved framework only) | Shared | D | Approved | K | A1 |  |
-| CAN-008#4-equipment |  | 4. Equipment | Shared | D | Approved | K | A1 |  |
-| CAN-008#5-historical-eligibility-and-availability |  | 5. Historical eligibility and availability | Shared | D | Mixed | KM | A1 | marked provisions at lines 627 |
-| CAN-008#6-check-against-the-property-model |  | 6. Check against the property model | Shared | D | Approved | K | A1 |  |
+| CAN-008#2-forms-trade-units-and-packages |  | 2. Forms, trade units and packages | Shared | D | Mixed | R | A1 | CF-318: DR-14 approved 17 form/trade-unit/package definitions; masses, shipping and unapproved conversions Proposed; RF-05/07 scoped valuations only. |
+| CAN-008#3-profile-vu-approved-framework-only |  | 3. Profile VU (approved framework only) | Shared | D | Mixed | R | A1 | CF-318: Approved pricing framework and scoped §9 valuations; illustrative labor assumptions not approved as production durations. |
+| CAN-008#4-equipment |  | 4. Equipment | Shared | D | Proposed | R | A1 | CF-318: All six equipment records inactive per DR-14, §8; no stock, price, mass, requirement or availability implied. |
+| CAN-008#5-historical-eligibility-and-availability |  | 5. Historical eligibility and availability | Shared | D | Proposed | R | A1 | CF-318: Proposed availability/eligibility application; approved F18 price procedures are pointers, not approval of the application. |
+| CAN-008#6-check-against-the-property-model |  | 6. Check against the property model | Shared | D | Proposed | R | A1 | CF-318: Proposed take-off illustration only; RF-05 wire valuation does not approve quantity or bill of materials. |
 | CAN-008#7-decision-history |  | 7. Decision history | Shared | D | Approved | K | A1 |  |
-| CAN-008#8-decision-of-2026-12-09-dr-14 |  | 8. Decision of 2026-12-09 (DR-14) | Shared | D | Mixed | KM | A1 | marked provisions at lines 636 |
-| CAN-008#9-pricing-completion-author-directive-2026-12-10-rf-05-and-rf-07 |  | 9. Pricing completion (author directive 2026-12-10, RF-05 and RF-07) | Shared | D | Mixed | KM | A1 | marked provisions at lines 639 |
+| CAN-008#8-decision-of-2026-12-09-dr-14 |  | 8. Decision of 2026-12-09 (DR-14) | Shared | D | Mixed | R | A1 | CF-318: Historical decision: 17 definition approvals stand; held prices subject to later scoped §9 approvals; all other specifications Proposed. |
+| CAN-008#9-pricing-completion-author-directive-2026-12-10-rf-05-and-rf-07 |  | 9. Pricing completion (author directive 2026-12-10, RF-05 and RF-07) | Shared | D | Mixed | R | A1 | CF-318: Exact scoped valuations approved, economic assumptions valuation-only; take-off/eligibility/equipment/specifications Proposed; no universal pricing. |
 | CAN-008#exact-price-lookup-for-9 |  | Exact price lookup for §9 | Shared | D | Approved | K | A1 |  |
 | CAN-008#calibration-limits |  | Calibration limits | Shared | D | Approved | K | A1 |  |
 | CAN-008#construction-quantity-and-valuation-assumptions--proposed |  | Construction quantity and valuation assumptions — Proposed | Shared | D | Proposed | E | E |  |
-| CAN-008#reference-details |  | Reference Details | Shared | D | Mixed | R | A1 | inherited Blackbox reference configuration data (CF-031, CF-299 part 2); availability basis applied as Proposed; ASSUMPTION masses keep source classification; not a universal default; Added by Closing Package 2 index rebuild (R-11): Omitted Index Sections.md |
+| CAN-008#reference-details |  | Reference Details | Shared | D | Mixed | R | A1 | CF-318: Approved §8 form/package definitions and scoped §9 valuations only; mass/shipping/availability/eligibility/equipment and unapproved assumptions Proposed inactive; no universal default. |
 | CAN-008#calibration |  | Calibration | Shared | D | Approved | K | A1 |  |
 | CAN-008#author-rulings-d9-2026-12-13 |  | Author rulings D9 (2026-12-13) | Shared | D | Approved | K | A1 |  |
 
@@ -685,15 +685,15 @@ Controlling authority keys for this file: **A1** = Package U16: Phase 1 Owner Ap
 | CAN-009#crafting-disciplines-and-material-lots--proposed |  | Crafting disciplines and material lots — Proposed | Shared | D | Proposed | E | E |  |
 | CAN-009#units |  | Units | Shared | D | Approved | K | A1 |  |
 | CAN-009#disciplines |  | Disciplines | Shared | D | Approved | K | A1 |  |
-| CAN-009#materials |  | Materials | Shared | D | Approved | K | A1 |  |
+| CAN-009#materials |  | Materials | Shared | D | Proposed | R | A1 | CF-318: All table records marked proposed (lines 872-958); no inventory, stock, prices or mechanics approved. |
 | CAN-009#from-a-package-to-an-inventory-entry |  | From a package to an inventory entry | Shared | D | Approved | K | A1 |  |
 | CAN-009#container-and-package-crosswalk--proposed |  | Container and package crosswalk — Proposed | Shared | D | Proposed | E | E |  |
 | CAN-009#conditional-container-references |  | Conditional container references | Shared | D | Approved | K | A1 |  |
 | CAN-009#r-02-package-accounting-clarification--author-approved-2026-12-12 |  | R-02 package accounting clarification — author-approved 2026-12-12 | Shared | D | Approved | K | A1 |  |
-| CAN-009#unresolved-package-references |  | Unresolved package references | Shared | D | Approved | K | A1 |  |
+| CAN-009#unresolved-package-references |  | Unresolved package references | Shared | D | Mixed | R | A1 | CF-318: Approved D8 hold at line 1032; conversion records 1036-1082 unresolved inactive, not approved package data. |
 | CAN-009#material-packages-and-specialty-tool-quotes--proposed |  | Material packages and specialty tool quotes — Proposed | Shared | D | Proposed | E | E |  |
-| CAN-009#material-packages |  | Material packages | Shared | D | Approved | K | A1 |  |
-| CAN-009#specialist-tool-candidates |  | Specialist tool candidates | Shared | D | Mixed | KM | A1 | marked provisions at lines 2811, 2831, 2851, 2871, 2890, 2909… |
+| CAN-009#material-packages |  | Material packages | Shared | D | Proposed | R | A1 | CF-318: All 85 package records marked proposed (1094-2793), inactive. |
+| CAN-009#specialist-tool-candidates |  | Specialist tool candidates | Shared | D | Proposed | R | A1 | CF-318: Proposed historical candidates inactive; retired duplicate remains retired. |
 | CAN-009#core-crafting-projects-and-output-definitions--proposed |  | Core crafting projects and output definitions — Proposed | Shared | D | Proposed | E | E |  |
 | CAN-009#output-definitions |  | Output definitions | Shared | D | Approved | K | A1 |  |
 | CAN-009#recipes |  | Recipes | Shared | D | Approved | K | A1 |  |
@@ -762,7 +762,7 @@ Controlling authority keys for this file: **A1** = Package U13: Phase 1 Owner Ap
 | CAN-011#1-universal-economic-framework |  | 1. Universal economic framework | Shared | D | Approved | K | A1 |  |
 | CAN-011#2-universal-currency-system |  | 2. Universal currency system | Shared | D | Approved | K | A1 |  |
 | CAN-011#3-universal-transaction-procedure |  | 3. Universal transaction procedure | Shared | D | Approved | K | A1 |  |
-| CAN-011#4-market-conditions-and-scarcity |  | 4. Market conditions and scarcity | Shared | D | Approved | K | A1 |  |
+| CAN-011#4-market-conditions-and-scarcity |  | 4. Market conditions and scarcity | Shared | D | Mixed | R | A1 | CF-318: CF-089 U21-D11: approved price table; crisis factors at line 86 Proposed inactive. |
 | CAN-011#5-starting-wealth |  | 5. Starting wealth | Shared | D | Approved | K | A1 |  |
 | CAN-011#6-income-and-employment |  | 6. Income and employment | Shared | D | Approved | K | A1 |  |
 | CAN-011#7-lifestyle-and-living-expenses |  | 7. Lifestyle and living expenses | Shared | D | Approved | K | A1 |  |
@@ -774,11 +774,11 @@ Controlling authority keys for this file: **A1** = Package U13: Phase 1 Owner Ap
 | CAN-011#13-economic-complexity-configurations |  | 13. Economic complexity configurations | Shared | D | Approved | K | A1 |  |
 | CAN-011#14-decisions-requiring-approval |  | 14. Decisions requiring approval | Shared | D | Mixed | KM | A1 | marked provisions at lines 284, 316 |
 | CAN-011#related-authority-and-source-qualifications |  | Related authority and source qualifications | Shared | D | Approved | K | A1 |  |
-| CAN-011#u13--rebuilt-universal-procedures |  | U13 — Rebuilt universal procedures | Shared | D | Approved | K | A1 |  |
+| CAN-011#u13--rebuilt-universal-procedures |  | U13 — Rebuilt universal procedures | Shared | D | Mixed | R | A1 | CF-318: CF-089 governs F18C; all limits/crisis factors/thresholds/restrictions inactive; no assumed approval by summary. |
 | CAN-011#economic-reference-procedures |  | Economic reference procedures | Shared | D | Mixed | KM | A1 | marked provisions at lines 331 |
-| CAN-011#owner-approved-universal-application--u13 |  | Owner-approved universal application — U13 | Shared | D | Approved | K | A1 |  |
+| CAN-011#owner-approved-universal-application--u13 |  | Owner-approved universal application — U13 | Shared | D | Mixed | R | A1 | CF-318: CF-089 controls crisis and quota references; do not activate proposals. |
 | CAN-011#catalogue-lookup-across-profile-behaviors |  | Catalogue lookup across profile behaviors | Shared | D | Mixed | KM | A1 | marked provisions at lines 351 |
-| CAN-011#paper-market-and-household-reconciliation |  | Paper market and household reconciliation | Shared* | M | Approved | K | A1 | GM-only lines 369-373 |
+| CAN-011#paper-market-and-household-reconciliation |  | Paper market and household reconciliation | Shared* | M | Mixed | R | A1 | CF-318: GM-only lines 369-373 retained; line 367 is inactive quota illustration and approved price example only under CF-089. |
 | CAN-011#f18-economics-and-trade | F18 (section id, repeated) | F18 Economics and Trade | Shared | D | Approved | K | A1 |  |
 | CAN-011#markets-and-value |  | Markets and value | Shared | D | Approved | K | A1 |  |
 | CAN-011#transactions |  | Transactions | Shared | D | Approved | K | A1 |  |
@@ -808,14 +808,14 @@ Controlling authority keys for this file: **A1** = Package U13: Phase 1 Owner Ap
 | CAN-011#5a-financing-at-character-creation-author-decision-rf-01-2026-12-09 |  | 5a. Financing at character creation (author decision RF-01, 2026-12-09) | Shared | D | Approved | K | A1 |  |
 | CAN-011#7-repossession-and-campaign-scoped-financial-history-owner-direction-2026-12-03 |  | 7. Repossession and campaign-scoped financial history (owner direction, 2026-12-03) | Shared | D | Approved | K | A1 |  |
 | CAN-011#8-reconciled-financing-boundaries |  | 8. Reconciled financing boundaries | Shared | D | Approved | K | A1 |  |
-| CAN-011#f18c-disrupted-market-profile-market-procedure-and-gm-worksheet | F18C (section id) | F18C disrupted-market profile market procedure and GM worksheet | Shared | D | Mixed | KM | A1 | marked provisions at lines 592 |
+| CAN-011#f18c-disrupted-market-profile-market-procedure-and-gm-worksheet | F18C (section id) | F18C disrupted-market profile market procedure and GM worksheet | Shared | D | Mixed | R | A1 | CF-318: CF-089 U21-D11: approved states and 75% rate; proposed quota/crisis/threshold/restriction/anti-exploit provisions inactive. |
 | CAN-011#1-market-state-per-market-and-supply-category |  | 1. Market state (per market and supply category) | Shared | D | Approved | K | A1 |  |
-| CAN-011#2-price |  | 2. Price | Shared | D | Approved | K | A1 |  |
-| CAN-011#3-purchase-and-rationing-limits-by-category |  | 3. Purchase and rationing limits by category | Shared | D | Approved | K | A1 |  |
-| CAN-011#4-selling-to-a-market |  | 4. Selling to a market | Shared | D | Approved | K | A1 |  |
-| CAN-011#5-gm-worksheet |  | 5. GM worksheet | Shared | D | Approved | K | A1 |  |
-| CAN-011#validation-cases-all-in-dollars |  | Validation cases (all in dollars) | Shared | D | Approved | K | A1 |  |
-| CAN-011#decision-of-2026-12-09-dr-20 |  | Decision of 2026-12-09 (DR-20) | Shared | D | Mixed | KM | A1 | marked provisions at lines 678 |
+| CAN-011#2-price |  | 2. Price | Shared | D | Mixed | R | A1 | CF-318: Lines 621-630 approved ordinary states and calculation; line 632 crisis proposal inactive (CF-089). |
+| CAN-011#3-purchase-and-rationing-limits-by-category |  | 3. Purchase and rationing limits by category | Shared | D | Proposed | R | A1 | CF-318: Entire section inactive under CF-089; no rolling quota or ledger. |
+| CAN-011#4-selling-to-a-market |  | 4. Selling to a market | Shared | D | Mixed | R | A1 | CF-318: CF-089: adjustable 75% baseline approved; actual demand and available funds constrain sale; rolling quota and additional restrictions/anti-exploit proposals inactive (651-657). |
+| CAN-011#5-gm-worksheet |  | 5. GM worksheet | Shared | D | Approved | R | A1 | CF-318: GM reference for approved market-state procedure only; no quota bookkeeping. |
+| CAN-011#validation-cases-all-in-dollars |  | Validation cases (all in dollars) | Shared | D | Mixed | R | A1 | CF-318: Cases 5 and 6 (675-676) are inactive proposal tests; remaining cases are reference illustrations, not additional rules. |
+| CAN-011#decision-of-2026-12-09-dr-20 |  | Decision of 2026-12-09 (DR-20) | Shared | D | Mixed | R | A1 | CF-318: Historical DR-20 classifications at line 680; later CF-089 controls; no activation from historical record. |
 | CAN-011#proposed-food-price-comparisons |  | Proposed food price comparisons | Shared | D | Proposed | E | E |  |
 | CAN-011#no-change |  | No Change | Shared | D | Approved | K | A1 |  |
 | CAN-011#excluded |  | Excluded | Shared | D | Approved | K | A1 |  |
@@ -835,7 +835,7 @@ Controlling authority keys for this file: **A1** = Package U13: Phase 1 Owner Ap
 | CAN-011#gm-10--economy-scarcity-and-monthly-finances | GM-10 (section id, repeated) | GM-10 — Economy, Scarcity and Monthly Finances | GM | H | Approved | K | A1 |  |
 | CAN-011#starting-funds-contemporary-us-baseline-2026 |  | Starting funds (contemporary US baseline, 2026) | Shared | D | Approved | K | A1 |  |
 | CAN-011#once-per-month-accounting |  | Once-per-month accounting | Shared | D | Approved | K | A1 |  |
-| CAN-011#scarcity-and-access-f18 | F18 (section id, repeated) | Scarcity and access (F18) | Shared | D | Mixed | KM | A1 | marked provisions at lines 1094 |
+| CAN-011#scarcity-and-access-f18 | F18 (section id, repeated) | Scarcity and access (F18) | Shared | D | Mixed | R | A1 | CF-318: Approved ordinary factors; line 1096 crisis factors Proposed inactive under CF-089. |
 | CAN-011#optional-means-alternative-never-combine-with-cash-accounting |  | Optional Means alternative (never combine with cash accounting) | Shared | D | Approved | K | A1 |  |
 | CAN-011#local-market-card |  | Local market card | Shared | D | Approved | K | A1 |  |
 | CAN-011#purchase-financing-quick-reference-f18b | F18B (section id, repeated) | Purchase financing quick reference (F18B) | Shared | D | Mixed | KM | A1 | marked provisions at lines 1113 |
@@ -847,7 +847,7 @@ Controlling authority keys for this file: **A1** = Package U13: Phase 1 Owner Ap
 | CAN-011#checkout-defaults |  | Checkout defaults | GM | M | Proposed | R | A1 | Economics GM block 'Fictional marketplace operations': 'Proposed campaign defaults for GM review ... Not playtested' (line 1134); inactive; Mixed Rows and Conflicts.md section 2 |
 | CAN-011#logistics |  | Logistics | GM | M | Proposed | R | A1 | Economics GM block 'Fictional marketplace operations': 'Proposed campaign defaults for GM review ... Not playtested' (line 1134); inactive; Mixed Rows and Conflicts.md section 2 |
 | CAN-011#behavior-by-profile-behavior |  | Behavior by profile behavior | GM | M | Proposed | R | A1 | Economics GM block 'Fictional marketplace operations': 'Proposed campaign defaults for GM review ... Not playtested' (line 1134); inactive; Mixed Rows and Conflicts.md section 2 |
-| CAN-011#cross-system-reconciliation-addendum |  | Cross-system reconciliation addendum | GM | M | Mixed | R | A1 | Cross-system reconciliation addendum restates approved F17 and F18 rules and references Proposed defaults; Mixed Rows and Conflicts.md section 2 |
+| CAN-011#cross-system-reconciliation-addendum |  | Cross-system reconciliation addendum | GM | M | Mixed | R | A1 | CF-318: GM-only reference pointers to approved owning rules; tax/shipping/checkout defaults Proposed inactive (1158-1159); no independent approval. |
 | CAN-011#cindrix-financial-purchase-financing-2026-12-03 |  | Cindrix Financial purchase financing (2026-12-03) | GM | M | Approved | K | A1 |  |
 | CAN-011#repossession-history-and-subsequent-financing |  | Repossession history and subsequent financing | GM | M | Approved | K | A1 |  |
 | CAN-011#basic-banking-checkout |  | Basic banking checkout | GM | M | Approved | K | A1 |  |
@@ -980,8 +980,8 @@ Controlling authority keys for this file: **A1** = Package U01: Phase 1 Owner Ap
 | CAN-013#historical-section-numbers |  | Historical section numbers | Shared | D | Approved | K | A1 |  |
 | CAN-013#where-each-rule-code-lives |  | Where each rule code lives | Shared | D | Approved | K | A1 |  |
 | CAN-013#2026-11-26-rule-update |  | 2026-11-26 rule update | Shared | D | Approved | K | A1 |  |
-| CAN-013#block-3-glossary-supplement-p |  | Block 3 glossary supplement (P) | Shared | D | Mixed | KM | A1 | marked provisions at lines 666, 668, 672, 673, 675, 677… |
-| CAN-013#block-3-ownership-expansion-p |  | Block 3 ownership expansion (P) | Shared | D | Mixed | KM | A1 | marked provisions at lines 719, 729, 754 |
+| CAN-013#block-3-glossary-supplement-p |  | Block 3 glossary supplement (P) | Shared | D | Unresolved | R | A1 | CF-318: Reference only, no independent rule authority; CF-301 glossary marker ruling itself binding. Separate glossary wording approval not located; owning rules control. |
+| CAN-013#block-3-ownership-expansion-p |  | Block 3 ownership expansion (P) | Shared | D | Unresolved | R | A1 | CF-318: Reference only, no independent rule authority; separate book subdivision approval not located; owning rules control. |
 | CAN-013#handbook-rule-references-2026-12-03 |  | Handbook rule references (2026-12-03) | Shared | D | Approved | K | A1 |  |
 | CAN-013#proposed-rule-references-2026-12-07-none-approved-unless-stated |  | Proposed rule references (2026-12-07; none approved unless stated) | Shared | D | Proposed | E | E |  |
 | CAN-013#repository-architecture-note--nonmechanical-documentation-amendment-2026-12-22 |  | Repository architecture note — nonmechanical documentation amendment (2026-12-22) | Shared | D | Approved | K | A1 |  |
@@ -1097,7 +1097,7 @@ Controlling authority keys for this file: **A1** = Package U12: Phase 1 Owner Ap
 | CAN-015#7-equipment-quality |  | 7. Equipment quality | Shared | D | Mixed | KM | A1 | marked provisions at lines 203, 205 |
 | CAN-015#8-equipment-availability |  | 8. Equipment availability | Shared | D | Approved | K | A1 |  |
 | CAN-015#9-historical-and-technological-applicability |  | 9. Historical and technological applicability | Shared | D | Approved | K | A1 |  |
-| CAN-015#10-magical-and-specialized-equipment |  | 10. Magical and specialized equipment | Shared | D | Mixed | KM | A1 | marked provisions at lines 265 |
+| CAN-015#10-magical-and-specialized-equipment |  | 10. Magical and specialized equipment | Shared | D | Mixed | R | A1 | CF-318: CF-290/295 acceptance removes stale waiting language; illustrative properties remain Proposed; accepted scoped elective E05-M2/E14-M2/E15-M1 rules govern. |
 | CAN-015#11-inventory-complexity-configurations |  | 11. Inventory complexity configurations | Shared | D | Mixed | KM | A1 | marked provisions at lines 282 |
 | CAN-015#12-decisions-requiring-approval |  | 12. Decisions requiring approval | Shared | D | Mixed | KM | A1 | marked provisions at lines 288 |
 | CAN-015#related-authority-and-source-qualifications |  | Related authority and source qualifications | Shared | D | Approved | K | A1 |  |
@@ -1149,7 +1149,7 @@ Controlling authority keys for this file: **A1** = Package U12: Phase 1 Owner Ap
 | CAN-015#looking-up-a-kit-when-the-supporting-eq-table-has-no-row |  | Looking up a kit when the supporting EQ table has no row | Shared | D | Approved | K | A1 |  |
 | CAN-015#eq-146--distinct-kit-versions |  | EQ-146 — distinct kit versions | Shared | D | Approved | K | A1 |  |
 | CAN-015#dr-17--approved-bundle-provisional-values-as-marked |  | DR-17 — Approved bundle, provisional values as marked | Shared | D | Approved | E | E |  |
-| CAN-015#earlier-proposal--veterinary-and-animal-handling-kit |  | Earlier proposal — Veterinary and animal-handling kit | Shared | D | Approved | K | A1 |  |
+| CAN-015#earlier-proposal--veterinary-and-animal-handling-kit |  | Earlier proposal — Veterinary and animal-handling kit | Shared | D | Proposed | R | A1 | CF-318: Earlier proposal record explicitly Proposed; later approved catalogue/rules retain authority. |
 | CAN-015#equipment-archetype-reference--partial |  | Equipment archetype reference — partial | Shared | D | Approved | K | A1 |  |
 | CAN-015#estimation-policy-approved-2026-11-25 |  | Estimation policy (approved 2026-11-25) | Shared | D | Approved | K | A1 |  |
 | CAN-015#communications |  | Communications | Shared | D | Approved | K | A1 |  |
@@ -1417,7 +1417,7 @@ Controlling authority keys for this file: **A1** = Package U21: CF-079 to CF-103
 | CAN-020#independent-selections-and-non-preset-controls |  | Independent selections and non-preset controls | Shared | D | Approved | K | A1 |  |
 | CAN-020#universal-invariants-across-all-six-presets |  | Universal invariants across all six presets | Shared | D | Approved | K | A1 |  |
 | CAN-020#dependency-and-incompatibility-closure-requirements |  | Dependency and incompatibility closure requirements | Shared | D | Approved | K | A1 |  |
-| CAN-020#module-configuration-table |  | Module configuration table | Shared | D | Mixed | KM | A1 | marked provisions at lines 596, 599, 604, 638, 639, 640… |
+| CAN-020#module-configuration-table |  | Module configuration table | Shared | D | Mixed | R | A1 | CF-318: Existing row-level authority retained; rows 655-668 Proposed inactive; F18B numbers Proposed; no preset or Custom activates proposed data; controlling owning rules prevail. |
 | CAN-020#f28a--hero-resource-decision-and-the-optional-resolve-module | F28A (section id) | F28A — Hero Resource Decision and the Optional Resolve Module | Shared | D | Mixed | KM | A1 | marked provisions at lines 714, 718 |
 | CAN-020#1-the-question |  | 1. The question | Shared | D | Approved | K | A1 |  |
 | CAN-020#2-what-the-game-already-has |  | 2. What the game already has | Shared | D | Approved | K | A1 |  |
@@ -1533,10 +1533,10 @@ Controlling authority keys for this file: **A1** = Package U17: Phase 1 Owner Ap
 | CAN-021#1-what-this-covers-and-what-it-keeps |  | 1. What this covers and what it keeps | Shared | D | Provisional | R | A1 | inside F22G; CF-297 classifies F22G reference procedures Provisional; Added by Closing Package 2 index rebuild (R-11): Omitted Index Sections.md |
 | CAN-021#2-inputs-each-from-a-recorded-source |  | 2. Inputs, each from a recorded source | Shared | D | Approved | K | A1 |  |
 | CAN-021#3-wages-used |  | 3. Wages used | Shared | D | Approved | K | A1 |  |
-| CAN-021#4-valuation-and-rental-reference |  | 4. Valuation and rental reference | Shared | D | Mixed | KM | A1 | marked provisions at lines 566 |
-| CAN-021#5-no-market-profile-land-use-value |  | 5. No-market profile land use value | Shared | D | Mixed | KM | A1 | marked provisions at lines 579 |
+| CAN-021#4-valuation-and-rental-reference |  | 4. Valuation and rental reference | Shared | D | Provisional | R | A1 | CF-318: DR-11, CF-318: §4 service lives, owner return and productive-value ceiling are provisional reference values; validation outstanding. |
+| CAN-021#5-no-market-profile-land-use-value |  | 5. No-market profile land use value | Shared | D | Provisional | R | A1 | CF-318: DR-13, CF-318: 25% landlord share is provisional; unresolved economic validation. |
 | CAN-021#6-findings |  | 6. Findings | Shared | D | Approved | K | A1 |  |
-| CAN-021#7-open-decisions |  | 7. Open decisions | Shared | D | Approved | K | A1 |  |
+| CAN-021#7-open-decisions |  | 7. Open decisions | Shared | D | Approved | R | A1 | CF-318: Non-normative reference to DR-11/12/13 settled provisional approvals; RF-08 procedure Proposed; remaining findings are validation, not new rules. |
 | CAN-021#8-author-decision-dr-11-and-recorded-findings-2026-12-09 |  | 8. Author decision DR-11 and recorded findings (2026-12-09) | Shared | D | Mixed | KM | A1 | marked provisions at lines 591, 601, 609 |
 | CAN-021#9-author-decision-dr-12-market-profile-wage-mapping-2026-12-09 |  | 9. Author decision DR-12: Market profile wage mapping (2026-12-09) | Shared | D | Mixed | KM | A1 | marked provisions at lines 632, 644 |
 | CAN-021#9a-author-decisions-rf-62-and-rf-64-reference-wage-table-and-disrupted-market-profile-inheritance-2026-12-09-option-b |  | 9a. Author decisions RF-62 and RF-64: reference wage table and disrupted-market profile in | Shared | D | Approved | K | A1 |  |
@@ -2164,7 +2164,7 @@ Controlling authority keys for this file: **A1** = U20-D01, CF-068 (accepted CF-
 | CAN-030#open-world-campaign-creation-procedure |  | Open-world campaign creation procedure | GM | F | Approved | K | A1 |  |
 | CAN-030#optional-campaign-overlays |  | Optional campaign overlays | GM | F | Approved | K | A1 |  |
 | CAN-030#gm-16--session-zero-procedure-and-printable-worksheet | GM-16 (section id) | GM-16 — Session Zero procedure and printable worksheet | GM | F | Approved | E | E |  |
-| CAN-030#gm-handbook-procedure-p |  | GM Handbook procedure (P) | GM | F | Mixed | KM | A1 | marked provisions at lines 77 |
+| CAN-030#gm-handbook-procedure-p |  | GM Handbook procedure (P) | GM | F | Approved | R | A1 | CF-318: CF-068 U20-D01 and CF-077 approved optional GM-16 working guidance; no compulsory Session Zero or new mechanic. Historical marker retained in anchor. |
 | CAN-030#printable-worksheet--one-page-layout-source |  | Printable worksheet — one-page layout source | GM | F | Approved | K | A1 |  |
 | CAN-030#continuity-reference-block-4 |  | Continuity reference (Block 4) | GM | F | Approved | K | A1 |  |
 | CAN-030#gm-14--first-session-checklist | GM-14 (section id) | GM-14 — First-Session Checklist | GM | F | Approved | K | A1 |  |

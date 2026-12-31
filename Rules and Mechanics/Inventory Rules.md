@@ -262,7 +262,7 @@ The Foundation should support additional equipment properties through optional m
 | Advanced device | Energy requirements, operating limitations |
 | Supernatural container | Internal capacity, dimensional properties |
 
-These are proposed equipment extensions, not approved item mechanics. *(E05-M2, E14-M2 and E15-M1, 2026-12-25: the optional modules [Rituals and Enchantment Part 2](Rituals%20and%20Enchantment.md), [Technology Part 2](Technology.md) and [Cybernetics and Augmentation](Augmentation.md) write enchanted, advanced and cybernetic items as ability-record-carrying item records once the owner accepts them; this note is unchanged until then.)*
+These are proposed equipment extensions, not approved item mechanics. *(E05-M2, E14-M2 and E15-M1, 2026-12-25: the optional modules [Rituals and Enchantment Part 2](Rituals%20and%20Enchantment.md), [Technology Part 2](Technology.md) and [Cybernetics and Augmentation](Augmentation.md) were owner-accepted under CF-290 and CF-295. Apply their approved scoped rules for ability-record-carrying items only when the relevant elective module is enabled; this illustrative list does not approve individual item properties or exceptions.)*
 
 For example, a magical container that alters carried weight would require an explicit exception to the encumbrance system.
 
@@ -963,7 +963,7 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 - **Well Supported Weight Oz** — 292
 
 ### Earlier proposal — Veterinary and animal-handling kit
-
+**Historical proposed record; inactive.** This earlier kit proposal does not override the later applicable catalogue or approved rules; no item or quantity is approved here.
 - **No Catalogue Changed** — Yes
 - **Feed Bag Rejected** — Yes
 

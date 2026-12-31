@@ -866,7 +866,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 | TL-0074 | Trailforge field sewing repair kit |
 
 ### Materials
-
+**Proposed material records; inactive.** The following table supplies no approved inventory, stock, prices or mechanical defaults; use separately approved records only.
 | ID | Name | Family | Unit | Status | Availability | Lot required | Availability category | Availability basis |
 |---|---|---|---|---|---|---|---|---|
 | MAT-001 | Untreated softwood stock | Wood | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
@@ -1030,7 +1030,7 @@ For CR-BP-038 write the crop, lot, packets opened, verified usable seed count an
 ### Unresolved package references
 
 **Non-transferable hold (author decision D8, 2026-12-13).** No canonical package data was found in the authorized sources. Each package below stays a single carried item. It can be carried, stored, traded or given as that item, but it cannot be opened into counted stock, converted by mass, or posted into a recipe or planting. **Effect on play:** recipes and sowing that need a count from these packages cannot use them; a character needs a separately acquired lot whose count was recorded when it was obtained. The output CO-BP-045 is held the same way: its check may be narrated, but no output is posted and no inputs are consumed.
-
+**Mixed authority:** the D8 non-transferable hold above is Approved; the following candidate conversions are unresolved and inactive, not approved package data.
 | Sku | Archetype | Candidate materials | Status | Reason |
 |---|---|---|---|---|
 | SKU-0353 | EQ-089 | MAT-067 · MAT-068 | unresolved | Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion. |
@@ -1090,7 +1090,7 @@ For CR-BP-038 write the crop, lot, packets opened, verified usable seed count an
 - **Cost policy** — F18 actual agreed quote controls. For planning, proportional consumed-material cost is package price times consumed quantity divided by net package quantity; report cents rounded only on aggregate estimate. Whole packages purchased are paid in full, unused contents remain stock; no fractional package purchase unless seller agrees. No salvage resale guarantee.
 
 ### Material packages
-
+**Proposed reference packages; inactive.** Every record below is Proposed; no package price, stock or physical quantity is activated by inclusion.
 #### CM-001 · Untreated softwood stock — reference package
 
 - **ID** — CM-001
@@ -2792,7 +2792,7 @@ For CR-BP-038 write the crop, lot, packets opened, verified usable seed count an
 - **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
 
 ### Specialist tool candidates
-
+**Proposed specialist candidates; inactive.** The retired duplicate remains retired; no tool eligibility, prices or stock are approved here.
 #### CT-001 · Leatherworking hand tool set
 
 - **ID** — CT-001

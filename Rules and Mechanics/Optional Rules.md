@@ -584,7 +584,7 @@ Before changing a preset, check the owning rules and layer precedence, module ap
 
 <a id="optional-module-closure-table-compiled-2026-12-13"></a>
 ### Module configuration table
-
+**Mixed status, row by row.** The configuration table is a pointer to owning rules, not independent authority. Proposed rows and parameters are inactive in every preset and Custom; apply only explicitly approved or scoped provisional provisions as declared in their owners.
 *Owner-approved as the one place that states a module's status and how it is switched on (U21-D13, CF-091).* The owning rule stays authoritative for how the module works. The table approves nothing by itself: each status is the owner decision named in its row. **Human playtesting is outstanding for every row.**
 
 **Kinds**

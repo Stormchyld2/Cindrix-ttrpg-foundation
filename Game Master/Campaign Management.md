@@ -76,7 +76,7 @@ The creator-approved Collapse Scenario Overlay Framework supplies campaign-speci
 
 ## GM Handbook procedure (P)
 
-Invite everyone to describe the campaign they want before preparing characters. Use the worksheet below to record shared decisions, not individual private disclosures. If preferences differ, discuss an alternative or leave the choice open rather than treating silence as consent. Content boundaries override tone and genre options. Distinguish Session Zero (planning, no play) from a playable prequel or opening adventure.
+**Approved working GM guidance (U20-D01, CF-068; accepted CF-077); optional Session Zero only, not a new mechanic.** Invite everyone to describe the campaign they want before preparing characters. Use the worksheet below to record shared decisions, not individual private disclosures. If preferences differ, discuss an alternative or leave the choice open rather than treating silence as consent. Content boundaries override tone and genre options. Distinguish Session Zero (planning, no play) from a playable prequel or opening adventure.
 
 Agree the campaign's frame and objectives first; then discuss expectations, character links, resources, continuity, logistics and rules options. Read back the campaign agreement and record unresolved questions separately. Confirm the table's method for revisiting decisions. Before opening play, use GM-14 to check character and scenario readiness. At later sessions revise the agreement by consent; record house-rule changes under F27, without silently altering official rules.
 

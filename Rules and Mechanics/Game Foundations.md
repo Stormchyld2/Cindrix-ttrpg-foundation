@@ -665,7 +665,7 @@ The former global CDR eligibility matrix is retired. Supporting-prerequisite equ
 
 ## Block 3 glossary supplement (P)
 
-Source definitions, not new mechanics. **Glossary ruling on (P) (CF-301, owner F-1):** a (P) on an owner-approved working value or judgment call means Provisional, with playtesting or calibration outstanding; a genuinely unapproved mechanic marked (P) is Proposed and deferred outside v1.0; the marker alone establishes neither approval nor classification, and the controlling owner decision determines the status. Approved sources retain their status. A case that cannot be settled from the located owner decision stays unresolved (Canon Management) and is recorded in the Decision Register, never inferred.
+**Reference only; no approval or activation.** The glossary wording itself has no located separate approval; use the cited owning rules for current definitions and classifications, not this historical list. **Glossary ruling on (P) (CF-301, owner F-1):** a (P) on an owner-approved working value or judgment call means Provisional, with playtesting or calibration outstanding; a genuinely unapproved mechanic marked (P) is Proposed and deferred outside v1.0; the marker alone establishes neither approval nor classification, and the controlling owner decision determines the status. Approved sources retain their status. A case that cannot be settled from the located owner decision stays unresolved (Canon Management) and is recorded in the Decision Register, never inferred.
 
 | Term | Definition | Source |
 |---|---|---|
@@ -718,7 +718,7 @@ Source definitions, not new mechanics. **Glossary ruling on (P) (CF-301, owner F
 
 ## Block 3 ownership expansion (P)
 
-Each line has one owning book. These subdivide the broad index entries, not relocate mechanics. Other books reference the owning source.
+**Reference only; no separate approval located for this historical book subdivision.** Each line has one owning book. These subdivide the broad index entries, not relocate mechanics. Other books reference the owning source.
 
 | Mechanic or aid | Owning book | Source |
 |---|---|---|
@@ -751,7 +751,7 @@ Each line has one owning book. These subdivide the broad index entries, not relo
 
 F20A (Disease) Sleepless is an approved working default (OD-31), playtest required; F14 remains authoritative for stress recovery. Dead Zone history deferred by Jason.
 
-**Judgment-call register:** (P) Glossary wording and ownership subdivisions only, no numerical changes. Not playtested; F36 must test lookup usability.
+**Judgment-call register:** (P) Glossary wording and ownership subdivisions only, no numerical changes. Not a source of operative instructions or approved mechanics. Not playtested; F36 must test lookup usability.
 
 ## Handbook rule references (2026-12-03)
 Inventory, lots, custody, unique SKU and shared stock: F17. Carry capacity and encumbrance: F17A. Availability codes and profile access: F17D (numbered F17A before 2026-12-09). Retail, resale, negotiation, barter, job compensation, banking: F18; lifestyle F18A; financing and repossession F18B; checkout working defaults: [Fictional marketplace operations](Economics%20and%20Trade.md#fictional-marketplace-operations). Missions and employment: F26 and F18; time/split party F11/GM-18. Communications and fictional service restrictions: F33/F35. Condition Rating is a **retired term** (creator decision 2026-12-06, N-011): there is no standalone Condition Rating mechanic; injury, stress, exposure, deprivation, deterioration, stabilization, recovery, incapacitation and era effects are owned by the rules listed under [N-011](Resolution.md#n-011--condition-rating-retirement-approved-2026-12-06). Do not create a separate Condition Rating track.
