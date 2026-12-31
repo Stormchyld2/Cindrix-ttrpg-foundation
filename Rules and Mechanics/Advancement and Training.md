@@ -336,9 +336,9 @@ Before opening a competency advancement project, check each supporting prerequis
 No individual competency advancement project is blocked by the character's cumulative CDR. Retain CDR as cumulative earned development and the basis for extra concurrent learning slots. Do not require the retired CCDD-19 complexity/level gate. All other gates and training-hour requirements remain. The CDR decision is approved canon, not a candidate; previous scenario reports must be read as historical snapshots.
 
 ## Post-play corrections (P)
-**Unresolved authority (CF-301, CF-318); inactive pending an explicit owner decision.** If a mark or roll was recorded incorrectly, the player and GM compare the session evidence, record the original entry, reason and corrected value under the same event or transaction reference, then reconcile any dependent advancement in chronological order. Remove an ineligible mark and its attributable outcome; retain eligible marks and actual recorded rolls, recalculating their results against the corrected underlying skill. If an actual roll is missing or disputed, do not invent it or silently grant an outcome: leave the affected entry pending until the GM and player agree how to resolve it. Do not reroll merely to improve a valid result. Preserve unrelated earned training and avoid duplicate awards.
+**Status: owner-approved working procedure (CF-319, 2026-12-31); Provisional under CF-301 pending derived-game playtesting.** Apply only when an advancement mark or roll was incorrectly recorded; use the existing event or transaction reference and records, not a new routine ledger or checkpoint. If a mark or roll was recorded incorrectly, the player and GM compare the session evidence, record the original entry, reason and corrected value under the same event or transaction reference, then reconcile any dependent advancement in chronological order. Remove an ineligible mark and its attributable outcome; retain eligible marks and actual recorded rolls, recalculating their results against the corrected underlying skill. If an actual roll is missing or disputed, do not invent it or silently grant an outcome: leave the affected entry pending until the GM and player agree how to resolve it. Do not reroll merely to improve a valid result. Preserve unrelated earned training and avoid duplicate awards.
 
-**Judgment-call register:** (P) Audit trail and chronological correction procedure, including pending unresolved records. Not playtested; F36 must test whether corrections remain straightforward after later advancement.
+**Judgment-call register:** (P) Audit trail and chronological correction procedure, including pending unresolved records. Owner-approved under CF-319; Provisional working procedure (CF-301). Not playtested; F36 must test whether corrections remain straightforward after later advancement.
 
 **Succession reference (Block 4):** F07A owns the successor and retirement procedures (sections 3.2 to 3.4, approved working under OD-32), including the lead-in and standing provisions; its long-campaign aging review remains Proposed; GM-16 and F28B record campaign choices. No inherited competencies or CDR. F10 remains the training and advancement authority.
 
@@ -523,7 +523,7 @@ The same attribute may be nominated in consecutive months; there is no cooldown.
 
 ## 5. Records for the shared development ledger
 
-Three entry types extend the F10 ledger. A program should refuse an entry with a missing field, and should compute the result rather than accept it typed in.
+**Proposed (A4, CF-307), inactive:** the three entry types and required fields below are preserved as a draft extension, not a required ledger. A program should refuse an entry with a missing field, and should compute the result rather than accept it typed in.
 
 | Entry | Fields |
 |---|---|
@@ -531,7 +531,7 @@ Three entry types extend the F10 ledger. A program should refuse an entry with a
 | `skill-check` | ID, mark ID, skill, value before, D100 roll, D20 roll (only if the D100 succeeded), increase, value after, date. The increase and value after are derived from the rolls. |
 | `attribute-check` | ID, character, attribute, month (YYYY-MM), evidence note, active hours, GM approval, value before, D100 roll, value after, date. One per character per month. |
 
-Corrections follow F10 "Post-play corrections". A missing roll leaves the entry pending; never invent one.
+**Approved working cross-reference (CF-319):** corrections follow F10 [Post-play corrections](#post-play-corrections-p); a missing roll leaves the affected entry pending; never invent one. This does not activate the proposed A4 schema or A3 evidence-reuse restriction.
 
 ## 6. Examples
 
