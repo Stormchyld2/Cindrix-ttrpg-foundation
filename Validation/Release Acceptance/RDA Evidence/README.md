@@ -59,3 +59,24 @@ At T = 2 the exact distribution of total lifetime has median 19 checks; check 11
 ## Not verified
 
 Human playtesting; balance and calibration of every numerical value (the depletion threshold, the reference table figures, intervals, restoration quantities, S); the correctness of the reference table figures as a game economy (they are provisional working defaults); paper usability at a real table (the record is a single line per profile and the pool record a single line per pool, judged by inspection only); interaction effects in a full campaign.
+
+## Adjacent category transition analysis — 2026-12-31
+
+**CF-315, read-only mathematical check of the provisional reference tables at `28c08fc1aa3a1ba73e17e15ba6ba9c1c62acd32f`, not a change to those tables or a balance certification.** Enumerated each ordered old/new column pair independently and uniformly for the four adjacent improving category transitions; each column selects all eight resource rows together. In actual play the old column is already known; the conditional chance is the number of new columns lower than that specific old value divided by the new category's die size. Assignment or reweighted distributions are not covered by these probabilities.
+
+| Resource | 1→2 (24) | 2→3 (48) | 3→4 (80) | 4→5 (120) |
+|---|---:|---:|---:|---:|
+| Food | 2/24 (8.33%) | 6/48 (12.50%) | 7/80 (8.75%) | 7/120 (5.83%) |
+| Water | 1/24 (4.17%) | 7/48 (14.58%) | 4/80 (5.00%) | 10/120 (8.33%) |
+| Medicine | 1/24 (4.17%) | 6/48 (12.50%) | 6/80 (7.50%) | 4/120 (3.33%) |
+| Fuel and power | 1/24 (4.17%) | 3/48 (6.25%) | 3/80 (3.75%) | 1/120 (0.83%) |
+| Clothing and textiles | 0/24 (0.00%) | 7/48 (14.58%) | 9/80 (11.25%) | 10/120 (8.33%) |
+| Tools | 0/24 (0.00%) | 3/48 (6.25%) | 4/80 (5.00%) | 2/120 (1.67%) |
+| Construction materials | 1/24 (4.17%) | 3/48 (6.25%) | 4/80 (5.00%) | 1/120 (0.83%) |
+| Ammunition | 1/24 (4.17%) | 6/48 (12.50%) | 3/80 (3.75%) | 1/120 (0.83%) |
+
+Food alone: mean availability percentages by category 10, 29.166666…, 50, 72.5, 90. Largest possible lower result on an improving transition respectively 10, 20, 15, 10 percentage points. From category 3 at food 70%, category 4's exact row is 55, 60, 65, 65, 70, 75, 80, 80, 85, 90, so **4 below, 1 equal, 5 above**. The unconditional chance is 7/80 = 8.75%. For a known old 70%, the conditional chance is 4/10 = 40%. (The ordered columns are explicitly listed to avoid conflating the conditional and unconditional cases.)
+
+Because rows share the same roll, the number of pairs where at least one resource declines is 1→2: 2/24; 2→3: 7/48; 3→4: 9/80; 4→5: 10/120. Do not multiply the resource-specific probabilities as if independent.
+
+**Continuity fixture:** normal food stock 100 abstract units; category 3 column 8 gives 70%; 50 remain after purchases. Category 4 column 1 gives 55% on the improvement transition: the new availability level is 55, not 70. If instead 60 are physically held, the lower 55 level is not a cause to remove 5 units. Actual recorded deliveries, losses and consumption govern stock; a routine refresh can restore toward its level only under RDA 2.5–2.6, never erase holdings or previous purchases, or create unexplained inventory. No extra roll is implied by this check. At the category level all eight resource rows improve in expectation for every adjacent transition; individual variation can be worse. Ordinary transitions require a recorded cause and move one category; availability percent represents normal-stock proportion, not a chance to find food. Current tables intentionally document monotonic endpoints, not non-overlapping ranges. No demonstrated contradiction and no automatic change recommended; if a derived game needs guaranteed monotonic recovery, that is a separately approved table-design choice. Keep one profile and one column, not a second ledger or a compensating roll. Human playtest/calibration remain derived-game work.

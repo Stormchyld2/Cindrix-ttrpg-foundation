@@ -554,14 +554,14 @@ An area effect is any source that harms or affects everyone in a region: an expl
 
 Witnessing a large effect is a distinct pressure event for F14; the GM declares moderate (10) or high (20) intensity. This pack adds no stress rule of its own.
 
-**Balance reference (approved source analysis; exact enumeration, not playtest).** Expected HP loss per exposed target at the origin:
+**Balance reference (approved source analysis; exact enumeration, not playtest).** Expected HP loss per exposed target at the origin (penetrating harm before any current-HP clamp; display rounded to two decimals, exact halves upward under CF-045):
 
 | Evasion target | Low | Moderate | High | Extreme |
 |---|---:|---:|---:|---:|
-| 30, unarmored | 1.90 | 2.67 | 3.45 | 4.22 |
-| 50, unarmored | 1.50 | 2.12 | 2.75 | 3.37 |
-| 70, unarmored | 1.10 | 1.57 | 2.05 | 2.52 |
-| 50, armor 2 | 0.38 | 0.75 | 1.31 | 1.87 |
+| 30, unarmored | 1.90 | 2.68 | 3.45 | 4.23 |
+| 50, unarmored | 1.50 | 2.13 | 2.75 | 3.38 |
+| 70, unarmored | 1.10 | 1.58 | 2.05 | 2.53 |
+| 50, armor 2 | 0.38 | 0.75 | 1.31 | 1.88 |
 
 An area effect is intentionally stronger than one attack against one defender (about 1.4 times a same-profile single attack at target 50), because everyone in Reach is exposed and it is rarely repeated.
 
