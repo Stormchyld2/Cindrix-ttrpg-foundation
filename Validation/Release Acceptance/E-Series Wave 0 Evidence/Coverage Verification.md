@@ -11,7 +11,7 @@ Records the traceability checks run for the Phase 2 Wave 0 documentation assignm
 | Decisions 1 to 5 with alternatives, consequences and approval history | [Decision Register](../../../Development/DECISION-REGISTER.md), CF-105 to CF-109 |
 | Complete FEX-01 to FEX-41 register and the twenty RD-031 areas, verbatim | [Expansion Register](../../../Research/External%20References/Cindrix%20Foundation%20-%20Expansion%20Register%20FEX-01%20to%20FEX-41.md), CF-110 |
 | FEX-32, FEX-33, FEX-34 placement; E12 parts and E14 scope; dependency corrections; RD-031 count correction; supplementary track and closing work | CF-111 to CF-115 |
-| Complete E01 to E18 Development Plan and Readiness Assessment | [Plan](../../../Development/E01-E18%20Development%20Plan%20and%20Readiness%20Assessment.md), CF-116 |
+| Complete E01 to E18 Development Plan and Readiness Assessment | [Plan](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/fd8cd9e03aa3b44dbf8cf020bae993791631c2ba/Development/E01-E18%20Development%20Plan%20and%20Readiness%20Assessment.md), CF-116 |
 | Unresolved discrepancies and nine accepted-rule findings | [Issue Register](../../../Development/ISSUE-REGISTER.md), IS-011 to IS-021 |
 
 ## Coverage results
@@ -66,7 +66,7 @@ Recorded under the owner's directive of 2026-12-24 19:07Z. Documentation only. W
 
 | Item | Location |
 |---|---|
-| E01 package, E01-D01 to D18 (Option A each) with the four clarifications, thirteen findings, fourteen criteria | [E01 package](../../../Development/E01-Baseline-Review-and-Owner-Decision-Package.md); Decision Register CF-117 to CF-135 |
+| E01 package, E01-D01 to D18 (Option A each) with the four clarifications, thirteen findings, fourteen criteria | [E01 package](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/fd8cd9e03aa3b44dbf8cf020bae993791631c2ba/Development/E01-Baseline-Review-and-Owner-Decision-Package.md); Decision Register CF-117 to CF-135 |
 | IS-011 nonblocking | CF-136; [Issue Register](../../../Development/ISSUE-REGISTER.md) |
 | IS-021 targeted source review and label reconciliation | [IS-021 Source Review](IS-021%20Source%20Review.md); CF-137; [archive](../../../Archive/Superseded%20Material/Wave%200%20F22C%20and%20F22F%20Label%20Reconciliation.md) |
 
@@ -94,7 +94,7 @@ Recorded under the owner's directive of 2026-12-24 19:40Z. Documentation only. N
 
 | Item | Location |
 |---|---|
-| E03 Part 1 package, E03-D01 to D18 (Option A each), six binding clarifications, seventeen findings, twenty-six criteria plus five supplementary criteria | [E03 package](../../../Development/E03-Part-1-Baseline-Review-and-Owner-Decision-Package.md); Decision Register CF-143 to CF-161 |
+| E03 Part 1 package, E03-D01 to D18 (Option A each), six binding clarifications, seventeen findings, twenty-six criteria plus five supplementary criteria | [E03 package](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/fd8cd9e03aa3b44dbf8cf020bae993791631c2ba/Development/E03-Part-1-Baseline-Review-and-Owner-Decision-Package.md); Decision Register CF-143 to CF-161 |
 
 | Check | Result | Detail |
 |---|---|---|

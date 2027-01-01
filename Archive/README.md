@@ -19,7 +19,7 @@ Archive owns preserved source material, superseded material, historical records 
 
 ## Authoritative source boundaries
 
-Archived material has no active authority. It must not be mistaken for active approved rules or setting canon. Each archived item records its authority, provenance, replacement reference and repaired links; nothing is archived by deletion or summary, except that CF-320 moves source-game copies out of the current checkout while preserving their complete historical Git objects and pinned provenance. Historic evidence may quote former paths; resolve those against the pre-cleanup revision, not as active local files.
+Archived material has no active authority. It must not be mistaken for active approved rules or setting canon. Each archived item records its authority, provenance, replacement reference and repaired links; nothing is archived by deletion or summary, except that CF-320 moves source-game copies out of the current checkout while preserving their complete historical Git objects and pinned provenance. Historic evidence may quote former paths; resolve those against the relevant historical revision, not as active local files. CF-321 retires twelve completed Development documents into immutable Git history; see the [CF-321 manifest](../Development/DEVELOPMENT-REGISTER.md#cf-321--retirement-of-completed-development-documents--2027-01-01). Quoted historical material is preserved intact.
 
 ## Applicable governance
 

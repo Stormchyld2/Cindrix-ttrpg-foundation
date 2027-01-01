@@ -4,7 +4,7 @@ This is an implementation and self-verification record for the seven Wave 5 mile
 
 ## 1. Authority
 
-Owner message 2026-12-25 00:12Z (CF-220, CF-221): Wave 4 accepted; Option A for all 22 Wave 5 decisions with binding clarifications 16 to 22; "Immediately implement all seven Wave 5 milestones in dependency order." Baseline: `72f1857`. Decisions CF-222 to CF-243 (package: [Wave 5 Consolidated Owner Decision Package](../../../Development/Wave-5-Consolidated-Owner-Decision-Package.md)). No new owner decision was needed or recorded; no numerical value, resource pool, advancement currency or action exception was introduced.
+Owner message 2026-12-25 00:12Z (CF-220, CF-221): Wave 4 accepted; Option A for all 22 Wave 5 decisions with binding clarifications 16 to 22; "Immediately implement all seven Wave 5 milestones in dependency order." Baseline: `72f1857`. Decisions CF-222 to CF-243 (package: [Wave 5 Consolidated Owner Decision Package](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/fd8cd9e03aa3b44dbf8cf020bae993791631c2ba/Development/Wave-5-Consolidated-Owner-Decision-Package.md)). No new owner decision was needed or recorded; no numerical value, resource pool, advancement currency or action exception was introduced.
 
 ## 2. What was implemented
 

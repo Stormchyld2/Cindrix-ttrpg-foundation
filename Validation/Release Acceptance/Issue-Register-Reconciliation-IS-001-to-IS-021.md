@@ -116,7 +116,7 @@ Closed on the owner's instruction (CF-047, commit `fd4eacc`, 2026-12-23) after A
 
 ## 4. IS-012 to IS-021: reconciliation
 
-All ten rows below were registered from section 3 of the [E01 to E18 Development Plan](../../Development/E01-E18%20Development%20Plan%20and%20Readiness%20Assessment.md) on 2026-12-24 (CF-116, Wave 0). None carries any resolution note in the register, and no evidence file mentions IS-012 to IS-020 by identifier. The "approved resolution" is therefore the package decision the plan names, together with the owner acceptance recorded for it.
+All ten rows below were registered from section 3 of the [E01 to E18 Development Plan](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/fd8cd9e03aa3b44dbf8cf020bae993791631c2ba/Development/E01-E18%20Development%20Plan%20and%20Readiness%20Assessment.md) on 2026-12-24 (CF-116, Wave 0). None carries any resolution note in the register, and no evidence file mentions IS-012 to IS-020 by identifier. The "approved resolution" is therefore the package decision the plan names, together with the owner acceptance recorded for it.
 
 ### IS-012 Mounted combat values versus module table
 - **Original finding.** Travel and Environment F19A section 4 holds approved mounted combat values (−10 to attack at a gallop, +10 to hit a mount), while the module table said mounted combat has no approved procedure.

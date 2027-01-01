@@ -1,6 +1,6 @@
 # Wave 2 and Wave 3 Implementation and Verification (E03-M2, E02-M1, E04-M1, E10-M1, E16-M1)
 
-Implementation self-verification, 2026-12-24, on main `543a626`. **This is not independent verification and not acceptance.** Atlas's consolidated independent verification and the owner's acceptance are outstanding; Wave 4 is released only after both (CF-172). Authority: owner authorization 2026-12-24 23:20Z, CF-172 to CF-194 (22 decisions, Option A each, nine binding clarifications). Decision packages: [E03 Part 2 and E02-M1](../../../Development/E03-Part-2-Consolidated-Owner-Decision-Package.md); [Wave 3](../../../Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md).
+Implementation self-verification, 2026-12-24, on main `543a626`. **This is not independent verification and not acceptance.** Atlas's consolidated independent verification and the owner's acceptance are outstanding; Wave 4 is released only after both (CF-172). Authority: owner authorization 2026-12-24 23:20Z, CF-172 to CF-194 (22 decisions, Option A each, nine binding clarifications). Decision packages: [E03 Part 2 and E02-M1](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/fd8cd9e03aa3b44dbf8cf020bae993791631c2ba/Development/E03-Part-2-Consolidated-Owner-Decision-Package.md); [Wave 3](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/fd8cd9e03aa3b44dbf8cf020bae993791631c2ba/Development/E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md).
 
 ## 1. Deliverables
 

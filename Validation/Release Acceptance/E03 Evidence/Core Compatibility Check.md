@@ -2,7 +2,7 @@
 
 **Evidence record | 2026-12-24 | Status: self-verified by the implementing agent; independent Atlas verification and owner acceptance pending**
 
-Required by Planning Decision 5, E03-D18 and binding owner clarification 6 (CF-143 to CF-161), and authorized with E03 Part 1 implementation by the owner directive of 2026-12-24 20:48Z. It was performed **before any new mechanical rule was written**, as clarification 6 requires. Every one of the fifteen topics was evaluated in full against its approved scope. No topic was assumed irrelevant on the preliminary touchpoint table in section 6 of the [E03 package](../../../Development/E03-Part-1-Baseline-Review-and-Owner-Decision-Package.md), which is not the check.
+Required by Planning Decision 5, E03-D18 and binding owner clarification 6 (CF-143 to CF-161), and authorized with E03 Part 1 implementation by the owner directive of 2026-12-24 20:48Z. It was performed **before any new mechanical rule was written**, as clarification 6 requires. Every one of the fifteen topics was evaluated in full against its approved scope. No topic was assumed irrelevant on the preliminary touchpoint table in section 6 of the [E03 package](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/fd8cd9e03aa3b44dbf8cf020bae993791631c2ba/Development/E03-Part-1-Baseline-Review-and-Owner-Decision-Package.md), which is not the check.
 
 ## 1. Basis
 

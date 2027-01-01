@@ -4,7 +4,7 @@ This is an implementation and self-verification record for the ten Wave 4 milest
 
 ## 1. Authority
 
-Owner release 2026-12-24 23:45Z (CF-218): "Release Wave 4. Immediately implement all ten authorized Wave 4 milestones under CF-195 through CF-217, including all 22 approved decisions and binding clarifications 10–15." Baseline: acceptance commit `272d0e1`. Decisions CF-196 to CF-217 (package: [Wave 4 Consolidated Owner Decision Package](../../../Development/Wave-4-Consolidated-Owner-Decision-Package.md)). No new owner decision was needed and none was recorded; no numerical value, resource pool, advancement currency or action exception was introduced.
+Owner release 2026-12-24 23:45Z (CF-218): "Release Wave 4. Immediately implement all ten authorized Wave 4 milestones under CF-195 through CF-217, including all 22 approved decisions and binding clarifications 10–15." Baseline: acceptance commit `272d0e1`. Decisions CF-196 to CF-217 (package: [Wave 4 Consolidated Owner Decision Package](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/fd8cd9e03aa3b44dbf8cf020bae993791631c2ba/Development/Wave-4-Consolidated-Owner-Decision-Package.md)). No new owner decision was needed and none was recorded; no numerical value, resource pool, advancement currency or action exception was introduced.
 
 ## 2. What was implemented
 

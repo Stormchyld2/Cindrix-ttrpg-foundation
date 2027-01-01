@@ -13,15 +13,13 @@ Records of owner decisions, development progress, findings, changes and provenan
 - [MECHANICAL-INDEX](MECHANICAL-INDEX.md): subsystem applicability and rule references.
 - [CANON-REGISTER](CANON-REGISTER.md): subject ownership and section-level approval classification.
 - [TERMINOLOGY-REGISTER](TERMINOLOGY-REGISTER.md): terms; the glossary itself is in Game Foundations.
-- [E01-E18 Development Plan and Readiness Assessment](E01-E18%20Development%20Plan%20and%20Readiness%20Assessment.md): planning record for E01 to E18 and the supplementary track (Wave 0, CF-116); approves no mechanic.
-- [E01 Baseline Review and Owner Decision Package](E01-Baseline-Review-and-Owner-Decision-Package.md): E01-D01 to D18 approved (Option A, CF-117 to CF-135) with four owner clarifications; decisions only, E01 not implemented.
-- [E03 Part 1 Baseline Review and Owner Decision Package](E03-Part-1-Baseline-Review-and-Owner-Decision-Package.md): E03-D01 to D18 approved (Option A, CF-143 to CF-161) with six binding clarifications; decisions only in the package itself. E03 Part 1 is implemented and self-verified (CF-165; [Abilities and Talents](../Rules%20and%20Mechanics/Abilities%20and%20Talents.md)), awaiting Atlas's independent verification and owner acceptance; E03 Part 2 is not developed.
-- [E03 Part 2 and E02-M1 Consolidated Owner Decision Package](E03-Part-2-Consolidated-Owner-Decision-Package.md): twelve decisions approved (Option A each) with nine binding clarifications, CF-172; implemented and self-verified 2026-12-24 (E03-M2 in Abilities and Talents Part 2; E02-M1 in Classes and Specializations).
-- [Wave 4 Consolidated Owner Decision Package](Wave-4-Consolidated-Owner-Decision-Package.md): 22 decisions approved (Option A each) with binding clarifications 10 to 15, CF-195 to CF-217; **approved, not implemented** (conditional on the gates in CF-195).
-- [Wave 3 Consolidated Owner Decision Package (E04-M1, E10-M1, E16-M1)](E04-E10-E16-Wave-3-Consolidated-Owner-Decision-Package.md): ten decisions approved (Option A each), CF-172; implemented and self-verified 2026-12-24 (Magic; NPCs E10-M1; Equipment Design).
 - [ISSUE-REGISTER](ISSUE-REGISTER.md): open and closed findings (IS series).
 - [CHANGE-REGISTER](CHANGE-REGISTER.md): substantive changes and impact assessments.
 - [EXTRACTION-REGISTER](EXTRACTION-REGISTER.md): extractions into this repository, source pins and authorization evidence.
+
+## Completed working documents
+
+The nine completed owner-decision packages and three planning/review documents were retired from the current checkout by CF-321. Their complete contents, including all approved decisions and alternatives, remain in [the pinned historical manifest](DEVELOPMENT-REGISTER.md#cf-321--retirement-of-completed-development-documents--2027-01-01); the current Decision Register, owning rules and Foundation checkpoint remain in place. The historical documents are evidence, not current implementation tasks.
 
 ## Foundation development records (preserved, unchanged paths)
 

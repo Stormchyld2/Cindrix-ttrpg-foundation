@@ -4,7 +4,7 @@
 
 **Provenance:** supplied by the owner (Jay, GitHub Stormchyld2) in the E-series planning thread on 24 December 2026 at 18:44:58Z, after the planning decisions were approved. Recorded under the Phase 2 Wave 0 documentation assignment (CF-110). The register lists identifiers, categories and titles only. The scope behind each title comes from the approved research decisions (RD-003 to RD-031) and the [Foundation Development Roadmap](../../Development/Foundation%20Development%20Roadmap.md). **Nothing here approves a mechanic or a number, and no identifier may be renumbered, merged or omitted.**
 
-Placement of each entry is recorded in [E01-E18 Development Plan and Readiness Assessment](../../Development/E01-E18%20Development%20Plan%20and%20Readiness%20Assessment.md), section 5.
+Placement of each entry is recorded in [E01-E18 Development Plan and Readiness Assessment](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/fd8cd9e03aa3b44dbf8cf020bae993791631c2ba/Development/E01-E18%20Development%20Plan%20and%20Readiness%20Assessment.md), section 5.
 
 ## Owner framing and standing instructions
 
