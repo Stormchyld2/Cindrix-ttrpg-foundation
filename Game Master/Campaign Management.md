@@ -2,7 +2,7 @@
 
 **(P) marker (CF-301).** A (P) on an owner-approved working value or judgment call means **Provisional**, with playtesting or calibration outstanding. A genuinely unapproved mechanic marked (P) is **Proposed** and deferred outside v1.0. The marker alone establishes neither approval nor classification; the controlling owner decision determines the status. See the [glossary ruling](../Rules%20and%20Mechanics/Game%20Foundations.md#block-3-glossary-supplement-p).
 
-> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](../Rules%20and%20Mechanics/Catalogue%20Interfaces.md).
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](../Rules%20and%20Mechanics/Catalogue%20Interfaces.md).
 
 ## U17 — Campaign configuration and applicable reference profiles
 
@@ -42,7 +42,7 @@ At session close, review advancement without automatically awarding XP or compet
 
 An unsuccessful roll may change time, trust, resources or exposure but cannot arbitrarily erase all essential discovery routes. An introductory scenario does not mandate collapse, a supernatural explanation, combat or a specific occupation.
 
-A game's introductory scenario and its handouts remain subject to F36 playtesting and final publication acceptance. Custom characters are always valid. The source game's own introductory adventure is kept as [archived reference](../Archive/Blackbox%20Reference/Source%20Recovery/Adventures/Zero%20Day.md); nothing here depends on it.
+A game's introductory scenario and its handouts remain subject to F36 playtesting and final publication acceptance. Custom characters are always valid. The source game's own introductory adventure is kept as [archived reference](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/83ab535bed0596561356a465d32ea745d43029d5/Adventures/Zero%20Day.md); nothing here depends on it.
 
 ## Scenario pacing, history and character-scale storytelling (guidance only)
 
@@ -339,7 +339,7 @@ For this illustrative branch the operating interval closes June 7; the group may
 
 At the next session close, record actual date, commitments, stock changes, business records if applicable, qualified study hours, scoped standing events, and each player's next goal. A character may change career, retire under F07A, or remain involved. There is no automatic profile transition, adventure reward, or forced plot. If the group decides to stop the campaign, record a shared ending without resolving every world event.
 
-*The walkthrough's alternate starting eras are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own; the universal procedure is stated in this file.*
+*The walkthrough's alternate starting eras are relocated intact to the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own; the universal procedure is stated in this file.*
 
 ## Desk acceptance
 | Check | Result |
@@ -457,7 +457,7 @@ Not playtested; F36 must test whether the sizes feel right against the campaign'
 
 # Mission boards (universal procedure)
 
-Status: universal procedure, Approved GM guidance and not a mandatory mechanical subsystem (owner confirmation C-1, 2026-12-25, CF-307); the source game's sample mission boards, per-mission skill tables and resolution notes are archived intact (CF-036) in the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md). The statements below are the universal provisions of that section, stated without the source game's missions.
+Status: universal procedure, Approved GM guidance and not a mandatory mechanical subsystem (owner confirmation C-1, 2026-12-25, CF-307); the source game's sample mission boards, per-mission skill tables and resolution notes are archived intact (CF-036) in the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md). The statements below are the universal provisions of that section, stated without the source game's missions.
 
 Columns of a mission posting: **Where**, **Client**, **The job**, **Stakes and deadline**, **Approaches**, **Pay in kind**.
 
@@ -468,7 +468,7 @@ Columns of a mission posting: **Where**, **Client**, **The job**, **Stakes and d
 **Posting lifecycle.** Available, then accepted, negotiated, declined or expired, then resolved or carried forward. Use existing F24 world updates and faction clocks where applicable; this is an editorial tracking pattern, **not a new mechanical subsystem**. An unclaimed job may worsen, be attempted by another group, or disappear.
 
 **Illustration (generic, nonbinding).** A posting from a village notice board: Where: the market square. Client: the village council. The job: repair the footbridge. Stakes and deadline: the spring floods. Approaches: carpentry, hiring labor, rerouting travelers. Pay in kind: a share of the harvest. It introduces no rule, value or setting.
-*The source game's Core world and campaign foundation (public history, regions, organizations, starting locations, recurring cast, mystery architecture, first three sessions) is relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own; the universal procedure is stated in this file.*
+*The source game's Core world and campaign foundation (public history, regions, organizations, starting locations, recurring cast, mystery architecture, first three sessions) is relocated intact to the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own; the universal procedure is stated in this file.*
 # Collapse Scenario Overlay Framework
 
 Status: creator-approved campaign-design direction, 2026-11-28. Framework name and implementation details are approved working GM guidance (U20-D01, 2026-12-24), playtest required, not new mechanics. Restored to main 2026-12-03; F02, F24, F26, F27 and F28 remain authoritative.
@@ -503,7 +503,7 @@ The same baseline can support a new campaign with a new overlay, a variant of a 
 ## Using overlays with the existing rules
 Consult existing rules before proposing procedures or numeric thresholds; avoid duplicate simulation engines. Check that GM-only facts stay out of player material, and that dates, dependencies and continuity agree. The GM decides whether and when a campaign changes profiles, on conditions the campaign writes ([World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md#optional-campaign-transitions-u19-08), U19-08). Dates and conditions are not automatic triggers. Earlier campaigns are optional example histories, not outcomes that must recur.
 
-No overlay, collapse or transition is required, and no game must publish a scenario supplement. The source game's own publication plan for this framework is [archived](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/U20%20-%20Setting%20Content.md).
+No overlay, collapse or transition is required, and no game must publish a scenario supplement. The source game's own publication plan for this framework is [archived](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/U20%20-%20Setting%20Content.md).
 
 **GM ONLY — END**
 
@@ -517,7 +517,7 @@ Each seed gives premise, date and profile, audience, duration, tone, entry hook,
 
 | ID | Profile | Seed | Premise and hook | Core conflict and approaches | Consequence |
 |---|---|---|---|---|---|
-| *Adventure seeds S-01 to S-06 of the source game relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own seeds in this format.* | | | | | |
+| *Adventure seeds S-01 to S-06 of the source game relocated intact to the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own seeds in this format.* | | | | | |
 
 
 Approved direction, 2026-11-25. Seed text remains provisional.
@@ -527,10 +527,10 @@ Approved direction, 2026-11-25. Seed text remains provisional.
 
 ---
 
-*The source game's own campaign materials and collapse scenarios are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own; the universal procedure is stated in this file.*
+*The source game's own campaign materials and collapse scenarios are relocated intact to the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own; the universal procedure is stated in this file.*
 # GM-10 — Economy, Scarcity and Monthly Finances
 
-Money rules have one home, [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#gm-10--economy-scarcity-and-monthly-finances). They used to be copied here; the former text is [archived](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/U20%20-%20Setting%20Content.md). A published Gamemaster Manual prints the applicable rules in full ([Publication Standards](../Governance/PUBLICATION-STANDARDS.md#one-source-complete-manuals)).
+Money rules have one home, [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md#gm-10--economy-scarcity-and-monthly-finances). They used to be copied here; the former text is [archived](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/U20%20-%20Setting%20Content.md). A published Gamemaster Manual prints the applicable rules in full ([Publication Standards](../Governance/PUBLICATION-STANDARDS.md#one-source-complete-manuals)).
 
 **What holds in any campaign.** The campaign sets its currency, prices and starting funds. Starting funds are granted once. Cash and bank are one accessible total. A character uses money or a Means rating, never both. Where monthly accounting is used, the remainder is income minus lifestyle minus significant debt payments, counted once a month. The dollar figures in the owning file are one contemporary configuration, not defaults.
 
@@ -556,7 +556,7 @@ Money rules have one home, [Economics and Trade](../Rules%20and%20Mechanics/Econ
 
 No random event roll is required. For an idea during preparation, use a GM-11 prompt table or the campaign's own D20 list; the result becomes an event only if it fits the established facts (U19-09).
 
-*The source game's per-era event lists are kept intact in the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036).*
+*The source game's per-era event lists are kept intact in the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md) (CF-036).*
 
 ---
 

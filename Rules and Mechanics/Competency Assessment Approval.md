@@ -1,6 +1,6 @@
 # R-01.1 — Common Competency Assessment Rubric
 
-> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
 
 **Status: Author-approved, 2026-12-12.** Applies to every campaign profile (the Blackbox reference profiles are Core, Signal Lost and Dead Zone). This ruling supersedes only the Proposed classification of the common assessment rubric in [Competencies](Competencies.md), Record conventions. It does not replace the individual competency requirements or confer approval on other proposed provisions.
 
@@ -89,7 +89,7 @@ G-099 applies this record separately to each application (written translation, s
 
 | ID | Competency | Family | Assessment focus | Additional requirement |
 |---|---|---|---|---|
-| *Catalogue records relocated intact to the Blackbox reference configuration (Signal Lost and Dead Zone competency records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Competency%20Assessment%20Approval%20-%20Era%20Competency%20Records.md).* | | | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Signal Lost and Dead Zone competency records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Competency%20Assessment%20Approval%20-%20Era%20Competency%20Records.md).* | | | | |
 | G-001 | Culinary fundamentals | 4 | Meal preparation. | Produce a meal meeting stated quality, portion and safety criteria |
 | G-002 | Baking | 4 | Bread and pastry production. | — |
 | G-003 | Food safety | 10 | Contamination prevention. | Identify contamination risks and evaluate a safe handling plan |
@@ -440,4 +440,4 @@ G-099 applies this record separately to each application (written translation, s
 | P-148 | Corporate governance | 15 | Corporate decision processes and accountability. | — |
 | P-149 | Institutional food service management | 15 | Institutional meal service oversight. | — |
 | P-150 | Commercial agricultural management | 15 | Commercial farm production and business oversight. | — |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Signal Lost and Dead Zone competency records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Competency%20Assessment%20Approval%20-%20Era%20Competency%20Records.md).* | | | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Signal Lost and Dead Zone competency records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Competency%20Assessment%20Approval%20-%20Era%20Competency%20Records.md).* | | | | |

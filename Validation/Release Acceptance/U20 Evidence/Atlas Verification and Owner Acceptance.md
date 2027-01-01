@@ -38,7 +38,7 @@ As reported by the owner:
 
 ## 3. Recovered material: where each piece goes
 
-The owner assigned the five pieces found only in the recovered GM-02 and GM-15 (CF-078). None is active or implemented. The [recovered originals](../../../Archive/Blackbox%20Reference/Source%20Recovery/Game%20Master/README.md) stay intact.
+The owner assigned the five pieces found only in the recovered GM-02 and GM-15 (CF-078). None is active or implemented. The [recovered originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Source%20Recovery/Game%20Master/README.md) stay intact.
 
 | Recovered piece | Assigned to | Condition |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Crafting
 
-> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
 
 ## U17 connection — construction projects and building repair
 
@@ -481,7 +481,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 | G-041 | Carpentry |
 | G-048 | Hand tool use |
 | G-058 | Adhesives and fastening |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -508,7 +508,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 | G-052 | Blacksmithing fundamentals |
 | G-051 | Metalworking fundamentals |
 | G-060 | Workshop safety |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -555,7 +555,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 | ID | Name |
 |---|---|
 | G-057 | Leatherworking |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -575,7 +575,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 | ID | Name |
 |---|---|
 | G-056 | Sewing and textile repair |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -674,7 +674,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 | G-005 | Food preservation |
 | G-006 | Butchery and meat preparation |
 | G-008 | Bulk meal preparation |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -695,7 +695,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 
 | ID | Name |
 |---|---|
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 | G-003 | Food safety |
 | G-005 | Food preservation |
 
@@ -723,7 +723,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 | G-016 | Orchard management |
 | G-017 | Greenhouse cultivation |
 | G-199 | Community gardening |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -749,7 +749,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 | G-018 | Poultry keeping |
 | G-019 | Livestock care |
 | G-020 | Beekeeping |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -768,7 +768,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 
 | ID | Name |
 |---|---|
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -786,7 +786,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 
 | ID | Name |
 |---|---|
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 | G-060 | Workshop safety |
 
 ##### Equipment refs
@@ -810,7 +810,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 | G-045 | Painting and finishing |
 | G-046 | Insulation and weatherproofing |
 | G-050 | Site measurement |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -831,7 +831,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 
 | ID | Name |
 |---|---|
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -855,7 +855,7 @@ Open decisions: exact competency mappings, material catalogue, actual recipes an
 | G-057 | Leatherworking |
 | G-056 | Sewing and textile repair |
 | G-058 | Adhesives and fastening |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone competency records cited by recipes; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Competency%20Records.md).* | |
 
 ##### Equipment refs
 
@@ -3117,8 +3117,8 @@ For CR-BP-038 write the crop, lot, packets opened, verified usable seed count an
 
 | ID | Name | Unit | Quantity | Status | Mass oz | Rule |
 |---|---|---|---|---|---|---|
-| *Catalogue records relocated intact to the Blackbox reference configuration (Blackbox Protocol era output definitions; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Output%20Definitions.md).* | | | | | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Blackbox Protocol era output definitions; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Output%20Definitions.md).* | | | | | | |
 
 ### Recipes
 
-*Catalogue records relocated intact to the Blackbox reference configuration (Blackbox Protocol era crafting recipe records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Recipe%20Records.md).*
+*Catalogue records relocated intact to the Blackbox reference configuration (Blackbox Protocol era crafting recipe records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Crafting%20-%20Era%20Recipe%20Records.md).*

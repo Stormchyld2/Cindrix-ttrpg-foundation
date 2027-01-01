@@ -34,7 +34,7 @@ Work began from main at `2138c676d47168c8df3cc836171045819fceadf1`. The original
 | Mechanical week of seven mechanical days | F11 standard; short clarifications at the outbreak clock, recovery review, rumor review and labor week | Clarifies |
 | Calendar events follow the calendar | F11 table; [F24, One clock, many calendars](../../../Rules%20and%20Mechanics/World%20Simulation.md#one-clock-many-calendars-u19-12) | Supplements U19-12 |
 | Months, seasons, years, prospective conversion, 30-day checkpoint | U19-12 text unchanged | None |
-| Blackbox interpretation | [Regional Transition Configuration, section 3](../../../Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md#owner-approved-interpretation-consecutive-durations) | Clarifies the thresholds; supersedes the note that the question was open and the single start-date method |
+| Blackbox interpretation | [Regional Transition Configuration, section 3](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md#owner-approved-interpretation-consecutive-durations) | Clarifies the thresholds; supersedes the note that the question was open and the single start-date method |
 
 **Preservation.** Every original line that was changed is archived whole, with revision, file, line, approval status and SHA-256, in [U19 Calendar and Time Supplement](../../../Archive/Superseded%20Material/U19%20Calendar%20and%20Time%20Supplement.md). The Blackbox thresholds and the verbatim source passages were not changed.
 

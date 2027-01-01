@@ -249,7 +249,7 @@ Illustrative map-information separation, not setting canon. *The original illust
 
 Maps may be incomplete, outdated or inaccurate. Successful navigation does not automatically reveal every nearby location.
 
-> *The original proposal that preceded this correction was superseded and is preserved intact in [Archive/Superseded Material](../Archive/Superseded%20Material/Blackbox%20Superseded%20Passages.md) (CF-026).*
+> *The original proposal that preceded this correction was superseded and is preserved intact in [Archive/Superseded Material](../Archive/Superseded%20Material/Foundation%20Superseded%20Passages%20CF-026.md) (CF-026).*
 >
 > **Owner correction at line 8353:** Theater of the Mind only; geographic maps and location illustrations may be informational, but no hex/square grids or grid-based gameplay are permitted.
 
@@ -380,7 +380,7 @@ It adds no die and no new pool except the animal's own **stamina**, which reuses
 
 ## Owner ruling — horses only (removed from the universal Foundation by CF-024)
 
-> **Relocated (CF-024, 2026-12-22).** The original ruling that horses are the only supported riding animals, with its original wording, is preserved intact as a Blackbox-specific configuration in [Archive/Blackbox Reference/Configuration/Mount Restriction](../Archive/Blackbox%20Reference/Configuration/Mount%20Restriction.md). It is not a universal rule: the universal Foundation does not restrict riding animals or other mounts to horses. The existing numerical mount profile is the horse's; no other mount profile or procedure is approved, and full mount and mounted-combat development remains within E11 and E12. All existing numerical proposals remain unchanged.
+> **Relocated (CF-024, 2026-12-22).** The original ruling that horses are the only supported riding animals, with its original wording, is preserved intact as a Blackbox-specific configuration in [Archive/Blackbox Reference/Configuration/Mount Restriction](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Mount%20Restriction.md). It is not a universal rule: the universal Foundation does not restrict riding animals or other mounts to horses. The existing numerical mount profile is the horse's; no other mount profile or procedure is approved, and full mount and mounted-combat development remains within E11 and E12. All existing numerical proposals remain unchanged.
 
 ## 1. How speed works
 

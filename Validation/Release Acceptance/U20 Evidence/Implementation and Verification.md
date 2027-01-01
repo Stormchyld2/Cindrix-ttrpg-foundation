@@ -72,7 +72,7 @@ Reviewed baseline: `bd173241a06527a267a95777b5636e318c27afff`. Main had moved on
 |---|---:|---|
 | [Superseded and duplicated](../../../Archive/Superseded%20Material/U20%20GM%20Rules%20and%20Campaign%20Management.md), Part A | 76 | Superseded, stale or reclassified wording |
 | Same file, Part B | 11 | Second copies of rules that remain active elsewhere |
-| [Setting content](../../../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/U20%20-%20Setting%20Content.md) | 31 | Source-game names, dates, money, plots and publication plans |
+| [Setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/U20%20-%20Setting%20Content.md) | 31 | Source-game names, dates, money, plots and publication plans |
 
 118 entries hold 915 original lines. A script compared each entry with the pinned revision: all 118 texts and checksums match, and each recorded replacement is in the active file. A second check found every changed or removed content line of the edited rule, governance and template files in an entry. Two horizontal separator lines are not archived. The rows changed in registers and in the template inventory are not rule text; their history is in Git.
 
@@ -92,11 +92,11 @@ Every line of the copies in Game Master Rules (695 to 1315) and Campaign Managem
 
 ## 6. GM-13 restoration
 
-Source: the GM-13 section inside the recovered [Zero Day](../../../Archive/Blackbox%20Reference/Source%20Recovery/Adventures/Zero%20Day.md) file. The principles, handout record, three templates, coverage check and table guidance came across. The Zero Day kit (H-1 to H-7) stayed in the archive. Two wording changes: the first principle now asks for two routes to every *essential conclusion a handout supports*, which matches F15 (the source asked it of every handout), and the line about showing pages on a screen no longer implies software.
+Source: the GM-13 section inside the recovered [Zero Day](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/83ab535bed0596561356a465d32ea745d43029d5/Adventures/Zero%20Day.md) file. The principles, handout record, three templates, coverage check and table guidance came across. The Zero Day kit (H-1 to H-7) stayed in the archive. Two wording changes: the first principle now asks for two routes to every *essential conclusion a handout supports*, which matches F15 (the source asked it of every handout), and the line about showing pages on a screen no longer implies software.
 
 ## 7. GM-02 and GM-15 recovery
 
-Recovered read-only and stored with repository, revision, path, lines, classification, owner context and SHA-256 in [Source Recovery, Game Master](../../../Archive/Blackbox%20Reference/Source%20Recovery/Game%20Master/README.md): two whole upstream files and two verbatim extracts of the later tabletop versions. All four match their sources.
+Recovered read-only and stored with repository, revision, path, lines, classification, owner context and SHA-256 in [Source Recovery, Game Master](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Source%20Recovery/Game%20Master/README.md): two whole upstream files and two verbatim extracts of the later tabletop versions. All four match their sources.
 
 | Recovered content | Active equivalent | Result |
 |---|---|---|

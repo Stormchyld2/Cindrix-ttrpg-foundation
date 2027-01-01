@@ -1,6 +1,6 @@
 # Human playtest package
 
-> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](../Rules%20and%20Mechanics/Catalogue%20Interfaces.md).
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](../Rules%20and%20Mechanics/Catalogue%20Interfaces.md).
 
 ## U17 — Approved mechanics and playtest boundary
 
@@ -20,7 +20,7 @@ The recovered U01–U15 design provisions are now documented under their owning 
 This existing playtest kit is a Blackbox-derived reference scenario, not a universal mandatory setting. Test shared mechanics using the owning Foundation rules and selected game configuration. Theater of the Mind only. No successful documentation check constitutes human playtesting or numerical balance validation.
 
 
-**Edition note (2026-12-14).** This kit cites GM-15 (a desk reference) in places. GM-15 is not part of the active rules and states no rules of its own. Its recovered text is archived, unadopted, in [Source Recovery](../Archive/Blackbox%20Reference/Source%20Recovery/Game%20Master/README.md). In play, use [GM-01 — Difficulty and Checks Quick Reference](../Rules%20and%20Mechanics/Resolution.md#gm-01--difficulty-and-checks-quick-reference) instead.
+**Edition note (2026-12-14).** This kit cites GM-15 (a desk reference) in places. GM-15 is not part of the active rules and states no rules of its own. Its recovered text is archived, unadopted, in [Source Recovery](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Source%20Recovery/Game%20Master/README.md). In play, use [GM-01 — Difficulty and Checks Quick Reference](../Rules%20and%20Mechanics/Resolution.md#gm-01--difficulty-and-checks-quick-reference) instead.
 
 **Print with the legacy trackers.** Include the [tracker corrections and continuation fields](../Characters/Character%20Sheets.md) with pages 1, 2 and 4. For Standard check half supply and just below half separately. The first counts as supplied and the second incurs one shortage day and the applicable 5 stamina loss. Record any participant who instead follows the older footer. Test whether a second GM can resume the same development project without repeating its award.
 
@@ -30,7 +30,7 @@ This existing playtest kit is a Blackbox-derived reference scenario, not a unive
 
 **NONCANONICAL — PLAYTEST ONLY.** File 08 is in Pregenerated Characters. Share only player-facing sheets. Scene A2.2 is a Proposed replacement; the original scene is not in this copy.
 
-*The source game's facilitator schedule and its C1 to C2 fixture assumption are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
+*The source game's facilitator schedule and its C1 to C2 fixture assumption are relocated intact to the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
 
 ## 00 · Ground rules for every session
 1. **Run the rule as printed.** If the rule does not answer the question, stop and write a finding (class "missing procedure" in the log). Do not improvise a mechanic and continue as if it were canon.
@@ -102,13 +102,13 @@ Link any finding to the human playtest register ids it answers (C5b recovery pac
 ### 5. Rules for ending a session
 Stop at the time limit even mid-scene. Write down the state so the next session can resume. Never fix a rule at the table; log it. After the session the GM writes the findings log within one day.
 
-*The source game's Tracks A, B and C (sessions A1, A2, B1, C1, C2 and their scenes) are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
+*The source game's Tracks A, B and C (sessions A1, A2, B1, C1, C2 and their scenes) are relocated intact to the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
 
 ## 05 · Cross-profile comparison and preset validation
 
 **NONCANONICAL — PLAYTEST ONLY.** No new presets are created. The six approved presets are quick-start, casual, standard (default), advanced, simulation and custom (see [Optional Rules, Presets](../Rules%20and%20Mechanics/Optional%20Rules.md#presets)).
 
-*The source game's four comparable scenes across its three eras and the comparison matrix are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
+*The source game's four comparable scenes across its three eras and the comparison matrix are relocated intact to the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
 
 ### 3. Preset validation checklist
 Use the printed tables in [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md#f289--consolidated-six-preset-master-matrix-and-closure-rules-2026-12-06), not memory. For each preset the GM checks one line per item and writes the finding class from file 01 for any failure.
@@ -139,7 +139,7 @@ The recovery rule: explicit GM review, validate prerequisites, overdue events re
 
 **NONCANONICAL — PLAYTEST ONLY.** These cards restate approved rules with their source; they add no value. If a card and the cited source differ, the source wins and the difference is a finding.
 
-*The source game's Core reference and the Signal Lost and Dead Zone start cards are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
+*The source game's Core reference and the Signal Lost and Dead Zone start cards are relocated intact to the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
 
 ### 4. Deprivation quick card (Standard, all profiles)
 A day with at least half a ration counts as supplied. Four consecutive fully supplied days remove one counted day. Counted days of water 2, 3, 5 and of food 4, 7, 21 mark the three lookup steps; flat 5 stamina for each unmet category each day. Source: F20 F20 Survival and Resources §"Block 5: survival at the table (author direction 2026-12-09)" and GM 09 SURVIVAL AND RESOURCES REFERENCE §"Deprivation quick reference — approved, playtest required".
@@ -156,9 +156,9 @@ A day with at least half a ration counts as supplied. Four consecutive fully sup
 | Load (Advanced only) | | | | | |
 | Band (Advanced only) | | | | | |
 
-*The source game's coverage matrix by era and its scenario rulings and remaining limits are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
+*The source game's coverage matrix by era and its scenario rulings and remaining limits are relocated intact to the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
 
-*The source game's Session A1 execution kit (preparation, scene sequence, walkthrough, findings) and its scenario script are relocated intact to the [Blackbox reference configuration: Game Master setting content](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
+*The source game's Session A1 execution kit (preparation, scene sequence, walkthrough, findings) and its scenario script are relocated intact to the [Blackbox reference configuration: Game Master setting content](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Human%20Playtest%20-%20Setting%20Content.md) (CF-036). A derived game defines its own using the framework in sections 00, 01 and 05 (ground rules, preparation, evidence, finding classes, forms, preset validation).*
 
 ## OD-30 Package 2 prospective F36 exercises (not yet performed)
 

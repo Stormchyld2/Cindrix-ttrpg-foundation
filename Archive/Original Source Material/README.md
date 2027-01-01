@@ -2,12 +2,12 @@
 
 ## Purpose
 
-Hold original source documents (for example recovered Blackbox Protocol source text and owner-supplied design discussions) preserved exactly as received.
+Hold original Foundation-specific source documents and owner-supplied universal design discussions preserved exactly as received. Derived-game source stays in its own repository or the pinned historical Foundation revision (CF-320).
 
 ## Intended contents
 
 - Exact copies of source documents, each with source repository, revision, path and blob identifier or checksum recorded in the Extraction Register.
-- Currently empty: no source material has been relocated here. The established location for the separately authorized remediation work (Phase 1 source recovery, Blackbox baseline) is this directory; its use needs the owner authorization described in that work.
+- Currently empty: the former game-specific source recovery tree was removed from the current Foundation under CF-320. Its exact revisions and historical locators remain in the Extraction Register.
 
 ## Subject ownership
 

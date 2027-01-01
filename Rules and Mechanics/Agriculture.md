@@ -2,7 +2,7 @@
 
 **(P) marker (CF-301).** A (P) on an owner-approved working value or judgment call means **Provisional**, with playtesting or calibration outstanding. A genuinely unapproved mechanic marked (P) is **Proposed** and deferred outside v1.0. The marker alone establishes neither approval nor classification; the controlling owner decision determines the status. See the [glossary ruling](Game%20Foundations.md#block-3-glossary-supplement-p).
 
-> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
 
 ## U17 — Agriculture: full owner-approved provisions
 
@@ -186,7 +186,7 @@ The author approved the energy bases in 5c on condition that each record was ver
 
 | Catalogue ID | Item | Sale unit | Ration units per sale unit by reference |
 |---|---|---|---|
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone local ration records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Agriculture%20-%20Local%20Ration%20Records.md).* | | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone local ration records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Agriculture%20-%20Local%20Ration%20Records.md).* | | | |
 
 ## 5c-ii. R-02 — Additional food conversions (author-approved 2026-12-12)
 
@@ -195,7 +195,7 @@ These are fictional gameplay reference conventions under the existing 2,000 kcal
 | Catalogue ID | Reference | Ration equivalents |
 |---|---|---|
 | EXP-0017 | Five-pound net bag, dry long-grain white rice; 365 kcal/100 g standardized energy basis | 4.13903037625 per bag |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone local ration records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Agriculture%20-%20Local%20Ration%20Records.md).* | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Dead Zone local ration records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Agriculture%20-%20Local%20Ration%20Records.md).* | | |
 
 The rice energy basis and generic fish and mollusk values are adopted game reference assumptions. Identified species-specific approved edible-energy values supersede generic values when applicable; apply edible yield only once. The existing edible fish and shucked shellfish conversions remain unchanged. In-shell weight must be recorded; no default sale package size is created. Crustaceans need their own applicable reference. Cooking water contributes no energy. Use these quantities in the F18C purchase ceiling and F20 consumption ledger; no additional stock or nutrition benefit is created.
 

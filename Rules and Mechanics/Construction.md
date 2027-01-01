@@ -2,7 +2,7 @@
 
 **(P) marker (CF-301).** A (P) on an owner-approved working value or judgment call means **Provisional**, with playtesting or calibration outstanding. A genuinely unapproved mechanic marked (P) is **Proposed** and deferred outside v1.0. The marker alone establishes neither approval nor classification; the controlling owner decision determines the status. See the [glossary ruling](Game%20Foundations.md#block-3-glossary-supplement-p).
 
-> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
 
 ## U17 — Construction: full owner-approved provisions
 
@@ -321,7 +321,7 @@ Same baseline project, 2,000 hours (family house, timber frame, curing 0 days; a
 
 | Profile (factor) | Site (factor) | Final labor hours | Crew at scale | Labor days at that crew | Elapsed, family house | Elapsed, workshop |
 |---|---|---:|---|---:|---:|---:|
-| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Construction.md).* | | | | | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Construction.md).* | | | | | | |
 
 Stacking is shown without any cap: on a 1,000-hour baseline the lowest combination (the lowest profile factor, easy) gives 369 hours and the highest (the highest profile factor, severe) gives 1,500, a spread of about 4.07 times. The difficult factor 1.25 is applied the same way. Elapsed-time figures for the factor 1.00 ordinary rows equal the section 6.3 table (31.2 and 38.2 days).
 
@@ -334,7 +334,7 @@ Stacking is shown without any cap: on a 1,000-hour baseline the lowest combinati
 
 | Facility | Profile | Profile hours | Scale | Crew at scale | Previous elapsed days (base-scale crew) | Corrected elapsed days |
 |---|---|---:|---:|---:|---:|---:|
-| *Rows for the source game's 0.41 and 0.70 profile factors (profile hours, scale, crew, previous and corrected elapsed days) are relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Rules%20Setting%20Content/Construction%20-%20Setting%20Content.md) (CF-036). The rows at factor 1.00 are unchanged by the correction.* | | | | | | |
+| *Rows for the source game's 0.41 and 0.70 profile factors (profile hours, scale, crew, previous and corrected elapsed days) are relocated intact to the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Rules%20Setting%20Content/Construction%20-%20Setting%20Content.md) (CF-036). The rows at factor 1.00 are unchanged by the correction.* | | | | | | |
 
 The required competency level of a scale that changes with the profile (for example the hut: scale 5 level III at factor 0.41 and scale 6 level IV at factor 1.00) is not addressed here and is not changed.
 
@@ -710,7 +710,7 @@ The proposed family-house comparison in §6 is a sensitivity check only. Pinned 
 ### Calibration
 
 
-*The source game's four calibration records (plank, timber piece, glass pane, tarpaulin: value in VU and implied hours at level 2) are relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Rules%20Setting%20Content/Construction%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own calibration records in the same fields (key, value in the profile's value unit, implied hours at level 2).*
+*The source game's four calibration records (plank, timber piece, glass pane, tarpaulin: value in VU and implied hours at level 2) are relocated intact to the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Rules%20Setting%20Content/Construction%20-%20Setting%20Content.md) (CF-036). A campaign supplies its own calibration records in the same fields (key, value in the profile's value unit, implied hours at level 2).*
 
 ## Author rulings D9 (2026-12-13)
 

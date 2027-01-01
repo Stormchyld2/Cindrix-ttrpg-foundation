@@ -185,11 +185,11 @@ A transition moves a campaign, or one region of it, from one [profile](Campaign%
 3. Where a condition must last for a time, note the date it began and compare dates. If it stops holding, strike the date; if it returns, note a new one. No daily entry is needed.
 4. **Everything carries over:** characters, knowledge, assets, debts, projects and history. A transition grants nothing new and erases nothing ([F10](Advancement%20and%20Training.md#f10--advancement-and-career-evolution)).
 
-The source game's thresholds, chronology and forward-only order are kept complete in its archived [Regional Transition Configuration](../Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md). They are not Foundation defaults.
+The source game's thresholds, chronology and forward-only order are kept complete in its archived [Regional Transition Configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md). They are not Foundation defaults.
 
 ## Prompts for ideas (U19-09)
 
-No random event roll is ever required. World activity comes from causes. A GM who wants an idea may use a prompt table ([Game Master Rules](../Game%20Master/Game%20Master%20Rules.md), GM-11) or the campaign's own D20 list during preparation. The result becomes a line only if it fits the established facts. Optional anomaly events use this same list; they add no second clock and reveal no GM-only truth. The source game's event lists are [archived](../Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md).
+No random event roll is ever required. World activity comes from causes. A GM who wants an idea may use a prompt table ([Game Master Rules](../Game%20Master/Game%20Master%20Rules.md), GM-11) or the campaign's own D20 list during preparation. The result becomes a line only if it fits the established facts. Optional anomaly events use this same list; they add no second clock and reveal no GM-only truth. The source game's event lists are [archived](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Master%20Setting%20Content/Campaign%20Management%20-%20Setting%20Content.md).
 
 ## Example
 

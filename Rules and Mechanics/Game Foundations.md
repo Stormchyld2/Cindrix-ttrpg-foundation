@@ -290,7 +290,7 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 
 **Status (reconciled 2026-11-27):** Approved setting principles. Some historical rules questions below were subsequently resolved in F07–F14 and Design Notes; for profile transitions, regional indicators are optional and their 0–6 words provisional, the campaign writes its own conditions and the GM controls every transition (U19-07, U19-08). Consult the current rules rather than treating every original “pending” note as active.
 
-> **Optional profile transitions (CF-032).** Transitions are optional; a game may operate with a single profile. A campaign that wants one writes its own conditions and states whether it can be reversed ([World Simulation](World%20Simulation.md#optional-campaign-transitions-u19-08), U19-08). The source game's configuration is [archived](../Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md). See [Campaign Profiles](Campaign%20Profiles.md#optional-profile-transitions-cf-032).
+> **Optional profile transitions (CF-032).** Transitions are optional; a game may operate with a single profile. A campaign that wants one writes its own conditions and states whether it can be reversed ([World Simulation](World%20Simulation.md#optional-campaign-transitions-u19-08), U19-08). The source game's configuration is [archived](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md). See [Campaign Profiles](Campaign%20Profiles.md#optional-profile-transitions-cf-032).
 
 ### Preliminary cross-cutting decisions
 - Approved: where a campaign defines more than one profile, they may be connected by a transition, and the campaign states whether it can be reversed (U19-08; the source game's forward-only order is archived in the Blackbox reference configuration); new campaigns may start in any profile; any decline or collapse remains optional for contemporary campaigns.
@@ -322,7 +322,7 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 ### F02.05 — Setting transition requirements
 - Approved Option D: conditional progression with GM authorization. World conditions inform eligibility; no automatic transitions.
 - All 25 principles approved: GM authorization; world-state eligibility; no mandatory dates; independent infrastructure deterioration; duration distinguishes temporary and sustained collapse; regional variation; localized disasters do not automatically transition campaigns; preserve character records and knowledge; new competencies require learning; no replacement starting gear; wealth/resources may lose value; authority may diminish; relationships and affiliations evolve; introduce mechanics as relevant; native setting creation; dedicated transitional adaptation; whether reconstruction can reverse a transition is the campaign's choice (U19-08; the source game's rule that it never does is archived); manual tracking; record transitions; GM may postpone; preparation through gameplay; individual/group/community transitions; Transition Handbook worked examples for both transitions.
-- The twelve indicators confirmed for the source game are now a labelled optional example; a campaign that uses indicators names its own (U19-07). [World Simulation](World%20Simulation.md) owns the optional indicators, their provisional 0–6 words (playtest required) and the transition procedure (U19-08). The source game's approved thresholds (2026-11-25; historical §8.1) are in its archived [Regional Transition Configuration](../Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md). The GM controls profile transitions: meeting a condition does not transition a region. Detailed procedures and worksheets must follow the current owning rules.
+- The twelve indicators confirmed for the source game are now a labelled optional example; a campaign that uses indicators names its own (U19-07). [World Simulation](World%20Simulation.md) owns the optional indicators, their provisional 0–6 words (playtest required) and the transition procedure (U19-08). The source game's approved thresholds (2026-11-25; historical §8.1) are in its archived [Regional Transition Configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md). The GM controls profile transitions: meeting a condition does not transition a region. Detailed procedures and worksheets must follow the current owning rules.
 
 
 ### F02.06–10
@@ -466,7 +466,7 @@ User authorizes recommended options and supporting principles consistent with es
 - F37: all twenty approved guardrails; authoritative mechanics, dependencies, research, versioning, no duplication or silent changes.
 Exact procedures, numerical balance, research and publication manuscripts remain unfinished. No new specialized publications authorized.
 
-**Historical sources.** A citation marked "historical" or "historical source" names where a rule came from; it does not control. The owning tabletop file governs. The [Design Notes and Decision Register](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) stays unchanged in the original repository. Open findings are in the [Migration Register](../Archive/Blackbox%20Reference/Source%20Recovery/Archive/Migration%20History/Migration%20Register.md).
+**Historical sources.** A citation marked "historical" or "historical source" names where a rule came from; it does not control. The owning tabletop file governs. The [Design Notes and Decision Register](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) stays unchanged in the original repository. Open findings are in the [Migration Register](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/83ab535bed0596561356a465d32ea745d43029d5/Archive/Migration%20History/Migration%20Register.md).
 
 ## Foundation review
 - User accepts consolidated sections I, III, V and VI; section IV accepted in direction, with publication content subject to user reading and feedback. Section II working defaults are established; audit items remain under delegated development.
@@ -509,7 +509,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Calendar (campaign) | A setting's way of writing dates. A campaign may have any number, of any shape. It never changes a mechanical duration. | F11, U19 |
 | Modifier (attribute) | Net authorized temporary adjustment after stacking limits. Situational check penalties stay separate unless explicitly authorized. | F07 |
 | Effective attribute | Base + Modifier, calculated for direct checks and attribute inputs to derived statistics below. | F07, R01 |
-| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Game%20Foundations.md).* | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Game%20Foundations.md).* | | |
 | Carry reference | STR × 1.10231 lb (original definition STR × 0.5 kg); not a hard maximum. | 3.4 |
 | CCDD | Career and Competency Development system. | CCDD-01 |
 | CDR | Accumulated non-spendable development rating awarded on approved competency completion; determines additional concurrent learning slots, never individual competency eligibility. | CCDD-12 |
@@ -549,11 +549,11 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Resilience | floor((WIL+CON)/2), a pressure reference. | 3.4 |
 | Round | Six seconds. | 4.1 |
 | Shortage counter | Per-category count of unmet daily needs. | 7.3 |
-| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Game%20Foundations.md).* | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Game%20Foundations.md).* | | |
 | Skill | One of 30 general skills; base = floor(governing attribute’s Base/2). | 1.3 |
 | Stamina | floor((CON+WIL)/2), spendable physical reserve. | 3.4 |
 | Stress | 0–100 pressure record, separate from HP and stamina. | 4.4 |
-| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Game%20Foundations.md).* | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Game%20Foundations.md).* | | |
 | Territory (faction) | The named places, facilities and access a faction actually holds. | F23, U18-05 |
 | Unstable | Zero-HP state with three deterioration boxes. | 4.3 |
 | Work crew | People hired or assigned to a job and counted by labor, not as F23A helpers. | F23A, U18-08 |
@@ -573,22 +573,22 @@ One owning book per mechanic. Other books summarize and reference; they never re
 | Equipment record format and general rules | Core Rulebook | F17, 7.1 |
 | Item catalogue, prices, vehicles | Equipment Compendium | 7.1, 7.2 |
 | Currency, prices, markets and barter procedure | Core Rulebook | F18, 7.2 |
-| *Source-game index row relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
-| *Source-game index row relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
+| *Source-game index row relocated intact to the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
+| *Source-game index row relocated intact to the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
 | Time and action economy | Core Rulebook | F11 |
 | Foot travel and exertion | Core Rulebook | F19, F19B |
 | Animal travel | Survival Handbook | F19A |
 | Survival consumption and deprivation | Survival Handbook | F20, 7.3 |
 | Crafting and repair | Survival Handbook | F21, 7.4 |
-| *Source-game index row relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
+| *Source-game index row relocated intact to the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
 | Factions | GM Handbook | F23, 8.4 |
 | World state, events, simulation | GM Handbook | F24, 8.1 |
 | Collapse scenario framework | GM Handbook | 8.3 |
-| *Source-game index row relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
-| *Source-game index row relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
+| *Source-game index row relocated intact to the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
+| *Source-game index row relocated intact to the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
 | Investigation and evidence | Investigation Handbook | F15 |
-| Anomalies | Anomaly Compendium | F25, [Anomalies and Optional Horror](Optional%20Rules.md#f25-anomalies-and-optional-horror); [archived source-game catalogue](../Archive/Blackbox%20Reference/Configuration/Optional%20Rules%20Setting%20Content/Anomaly%20Catalogue.md) (GM-only) |
-| *Source-game index row relocated intact to the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
+| Anomalies | Anomaly Compendium | F25, [Anomalies and Optional Horror](Optional%20Rules.md#f25-anomalies-and-optional-horror); [archived source-game catalogue](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Optional%20Rules%20Setting%20Content/Anomaly%20Catalogue.md) (GM-only) |
+| *Source-game index row relocated intact to the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Game%20Foundations%20Setting%20Content/Game%20Foundations%20-%20Setting%20Content.md) (CF-036)* | | |
 | Homebrew and packages | Homebrew Creator's Guide | F27 |
 | Complexity modes | Core Rulebook | F28 |
 

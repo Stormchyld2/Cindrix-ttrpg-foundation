@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The Foundation's rules consume **catalogues**: lists of records (foods and local supplies, competencies, products, equipment) whose contents depend on a campaign's setting. This document defines the generic catalogue structure and the interface between a catalogue and the rules that use it (owner decision CF-031). The Foundation defines the record types, the fields and the rules that consume them. **A campaign supplies the records.** No Foundation rule requires the records of the source game, which are preserved in the archived [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md).
+The Foundation's rules consume **catalogues**: lists of records (foods and local supplies, competencies, products, equipment) whose contents depend on a campaign's setting. This document defines the generic catalogue structure and the interface between a catalogue and the rules that use it (owner decision CF-031). The Foundation defines the record types, the fields and the rules that consume them. **A campaign supplies the records.** No Foundation rule requires the records of the source game, which are preserved in the archived [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/README.md).
 
 ## Interface rules
 

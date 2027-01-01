@@ -60,7 +60,7 @@ This is where we remove the assumptions inherited from Blackbox.
 
 | Blackbox-specific dependency | Proposed universal replacement |
 | --- | --- |
-| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Attributes.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Attributes.md).* | |
 | Mandatory primary occupation | Primary character background or equivalent creation pathway |
 | Occupation-specific attribute awards | Configurable character creation awards |
 | Human age bands | Species-specific life stages |

@@ -85,7 +85,7 @@ Reference sheets are derived publication aids, not independent mechanical author
 
 #### Assigned recovered material (owner, 2026-12-24, CF-078)
 
-The owner assigned these pieces of the [recovered GM-02 and GM-15](../Archive/Blackbox%20Reference/Source%20Recovery/Game%20Master/README.md) to this entry, within its existing toolkit and publication preparation scope. The originals stay intact. Assignment is not authorization to implement.
+The owner assigned these pieces of the [recovered GM-02 and GM-15](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Source%20Recovery/Game%20Master/README.md) to this entry, within its existing toolkit and publication preparation scope. The originals stay intact. Assignment is not authorization to implement.
 
 - Complete example of play. It must be updated to current approved mechanics before publication.
 - One-page combat round sequence.

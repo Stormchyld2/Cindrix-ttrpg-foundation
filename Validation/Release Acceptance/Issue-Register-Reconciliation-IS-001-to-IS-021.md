@@ -85,7 +85,7 @@ Closed on the owner's instruction (CF-047, commit `fd4eacc`, 2026-12-23) after A
 ### IS-007 Superseded wording in active files
 - **Original finding.** About 40 superseded passages in 16 files.
 - **Approved resolution.** Relocate intact to `Archive/Superseded Material` with provenance (CF-026).
-- **Implementing commit and location.** `6b6c1e7`. [Blackbox Superseded Passages](../../Archive/Superseded%20Material/Blackbox%20Superseded%20Passages.md).
+- **Implementing commit and location.** `6b6c1e7`. [Blackbox Superseded Passages](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Superseded%20Material/Blackbox%20Superseded%20Passages.md).
 - **Current evidence.** All **13 of 13** entries were re-hashed: the SHA-256 recorded for each entry equals the SHA-256 of the verbatim text block that follows it. Each entry gives its file, line, controlling decision and replacement.
 - **Remaining discrepancy.** The register already limits the finding to "the identified passages". This pass found one further case that is outside that set: the Proposed U11 barrier, intrusion and operation procedures were replaced by approved text without a copy in `Archive/Superseded Material/` (recoverable from `7e0d4a4` only; U-series evidence F-5). It does not make IS-007 unmet; it is the register's stated coverage limit.
 - **Disposition.** Submit to Atlas; archive the U11 passages as a targeted follow-up.

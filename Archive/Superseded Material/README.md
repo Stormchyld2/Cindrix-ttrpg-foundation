@@ -7,9 +7,9 @@ Hold approved, proposed or provisional provisions that a later explicit owner de
 ## Intended contents
 
 - Intact superseded text, each item with the authority that superseded it, the replacement reference and its original location.
-- [Blackbox Superseded Passages](Blackbox%20Superseded%20Passages.md): the superseded blocks and parentheticals relocated intact from the active rules under owner decision CF-026 (2026-12-22), each with its original file and lines, SHA-256 and the active replacement. Superseded statements that are themselves operative qualifications remain in the active files.
+- [Foundation Superseded Passages CF-026](Foundation%20Superseded%20Passages%20CF-026.md): universal entries 9–13 retained verbatim. The eight source-game economic entries remain in [the complete historical record](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Superseded%20Material/Blackbox%20Superseded%20Passages.md) only (CF-320).
 - [Resolution R02 Extended-Task Progress](Resolution%20R02%20Extended-Task%20Progress.md): the R02 extended-task targets, progress tables and dependent restatements superseded by owner decisions OQ-25 to OQ-28 (CF-052, 2026-12-23), archived intact with SHA-256 and the active replacement (22 entries: 16 from the consolidation and 6 closeout corrections found by Atlas's review).
-- [Hireling Wage References](Hireling%20Wage%20References.md): two Blackbox profile-specific wage and payment references in the F23A hireling cost rules, replaced under CF-055 (2026-12-24) by wording that uses the configurable economic framework, archived intact with SHA-256 and the active replacement (2 entries).
+- Historical only: [Hireling Wage References](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Superseded%20Material/Hireling%20Wage%20References.md) (CF-055; CF-320). The two source-game-specific supersession records are no longer copied into the current Foundation; the approved replacement is retained in Factions and Followers.
 - [U18 Settlements Factions and Followers](U18%20Settlements%20Factions%20and%20Followers.md): the 45 lines changed when owner decisions U18-01 to U18-08 were implemented (CF-056, 2026-12-24), archived intact with SHA-256 and the active replacement.
 - [U18 Closeout Corrections](U18%20Closeout%20Corrections.md): the 32 lines changed by the U18 targeted closeout (CF-057, 2026-12-24), archived intact with SHA-256 and the active replacement.
 - [U19 Persistent World Simulation and Events](U19%20Persistent%20World%20Simulation%20and%20Events.md): the passages changed when owner decisions U19-01 to U19-12 were implemented (CF-061, 2026-12-24), archived intact with approval status, SHA-256 and the active replacement.
@@ -47,7 +47,7 @@ Archive owns superseded material.
 
 ## Authoritative source boundaries
 
-Superseded text is never active. Moving text here requires documented authority, a replacement reference, repaired links and a Change Register entry; it is never deleted or summarized.
+Superseded text is never active. Moving text here requires documented authority, a replacement reference, repaired links and a Change Register entry; it is never deleted or summarized. CF-320 authorizes removing source-game copies from the current checkout only, with complete historical Git preservation and pinned references.
 
 ## Applicable governance
 

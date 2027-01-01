@@ -31,7 +31,7 @@ Cindrix-ttrpg-foundation/
 └── Validation/         Mechanical Verification, Playtesting, Release Acceptance
 ```
 
-Naming decisions: Worldbuilding (not World); Characters (not Character); Rules and Mechanics (not Rules); Game Master (no competing Gamemaster Resources directory); Equipment and Adventures are independent authoritative directories. "Optional mechanical modules" are rules documents within Rules and Mechanics, not a separate directory. Directories created by the approved architecture but not yet used keep a README explaining their purpose; the Archive subdirectories for recovery work (such as a Blackbox Reference) are established by the separately authorized remediation work and must be consistent with this architecture.
+Naming decisions: Worldbuilding (not World); Characters (not Character); Rules and Mechanics (not Rules); Game Master (no competing Gamemaster Resources directory); Equipment and Adventures are independent authoritative directories. "Optional mechanical modules" are rules documents within Rules and Mechanics, not a separate directory. Directories created by the approved architecture but not yet used keep a README explaining their purpose; the Archive subdirectories retain Foundation-owned source and superseded universal material. CF-320 removes the separate source-game reference subtree from the current master; source-game records belong to the source-game repository or immutable historical Git revision, not a duplicated Foundation archive.
 
 ## Subject ownership
 

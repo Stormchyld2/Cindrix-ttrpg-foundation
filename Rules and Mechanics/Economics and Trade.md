@@ -2,7 +2,7 @@
 
 **(P) marker (CF-301).** A (P) on an owner-approved working value or judgment call means **Provisional**, with playtesting or calibration outstanding. A genuinely unapproved mechanic marked (P) is **Proposed** and deferred outside v1.0. The marker alone establishes neither approval nor classification; the controlling owner decision determines the status. See the [glossary ruling](Game%20Foundations.md#block-3-glossary-supplement-p).
 
-> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](../Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
+> **Catalogue interface (CF-031).** Keys of the form DZ-LOCAL, DZ-G, DZ-P, SL-G, SL-P and CO-BP cited in this file are keys into the campaign's catalogue, not Foundation values. Their records are supplied by the campaign; the source game's records are archived in the [Blackbox reference configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/README.md) and no rule here requires them to operate. See [Catalogue Interfaces](Catalogue%20Interfaces.md).
 
 > **Profile role labels (CF-036, CF-041, IS-006).** In this file "market profile", "disrupted-market profile" and "no-market profile" are optional descriptive labels for the economic behavior of the Blackbox reference profiles (Core, Signal Lost, Dead Zone: [Campaign Profiles](Campaign%20Profiles.md)). They are **not** campaign-profile categories: a campaign need not define any of them, any particular number of profiles or any transition, and a profile may match one description, several or none. Where a provision names a label it applies to a profile that has the behavior described (priced in the profile currency with working markets; priced but with markets and utilities that can fail; or labor, custody, barter and profile value units); a profile without that behavior simply does not use that provision. Dollar and VU amounts, wages and day counts are Blackbox reference values in the profile currency; a campaign supplies its own through its profile and catalogue. No formula, threshold, procedure or value is changed by this wording.
 
@@ -113,7 +113,7 @@ Starting wealth becomes a game-specific configuration.
 
 | Existing Blackbox configuration | Starting funds |
 | --- | --- |
-| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Economics%20and%20Trade.md).* | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Economics%20and%20Trade.md).* | |
 
 These values are preserved as source-specific reference data, not universal starting allowances.
 
@@ -349,7 +349,7 @@ Original approval and playtest statuses retained. Market profile, disrupted-mark
 | Lookup (the source game's retained catalogues; a campaign reads its own the same way) | How to read the retained inventory |
 |---|---|
 | market and disrupted-market profiles | Match the product ID before consulting a listing. The shared retained set has 2,060 products and 2,146 listings (EQ-146 added 2026-12-13, D-P2-01). A second listing or an era-specific market reference does not create a second product. Apply the current availability context's access and supply tests separately. |
-| No-market profile legacy | Match the inherited ID in [Blackbox reference: Dead Zone Inventory](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md) before consulting the supplier link. Apply the campaign date and local availability. The 450 records and 2,417 links do not establish a seller’s stock or a VU conversion. |
+| No-market profile legacy | Match the inherited ID in [Blackbox reference: Dead Zone Inventory](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/83ab535bed0596561356a465d32ea745d43029d5/Inventory/Dead%20Zone%20Inventory.md) before consulting the supplier link. Apply the campaign date and local availability. The 450 records and 2,417 links do not establish a seller’s stock or a VU conversion. |
 | No-market profile local | Of 176 provisional local identities, 173 have separate price entries. DZ-LOCAL-030, DZ-LOCAL-112 and DZ-LOCAL-147 are aliases. Follow the referenced identity without adding another price or counting stock twice. The 265 local links are separate from legacy links. |
 
 **Source limits.** The consolidated legacy reference cites market profile ccd2f04 and its master cites 041afb6. The pinned comparison used blob 63b82a3. The twenty shared product fields agree in the retained comparison (Migration Register, 38cbd49). This does not settle revision authority. Check disclosure separately for each source. A price or a listing cannot release GM-only information. Leave conflicting visibility flags and held barter values unresolved.
@@ -370,7 +370,7 @@ Use the exact catalogue ID, package, profile and date first. Retain the last app
 
 **GM ONLY — BEGIN**
 
-(Inherited Blackbox example; the universal alias and stock procedure is stated before the table above. CF-304.) For the [Blackbox reference: Dead Zone local references](../Archive/Blackbox%20Reference/Source%20Recovery/Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
+(Inherited Blackbox example; the universal alias and stock procedure is stated before the table above. CF-304.) For the [Blackbox reference: Dead Zone local references](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/83ab535bed0596561356a465d32ea745d43029d5/Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
 
 **GM ONLY — END**
 
@@ -702,7 +702,7 @@ An authorized event-based state change or agreed quote is written in the Note co
 
 | Catalogue ID | Food | Reason |
 |---|---|---|
-| *Catalogue records relocated intact to the Blackbox reference configuration (no-market profile local excluded-food records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Economics%20and%20Trade%20-%20Excluded%20Local%20Records.md).* | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (no-market profile local excluded-food records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Economics%20and%20Trade%20-%20Excluded%20Local%20Records.md).* | | |
 
 ### Observed
 
@@ -713,7 +713,7 @@ An authorized event-based state change or agreed quote is written in the Note co
 
 ### Rows
 
-*Catalogue records relocated intact to the Blackbox reference configuration (no-market profile local food price entries; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Economics%20and%20Trade%20-%20Local%20Food%20Entries.md).*
+*Catalogue records relocated intact to the Blackbox reference configuration (no-market profile local food price entries; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Economics%20and%20Trade%20-%20Local%20Food%20Entries.md).*
 
 ### Counts
 

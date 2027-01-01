@@ -64,7 +64,7 @@ All kept as they were, apart from a pointer to this record at the top of each re
 - [Implementation and Verification](Implementation%20and%20Verification.md)
 - [Calendar and Time Advancement Supplement](Calendar%20and%20Time%20Advancement%20Supplement.md)
 - [Atlas Review and Targeted Corrections](Atlas%20Review%20and%20Targeted%20Corrections.md)
-- The archives of the [original implementation](../../../Archive/Superseded%20Material/U19%20Persistent%20World%20Simulation%20and%20Events.md), the [supplement](../../../Archive/Superseded%20Material/U19%20Calendar%20and%20Time%20Supplement.md) and the [corrections](../../../Archive/Superseded%20Material/U19%20Targeted%20Corrections.md), and the [Blackbox transition configuration](../../../Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md)
+- The archives of the [original implementation](../../../Archive/Superseded%20Material/U19%20Persistent%20World%20Simulation%20and%20Events.md), the [supplement](../../../Archive/Superseded%20Material/U19%20Calendar%20and%20Time%20Supplement.md) and the [corrections](../../../Archive/Superseded%20Material/U19%20Targeted%20Corrections.md), and the [Blackbox transition configuration](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Regional%20Transition%20Configuration.md)
 
 ## 5. Still outstanding
 

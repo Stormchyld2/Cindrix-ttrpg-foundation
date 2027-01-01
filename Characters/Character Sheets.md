@@ -1,4 +1,4 @@
-> **Foundation version.** Genre-neutral five-page character sheet structure for any game built on the Cindrix Foundation. Recovered from the approved source structure (Blackbox-Protocol-Tabletop `83ab535`; preserved unaltered in [Source Recovery](../Archive/Blackbox%20Reference/Source%20Recovery/Characters/Character%20Sheets.md)) and made setting-neutral only by: the three-era wording, the replacement of the game-specific printable template references with a pointer to the archive, and the removal from this active file of three pregenerated-sheet conventions (preserved in the source copy). All fields, formulas and field rules are the source's and reproduce the approved mechanics (self-verified, IS-003; independent verification and human playtest pending). Where the text below speaks of Rev4, Rev5 or Core, it records the source game's history.
+> **Foundation version.** Genre-neutral five-page character sheet structure for any game built on the Cindrix Foundation. Recovered from the approved source structure (Blackbox-Protocol-Tabletop `83ab535`; preserved unaltered in [Source Recovery](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/83ab535bed0596561356a465d32ea745d43029d5/Characters/Character%20Sheets.md)) and made setting-neutral only by: the three-era wording, the replacement of the game-specific printable template references with a pointer to the archive, and the removal from this active file of three pregenerated-sheet conventions (preserved in the source copy). All fields, formulas and field rules are the source's and reproduce the approved mechanics (self-verified, IS-003; independent verification and human playtest pending). Where the text below speaks of Rev4, Rev5 or Core, it records the source game's history.
 
 # Five-page character sheet — approved structure
 
@@ -6,7 +6,7 @@ Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original v
 
 ## Author decisions, 2026-12-13
 
-These govern where older text below differs. The source game's printable template (Rev5, the baseline sheet of author decision D-P3-03, 2026-12-14) is game-specific branding and layout; it and its predecessors are preserved as historical reference in [Source Recovery](../Archive/Blackbox%20Reference/Source%20Recovery/Characters/Printable/) and are not Foundation assets. A derived game produces its own printable sheet from this structure.
+These govern where older text below differs. The source game's printable template (Rev5, the baseline sheet of author decision D-P3-03, 2026-12-14) is game-specific branding and layout; it and its predecessors are preserved as historical reference in [Source Recovery](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/tree/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Source%20Recovery/Characters/Printable) and are not Foundation assets. A derived game produces its own printable sheet from this structure.
 
 - One universal five-page sheet for every campaign configuration and profile. Earlier provision for separate primary sheets is superseded. Keep the existing visual template and page organization; add no pages.
 - No optional-module section and no complexity-setting field. Enabled modules may be written in notes. Artwork, PDF production and fillable forms are deferred.
@@ -70,7 +70,7 @@ Approved placements: Resolve, conditions and initiative on page 1; cash, bank ba
 
 - **Condition Rating (retired 2026-12-06, N-011).** There is no standalone Condition Rating field. Retain the canonical injury and condition record (severity, penalty, minimum rest), deprivation counters and per-item equipment condition (usable, degraded, unusable). N-011 supersedes the earlier unresolved-field instruction.
 - **Resolve** is the optional F28A module (provisional, 0–3). Its box is on page 1 and labeled optional.
-- Conventions that applied only to the source game's pregenerated sheets (heaviest catalogue model for kit item mass, a fixed starting-funds figure, blank languages and specializations) are game-specific and are preserved in the unaltered [source copy](../Archive/Blackbox%20Reference/Source%20Recovery/Characters/Character%20Sheets.md).
+- Conventions that applied only to the source game's pregenerated sheets (heaviest catalogue model for kit item mass, a fixed starting-funds figure, blank languages and specializations) are game-specific and are preserved in the unaltered [source copy](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/83ab535bed0596561356a465d32ea745d43029d5/Characters/Character%20Sheets.md).
 
 
 ## Table trackers
@@ -130,7 +130,7 @@ The primary sheet holds a character's current values. Supplementary records hold
 
 | Record | Where it is | Relationship to the sheet |
 |---|---|---|
-| Encounter tracker | [trackers.pdf](../Archive/Blackbox%20Reference/Source%20Recovery/Characters/Printable/trackers.pdf), page 1 | Temporary encounter state; carry lasting harm, stress and uses back to pages 1 and 3 |
+| Encounter tracker | [trackers.pdf](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/83ab535bed0596561356a465d32ea745d43029d5/Characters/Printable/trackers.pdf), page 1 | Temporary encounter state; carry lasting harm, stress and uses back to pages 1 and 3 |
 | Development project and time ledger | trackers.pdf, with the continuation fields above | Detail behind the page 2 training record and advancement log, including language projects |
 | Adaptation milestone record | trackers.pdf | Evidence behind page 2 adaptation deficits |
 | Survival and supply tracker | trackers.pdf, with the Standard correction above | Daily intake and shortage streaks; page 1 keeps the counters, F17 keeps the stock |
@@ -163,10 +163,10 @@ These use existing space and add no fields or rules.
 
 ## Printable assets
 
-**Source game history:** its Rev5 template was the sheet used for play. The PDFs listed below predate it. They show Effective and Notes attribute fields that the current sheet replaced with Base and Modifier, and they are kept as historical copies, not current forms. The pregenerated characters' current statistics are in [Pregenerated Characters](../Archive/Blackbox%20Reference/Pregenerated%20Characters/Pregenerated%20Characters.md). The trackers remain usable with the corrections above.
+**Source game history:** its Rev5 template was the sheet used for play. The PDFs listed below predate it. They show Effective and Notes attribute fields that the current sheet replaced with Base and Modifier, and they are kept as historical copies, not current forms. The pregenerated characters' current statistics are in [Pregenerated Characters](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Pregenerated%20Characters/Pregenerated%20Characters.md). The trackers remain usable with the corrections above.
 
 The original December 6 Quick Start five-page forms and December 3 table trackers are preserved as provisional paper-play assets. The original three-page form is retained separately as a legacy reference. The corrected field specification above governs subsequent revisions; the recovered PDFs are unchanged source copies and are not yet certified against it.
 
-- Historical source assets (game-specific; preserved in [Source Recovery](../Archive/Blackbox%20Reference/Source%20Recovery/Characters/Printable/), not Foundation assets): the source game's Rev5 and Rev4 Word templates, the blank five-page sheet, the table trackers, the legacy three-page sheet and its pregenerated-character sheets. See [Archive/Blackbox Reference](../Archive/Blackbox%20Reference/README.md).
+- Historical source assets (game-specific; preserved in [Source Recovery](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/tree/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Source%20Recovery/Characters/Printable), not Foundation assets): the source game's Rev5 and Rev4 Word templates, the blank five-page sheet, the table trackers, the legacy three-page sheet and its pregenerated-character sheets. See [Archive/Blackbox Reference](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/README.md).
 
 Rev5 printed values were desk-checked against the rules on 2026-12-13 (skills, derived formulas, slot and CDR thresholds, load bands, deprivation thresholds, starting funds, language ceilings) with no discrepancy found. Phase 3 (2026-12-14) recalculated all 17 pregenerated sheets with no arithmetic discrepancy. Rev5 is the accepted baseline. Formatted Rev5 pregenerated sheets are deferred to publication production (D-P3-02). Later: physical print and human paper-play validation. No generator, application code or software infrastructure is part of these printable assets.

@@ -88,8 +88,8 @@ All 34 are accounted for: 27 substantive (F01 to F27) and 7 editorial (F28 to F3
 |---|---|---:|
 | [U21 Optional Rules and Complexity Presets](../../../Archive/Superseded%20Material/U21%20Optional%20Rules%20and%20Complexity%20Presets.md), Part A | Superseded, stale or reclassified wording | 114 |
 | Same file, Part B | Duplicated material | 3 |
-| [Configuration Wording](../../../Archive/Blackbox%20Reference/Configuration/Optional%20Rules%20Setting%20Content/Configuration%20Wording.md) | Source-game configuration | 12 |
-| [Anomaly Catalogue](../../../Archive/Blackbox%20Reference/Configuration/Optional%20Rules%20Setting%20Content/Anomaly%20Catalogue.md) | Whole GM-only block and three passages of specific rulings | 4 |
+| [Configuration Wording](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Optional%20Rules%20Setting%20Content/Configuration%20Wording.md) | Source-game configuration | 12 |
+| [Anomaly Catalogue](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Optional%20Rules%20Setting%20Content/Anomaly%20Catalogue.md) | Whole GM-only block and three passages of specific rulings | 4 |
 
 | Source file | Passages | Lines |
 |---|---:|---:|

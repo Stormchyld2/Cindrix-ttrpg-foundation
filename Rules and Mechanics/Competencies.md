@@ -78,7 +78,7 @@ Canonical named competency roster. [Advancement and Training](Advancement%20and%
 
 | Publication | General | Occupational | Total |
 |---|---:|---:|---:|
-| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Competencies.md).* | | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (era-labelled profile rows; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Profile%20Rows%20-%20Competencies.md).* | | | |
 | Total (historical: 350 active plus 200 retained in the Blackbox reference configuration) | 355 | 195 | 550 |
 
 ## Approved training progression and active days (2026-11-26)
@@ -582,7 +582,7 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 | P-148 | Corporate governance | Resource Management (INT) | 6 | none proposed |
 | P-149 | Institutional food service management | Resource Management (INT) | 5 | none proposed |
 | P-150 | Commercial agricultural management | Resource Management (INT) | 5 | none proposed |
-| *Catalogue records relocated intact to the Blackbox reference configuration (Signal Lost and Dead Zone competency records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](../Archive/Blackbox%20Reference/Configuration/Catalogues/Competencies%20-%20Era%20Competency%20Records.md).* | | | | |
+| *Catalogue records relocated intact to the Blackbox reference configuration (Signal Lost and Dead Zone competency records; CF-031). Records are supplied by the campaign's catalogue: see [Catalogue Interfaces](Catalogue%20Interfaces.md) and [archived originals](https://github.com/Stormchyld2/cindrix-ttrpg-foundation/blob/405ca00746ccfc2aab7404e0c45537e39bf2e0fa/Archive/Blackbox%20Reference/Configuration/Catalogues/Competencies%20-%20Era%20Competency%20Records.md).* | | | | |
 
 
 ---
